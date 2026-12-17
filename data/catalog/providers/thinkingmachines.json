@@ -16,71 +16,6 @@
   },
   "doc": "https://tinker-docs.thinkingmachines.ai/tinker/compatible-apis/anthropic/",
   "models": {
-    "alibaba/qwen3-8b": {
-      "name": "Qwen3 8B",
-      "family": "qwen",
-      "released": "2025-04-29",
-      "updated": "2025-04-29",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 32768,
-        "output": 32768
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "provider_options": {
-        "id": "Qwen/Qwen3-8B",
-        "name": "Qwen3 8B"
-      },
-      "price": {
-        "input": 0.195,
-        "output": 0.6,
-        "cache_read": 0.039
-      }
-    },
-    "alibaba/qwen3.5-35b-a3b-base": {
-      "name": "Qwen3.5 35B A3B Base",
-      "family": "qwen",
-      "released": "2026-02-24",
-      "updated": "2026-02-24",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 65536,
-        "output": 65536
-      },
-      "provider_options": {
-        "id": "Qwen/Qwen3.5-35B-A3B-Base",
-        "name": "Qwen3.5 35B-A3B Base"
-      },
-      "price": {
-        "input": 0.54,
-        "output": 1.335,
-        "cache_read": 0.108
-      }
-    },
     "alibaba/qwen3.5-397b-a17b": {
       "name": "Qwen3.5 397B A17B",
       "family": "qwen",
@@ -89,11 +24,10 @@
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -127,11 +61,10 @@
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -149,9 +82,9 @@
         "name": "Qwen3.5 4B"
       },
       "price": {
-        "input": 0.33,
-        "output": 1.005,
-        "cache_read": 0.066
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.02
       },
       "aliases": [
         "Qwen/Qwen3.5-4B:peft:262144"
@@ -165,11 +98,10 @@
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -192,72 +124,6 @@
         "cache_read": 0.06
       }
     },
-    "alibaba/qwen3.5-9b-base": {
-      "name": "Qwen3.5 9B Base",
-      "family": "qwen",
-      "released": "2026-02-26",
-      "updated": "2026-02-26",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 65536,
-        "output": 65536
-      },
-      "provider_options": {
-        "id": "Qwen/Qwen3.5-9B-Base",
-        "name": "Qwen3.5 9B Base"
-      },
-      "price": {
-        "input": 0.3,
-        "output": 0.807,
-        "cache_read": 0.06
-      }
-    },
-    "alibaba/qwen3.6-27b": {
-      "name": "Qwen3.6 27B",
-      "family": "qwen",
-      "released": "2026-04-22",
-      "updated": "2026-04-22",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 65536,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "provider_options": {
-        "id": "Qwen/Qwen3.6-27B",
-        "name": "Qwen3.6 27B"
-      },
-      "price": {
-        "input": 1.86,
-        "output": 5.595,
-        "cache_read": 0.372
-      }
-    },
     "alibaba/qwen3.6-35b-a3b": {
       "name": "Qwen3.6 35B A3B",
       "family": "qwen",
@@ -266,11 +132,10 @@
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -304,11 +169,10 @@
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -319,26 +183,32 @@
         "output": 65536
       },
       "reasoning": {
-        "mandatory": false
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "xhigh"
+        ]
       },
       "provider_options": {
         "id": "Qwen/Qwen3.8-27B",
         "name": "Qwen3.8 27B"
       },
       "price": {
-        "input": 0.6975,
-        "output": 5.595,
-        "cache_read": 0.1395
+        "input": 0.5,
+        "output": 3.5,
+        "cache_read": 0.1
       },
       "aliases": [
         "Qwen/Qwen3.8-27B:peft:262144"
       ]
     },
-    "deepseek/deepseek-v3.1": {
-      "name": "DeepSeek V3.1",
-      "family": "deepseek",
-      "released": "2025-08-21",
-      "updated": "2025-08-21",
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -352,21 +222,30 @@
         ]
       },
       "limit": {
-        "context": 32768,
-        "output": 32768
+        "context": 65536,
+        "output": 65536
       },
       "reasoning": {
-        "mandatory": false
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ]
       },
       "provider_options": {
-        "id": "deepseek-ai/DeepSeek-V3.1",
-        "name": "DeepSeek-V3.1"
+        "id": "Qwen/Qwen4-35B-A3B",
+        "name": "Qwen4 35B-A3B"
       },
       "price": {
-        "input": 1.695,
-        "output": 4.215,
-        "cache_read": 0.339
-      }
+        "input": 0.12,
+        "output": 0.96,
+        "cache_read": 0.012
+      },
+      "aliases": [
+        "Qwen/Qwen4-35B-A3B:peft:262144"
+      ]
     },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek V4.1 Flash",
@@ -426,32 +305,78 @@
         "output": 262144
       },
       "reasoning": {
-        "mandatory": false
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
       },
       "provider_options": {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017:peft:262144",
         "name": "DeepSeek V4.1 Flash 1017"
       },
       "price": {
-        "input": 0.6,
-        "output": 3.6,
-        "cache_read": 0.12
+        "input": 0.35,
+        "output": 1.4,
+        "cache_read": 0.035
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214:peft:262144",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.35,
+        "output": 1.4,
+        "cache_read": 0.035
       }
     },
     "moonshotai/kimi-k2.6": {
       "name": "Kimi K2.6",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2026-04-20",
       "updated": "2026-04-20",
       "knowledge": "2025-01",
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -477,17 +402,16 @@
         "moonshotai/Kimi-K2.6:peft:131072"
       ]
     },
-    "nvidia/nemotron-3-nano-30b-a3b": {
-      "name": "Nemotron 3 Nano 30B A3B",
-      "family": "nemotron",
-      "released": "2025-12-15",
-      "updated": "2025-12-15",
-      "knowledge": "2025-06-25",
+    "moonshotai/kimi-k3.1-pro": {
+      "name": "Kimi K3.1 Pro",
+      "family": "kimi-pro",
+      "released": "2026-10-23",
+      "updated": "2026-10-23",
       "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": false,
-        "temperature": true,
+        "temperature": false,
         "input": [
           "text"
         ],
@@ -496,25 +420,25 @@
         ]
       },
       "limit": {
-        "context": 65536,
-        "output": 65536
+        "context": 262144,
+        "output": 262144
       },
       "reasoning": {
         "mandatory": false
       },
       "provider_options": {
-        "id": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
-        "name": "Nemotron 3 Nano 30B A3B"
+        "id": "moonshotai/Kimi-K3.1-Pro:peft:262144",
+        "name": "Kimi K3.1 Pro"
       },
       "price": {
-        "input": 0.195,
-        "output": 0.495,
-        "cache_read": 0.039
+        "input": 4,
+        "output": 15,
+        "cache_read": 0.8
       }
     },
     "nvidia/nemotron-3-super-120b-a12b": {
       "name": "Nemotron 3 Super 120B A12B",
-      "family": "nemotron",
+      "family": "nemotron-super",
       "released": "2026-03-11",
       "updated": "2026-03-11",
       "knowledge": "2025-06",
@@ -550,47 +474,9 @@
         "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16:peft:262144"
       ]
     },
-    "nvidia/nemotron-3-ultra-550b-a55b": {
-      "name": "Nemotron 3 Ultra 550B A55B",
-      "family": "nemotron",
-      "released": "2026-06-04",
-      "updated": "2026-06-04",
-      "knowledge": "2025-09",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 65536,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "provider_options": {
-        "id": "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16",
-        "name": "Nemotron 3 Ultra 550B A55B"
-      },
-      "price": {
-        "input": 1.8,
-        "output": 6.225,
-        "cache_read": 0.36
-      },
-      "aliases": [
-        "nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16:peft:262144"
-      ]
-    },
     "nvidia/nemotron-3.5-lightning": {
       "name": "Nemotron 3.5 Lightning",
-      "family": "nemotron",
+      "family": "nemotron-lightning",
       "released": "2026-08-11",
       "updated": "2026-08-11",
       "knowledge": "2025-09",
@@ -628,17 +514,16 @@
     },
     "nvidia/nemotron-3.5-super-vl-120b-a12b": {
       "name": "Nemotron 3.5 Super VL 120B A12B",
-      "family": "nemotron",
+      "family": "nemotron-super",
       "released": "2026-10-15",
       "updated": "2026-10-15",
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -702,46 +587,12 @@
         "openai/gpt-oss-120b:peft:131072"
       ]
     },
-    "openai/gpt-oss-20b": {
-      "name": "GPT OSS 20B",
-      "family": "gpt-oss",
-      "released": "2025-08-05",
-      "updated": "2025-08-05",
-      "knowledge": "2024-06",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 32768,
-        "output": 32768
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "provider_options": {
-        "id": "openai/gpt-oss-20b",
-        "name": "GPT OSS 20B"
-      },
-      "price": {
-        "input": 0.18,
-        "output": 0.45,
-        "cache_read": 0.036
-      }
-    },
-    "thinkingmachines/inkling": {
-      "name": "Inkling",
-      "family": "ling",
-      "released": "2026-07-15",
-      "updated": "2026-07-15",
+    "thinkingmachines/inkling-2-mini": {
+      "name": "Inkling 2 Mini",
+      "family": "inkling-mini",
+      "released": "2026-11-20",
+      "updated": "2026-11-20",
+      "knowledge": "2026-09",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -756,7 +607,7 @@
         ]
       },
       "limit": {
-        "context": 65536,
+        "context": 1048576,
         "output": 65536
       },
       "reasoning": {
@@ -771,24 +622,105 @@
         ]
       },
       "provider_options": {
-        "id": "thinkingmachines/Inkling",
-        "name": "Inkling"
+        "id": "thinkingmachines/Inkling-2-Mini",
+        "name": "Inkling 2 Mini"
       },
       "price": {
-        "input": 1.87,
-        "output": 4.68,
-        "cache_read": 0.374
+        "input": 0.15,
+        "output": 0.5,
+        "cache_read": 0.015
       },
       "aliases": [
-        "thinkingmachines/Inkling:peft:262144",
-        "thinkingmachines/Inkling:peft:262144:sampling-nvfp4"
+        "thinkingmachines/Inkling-2-Mini:peft:262144"
+      ]
+    },
+    "thinkingmachines/inkling-2-mini-base": {
+      "name": "Inkling 2 Mini Base",
+      "family": "inkling-mini-base",
+      "released": "2026-12-11",
+      "updated": "2026-12-11",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 524288,
+        "output": 65536
+      },
+      "provider_options": {
+        "id": "thinkingmachines/Inkling-2-Mini-Base",
+        "name": "Inkling 2 Mini Base"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.5,
+        "cache_read": 0.015
+      },
+      "aliases": [
+        "thinkingmachines/Inkling-2-Mini-Base:peft:262144"
+      ]
+    },
+    "thinkingmachines/inkling-2-small": {
+      "name": "Inkling 2 Small",
+      "family": "inkling-small",
+      "released": "2026-11-05",
+      "updated": "2026-11-12",
+      "knowledge": "2026-09",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "thinkingmachines/Inkling-2-Small",
+        "name": "Inkling 2 Small"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1,
+        "cache_read": 0.03
+      },
+      "aliases": [
+        "thinkingmachines/Inkling-2-Small:peft:262144"
       ]
     },
     "thinkingmachines/inkling-small": {
       "name": "Inkling Small",
-      "family": "ling",
+      "family": "inkling-small",
       "released": "2026-07-30",
       "updated": "2026-07-30",
+      "knowledge": "2026-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -827,8 +759,7 @@
         "cache_read": 0.116
       },
       "aliases": [
-        "thinkingmachines/Inkling-Small:peft:262144",
-        "thinkingmachines/Inkling-Small:peft:262144:sampling-nvfp4"
+        "thinkingmachines/Inkling-Small:peft:262144"
       ]
     },
     "zhipuai/glm-5.3": {
@@ -853,7 +784,11 @@
         "output": 262144
       },
       "reasoning": {
-        "mandatory": false
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "provider_options": {
         "id": "zai-org/GLM-5.3:peft:262144",
@@ -887,16 +822,20 @@
         "output": 262144
       },
       "reasoning": {
-        "mandatory": false
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
       },
       "provider_options": {
         "id": "zai-org/GLM-5.3-Flash:peft:262144",
         "name": "GLM-5.3-Flash"
       },
       "price": {
-        "input": 0.84,
-        "output": 2.11,
-        "cache_read": 0.168
+        "input": 0.6,
+        "output": 1.4,
+        "cache_read": 0.12
       }
     }
   }

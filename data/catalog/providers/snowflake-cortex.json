@@ -298,7 +298,7 @@
       "family": "claude-sonnet",
       "released": "2025-09-29",
       "updated": "2025-09-29",
-      "knowledge": "2025-07-31",
+      "knowledge": "2025-01-31",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -355,7 +355,7 @@
       },
       "limit": {
         "context": 1000000,
-        "output": 64000
+        "output": 128000
       },
       "reasoning": {
         "mandatory": false,
@@ -414,7 +414,7 @@
     },
     "deepseek/deepseek-r1": {
       "name": "DeepSeek R1",
-      "family": "deepseek-thinking",
+      "family": "deepseek-r",
       "released": "2025-01-20",
       "updated": "2025-05-29",
       "knowledge": "2024-07",
@@ -496,7 +496,7 @@
       },
       "limit": {
         "context": 128000,
-        "output": 4096
+        "output": 128000
       },
       "provider_options": {
         "id": "snowflake-llama3.3-70b",
@@ -540,7 +540,7 @@
       "family": "gpt",
       "released": "2025-04-14",
       "updated": "2025-04-14",
-      "knowledge": "2024-04",
+      "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -619,7 +619,7 @@
       "family": "gpt-mini",
       "released": "2025-08-07",
       "updated": "2025-08-07",
-      "knowledge": "2024-05-30",
+      "knowledge": "2024-05-31",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -664,7 +664,7 @@
       "family": "gpt-nano",
       "released": "2025-08-07",
       "updated": "2025-08-07",
-      "knowledge": "2024-05-30",
+      "knowledge": "2024-05-31",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -858,7 +858,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image"
@@ -912,7 +912,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image"
@@ -967,7 +967,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image"
@@ -1022,7 +1022,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image"

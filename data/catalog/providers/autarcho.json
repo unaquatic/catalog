@@ -1,0 +1,50 @@
+{
+  "id": "autarcho",
+  "name": "Autarcho",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.autarcho.com/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "AUTARCHO_API_KEY"
+    ]
+  },
+  "doc": "https://autarcho.com/use/",
+  "models": {
+    "meta/llama-3.2-3b-instruct": {
+      "name": "Llama 3.2 3B Instruct",
+      "family": "llama",
+      "released": "2024-09-25",
+      "updated": "2024-09-25",
+      "knowledge": "2023-12",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 131072
+      },
+      "provider_options": {
+        "id": "llama-32-3b-uncensored",
+        "name": "Llama 3.2 3B Uncensored"
+      },
+      "price": {
+        "input": 0,
+        "output": 3
+      }
+    }
+  }
+}

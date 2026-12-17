@@ -13,14 +13,13 @@
       "INFERX_API_KEY"
     ]
   },
-  "doc": "https://model.inferx.net/endpoints",
+  "doc": "https://model.inferx.net/catalog/endpoints",
   "models": {
     "alibaba/qwen3-coder-next": {
       "name": "Qwen3 Coder Next",
-      "family": "qwen",
+      "family": "qwen-coder",
       "released": "2026-02-03",
       "updated": "2026-02-03",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -52,7 +51,7 @@
     },
     "alibaba/qwen3-embedding-8b": {
       "name": "Qwen3 Embedding 8B",
-      "family": "qwen",
+      "family": "qwen-embedding",
       "type": "embedding",
       "released": "2025-06-05",
       "updated": "2025-06-05",

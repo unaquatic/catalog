@@ -1,0 +1,84 @@
+{
+  "id": "therouter",
+  "name": "TheRouter",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.therouter.ai/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "THEROUTER_API_KEY"
+    ]
+  },
+  "doc": "https://therouter.ai/docs/quickstart/",
+  "models": {
+    "anthropic/claude-haiku-4-5": {
+      "name": "Claude Haiku 4.5",
+      "family": "claude-haiku",
+      "released": "2025-10-15",
+      "updated": "2025-10-15",
+      "knowledge": "2025-02-28",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 200000,
+        "output": 8192
+      },
+      "provider_options": {
+        "id": "anthropic/claude-haiku-4.5",
+        "name": "Claude Haiku 4.5"
+      },
+      "price": {
+        "input": 1.15,
+        "output": 5.75
+      }
+    },
+    "openai/gpt-4o-mini": {
+      "name": "GPT-4o Mini",
+      "family": "gpt-mini",
+      "released": "2024-07-18",
+      "updated": "2024-07-18",
+      "knowledge": "2023-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 128000,
+        "output": 16384
+      },
+      "provider_options": {
+        "id": "openai/gpt-4o-mini",
+        "name": "GPT-4o mini"
+      },
+      "price": {
+        "input": 0.1725,
+        "output": 0.69
+      }
+    }
+  }
+}

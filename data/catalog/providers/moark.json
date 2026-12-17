@@ -17,7 +17,7 @@
   "models": {
     "alibaba/qwen3.6-flash": {
       "name": "Qwen3.6 Flash",
-      "family": "qwen3.6",
+      "family": "qwen-flash",
       "released": "2026-04-27",
       "updated": "2026-04-27",
       "open_weights": false,
@@ -117,7 +117,7 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek V4 Pro",
-      "family": "deepseek-thinking",
+      "family": "deepseek-pro",
       "released": "2026-04-24",
       "updated": "2026-04-24",
       "knowledge": "2025-05",
@@ -148,41 +148,9 @@
         "output": 3.6
       }
     },
-    "minimax/minimax-m2.1": {
-      "name": "MiniMax M2.1",
-      "family": "minimax",
-      "released": "2025-12-23",
-      "updated": "2025-12-23",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 204800,
-        "output": 131072
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "MiniMax-M2.1",
-        "name": "MiniMax-M2.1"
-      },
-      "price": {
-        "input": 0.29,
-        "output": 1.2
-      },
-      "status": "deprecated"
-    },
     "minimax/minimax-m2.7": {
       "name": "MiniMax M2.7",
-      "family": "minimax",
+      "family": "minimax-m",
       "released": "2026-03-18",
       "updated": "2026-03-18",
       "open_weights": true,
@@ -213,7 +181,7 @@
     },
     "moonshotai/kimi-k2.6": {
       "name": "Kimi K2.6",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2026-04-20",
       "updated": "2026-04-20",
       "knowledge": "2025-01",
@@ -248,7 +216,7 @@
     },
     "moonshotai/kimi-k3": {
       "name": "Kimi K3",
-      "family": "kimi-k3",
+      "family": "kimi",
       "released": "2026-07-16",
       "updated": "2026-07-16",
       "open_weights": true,
@@ -268,7 +236,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 1048576
       },
       "reasoning": {},
       "provider_options": {
@@ -279,42 +247,6 @@
         "input": 3,
         "output": 15
       }
-    },
-    "zhipuai/glm-4.7": {
-      "name": "GLM 4.7",
-      "family": "glm",
-      "released": "2025-12-22",
-      "updated": "2025-12-22",
-      "knowledge": "2025-04",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 204800,
-        "output": 131072
-      },
-      "reasoning": {},
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "GLM-4.7",
-        "name": "GLM-4.7"
-      },
-      "price": {
-        "input": 0.42,
-        "output": 2.2
-      },
-      "status": "deprecated"
     },
     "zhipuai/glm-5.3": {
       "name": "GLM 5.3",

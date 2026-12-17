@@ -55,86 +55,6 @@
         "cache_read": 0.012
       }
     },
-    "minimax/minimax-m3": {
-      "name": "MiniMax M3",
-      "family": "minimax",
-      "released": "2026-06-01",
-      "updated": "2026-06-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 512000
-      },
-      "reasoning": {},
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "minimax-m3",
-        "name": "MiniMax-M3"
-      },
-      "price": {
-        "input": 0.3,
-        "output": 1.2,
-        "cache_read": 0.06
-      },
-      "aliases": [
-        "minimax-m3:fast"
-      ]
-    },
-    "moonshotai/kimi-k3": {
-      "name": "Kimi K3",
-      "family": "kimi-k3",
-      "released": "2026-07-16",
-      "updated": "2026-07-16",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "kimi-k3:fast",
-        "name": "Kimi K3"
-      },
-      "price": {
-        "input": 6,
-        "output": 30,
-        "cache_read": 0.6
-      }
-    },
     "zhipuai/glm-5.3": {
       "name": "GLM 5.3",
       "family": "glm",
@@ -171,10 +91,7 @@
         "input": 1.4,
         "output": 4.4,
         "cache_read": 0.26
-      },
-      "aliases": [
-        "glm-5.3:fast"
-      ]
+      }
     },
     "zhipuai/glm-5.3-flash": {
       "name": "GLM 5.3 Flash",

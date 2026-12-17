@@ -48,7 +48,6 @@
       "family": "qwen",
       "released": "2025-04-28",
       "updated": "2025-04-28",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -617,7 +616,7 @@
       "family": "claude-sonnet",
       "released": "2025-09-29",
       "updated": "2025-09-29",
-      "knowledge": "2025-07-31",
+      "knowledge": "2025-01-31",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -771,7 +770,7 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek V4 Pro",
-      "family": "deepseek-thinking",
+      "family": "deepseek-pro",
       "released": "2026-04-24",
       "updated": "2026-04-24",
       "knowledge": "2025-05",
@@ -804,7 +803,7 @@
     },
     "elevenlabs/eleven-turbo-v2-5": {
       "name": "Eleven Turbo V2.5",
-      "family": "elevenlabs",
+      "family": "elevenlabs-turbo",
       "type": "speech",
       "released": "2024-07-19",
       "updated": "2024-07-19",
@@ -885,8 +884,8 @@
     "google/gemini-2.0-flash": {
       "name": "Gemini 2.0 Flash",
       "family": "gemini-flash",
-      "released": "2024-12-11",
-      "updated": "2024-12-11",
+      "released": "2025-02-05",
+      "updated": "2025-02-05",
       "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
@@ -920,8 +919,8 @@
     "google/gemini-2.0-flash-lite": {
       "name": "Gemini 2.0 Flash Lite",
       "family": "gemini-flash-lite",
-      "released": "2024-12-11",
-      "updated": "2024-12-11",
+      "released": "2025-02-25",
+      "updated": "2025-02-25",
       "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
@@ -995,11 +994,11 @@
     },
     "google/gemini-2.5-flash-image": {
       "name": "Gemini 2.5 Flash Image",
-      "family": "gemini-flash",
+      "family": "nano-banana",
       "type": "image",
-      "released": "2025-08-26",
-      "updated": "2025-08-26",
-      "knowledge": "2024-06",
+      "released": "2025-10-02",
+      "updated": "2025-10-02",
+      "knowledge": "2025-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -1032,8 +1031,8 @@
     "google/gemini-2.5-flash-lite": {
       "name": "Gemini 2.5 Flash Lite",
       "family": "gemini-flash-lite",
-      "released": "2025-06-17",
-      "updated": "2025-06-17",
+      "released": "2025-07-22",
+      "updated": "2025-07-22",
       "knowledge": "2025-01",
       "open_weights": false,
       "capabilities": {
@@ -1155,7 +1154,7 @@
     },
     "google/gemini-3-pro-image-preview": {
       "name": "Gemini 3 Pro Image Preview",
-      "family": "gemini-pro",
+      "family": "nano-banana-pro",
       "type": "image",
       "released": "2025-11-20",
       "updated": "2025-11-20",
@@ -1399,7 +1398,8 @@
         "input": 0.7576,
         "output": 3.7879,
         "cache_read": 0.0758
-      }
+      },
+      "status": "deprecated"
     },
     "google/gemini-3.7-flash": {
       "name": "Gemini 3.7 Flash",
@@ -1521,7 +1521,7 @@
     },
     "google/gemini-omni-1.1-flash": {
       "name": "Gemini Omni 1.1 Flash",
-      "family": "gemini",
+      "family": "gemini-omni-flash",
       "type": "video",
       "released": "2026-08-27",
       "updated": "2026-08-27",
@@ -1782,8 +1782,8 @@
         }
       }
     },
-    "google/veo-3.1-generate-preview": {
-      "name": "Veo 3.1 Generate Preview",
+    "google/veo-3.1": {
+      "name": "Veo 3.1",
       "family": "veo",
       "type": "video",
       "released": "2025-10-15",
@@ -1810,7 +1810,7 @@
       },
       "variants": {
         "fast": {
-          "name": "Veo 3.1 Generate Preview Fast",
+          "name": "Veo 3.1 Fast",
           "tier": "fast",
           "provider_options": {
             "id": "google/veo-3.1-fast",
@@ -2018,7 +2018,7 @@
     },
     "minimax/minimax-m2.1": {
       "name": "MiniMax M2.1",
-      "family": "minimax",
+      "family": "minimax-m",
       "released": "2025-12-23",
       "updated": "2025-12-23",
       "open_weights": true,
@@ -2052,7 +2052,7 @@
     },
     "moonshotai/kimi-k2-thinking": {
       "name": "Kimi K2 Thinking",
-      "family": "kimi-thinking",
+      "family": "kimi",
       "released": "2025-11-06",
       "updated": "2025-11-06",
       "knowledge": "2024-08",
@@ -2083,7 +2083,7 @@
     },
     "moonshotai/kimi-k2.5": {
       "name": "Kimi K2.5",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2026-01-27",
       "updated": "2026-01-27",
       "knowledge": "2025-01",
@@ -2103,7 +2103,7 @@
       },
       "limit": {
         "context": 128000,
-        "output": 262144
+        "output": 128000
       },
       "reasoning": {
         "mandatory": false
@@ -2124,7 +2124,7 @@
     },
     "moonshotai/kimi-k2.6": {
       "name": "Kimi K2.6",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2026-04-20",
       "updated": "2026-04-20",
       "knowledge": "2025-04",
@@ -2326,7 +2326,7 @@
       "family": "gpt",
       "released": "2025-04-14",
       "updated": "2025-04-14",
-      "knowledge": "2024-04",
+      "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -2359,7 +2359,7 @@
       "family": "gpt-mini",
       "released": "2025-04-14",
       "updated": "2025-04-14",
-      "knowledge": "2024-04",
+      "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -2392,7 +2392,7 @@
       "family": "gpt-nano",
       "released": "2025-04-14",
       "updated": "2025-04-14",
-      "knowledge": "2024-04",
+      "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -2426,7 +2426,7 @@
       "family": "gpt",
       "released": "2024-05-13",
       "updated": "2024-08-06",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -2454,7 +2454,7 @@
       "family": "gpt",
       "released": "2024-08-06",
       "updated": "2024-08-06",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -2487,7 +2487,7 @@
       "family": "gpt-mini",
       "released": "2024-07-18",
       "updated": "2024-07-18",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -2574,7 +2574,8 @@
       "price": {
         "input": 2.2727,
         "output": 9.0909
-      }
+      },
+      "status": "deprecated"
     },
     "openai/gpt-5": {
       "name": "GPT-5",
@@ -2639,7 +2640,6 @@
       },
       "limit": {
         "context": 128000,
-        "input": 272000,
         "output": 16384
       },
       "provider_options": {
@@ -2699,7 +2699,7 @@
       "family": "gpt-mini",
       "released": "2025-08-07",
       "updated": "2025-08-07",
-      "knowledge": "2024-05-30",
+      "knowledge": "2024-05-31",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -2741,7 +2741,7 @@
       "family": "gpt-nano",
       "released": "2025-08-07",
       "updated": "2025-08-07",
-      "knowledge": "2024-05-30",
+      "knowledge": "2024-05-31",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -2977,7 +2977,7 @@
     },
     "openai/gpt-5.1-codex-mini": {
       "name": "GPT-5.1 Codex Mini",
-      "family": "gpt-codex",
+      "family": "gpt-codex-mini",
       "released": "2025-11-13",
       "updated": "2025-11-13",
       "knowledge": "2024-09-30",
@@ -3475,7 +3475,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image"
@@ -3487,7 +3487,6 @@
       },
       "limit": {
         "context": 400000,
-        "input": 922000,
         "output": 128000
       },
       "reasoning": {
@@ -3533,7 +3532,6 @@
       },
       "limit": {
         "context": 400000,
-        "input": 922000,
         "output": 128000
       },
       "reasoning": {
@@ -3583,7 +3581,7 @@
     },
     "openai/gpt-image-1-mini": {
       "name": "GPT Image 1 Mini",
-      "family": "gpt-image",
+      "family": "gpt-image-mini",
       "type": "image",
       "released": "2025-10-06",
       "updated": "2025-10-06",
@@ -3607,7 +3605,8 @@
       "provider_options": {
         "id": "openai/gpt-image-1-mini",
         "name": "GPT-Image-1-Mini"
-      }
+      },
+      "status": "deprecated"
     },
     "openai/gpt-image-1.5": {
       "name": "GPT Image 1.5",
@@ -3635,7 +3634,8 @@
       "provider_options": {
         "id": "openai/gpt-image-1.5",
         "name": "gpt-image-1.5"
-      }
+      },
+      "status": "deprecated"
     },
     "openai/gpt-image-2": {
       "name": "GPT Image 2",
@@ -3713,7 +3713,7 @@
       "family": "o",
       "released": "2024-12-05",
       "updated": "2024-12-05",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3753,7 +3753,7 @@
       "family": "o-pro",
       "released": "2025-03-19",
       "updated": "2025-03-19",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3793,7 +3793,7 @@
       "family": "o",
       "released": "2025-04-16",
       "updated": "2025-04-16",
-      "knowledge": "2024-05",
+      "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3830,10 +3830,10 @@
     },
     "openai/o3-deep-research": {
       "name": "o3 Deep Research",
-      "family": "o",
+      "family": "o-deep-research",
       "released": "2025-06-26",
       "updated": "2025-06-26",
-      "knowledge": "2024-05",
+      "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3867,7 +3867,7 @@
       "family": "o-mini",
       "released": "2024-12-20",
       "updated": "2025-01-29",
-      "knowledge": "2024-05",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3910,7 +3910,7 @@
       "family": "o-pro",
       "released": "2025-06-10",
       "updated": "2025-06-10",
-      "knowledge": "2024-05",
+      "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3949,7 +3949,7 @@
       "family": "o-mini",
       "released": "2025-04-16",
       "updated": "2025-04-16",
-      "knowledge": "2024-05",
+      "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3987,10 +3987,10 @@
     },
     "openai/o4-mini-deep-research": {
       "name": "o4 Mini Deep Research",
-      "family": "o-mini",
+      "family": "o-deep-research-mini",
       "released": "2025-06-26",
       "updated": "2025-06-26",
-      "knowledge": "2024-05",
+      "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -4108,7 +4108,7 @@
     },
     "runway/runway-gen-4-turbo": {
       "name": "Runway Gen 4 Turbo",
-      "family": "runway",
+      "family": "runway-gen",
       "type": "video",
       "released": "2025-05-09",
       "updated": "2025-05-09",
@@ -4220,7 +4220,8 @@
         "input": 3,
         "output": 15,
         "cache_read": 0.75
-      }
+      },
+      "status": "deprecated"
     },
     "xai/grok-3-mini": {
       "name": "Grok 3 Mini",
@@ -4258,7 +4259,8 @@
         "input": 0.3,
         "output": 0.5,
         "cache_read": 0.075
-      }
+      },
+      "status": "deprecated"
     },
     "xai/grok-4": {
       "name": "Grok 4",
@@ -4297,8 +4299,8 @@
     "xai/grok-4-fast-non-reasoning": {
       "name": "Grok 4 Fast Non Reasoning",
       "family": "grok",
-      "released": "2025-12-18",
-      "updated": "2025-12-18",
+      "released": "2025-09-19",
+      "updated": "2025-09-19",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -4330,8 +4332,8 @@
     "xai/grok-4-fast-reasoning": {
       "name": "Grok 4 Fast Reasoning",
       "family": "grok",
-      "released": "2025-12-18",
-      "updated": "2025-12-18",
+      "released": "2025-09-19",
+      "updated": "2025-09-19",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -4457,9 +4459,9 @@
     },
     "xai/grok-code-fast-1": {
       "name": "Grok Code Fast 1",
-      "family": "grok",
-      "released": "2025-09-02",
-      "updated": "2025-09-02",
+      "family": "grok-code",
+      "released": "2025-08-28",
+      "updated": "2025-08-28",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -4485,7 +4487,8 @@
         "input": 0.2,
         "output": 1.5,
         "cache_read": 0.02
-      }
+      },
+      "status": "deprecated"
     },
     "zhipuai/glm-4.6": {
       "name": "GLM 4.6",
@@ -4524,7 +4527,7 @@
     },
     "zhipuai/glm-4.6v": {
       "name": "GLM 4.6V",
-      "family": "glm",
+      "family": "glmv",
       "released": "2025-12-08",
       "updated": "2025-12-08",
       "knowledge": "2025-04",
@@ -4604,7 +4607,7 @@
         ]
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 65500
       },
       "reasoning": {

@@ -32,16 +32,16 @@
     ],
     "providers": []
   },
-  "upstage/solar-mini": {
-    "id": "upstage/solar-mini",
+  "upstage/solar-mini-4-5": {
+    "id": "upstage/solar-mini-4-5",
     "lab": "upstage",
-    "name": "Solar Mini",
+    "name": "Solar Mini 4.5",
     "family": "solar-mini",
-    "released": "2024-06-12",
-    "updated": "2025-04-22",
-    "knowledge": "2024-09",
+    "released": "2026-12-03",
+    "updated": "2026-12-03",
+    "knowledge": "2026-08",
     "open_weights": false,
-    "reasoning": false,
+    "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": false,
@@ -54,10 +54,14 @@
       ]
     },
     "limit": {
-      "context": 32768,
-      "output": 4096
+      "context": 524288,
+      "output": 131072
     },
     "providers": [
+      "kenari",
+      "kilo",
+      "nano-gpt",
+      "openrouter",
       "upstage"
     ]
   },
@@ -87,10 +91,38 @@
       "output": 131072
     },
     "providers": [
+      "upstage"
+    ]
+  },
+  "upstage/solar-pro-4-contributor": {
+    "id": "upstage/solar-pro-4-contributor",
+    "lab": "upstage",
+    "name": "Solar Pro 4 Contributor",
+    "family": "solar-pro",
+    "released": "2026-11-24",
+    "updated": "2026-11-24",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 524288,
+      "output": 131072
+    },
+    "providers": [
       "kilo",
       "nano-gpt",
-      "openrouter",
-      "upstage"
+      "openrouter"
     ]
   },
   "upstage/solar-pro2": {
@@ -118,10 +150,7 @@
       "context": 65536,
       "output": 8192
     },
-    "providers": [
-      "llmtr",
-      "upstage"
-    ]
+    "providers": []
   },
   "upstage/solar-pro3": {
     "id": "upstage/solar-pro3",
@@ -148,11 +177,7 @@
       "context": 131072,
       "output": 8192
     },
-    "providers": [
-      "llmtr",
-      "nano-gpt",
-      "upstage"
-    ]
+    "providers": []
   },
   "upstage/solar-pro4": {
     "id": "upstage/solar-pro4",

@@ -1,4 +1,33 @@
 {
+  "writer/palmyra-vision-7b": {
+    "id": "writer/palmyra-vision-7b",
+    "lab": "writer",
+    "name": "Palmyra Vision 7B",
+    "family": "palmyra-vision",
+    "released": "2026-03-26",
+    "updated": "2026-03-26",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 4096,
+      "output": 4096
+    },
+    "providers": [
+      "edenai"
+    ]
+  },
   "writer/palmyra-x4": {
     "id": "writer/palmyra-x4",
     "lab": "writer",

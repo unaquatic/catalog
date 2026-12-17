@@ -1,0 +1,102 @@
+{
+  "id": "fortytwo",
+  "name": "Fortytwo",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.fortytwo.network/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "FORTYTWO_API_KEY"
+    ]
+  },
+  "doc": "https://docs.fortytwo.network/docs/models",
+  "models": {
+    "alibaba/qwen3.8-27b": {
+      "name": "Qwen3.8 27B",
+      "family": "qwen",
+      "released": "2026-08-14",
+      "updated": "2026-08-14",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 235929
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "qwen/qwen3.8-27b",
+        "name": "Qwen3.8 27B"
+      },
+      "price": {
+        "input": 0.425,
+        "output": 2.55,
+        "cache_read": 0.085
+      }
+    },
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+      "name": "Nemotron 3.5 Super VL 120B A12B",
+      "family": "nemotron-super",
+      "released": "2026-10-15",
+      "updated": "2026-10-15",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 235929
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "nvidia/nemotron-3.5-super-vl",
+        "name": "Nemotron 3.5 Super VL 120B A12B"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.45,
+        "cache_read": 0.015
+      }
+    }
+  }
+}

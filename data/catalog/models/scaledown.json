@@ -30,6 +30,34 @@
       "openrouter"
     ]
   },
+  "scaledown/extract-1": {
+    "id": "scaledown/extract-1",
+    "lab": "scaledown",
+    "name": "Extract 1",
+    "released": "2026-10-20",
+    "updated": "2026-10-20",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1000000,
+      "output": 0
+    },
+    "providers": [
+      "vercel"
+    ]
+  },
   "scaledown/scaledown-classify-1": {
     "id": "scaledown/scaledown-classify-1",
     "lab": "scaledown",
@@ -41,9 +69,11 @@
     "reasoning": false,
     "capabilities": {
       "tools": false,
-      "attachments": false,
+      "attachments": true,
       "input": [
-        "text"
+        "text",
+        "image",
+        "pdf"
       ],
       "output": [
         "text"
@@ -68,6 +98,8 @@
     "capabilities": {
       "tools": false,
       "attachments": false,
+      "structured_output": true,
+      "temperature": true,
       "input": [
         "text"
       ],
@@ -80,6 +112,7 @@
       "output": 1000000
     },
     "providers": [
+      "kilo",
       "vercel"
     ]
   },
@@ -94,6 +127,8 @@
     "capabilities": {
       "tools": false,
       "attachments": false,
+      "structured_output": false,
+      "temperature": true,
       "input": [
         "text"
       ],
@@ -106,6 +141,7 @@
       "output": 1000
     },
     "providers": [
+      "kilo",
       "vercel"
     ]
   },
@@ -138,6 +174,37 @@
     "providers": [
       "kilo",
       "openrouter"
+    ]
+  },
+  "scaledown/toolcall": {
+    "id": "scaledown/toolcall",
+    "lab": "scaledown",
+    "name": "Toolcall",
+    "released": "2026-12-01",
+    "updated": "2026-12-01",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1000000,
+      "output": 0
+    },
+    "providers": [
+      "kilo",
+      "nano-gpt",
+      "openrouter",
+      "vercel"
     ]
   }
 }

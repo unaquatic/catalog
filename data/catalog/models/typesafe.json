@@ -3,6 +3,7 @@
     "id": "typesafe/jev-1.13.0",
     "lab": "typesafe",
     "name": "Jev 1.13.0",
+    "family": "jev",
     "type": "decision",
     "released": "2026-09-15",
     "updated": "2026-09-15",
@@ -32,6 +33,7 @@
     "id": "typesafe/jev-1.14.0",
     "lab": "typesafe",
     "name": "Jev 1.14.0",
+    "family": "jev",
     "type": "decision",
     "released": "2026-10-14",
     "updated": "2026-10-14",
@@ -57,10 +59,40 @@
       "vercel"
     ]
   },
+  "typesafe/jev-1.16.0": {
+    "id": "typesafe/jev-1.16.0",
+    "lab": "typesafe",
+    "name": "Jev 1.16.0",
+    "family": "jev",
+    "type": "decision",
+    "released": "2026-12-16",
+    "updated": "2026-12-16",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 32000,
+      "output": 0
+    },
+    "providers": [
+      "vercel"
+    ]
+  },
   "typesafe/jev-latest": {
     "id": "typesafe/jev-latest",
     "lab": "typesafe",
     "name": "Jev Latest",
+    "family": "jev",
     "type": "decision",
     "released": "2026-09-15",
     "updated": "2026-09-15",

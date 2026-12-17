@@ -17,7 +17,7 @@
   "models": {
     "aion-labs/aion-rp-llama-3.1-8b": {
       "name": "Aion RP Llama 3.1 8B",
-      "family": "llama",
+      "family": "aion-rp",
       "released": "2025-02-04",
       "updated": "2025-02-04",
       "knowledge": "2023-12-31",
@@ -49,7 +49,7 @@
     },
     "alibaba/qwen-max": {
       "name": "Qwen Max",
-      "family": "qwen",
+      "family": "qwen-max",
       "released": "2024-04-03",
       "updated": "2025-01-25",
       "knowledge": "2024-04",
@@ -74,14 +74,14 @@
         "name": "Qwen Max"
       },
       "price": {
-        "input": 1.6,
-        "output": 6.4,
-        "cache_read": 0.32
+        "input": 1.12,
+        "output": 4.48,
+        "cache_read": 0.224
       }
     },
     "alibaba/qwen-plus": {
       "name": "Qwen Plus",
-      "family": "qwen",
+      "family": "qwen-plus",
       "released": "2024-01-25",
       "updated": "2025-09-11",
       "knowledge": "2024-04",
@@ -107,41 +107,9 @@
         "name": "Qwen Plus"
       },
       "price": {
-        "input": 0.4,
-        "output": 1.2,
-        "cache_read": 0.08
-      }
-    },
-    "alibaba/qwen3-coder-480b-a35b-instruct": {
-      "name": "Qwen3 Coder 480B A35B Instruct",
-      "family": "qwen",
-      "released": "2025-07-22",
-      "updated": "2025-07-22",
-      "knowledge": "2025-04",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262000,
-        "output": 65536
-      },
-      "provider_options": {
-        "id": "alibaba/qwen3-coder-480b-a35b-instruct",
-        "name": "Qwen3 Coder"
-      },
-      "price": {
-        "input": 1.058,
-        "output": 5.15775,
-        "cache_read": 1.058
+        "input": 0.28,
+        "output": 0.84,
+        "cache_read": 0.056
       }
     },
     "alibaba/qwen3-next-80b-a3b-instruct": {
@@ -149,7 +117,6 @@
       "family": "qwen",
       "released": "2025-09-12",
       "updated": "2025-09-12",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -260,7 +227,7 @@
     },
     "alibaba/qwen3.8-flash": {
       "name": "Qwen3.8 Flash",
-      "family": "qwen",
+      "family": "qwen-flash",
       "released": "2026-08-26",
       "updated": "2026-08-26",
       "open_weights": false,
@@ -303,7 +270,7 @@
     },
     "alibaba/qwen3.8-max": {
       "name": "Qwen3.8 Max",
-      "family": "qwen",
+      "family": "qwen-max",
       "released": "2026-08-03",
       "updated": "2026-08-03",
       "open_weights": false,
@@ -346,7 +313,7 @@
     },
     "alibaba/qwen3.8-max-prime": {
       "name": "Qwen3.8 Max Prime",
-      "family": "qwen3.8-max",
+      "family": "qwen-max",
       "released": "2026-09-23",
       "updated": "2026-09-23",
       "open_weights": false,
@@ -483,37 +450,6 @@
       "price": {
         "input": 0.8464,
         "output": 3.3856
-      }
-    },
-    "anthracite-org/magnum-v4-72b": {
-      "name": "Magnum V4 72B",
-      "released": "2024-10-22",
-      "updated": "2024-10-22",
-      "knowledge": "2024-06-30",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 32000,
-        "output": 16384
-      },
-      "provider_options": {
-        "id": "anthracite-org/magnum-v4-72b",
-        "name": "Magnum v4 72B"
-      },
-      "price": {
-        "input": 3.174,
-        "output": 5.29
       }
     },
     "anthropic/claude-fable-5": {
@@ -941,7 +877,7 @@
       "family": "claude-sonnet",
       "released": "2025-09-29",
       "updated": "2025-09-29",
-      "knowledge": "2025-07-31",
+      "knowledge": "2025-01-31",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -1116,89 +1052,13 @@
       "price": {
         "input": 2,
         "output": 10,
-        "cache_read": 0.2,
+        "cache_read": 0.1,
         "cache_write": 2.5
-      }
-    },
-    "bytedance-seed/seed-1-6-flash": {
-      "name": "Seed 1.6 Flash",
-      "family": "seed",
-      "released": "2025-08-28",
-      "updated": "2025-08-28",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 32768
-      },
-      "provider_options": {
-        "id": "bytedance-seed/seed-1.6-flash",
-        "name": "Seed 1.6 Flash"
-      },
-      "price": {
-        "input": 0.07935,
-        "output": 0.3174
-      }
-    },
-    "bytedance-seed/seed-2.0-code": {
-      "name": "Seed 2.0 Code",
-      "family": "seed",
-      "released": "2026-02-14",
-      "updated": "2026-02-14",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 131072
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_details"
-      },
-      "provider_options": {
-        "id": "bytedance-seed/seed-2.0-code",
-        "name": "Seed-2.0-Code"
-      },
-      "price": {
-        "input": 0.529,
-        "output": 3.174
       }
     },
     "bytedance-seed/seed-2.0-lite": {
       "name": "Seed 2.0 Lite",
-      "family": "seed",
+      "family": "seed-lite",
       "released": "2026-02-14",
       "updated": "2026-02-14",
       "open_weights": false,
@@ -1210,6 +1070,7 @@
         "input": [
           "text",
           "image",
+          "audio",
           "video"
         ],
         "output": [
@@ -1241,7 +1102,7 @@
     },
     "bytedance-seed/seed-2.0-mini": {
       "name": "Seed 2.0 Mini",
-      "family": "seed",
+      "family": "seed-mini",
       "released": "2026-02-14",
       "updated": "2026-02-14",
       "open_weights": false,
@@ -1253,6 +1114,7 @@
         "input": [
           "text",
           "image",
+          "audio",
           "video"
         ],
         "output": [
@@ -1261,6 +1123,7 @@
       },
       "limit": {
         "context": 262144,
+        "input": 229376,
         "output": 131072
       },
       "reasoning": {
@@ -1284,7 +1147,7 @@
     },
     "cognitivecomputations/dolphin-mistral-24b-venice-edition": {
       "name": "Dolphin Mistral 24B Venice Edition",
-      "family": "mistral",
+      "family": "dolphin",
       "released": "2025-07-09",
       "updated": "2025-07-09",
       "knowledge": "2024-04-30",
@@ -1379,7 +1242,7 @@
     },
     "cohere/command-r-plus-08-2024": {
       "name": "Command R Plus 08 2024",
-      "family": "command-r",
+      "family": "command-r-plus",
       "released": "2024-08-30",
       "updated": "2024-08-30",
       "knowledge": "2024-06-01",
@@ -1467,8 +1330,8 @@
         "name": "DeepSeek V3"
       },
       "price": {
-        "input": 0.30682,
-        "output": 1.20612,
+        "input": 0.2645,
+        "output": 1.058,
         "cache_read": 0.14812
       }
     },
@@ -1511,9 +1374,9 @@
         "name": "DeepSeek V4 Flash"
       },
       "price": {
-        "input": 0.3,
-        "output": 1.2,
-        "cache_read": 0.006
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.003
       },
       "aliases": [
         "deepseek/deepseek-chat"
@@ -1558,14 +1421,14 @@
         "name": "DeepSeek V4 Flash Vision Exp"
       },
       "price": {
-        "input": 0.44,
-        "output": 1.32,
-        "cache_read": 0.014
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.003
       }
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek V4 Pro",
-      "family": "deepseek-thinking",
+      "family": "deepseek-pro",
       "released": "2026-04-24",
       "updated": "2026-04-24",
       "knowledge": "2025-05",
@@ -1602,14 +1465,14 @@
         "name": "DeepSeek V4 Pro"
       },
       "price": {
-        "input": 0.9,
-        "output": 2.7,
-        "cache_read": 0.03
+        "input": 0.66,
+        "output": 1.98,
+        "cache_read": 0.022
       }
     },
     "deepseek/deepseek-v4-pro-0813": {
       "name": "DeepSeek V4 Pro 0813",
-      "family": "deepseek-thinking",
+      "family": "deepseek-pro",
       "released": "2026-08-13",
       "updated": "2026-08-22",
       "open_weights": true,
@@ -1645,9 +1508,9 @@
         "name": "DeepSeek V4 Pro 0813"
       },
       "price": {
-        "input": 1.84092,
-        "output": 3.68184,
-        "cache_read": 0.15341
+        "input": 2.09484,
+        "output": 6.28452,
+        "cache_read": 0.37559
       }
     },
     "deepseek/deepseek-v4.1-flash": {
@@ -1677,7 +1540,8 @@
       "reasoning": {
         "efforts": [
           "low",
-          "high"
+          "high",
+          "max"
         ]
       },
       "provider_options": {
@@ -1685,9 +1549,9 @@
         "name": "DeepSeek V4.1 Flash"
       },
       "price": {
-        "input": 0.3,
-        "output": 1.2,
-        "cache_read": 0.006
+        "input": 0.0675,
+        "output": 0.27,
+        "cache_read": 0.00135
       }
     },
     "google/gemini-3.1-flash-lite-preview": {
@@ -1773,7 +1637,7 @@
       "price": {
         "input": 2,
         "output": 12,
-        "cache_read": 0.5
+        "cache_read": 0.2
       }
     },
     "google/gemini-3.1-pro-preview-customtools": {
@@ -1864,9 +1728,9 @@
         "name": "Gemini 3.6 Flash"
       },
       "price": {
-        "input": 1.5,
-        "output": 7.5,
-        "cache_read": 0.15
+        "input": 0.75,
+        "output": 3.75,
+        "cache_read": 0.075
       }
     },
     "google/gemini-3.7-flash": {
@@ -2169,7 +2033,7 @@
       "price": {
         "input": 0.1587,
         "output": 0.6348,
-        "cache_read": 0.1587
+        "cache_read": 0.1058
       }
     },
     "google/gemma-4-31b-it": {
@@ -2204,11 +2068,12 @@
       "price": {
         "input": 1.04742,
         "output": 1.57642,
-        "cache_read": 1.04742
+        "cache_read": 0.2645
       }
     },
     "gryphe/mythomax-l2-13b": {
       "name": "MythoMax L2 13B",
+      "family": "mythomax",
       "released": "2023-08-10",
       "updated": "2023-08-10",
       "open_weights": true,
@@ -2237,86 +2102,9 @@
         "cache_read": 1.98375
       }
     },
-    "inception/mercury-2": {
-      "name": "Mercury 2",
-      "family": "mercury",
-      "released": "2026-02-24",
-      "updated": "2026-02-24",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 50000
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "inception/mercury-2",
-        "name": "Mercury 2"
-      },
-      "price": {
-        "input": 0.2645,
-        "output": 0.7935,
-        "cache_read": 0.02645
-      }
-    },
-    "inception/mercury-2.5": {
-      "name": "Mercury 2.5",
-      "family": "mercury",
-      "released": "2026-09-08",
-      "updated": "2026-09-08",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 260000,
-        "output": 65536
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "inception/mercury-2.5",
-        "name": "Mercury 2.5"
-      },
-      "price": {
-        "input": 0.2116,
-        "output": 0.7935,
-        "cache_read": 0.02116
-      }
-    },
     "inference-net/schematron-v2-small": {
       "name": "Schematron V2 Small",
+      "family": "schematron-small",
       "released": "2026-04-16",
       "updated": "2026-04-16",
       "open_weights": false,
@@ -2347,6 +2135,7 @@
     },
     "inference-net/schematron-v2-turbo": {
       "name": "Schematron V2 Turbo",
+      "family": "schematron-turbo",
       "released": "2026-04-16",
       "updated": "2026-04-16",
       "open_weights": false,
@@ -2373,38 +2162,6 @@
       "price": {
         "input": 0.03174,
         "output": 0.1587
-      }
-    },
-    "mancer/weaver": {
-      "name": "Weaver",
-      "family": "alpha",
-      "released": "2023-08-02",
-      "updated": "2023-08-02",
-      "knowledge": "2023-06-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 8000,
-        "output": 2000
-      },
-      "provider_options": {
-        "id": "mancer/weaver",
-        "name": "Weaver (alpha)"
-      },
-      "price": {
-        "input": 0.7935,
-        "output": 1.058
       }
     },
     "meta/llama-3.3-70b-instruct": {
@@ -2440,7 +2197,7 @@
     },
     "meta/muse-glimmer-30b": {
       "name": "Muse Glimmer 30B",
-      "family": "muse",
+      "family": "muse-glimmer",
       "released": "2026-08-10",
       "updated": "2026-08-10",
       "knowledge": "2026-01-04",
@@ -2484,7 +2241,7 @@
     },
     "meta/muse-spark-1.1": {
       "name": "Muse Spark 1.1",
-      "family": "muse",
+      "family": "muse-spark",
       "released": "2026-04-08",
       "updated": "2026-07-09",
       "open_weights": false,
@@ -2497,7 +2254,8 @@
           "text",
           "image",
           "pdf",
-          "video"
+          "video",
+          "audio"
         ],
         "output": [
           "text"
@@ -2529,7 +2287,7 @@
     },
     "meta/muse-spark-1.2": {
       "name": "Muse Spark 1.2",
-      "family": "muse",
+      "family": "muse-spark",
       "released": "2026-08-05",
       "updated": "2026-08-05",
       "open_weights": false,
@@ -2575,7 +2333,7 @@
     },
     "meta/muse-spark-1.3": {
       "name": "Muse Spark 1.3",
-      "family": "muse",
+      "family": "muse-spark",
       "released": "2026-09-02",
       "updated": "2026-09-02",
       "open_weights": false,
@@ -2646,38 +2404,6 @@
         "input": 0.3174,
         "output": 0.9522,
         "cache_read": 0.03174
-      }
-    },
-    "mistral/devstral-2512": {
-      "name": "Devstral 2512",
-      "family": "devstral",
-      "released": "2025-12-09",
-      "updated": "2025-12-09",
-      "knowledge": "2025-12",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 262144
-      },
-      "provider_options": {
-        "id": "mistralai/devstral-2512",
-        "name": "Devstral 2 2512"
-      },
-      "price": {
-        "input": 0.46552,
-        "output": 2.3276,
-        "cache_read": 0.046552
       }
     },
     "mistral/ministral-14b-2512": {
@@ -2779,115 +2505,12 @@
         "cache_read": 0.01587
       }
     },
-    "mistral/mistral-large": {
-      "name": "Mistral Large",
-      "family": "mistral-large",
-      "released": "2024-02-26",
-      "updated": "2024-02-26",
-      "knowledge": "2024-11-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 102400
-      },
-      "provider_options": {
-        "id": "mistralai/mistral-large",
-        "name": "Large"
-      },
-      "price": {
-        "input": 2.116,
-        "output": 6.348,
-        "cache_read": 0.2116
-      }
-    },
-    "mistral/mistral-large-2407": {
-      "name": "Mistral Large 2407",
-      "family": "mistral-large",
-      "released": "2024-07-24",
-      "updated": "2024-07-24",
-      "knowledge": "2024-03-31",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 104857
-      },
-      "provider_options": {
-        "id": "mistralai/mistral-large-2407",
-        "name": "Large 2407"
-      },
-      "price": {
-        "input": 2.116,
-        "output": 6.348,
-        "cache_read": 0.2116
-      }
-    },
-    "mistral/mistral-medium-3": {
-      "name": "Mistral Medium 3",
-      "family": "mistral-medium",
-      "released": "2025-05-07",
-      "updated": "2025-05-07",
-      "knowledge": "2025-03-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 104857
-      },
-      "provider_options": {
-        "id": "mistralai/mistral-medium-3",
-        "name": "Medium 3"
-      },
-      "price": {
-        "input": 0.4232,
-        "output": 2.116,
-        "cache_read": 0.04232
-      }
-    },
     "mistral/mistral-medium-3-5": {
       "name": "Mistral Medium 3.5",
       "family": "mistral-medium",
-      "released": "2026-04-30",
-      "updated": "2026-04-30",
-      "open_weights": false,
+      "released": "2026-04-28",
+      "updated": "2026-04-28",
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,
@@ -2904,7 +2527,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 209715
+        "output": 262144
       },
       "reasoning": {
         "efforts": [
@@ -2918,41 +2541,6 @@
       "price": {
         "input": 1.587,
         "output": 7.935
-      }
-    },
-    "mistral/mistral-medium-3.1": {
-      "name": "Mistral Medium 3.1",
-      "family": "mistral-medium",
-      "released": "2025-08-12",
-      "updated": "2025-08-12",
-      "knowledge": "2025-06-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 104857
-      },
-      "provider_options": {
-        "id": "mistralai/mistral-medium-3.1",
-        "name": "Medium 3.1"
-      },
-      "price": {
-        "input": 0.4232,
-        "output": 2.116,
-        "cache_read": 0.04232
       }
     },
     "mistral/mistral-nemo": {
@@ -2985,40 +2573,6 @@
         "input": 0.1587,
         "output": 0.17986,
         "cache_read": 0.1587
-      }
-    },
-    "mistral/mistral-saba": {
-      "name": "Mistral Saba",
-      "family": "mistral",
-      "released": "2025-02-17",
-      "updated": "2025-02-17",
-      "knowledge": "2024-09-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 32768,
-        "output": 26214
-      },
-      "provider_options": {
-        "id": "mistralai/mistral-saba",
-        "name": "Saba"
-      },
-      "price": {
-        "input": 0.2116,
-        "output": 0.6348,
-        "cache_read": 0.02116
       }
     },
     "mistral/mistral-small-24b-instruct-2501": {
@@ -3159,43 +2713,9 @@
         "output": 0.2116
       }
     },
-    "mistral/mixtral-8x22b-instruct": {
-      "name": "Mixtral 8x22B Instruct",
-      "family": "mistral",
-      "released": "2024-04-17",
-      "updated": "2024-04-17",
-      "knowledge": "2024-01-31",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 65536,
-        "output": 52428
-      },
-      "provider_options": {
-        "id": "mistralai/mixtral-8x22b-instruct",
-        "name": "Mixtral 8x22B Instruct"
-      },
-      "price": {
-        "input": 2.116,
-        "output": 6.348,
-        "cache_read": 0.2116
-      }
-    },
     "mistral/voxtral-small-24b-2507": {
       "name": "Voxtral Small 24B 2507",
-      "family": "voxtral",
+      "family": "voxtral-small",
       "released": "2025-07-15",
       "updated": "2025-07-15",
       "open_weights": true,
@@ -3213,7 +2733,7 @@
       },
       "limit": {
         "context": 32000,
-        "output": 32768
+        "output": 32000
       },
       "provider_options": {
         "id": "mistralai/voxtral-small-24b-2507",
@@ -3225,104 +2745,9 @@
         "cache_read": 0.01058
       }
     },
-    "moonshotai/kimi-k2": {
-      "name": "Kimi K2",
-      "family": "kimi-k2",
-      "released": "2025-07-11",
-      "updated": "2025-07-11",
-      "knowledge": "2024-12-31",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 98304
-      },
-      "provider_options": {
-        "id": "moonshotai/kimi-k2",
-        "name": "Kimi K2 0711"
-      },
-      "price": {
-        "input": 0.60306,
-        "output": 2.4334
-      }
-    },
-    "moonshotai/kimi-k2-0905": {
-      "name": "Kimi K2 0905",
-      "family": "kimi-k2",
-      "released": "2025-09-05",
-      "updated": "2025-09-05",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 98304
-      },
-      "provider_options": {
-        "id": "moonshotai/kimi-k2-0905",
-        "name": "Kimi K2 0905"
-      },
-      "price": {
-        "input": 1.058,
-        "output": 3.174
-      }
-    },
-    "moonshotai/kimi-k2-thinking": {
-      "name": "Kimi K2 Thinking",
-      "family": "kimi-thinking",
-      "released": "2025-11-06",
-      "updated": "2025-11-06",
-      "knowledge": "2024-08",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 98304
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "moonshotai/kimi-k2-thinking",
-        "name": "Kimi K2 Thinking"
-      },
-      "price": {
-        "input": 0.6348,
-        "output": 2.645,
-        "cache_read": 0.1587
-      }
-    },
     "moonshotai/kimi-k3": {
       "name": "Kimi K3",
-      "family": "kimi-k3",
+      "family": "kimi",
       "released": "2026-07-16",
       "updated": "2026-07-16",
       "open_weights": true,
@@ -3342,7 +2767,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 1048576
       },
       "reasoning": {
         "efforts": [
@@ -3359,14 +2784,14 @@
         "name": "Kimi K3"
       },
       "price": {
-        "input": 3,
+        "input": 0.6,
         "output": 15,
-        "cache_read": 0.3
+        "cache_read": 0.2
       }
     },
     "morph/morph-v3-fast": {
       "name": "Morph V3 Fast",
-      "family": "morph",
+      "family": "morph-fast",
       "released": "2025-07-07",
       "updated": "2025-07-07",
       "open_weights": false,
@@ -3397,7 +2822,7 @@
     },
     "morph/morph-v3-large": {
       "name": "Morph V3 Large",
-      "family": "morph",
+      "family": "morph-large",
       "released": "2025-07-07",
       "updated": "2025-07-07",
       "open_weights": false,
@@ -3426,76 +2851,12 @@
         "output": 2.0102
       }
     },
-    "nousresearch/hermes-3-llama-3.1-405b": {
-      "name": "Hermes 3 Llama 3.1 405B",
-      "family": "nousresearch",
-      "released": "2024-08-16",
-      "updated": "2024-08-16",
-      "knowledge": "2023-12-31",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 16384
-      },
-      "provider_options": {
-        "id": "nousresearch/hermes-3-llama-3.1-405b",
-        "name": "Hermes 3 405B Instruct"
-      },
-      "price": {
-        "input": 1.058,
-        "output": 1.058
-      }
-    },
-    "nousresearch/hermes-3-llama-3.1-70b": {
-      "name": "Hermes 3 Llama 3.1 70B",
-      "family": "nousresearch",
-      "released": "2024-08-18",
-      "updated": "2024-08-18",
-      "knowledge": "2023-12-31",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 16384
-      },
-      "provider_options": {
-        "id": "nousresearch/hermes-3-llama-3.1-70b",
-        "name": "Hermes 3 70B Instruct"
-      },
-      "price": {
-        "input": 0.7406,
-        "output": 0.7406
-      }
-    },
     "openai/gpt-4.1": {
       "name": "GPT-4.1",
       "family": "gpt",
       "released": "2025-04-14",
       "updated": "2025-04-14",
-      "knowledge": "2024-04",
+      "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3530,7 +2891,7 @@
       "family": "gpt-mini",
       "released": "2025-04-14",
       "updated": "2025-04-14",
-      "knowledge": "2024-04",
+      "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3565,7 +2926,7 @@
       "family": "gpt",
       "released": "2024-05-13",
       "updated": "2024-08-06",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3600,7 +2961,7 @@
       "family": "gpt",
       "released": "2024-05-13",
       "updated": "2024-05-13",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3633,7 +2994,7 @@
       "family": "gpt",
       "released": "2024-08-06",
       "updated": "2024-08-06",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3667,7 +3028,7 @@
       "family": "gpt",
       "released": "2024-11-20",
       "updated": "2024-11-20",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3701,7 +3062,7 @@
       "family": "gpt-mini",
       "released": "2024-07-18",
       "updated": "2024-07-18",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3729,186 +3090,6 @@
         "input": 0.15,
         "output": 0.6,
         "cache_read": 0.075
-      }
-    },
-    "openai/gpt-5": {
-      "name": "GPT-5",
-      "family": "gpt",
-      "released": "2025-08-07",
-      "updated": "2025-08-07",
-      "knowledge": "2024-09-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {
-        "efforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_details"
-      },
-      "provider_options": {
-        "id": "openai/gpt-5",
-        "name": "GPT-5"
-      },
-      "price": {
-        "input": 1.25,
-        "output": 10,
-        "cache_read": 0.125
-      }
-    },
-    "openai/gpt-5-mini": {
-      "name": "GPT-5 Mini",
-      "family": "gpt-mini",
-      "released": "2025-08-07",
-      "updated": "2025-08-07",
-      "knowledge": "2024-05-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {
-        "efforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_details"
-      },
-      "provider_options": {
-        "id": "openai/gpt-5-mini",
-        "name": "GPT-5 Mini"
-      },
-      "price": {
-        "input": 0.25,
-        "output": 2,
-        "cache_read": 0.025
-      }
-    },
-    "openai/gpt-5-nano": {
-      "name": "GPT-5 Nano",
-      "family": "gpt-nano",
-      "released": "2025-08-07",
-      "updated": "2025-08-07",
-      "knowledge": "2024-05-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {
-        "efforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_details"
-      },
-      "provider_options": {
-        "id": "openai/gpt-5-nano",
-        "name": "GPT-5 Nano"
-      },
-      "price": {
-        "input": 0.05,
-        "output": 0.4,
-        "cache_read": 0.005
-      }
-    },
-    "openai/gpt-5-pro": {
-      "name": "GPT-5 Pro",
-      "family": "gpt-pro",
-      "released": "2025-10-06",
-      "updated": "2025-10-06",
-      "knowledge": "2024-09-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 272000
-      },
-      "reasoning": {
-        "efforts": [
-          "high"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_details"
-      },
-      "provider_options": {
-        "id": "openai/gpt-5-pro",
-        "name": "GPT-5 Pro"
-      },
-      "price": {
-        "input": 15.87,
-        "output": 126.96
       }
     },
     "openai/gpt-5.1": {
@@ -4182,7 +3363,7 @@
     },
     "openai/gpt-5.4-image-2": {
       "name": "GPT-5.4 Image 2",
-      "family": "gpt",
+      "family": "gpt-image",
       "type": "image",
       "released": "2026-04-21",
       "updated": "2026-04-21",
@@ -4365,7 +3546,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -4454,7 +3635,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -4500,7 +3681,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -4548,7 +3729,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -4577,10 +3758,10 @@
         "name": "GPT-5.6 Sol"
       },
       "price": {
-        "input": 4,
-        "output": 20,
-        "cache_read": 0.4,
-        "cache_write": 5
+        "input": 5,
+        "output": 30,
+        "cache_read": 0.5,
+        "cache_write": 6.25
       }
     },
     "openai/gpt-5.6-sol-pro": {
@@ -4594,7 +3775,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -4642,7 +3823,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -4688,7 +3869,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -4782,7 +3963,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -4828,7 +4009,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -4918,7 +4099,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -5039,7 +4220,7 @@
     },
     "openai/gpt-oss-safeguard-20b": {
       "name": "GPT OSS Safeguard 20B",
-      "family": "gpt-oss",
+      "family": "gpt-oss-safeguard",
       "released": "2025-10-29",
       "updated": "2025-10-29",
       "open_weights": true,
@@ -5076,51 +4257,9 @@
         "cache_read": 0.039675
       }
     },
-    "openai/o3-pro": {
-      "name": "o3 Pro",
-      "family": "o-pro",
-      "released": "2025-06-10",
-      "updated": "2025-06-10",
-      "knowledge": "2024-05",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_details"
-      },
-      "provider_options": {
-        "id": "openai/o3-pro",
-        "name": "o3 Pro"
-      },
-      "price": {
-        "input": 21.16,
-        "output": 84.64
-      }
-    },
     "perceptron/perceptron-mk1.5": {
       "name": "Perceptron Mk1.5",
+      "family": "perceptron-mk",
       "released": "2026-09-25",
       "updated": "2026-09-25",
       "open_weights": false,
@@ -5163,7 +4302,7 @@
     "perplexity/sonar": {
       "name": "Sonar",
       "family": "sonar",
-      "released": "2024-01-01",
+      "released": "2025-01-21",
       "updated": "2025-09-01",
       "knowledge": "2025-09-01",
       "open_weights": false,
@@ -5194,7 +4333,7 @@
     "perplexity/sonar-pro": {
       "name": "Sonar Pro",
       "family": "sonar-pro",
-      "released": "2024-01-01",
+      "released": "2025-01-21",
       "updated": "2025-09-01",
       "knowledge": "2025-09-01",
       "open_weights": false,
@@ -5258,6 +4397,7 @@
     },
     "relace/relace-apply-3": {
       "name": "Relace Apply 3",
+      "family": "relace-apply",
       "released": "2025-09-26",
       "updated": "2025-09-26",
       "open_weights": false,
@@ -5288,6 +4428,7 @@
     },
     "relace/relace-search": {
       "name": "Relace Search",
+      "family": "relace-search",
       "released": "2025-12-08",
       "updated": "2025-12-08",
       "open_weights": false,
@@ -5318,7 +4459,7 @@
     },
     "sakana/fugu-max": {
       "name": "Fugu Max",
-      "family": "fugu",
+      "family": "fugu-max",
       "released": "2026-09-11",
       "updated": "2026-09-11",
       "open_weights": false,
@@ -5357,7 +4498,7 @@
     },
     "sakana/fugu-ultra": {
       "name": "Fugu Ultra",
-      "family": "fugu",
+      "family": "fugu-ultra",
       "released": "2026-06-15",
       "updated": "2026-06-15",
       "open_weights": false,
@@ -5395,7 +4536,7 @@
     },
     "sakana/fugu-ultra-v2": {
       "name": "Fugu Ultra V2",
-      "family": "fugu",
+      "family": "fugu-ultra",
       "released": "2026-09-11",
       "updated": "2026-09-11",
       "knowledge": "2026-08-28",
@@ -5435,7 +4576,7 @@
     },
     "sao10k/l3-lunaris-8b": {
       "name": "L3 Lunaris 8B",
-      "family": "llama",
+      "family": "lunaris",
       "released": "2024-08-13",
       "updated": "2024-08-13",
       "knowledge": "2023-12-31",
@@ -5465,82 +4606,9 @@
         "output": 0.0529
       }
     },
-    "sao10k/l3.1-euryale-70b": {
-      "name": "L3.1 Euryale 70B",
-      "family": "llama",
-      "released": "2024-08-28",
-      "updated": "2024-08-28",
-      "knowledge": "2023-12-31",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 16384
-      },
-      "provider_options": {
-        "id": "sao10k/l3.1-euryale-70b",
-        "name": "Llama 3.1 Euryale 70B v2.2"
-      },
-      "price": {
-        "input": 1.534523,
-        "output": 1.534523
-      }
-    },
-    "stepfun/step-5-preview": {
-      "name": "Step 5 Preview",
-      "released": "2026-09-16",
-      "updated": "2026-09-20",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "input": 1000000,
-        "output": 64000
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "stepfun/step-5-preview",
-        "name": "Step 5 Preview"
-      },
-      "price": {
-        "input": 1.058,
-        "output": 2.8566,
-        "cache_read": 0.0529
-      }
-    },
     "tencent/hy-mt2-1.8b": {
       "name": "Hy MT2 1.8B",
-      "family": "Hy",
+      "family": "hy-mt",
       "released": "2026-05-21",
       "updated": "2026-05-21",
       "open_weights": true,
@@ -5571,7 +4639,7 @@
     },
     "tencent/hy-mt2-30b-a3b": {
       "name": "Hy MT2 30B A3B",
-      "family": "Hy",
+      "family": "hy-mt",
       "released": "2026-05-21",
       "updated": "2026-05-21",
       "open_weights": true,
@@ -5596,13 +4664,13 @@
         "name": "Hy-MT2-30B-A3B"
       },
       "price": {
-        "input": 0.078292,
-        "output": 0.31211
+        "input": 0.074,
+        "output": 0.295
       }
     },
     "tencent/hy-mt2-7b": {
       "name": "Hy MT2 7B",
-      "family": "Hy",
+      "family": "hy-mt",
       "released": "2026-05-21",
       "updated": "2026-05-21",
       "open_weights": true,
@@ -5631,88 +4699,9 @@
         "output": 0.31211
       }
     },
-    "tencent/hy3": {
-      "name": "Hy3",
-      "family": "Hy",
-      "released": "2026-07-06",
-      "updated": "2026-07-06",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 131072
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "high"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_details"
-      },
-      "provider_options": {
-        "id": "tencent/hy3",
-        "name": "Hy3"
-      },
-      "price": {
-        "input": 0.2116,
-        "output": 0.8464,
-        "cache_read": 0.0529
-      }
-    },
-    "tencent/hy4-preview": {
-      "name": "Hy4 Preview",
-      "family": "Hy",
-      "released": "2026-08-28",
-      "updated": "2026-08-28",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 64000
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "high"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_details"
-      },
-      "provider_options": {
-        "id": "tencent/hy4-preview",
-        "name": "Hy4 preview"
-      },
-      "price": {
-        "input": 0.882372,
-        "output": 2.646058,
-        "cache_read": 0.044436
-      }
-    },
     "thedrummer/cydonia-24b-v4.1": {
       "name": "Cydonia 24B V4.1",
+      "family": "cydonia",
       "released": "2025-09-27",
       "updated": "2025-09-27",
       "knowledge": "2024-04-30",
@@ -5745,6 +4734,7 @@
     },
     "thedrummer/skyfall-36b-v2": {
       "name": "Skyfall 36B V2",
+      "family": "skyfall",
       "released": "2025-03-10",
       "updated": "2025-03-10",
       "knowledge": "2024-06-30",
@@ -5777,6 +4767,7 @@
     },
     "thedrummer/unslopnemo-12b": {
       "name": "UnslopNemo 12B",
+      "family": "unslopnemo",
       "released": "2024-11-08",
       "updated": "2024-11-08",
       "knowledge": "2024-04-30",
@@ -5808,9 +4799,10 @@
     },
     "thinkingmachines/inkling": {
       "name": "Inkling",
-      "family": "ling",
+      "family": "inkling",
       "released": "2026-07-15",
       "updated": "2026-07-15",
+      "knowledge": "2026-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -5851,9 +4843,10 @@
     },
     "thinkingmachines/inkling-small": {
       "name": "Inkling Small",
-      "family": "ling",
+      "family": "inkling-small",
       "released": "2026-07-30",
       "updated": "2026-07-30",
+      "knowledge": "2026-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -5890,69 +4883,6 @@
         "input": 0.61364,
         "output": 1.52352,
         "cache_read": 0.122728
-      }
-    },
-    "unbiased/pareto": {
-      "name": "Pareto",
-      "released": "2026-09-17",
-      "updated": "2026-09-17",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 131072
-      },
-      "provider_options": {
-        "id": "unbiased/pareto",
-        "name": "Pareto"
-      },
-      "price": {
-        "input": 2.645,
-        "output": 7.935,
-        "cache_read": 0.2645
-      }
-    },
-    "undi95/remm-slerp-l2-13b": {
-      "name": "ReMM SLERP L2 13B",
-      "released": "2023-07-22",
-      "updated": "2023-07-22",
-      "knowledge": "2023-06-30",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 6144,
-        "output": 4096
-      },
-      "provider_options": {
-        "id": "undi95/remm-slerp-l2-13b",
-        "name": "ReMM SLERP 13B"
-      },
-      "price": {
-        "input": 0.529,
-        "output": 0.7935
       }
     },
     "upstage/solar-pro4": {
@@ -5992,16 +4922,16 @@
         "name": "Solar Pro 4"
       },
       "price": {
-        "input": 0.09522,
-        "output": 0.38088,
-        "cache_read": 0.019044
+        "input": 0.1587,
+        "output": 0.6348,
+        "cache_read": 0.03174
       }
     },
     "xai/grok-4-fast-non-reasoning": {
       "name": "Grok 4 Fast Non Reasoning",
       "family": "grok",
-      "released": "2025-12-18",
-      "updated": "2025-12-18",
+      "released": "2025-09-19",
+      "updated": "2025-09-19",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -6010,9 +4940,7 @@
         "temperature": true,
         "input": [
           "text",
-          "image",
-          "audio",
-          "video"
+          "image"
         ],
         "output": [
           "text"
@@ -6066,84 +4994,9 @@
         "cache_read": 0.2
       }
     },
-    "xiaomi/mimo-v2.5": {
-      "name": "MiMo V2.5",
-      "family": "mimo",
-      "released": "2026-04-22",
-      "updated": "2026-04-22",
-      "knowledge": "2024-12",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "audio",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 128000
-      },
-      "reasoning": {},
-      "interleaved": {
-        "field": "reasoning_details"
-      },
-      "provider_options": {
-        "id": "xiaomi/mimo-v2.5",
-        "name": "MiMo V2.5"
-      },
-      "price": {
-        "input": 0.14812,
-        "output": 0.29624,
-        "cache_read": 0.002962
-      }
-    },
-    "xiaomi/mimo-v2.5-pro": {
-      "name": "MiMo V2.5 Pro",
-      "family": "mimo",
-      "released": "2026-04-22",
-      "updated": "2026-04-22",
-      "knowledge": "2024-12",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 128000
-      },
-      "reasoning": {},
-      "interleaved": {
-        "field": "reasoning_details"
-      },
-      "provider_options": {
-        "id": "xiaomi/mimo-v2.5-pro",
-        "name": "MiMo V2.5 Pro"
-      },
-      "price": {
-        "input": 0.46023,
-        "output": 0.92046,
-        "cache_read": 0.003809
-      }
-    },
     "zhipuai/glm-4.5v": {
       "name": "GLM 4.5V",
-      "family": "glm",
+      "family": "glmv",
       "released": "2025-08-11",
       "updated": "2025-08-11",
       "knowledge": "2025-04",
@@ -6181,7 +5034,7 @@
     },
     "zhipuai/glm-4.6v": {
       "name": "GLM 4.6V",
-      "family": "glm",
+      "family": "glmv",
       "released": "2025-12-08",
       "updated": "2025-12-08",
       "knowledge": "2025-04",
@@ -6255,9 +5108,9 @@
     },
     "zhipuai/glm-5-turbo": {
       "name": "GLM 5 Turbo",
-      "family": "glm",
-      "released": "2026-03-16",
-      "updated": "2026-03-16",
+      "family": "glm-turbo",
+      "released": "2026-03-15",
+      "updated": "2026-03-15",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -6289,8 +5142,8 @@
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
       "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
+      "released": "2026-06-16",
+      "updated": "2026-06-16",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -6318,9 +5171,9 @@
         "name": "GLM 5.2"
       },
       "price": {
-        "input": 1.4,
-        "output": 4.4,
-        "cache_read": 0.26
+        "input": 0.31,
+        "output": 2.4,
+        "cache_read": 0.075
       }
     },
     "zhipuai/glm-5.3": {
@@ -6348,7 +5201,8 @@
       "reasoning": {
         "efforts": [
           "low",
-          "high"
+          "high",
+          "max"
         ]
       },
       "provider_options": {
@@ -6401,16 +5255,16 @@
         "name": "GLM 5.3 Flash"
       },
       "price": {
-        "input": 0.15,
-        "output": 0.5,
-        "cache_read": 0.03
+        "input": 0.12,
+        "output": 0.4,
+        "cache_read": 0.024
       }
     },
     "zhipuai/glm-5v-turbo": {
       "name": "GLM 5V Turbo",
-      "family": "glm",
-      "released": "2026-04-01",
-      "updated": "2026-04-01",
+      "family": "glmv-turbo",
+      "released": "2026-04-02",
+      "updated": "2026-04-02",
       "open_weights": false,
       "capabilities": {
         "tools": true,

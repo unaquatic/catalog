@@ -1,0 +1,554 @@
+{
+  "id": "stepping-stone",
+  "name": "stepping stone AG",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://llm.stoney-cloud.com/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "STONEY_API_KEY"
+    ]
+  },
+  "doc": "https://www.stepping-stone.ch/en/products/artificial-intelligence",
+  "models": {
+    "alibaba/qwen3-coder-next": {
+      "name": "Qwen3 Coder Next",
+      "family": "qwen-coder",
+      "released": "2026-02-03",
+      "updated": "2026-02-03",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 65536
+      },
+      "provider_options": {
+        "id": "Qwen/Qwen3-Coder-Next",
+        "name": "Qwen3 Coder Next"
+      },
+      "price": {
+        "input": 0.4046,
+        "output": 2.023,
+        "cache_read": 0.0446
+      }
+    },
+    "alibaba/qwen3.5-35b-a3b": {
+      "name": "Qwen3.5 35B A3B",
+      "family": "qwen",
+      "released": "2026-02-23",
+      "updated": "2026-02-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 65536
+      },
+      "reasoning": {
+        "mandatory": false,
+        "budget": {}
+      },
+      "provider_options": {
+        "id": "Qwen/Qwen3.5-35B-A3B-FP8",
+        "name": "Qwen3.5 35B-A3B FP8"
+      },
+      "price": {
+        "input": 0.2023,
+        "output": 1.19,
+        "cache_read": 0.0303
+      }
+    },
+    "alibaba/qwen3.8-27b": {
+      "name": "Qwen3.8 27B",
+      "family": "qwen",
+      "released": "2026-08-14",
+      "updated": "2026-08-14",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "xhigh"
+        ],
+        "budget": {}
+      },
+      "provider_options": {
+        "id": "Qwen/Qwen3.8-27B",
+        "name": "Qwen3.8 27B"
+      },
+      "price": {
+        "input": 0.2975,
+        "output": 1.785,
+        "cache_read": 0.0607
+      }
+    },
+    "allenai/olmocr-2-7b": {
+      "name": "OlmOCR 2 7B",
+      "family": "olmocr",
+      "released": "2025-10-22",
+      "updated": "2025-10-22",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 8192,
+        "output": 8192
+      },
+      "provider_options": {
+        "id": "allenai/olmOCR-2-7B",
+        "name": "olmOCR 2 7B"
+      },
+      "price": {
+        "input": 0.0714,
+        "output": 0.3451,
+        "cache_read": 0.0107
+      }
+    },
+    "baai/bge-m3": {
+      "name": "BGE M3",
+      "family": "bge",
+      "type": "embedding",
+      "released": "2024-01-30",
+      "updated": "2024-01-30",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": false,
+        "temperature": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 8192,
+        "output": 0
+      },
+      "provider_options": {
+        "id": "BAAI/bge-m3",
+        "name": "BGE M3"
+      },
+      "price": {
+        "input": 0.119,
+        "output": 0
+      }
+    },
+    "baai/bge-reranker-v2-m3": {
+      "name": "BGE Reranker V2 M3",
+      "family": "bge-reranker",
+      "type": "reranking",
+      "released": "2024-03-15",
+      "updated": "2024-03-15",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": false,
+        "temperature": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 8192,
+        "output": 0
+      },
+      "provider_options": {
+        "id": "BAAI/bge-reranker-v2-m3",
+        "name": "BGE Reranker V2 M3"
+      },
+      "price": {
+        "input": 0.119,
+        "output": 0
+      }
+    },
+    "deepseek/deepseek-v4-flash-0731": {
+      "name": "DeepSeek V4 Flash 0731",
+      "family": "deepseek-flash",
+      "released": "2026-07-31",
+      "updated": "2026-07-31",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 524288,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+        "name": "DeepSeek V4 Flash 0731"
+      },
+      "price": {
+        "input": 0.5355,
+        "output": 2.142,
+        "cache_read": 0.0803
+      }
+    },
+    "google/gemma-4-31b-it": {
+      "name": "Gemma 4 31B IT",
+      "family": "gemma",
+      "released": "2026-04-02",
+      "updated": "2026-04-02",
+      "knowledge": "2025-01",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 163840,
+        "output": 32768
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "provider_options": {
+        "id": "google/gemma-4-31B-it",
+        "name": "Gemma 4 31B IT"
+      },
+      "price": {
+        "input": 0.2975,
+        "output": 1.19,
+        "cache_read": 0.0446
+      }
+    },
+    "lightonai/lightonocr-2-1b": {
+      "name": "LightOnOCR 2 1B",
+      "family": "lightonocr",
+      "released": "2026-01-16",
+      "updated": "2026-01-16",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 16384,
+        "output": 16384
+      },
+      "provider_options": {
+        "id": "lightonai/LightOnOCR-2-1B",
+        "name": "LightOnOCR 2 1B"
+      },
+      "price": {
+        "input": 0.0238,
+        "output": 0.0714,
+        "cache_read": 0.0036
+      }
+    },
+    "minimax/minimax-m2.5": {
+      "name": "MiniMax M2.5",
+      "family": "minimax-m",
+      "released": "2026-02-12",
+      "updated": "2026-02-12",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 196608,
+        "output": 131072
+      },
+      "reasoning": {},
+      "provider_options": {
+        "id": "MiniMaxAI/MiniMax-M2.5",
+        "name": "MiniMax-M2.5"
+      },
+      "price": {
+        "input": 2.3086,
+        "output": 11.543,
+        "cache_read": 0.3463
+      }
+    },
+    "nvidia/nemotron-3-super-120b-a12b": {
+      "name": "Nemotron 3 Super 120B A12B",
+      "family": "nemotron-super",
+      "released": "2026-03-11",
+      "updated": "2026-03-11",
+      "knowledge": "2025-06",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium"
+        ],
+        "budget": {}
+      },
+      "provider_options": {
+        "id": "NVIDIA/NVIDIA-Nemotron-3-Super-120B-A12B",
+        "name": "Nemotron 3 Super 120B A12B"
+      },
+      "price": {
+        "input": 2.38,
+        "output": 5.95,
+        "cache_read": 0.357
+      }
+    },
+    "openai/gpt-oss-120b": {
+      "name": "GPT OSS 120B",
+      "family": "gpt-oss",
+      "released": "2025-08-05",
+      "updated": "2025-08-05",
+      "knowledge": "2024-06",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "provider_options": {
+        "id": "openai/gpt-oss-120b",
+        "name": "GPT OSS 120B"
+      },
+      "price": {
+        "input": 0.476,
+        "output": 1.904,
+        "cache_read": 0.0714
+      }
+    },
+    "opendatalab/mineru2.5-2509-1.2b": {
+      "name": "MinerU2.5 2509 1.2B",
+      "family": "mineru",
+      "released": "2025-09-17",
+      "updated": "2025-09-17",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 16384,
+        "output": 16384
+      },
+      "provider_options": {
+        "id": "opendatalab/MinerU2.5-2509-1.2B",
+        "name": "MinerU2.5 2509 1.2B"
+      },
+      "price": {
+        "input": 0.0238,
+        "output": 0.0714,
+        "cache_read": 0.0036
+      }
+    },
+    "swiss-ai/apertus-v1.5-8b": {
+      "name": "Apertus V1.5 8B",
+      "family": "apertus",
+      "released": "2026-10-15",
+      "updated": "2026-10-15",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 8192
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "provider_options": {
+        "id": "apertus-ai/Apertus-v1.5-8B",
+        "name": "Apertus v1.5 8B"
+      },
+      "price": {
+        "input": 0.0238,
+        "output": 0.119,
+        "cache_read": 0.0036
+      }
+    },
+    "zhipuai/glm-5.3-flash": {
+      "name": "GLM 5.3 Flash",
+      "family": "glm-flash",
+      "released": "2026-08-26",
+      "updated": "2026-08-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "zai-org/GLM-5.3-Flash",
+        "name": "GLM-5.3-Flash"
+      },
+      "price": {
+        "input": 0.357,
+        "output": 1.785,
+        "cache_read": 0.0536
+      }
+    }
+  }
+}

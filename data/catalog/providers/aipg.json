@@ -1,0 +1,101 @@
+{
+  "id": "aipg",
+  "name": "AI Power Grid",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.aipowergrid.io/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "AIPG_API_KEY"
+    ]
+  },
+  "doc": "https://aipowergrid.io/docs/integrations",
+  "models": {
+    "alibaba/qwen3.8-flash-next": {
+      "name": "Qwen3.8 Flash Next",
+      "family": "qwen-flash",
+      "released": "2026-08-27",
+      "updated": "2026-08-27",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 40000,
+        "output": 32768
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "qwen38-flash-next-nvfp4",
+        "name": "Qwen3.8 Flash Next"
+      },
+      "price": {
+        "input": 0.075,
+        "output": 0.3
+      }
+    },
+    "openai/gpt-oss-120b": {
+      "name": "GPT OSS 120B",
+      "family": "gpt-oss",
+      "released": "2025-08-05",
+      "updated": "2025-08-05",
+      "knowledge": "2024-06",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 40000,
+        "output": 32768
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "gpt-oss-120b",
+        "name": "GPT OSS 120B"
+      },
+      "price": {
+        "input": 0.075,
+        "output": 0.3
+      }
+    }
+  }
+}

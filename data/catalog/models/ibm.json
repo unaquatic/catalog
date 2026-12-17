@@ -3,7 +3,7 @@
     "id": "ibm/granite-4-h-micro",
     "lab": "ibm",
     "name": "Granite 4 H Micro",
-    "family": "granite",
+    "family": "granite-micro",
     "released": "2025-10-02",
     "updated": "2025-10-02",
     "open_weights": true,
@@ -30,14 +30,15 @@
       }
     ],
     "providers": [
-      "cloudflare-workers-ai"
+      "cloudflare-workers-ai",
+      "concentrate"
     ]
   },
   "ibm/granite-4-h-small": {
     "id": "ibm/granite-4-h-small",
     "lab": "ibm",
     "name": "Granite 4 H Small",
-    "family": "granite",
+    "family": "granite-small",
     "released": "2025-10-02",
     "updated": "2025-10-02",
     "open_weights": true,
@@ -89,11 +90,16 @@
       "context": 131072,
       "output": 117964
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/ibm-granite/granite-4.2-8b"
+      }
+    ],
     "providers": [
       "edenai",
+      "huggingface",
       "kilo",
-      "llmgateway",
-      "llmgateway-providers",
       "nano-gpt",
       "openrouter",
       "wandb"

@@ -1,0 +1,122 @@
+{
+  "augure/ossington-4-1": {
+    "id": "augure/ossington-4-1",
+    "lab": "augure",
+    "name": "Ossington 4.1",
+    "released": "2026-05-29",
+    "updated": "2026-05-29",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 32768
+    },
+    "providers": [
+      "augure"
+    ]
+  },
+  "augure/ossington-5": {
+    "id": "augure/ossington-5",
+    "lab": "augure",
+    "name": "Ossington 5",
+    "released": "2026-08-13",
+    "updated": "2026-08-13",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 32768
+    },
+    "providers": [
+      "augure"
+    ]
+  },
+  "augure/rosedale-1": {
+    "id": "augure/rosedale-1",
+    "lab": "augure",
+    "name": "Rosedale 1",
+    "released": "2026-08-01",
+    "updated": "2026-08-01",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 32768
+    },
+    "providers": [
+      "augure"
+    ]
+  },
+  "augure/tofino-3": {
+    "id": "augure/tofino-3",
+    "lab": "augure",
+    "name": "Tofino 3",
+    "released": "2026-08-20",
+    "updated": "2026-08-20",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 16384
+    },
+    "providers": [
+      "augure"
+    ]
+  }
+}

@@ -18,6 +18,7 @@
   "models": {
     "cohere/c4ai-aya-expanse-32b": {
       "name": "C4ai Aya Expanse 32B",
+      "family": "aya",
       "released": "2024-10-24",
       "updated": "2024-10-24",
       "open_weights": true,
@@ -48,6 +49,7 @@
     },
     "cohere/c4ai-aya-vision-32b": {
       "name": "C4ai Aya Vision 32B",
+      "family": "aya-vision",
       "released": "2025-03-04",
       "updated": "2025-05-14",
       "open_weights": true,
@@ -107,7 +109,7 @@
     },
     "cohere/command-a-plus-05-2026": {
       "name": "Command A Plus 05 2026",
-      "family": "command-a",
+      "family": "command-a-plus",
       "released": "2026-05-20",
       "updated": "2026-06-09",
       "knowledge": "2025-04-01",
@@ -140,8 +142,8 @@
         "name": "Command A Plus"
       },
       "price": {
-        "input": 2.5,
-        "output": 10
+        "input": 0,
+        "output": 0
       }
     },
     "cohere/command-a-reasoning-08-2025": {
@@ -281,7 +283,7 @@
     },
     "cohere/command-r-plus-08-2024": {
       "name": "Command R Plus 08 2024",
-      "family": "command-r",
+      "family": "command-r-plus",
       "released": "2024-08-30",
       "updated": "2024-08-30",
       "knowledge": "2024-06-01",
@@ -377,7 +379,7 @@
     },
     "cohere/north-mini-code-1-0": {
       "name": "North Mini Code 1.0",
-      "family": "north",
+      "family": "north-mini",
       "released": "2026-06-09",
       "updated": "2026-06-09",
       "knowledge": "2025-09-23",
@@ -425,11 +427,14 @@
       "price": {
         "input": 0,
         "output": 0
-      }
+      },
+      "aliases": [
+        "north-mini-code-1.0"
+      ]
     },
     "cohere/north-small-translate-1-0": {
       "name": "North Small Translate 1.0",
-      "family": "north",
+      "family": "north-small",
       "released": "2026-09-09",
       "updated": "2026-09-09",
       "open_weights": true,
@@ -450,16 +455,20 @@
         "output": 16000
       },
       "provider_options": {
-        "id": "north-small-translate-09-2026",
+        "id": "north-small-translate-1.0",
         "name": "North Small Translate"
       },
       "price": {
         "input": 0,
         "output": 0
-      }
+      },
+      "aliases": [
+        "north-small-translate-09-2026"
+      ]
     },
     "cohere/tiny-aya-earth": {
       "name": "Tiny Aya Earth",
+      "family": "aya-tiny",
       "released": "2026-02-17",
       "updated": "2026-02-17",
       "open_weights": true,
@@ -486,6 +495,7 @@
     },
     "cohere/tiny-aya-fire": {
       "name": "Tiny Aya Fire",
+      "family": "aya-tiny",
       "released": "2026-02-17",
       "updated": "2026-02-17",
       "open_weights": true,
@@ -512,6 +522,7 @@
     },
     "cohere/tiny-aya-global": {
       "name": "Tiny Aya Global",
+      "family": "aya-tiny",
       "released": "2026-02-17",
       "updated": "2026-02-17",
       "open_weights": true,
@@ -538,6 +549,7 @@
     },
     "cohere/tiny-aya-water": {
       "name": "Tiny Aya Water",
+      "family": "aya-tiny",
       "released": "2026-02-17",
       "updated": "2026-02-17",
       "open_weights": true,

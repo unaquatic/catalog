@@ -1,0 +1,42 @@
+{
+  "elorian-labs/glimpse-1.0": {
+    "id": "elorian-labs/glimpse-1.0",
+    "lab": "elorian-labs",
+    "name": "Glimpse 1.0",
+    "family": "glimpse",
+    "released": "2026-10-16",
+    "updated": "2026-10-16",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 256000
+    },
+    "links": [
+      {
+        "url": "https://elorian.ai/blog/introducing-glimpse",
+        "type": "announcement"
+      }
+    ],
+    "providers": [
+      "kilo",
+      "nano-gpt",
+      "openrouter",
+      "togetherai",
+      "vercel"
+    ]
+  }
+}

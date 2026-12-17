@@ -1,0 +1,45 @@
+{
+  "allenai/olmocr-2-7b": {
+    "id": "allenai/olmocr-2-7b",
+    "lab": "allenai",
+    "name": "OlmOCR 2 7B",
+    "family": "olmocr",
+    "released": "2025-10-22",
+    "updated": "2025-10-22",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 16384,
+      "output": 0
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/allenai/olmOCR-2-7B-1025"
+      }
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2510.19817",
+        "type": "paper"
+      }
+    ],
+    "providers": [
+      "stepping-stone"
+    ]
+  }
+}

@@ -1,0 +1,149 @@
+{
+  "id": "unrestricted",
+  "name": "Unrestricted",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.unrestricted.sh/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "UNRESTRICTED_API_KEY"
+    ]
+  },
+  "doc": "https://unrestricted.sh/reference",
+  "models": {
+    "alibaba/qwen3.8-27b-uncensored": {
+      "name": "Qwen3.8 27B Uncensored",
+      "family": "qwen",
+      "released": "2026-09-15",
+      "updated": "2026-11-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "xhigh"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "qwen3.8-27b-uncensored",
+        "name": "Qwen3.8 27B Uncensored"
+      },
+      "price": {
+        "input": 0.5,
+        "output": 1,
+        "cache_read": 0.05
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-uncensored": {
+      "name": "DeepSeek V4.1 Flash Uncensored",
+      "family": "deepseek-flash",
+      "released": "2026-10-29",
+      "updated": "2026-10-29",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-v4.1-flash-uncensored",
+        "name": "DeepSeek V4.1 Flash 1017 Uncensored"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.05
+      }
+    },
+    "zhipuai/glm-5.3-flash-uncensored": {
+      "name": "GLM 5.3 Flash Uncensored",
+      "family": "glm-flash",
+      "released": "2026-10-23",
+      "updated": "2026-10-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 32768
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm-5.3-flash-uncensored",
+        "name": "GLM-5.3 Flash Uncensored"
+      },
+      "price": {
+        "input": 0.2,
+        "output": 0.6,
+        "cache_read": 0.19
+      }
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": "subq",
+  "name": "SubQ",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.subq.ai/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "SUBQ_API_KEY"
+    ]
+  },
+  "doc": "https://docs.subq.ai/",
+  "models": {
+    "subquadratic/subq-savant-1.4": {
+      "name": "SubQ Savant 1.4",
+      "family": "subq-savant",
+      "released": "2026-12-02",
+      "updated": "2026-12-02",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 4194304,
+        "output": 4194304
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "subq-savant-1.4",
+        "name": "SubQ Savant 1.4",
+        "endpoint": {
+          "format": "openai-responses",
+          "api": "https://api.subq.ai/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "SUBQ_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.01
+      },
+      "status": "beta"
+    }
+  }
+}

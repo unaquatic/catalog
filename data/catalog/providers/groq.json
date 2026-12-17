@@ -16,46 +16,6 @@
   },
   "doc": "https://console.groq.com/docs/models",
   "models": {
-    "alibaba/qwen3.6-27b": {
-      "name": "Qwen3.6 27B",
-      "family": "qwen",
-      "released": "2026-04-22",
-      "updated": "2026-04-22",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 16384
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none"
-        ]
-      },
-      "provider_options": {
-        "id": "qwen/qwen3.6-27b",
-        "name": "Qwen3.6 27B"
-      },
-      "price": {
-        "input": 0.6,
-        "output": 3,
-        "cache_read": 0.3
-      },
-      "status": "deprecated"
-    },
     "alibaba/qwen3.8-27b": {
       "name": "Qwen3.8 27B",
       "family": "qwen",
@@ -100,7 +60,7 @@
     },
     "canopylabs/orpheus-arabic-saudi": {
       "name": "Orpheus Arabic Saudi",
-      "family": "canopylabs",
+      "family": "orpheus",
       "type": "speech",
       "released": "2025-12-16",
       "updated": "2025-12-16",
@@ -138,7 +98,7 @@
     },
     "canopylabs/orpheus-v1-english": {
       "name": "Orpheus V1 English",
-      "family": "canopylabs",
+      "family": "orpheus",
       "type": "speech",
       "released": "2025-12-19",
       "updated": "2025-12-19",
@@ -240,7 +200,7 @@
     },
     "meta/llama-prompt-guard-2-22m": {
       "name": "Llama Prompt Guard 2 22M",
-      "family": "llama",
+      "family": "llama-prompt-guard",
       "released": "2025-04-29",
       "updated": "2025-04-29",
       "open_weights": true,
@@ -271,7 +231,7 @@
     },
     "meta/llama-prompt-guard-2-86m": {
       "name": "Llama Prompt Guard 2 86M",
-      "family": "llama",
+      "family": "llama-prompt-guard",
       "released": "2025-04-29",
       "updated": "2025-04-29",
       "open_weights": true,
@@ -335,9 +295,9 @@
         "name": "GPT OSS 120B"
       },
       "price": {
-        "input": 0.15,
-        "output": 0.6,
-        "cache_read": 0.075
+        "input": 0.33,
+        "output": 0.71,
+        "cache_read": 0.17
       }
     },
     "openai/gpt-oss-20b": {
@@ -375,14 +335,14 @@
         "name": "GPT OSS 20B"
       },
       "price": {
-        "input": 0.075,
-        "output": 0.3,
-        "cache_read": 0.0375
+        "input": 0.17,
+        "output": 0.36,
+        "cache_read": 0.09
       }
     },
     "openai/gpt-oss-safeguard-20b": {
       "name": "GPT OSS Safeguard 20B",
-      "family": "gpt-oss",
+      "family": "gpt-oss-safeguard",
       "released": "2025-10-29",
       "updated": "2025-10-29",
       "open_weights": true,
@@ -414,9 +374,9 @@
         "name": "Safety GPT OSS 20B"
       },
       "price": {
-        "input": 0.075,
-        "output": 0.3,
-        "cache_read": 0.0375
+        "input": 0.17,
+        "output": 0.36,
+        "cache_read": 0.09
       },
       "status": "beta"
     },
@@ -476,6 +436,7 @@
     },
     "sdaia/allam-2-7b": {
       "name": "ALLaM 2 7B",
+      "family": "allam",
       "released": "2025-01-23",
       "updated": "2025-01-23",
       "open_weights": true,

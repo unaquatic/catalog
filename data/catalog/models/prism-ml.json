@@ -60,5 +60,49 @@
       "nano-gpt",
       "openrouter"
     ]
+  },
+  "prism-ml/ternary-bonsai-27b": {
+    "id": "prism-ml/ternary-bonsai-27b",
+    "lab": "prism-ml",
+    "name": "Ternary Bonsai 27B",
+    "released": "2026-07-04",
+    "updated": "2026-07-04",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 65536
+    },
+    "weights": [
+      {
+        "label": "Hugging Face (GGUF)",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf"
+      },
+      {
+        "label": "Hugging Face (MLX)",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-27B-mlx-2bit"
+      }
+    ],
+    "links": [
+      {
+        "label": "Model card",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-27B-gguf",
+        "type": "model_card"
+      }
+    ],
+    "providers": []
   }
 }

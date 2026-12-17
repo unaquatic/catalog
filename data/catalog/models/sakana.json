@@ -39,7 +39,7 @@
     "id": "sakana/fugu-max",
     "lab": "sakana",
     "name": "Fugu Max",
-    "family": "fugu",
+    "family": "fugu-max",
     "released": "2026-09-11",
     "updated": "2026-09-11",
     "open_weights": false,
@@ -72,11 +72,54 @@
       "vercel"
     ]
   },
+  "sakana/fugu-max-v2": {
+    "id": "sakana/fugu-max-v2",
+    "lab": "sakana",
+    "name": "Fugu Max V2",
+    "family": "fugu-max",
+    "released": "2026-12-15",
+    "updated": "2026-12-15",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1000000,
+      "output": 0
+    },
+    "links": [
+      {
+        "label": "Official release announcement",
+        "url": "https://sakana.ai/sakana-code-release/",
+        "type": "announcement"
+      },
+      {
+        "label": "Official model documentation",
+        "url": "https://console.sakana.ai/models?model=fugu",
+        "type": "docs"
+      }
+    ],
+    "providers": [
+      "empiriolabs",
+      "sakana"
+    ]
+  },
   "sakana/fugu-ultra": {
     "id": "sakana/fugu-ultra",
     "lab": "sakana",
     "name": "Fugu Ultra",
-    "family": "fugu",
+    "family": "fugu-ultra",
     "released": "2026-06-15",
     "updated": "2026-06-15",
     "open_weights": false,
@@ -123,7 +166,7 @@
     "id": "sakana/fugu-ultra-v2",
     "lab": "sakana",
     "name": "Fugu Ultra V2",
-    "family": "fugu",
+    "family": "fugu-ultra",
     "released": "2026-09-11",
     "updated": "2026-09-11",
     "knowledge": "2026-08-28",
@@ -196,6 +239,8 @@
     ],
     "providers": [
       "kilo",
+      "llmgateway",
+      "llmgateway-providers",
       "openrouter",
       "sakana",
       "vercel"

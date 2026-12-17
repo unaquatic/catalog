@@ -1,0 +1,60 @@
+{
+  "substrate-ai/orion-plus": {
+    "id": "substrate-ai/orion-plus",
+    "lab": "substrate-ai",
+    "name": "Orion Plus",
+    "family": "orion-plus",
+    "released": "2026-09-22",
+    "updated": "2026-09-22",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 32768
+    },
+    "providers": [
+      "cortecs"
+    ]
+  },
+  "substrate-ai/orion-pro": {
+    "id": "substrate-ai/orion-pro",
+    "lab": "substrate-ai",
+    "name": "Orion Pro",
+    "family": "orion-pro",
+    "released": "2026-09-22",
+    "updated": "2026-09-22",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 32768
+    },
+    "providers": [
+      "cortecs"
+    ]
+  }
+}

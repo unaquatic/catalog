@@ -1,0 +1,60 @@
+{
+  "radixark/daisyrose-27b": {
+    "id": "radixark/daisyrose-27b",
+    "lab": "radixark",
+    "name": "DaisyRose 27B",
+    "family": "daisyrose",
+    "released": "2026-11-18",
+    "updated": "2026-11-18",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 262144
+    },
+    "weights": [
+      {
+        "label": "Hugging Face (BF16)",
+        "url": "https://huggingface.co/RadixArk/DaisyRose-27B"
+      },
+      {
+        "label": "Hugging Face (FP8)",
+        "url": "https://huggingface.co/RadixArk/DaisyRose-27B-FP8"
+      },
+      {
+        "label": "Hugging Face (NVFP4)",
+        "url": "https://huggingface.co/RadixArk/DaisyRose-27B-NVFP4"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://www.radixark.com/blog/daisyrose-27b",
+        "type": "announcement"
+      },
+      {
+        "url": "https://huggingface.co/RadixArk/DaisyRose-27B",
+        "type": "weights"
+      }
+    ],
+    "providers": [
+      "deepinfra",
+      "huggingface",
+      "kilo",
+      "nano-gpt",
+      "openrouter"
+    ]
+  }
+}

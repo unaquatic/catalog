@@ -1,13 +1,13 @@
 {
-  "inclusionai/ling-1t": {
-    "id": "inclusionai/ling-1t",
+  "inclusionai/ling-2.6-flash": {
+    "id": "inclusionai/ling-2.6-flash",
     "lab": "inclusionai",
-    "name": "Ling 1T",
-    "family": "ling",
-    "released": "2025-10-09",
-    "updated": "2025-10-09",
-    "knowledge": "2024-06",
+    "name": "Ling 2.6 Flash",
+    "family": "ling-flash",
+    "released": "2026-04-28",
+    "updated": "2026-04-28",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -21,75 +21,24 @@
       ]
     },
     "limit": {
-      "context": 128000,
-      "output": 32000
+      "context": 131072,
+      "output": 32768
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/inclusionAI/Ling-2.6-flash"
+      }
+    ],
     "providers": [
-      "bailing"
-    ]
-  },
-  "inclusionai/ling-2.6-1t": {
-    "id": "inclusionai/ling-2.6-1t",
-    "lab": "inclusionai",
-    "name": "Ling 2.6 1T",
-    "family": "ling",
-    "released": "2026-04-23",
-    "updated": "2026-04-23",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 262144,
-      "output": 262144
-    },
-    "providers": [
-      "requesty"
-    ]
-  },
-  "inclusionai/ling-2.6-flash": {
-    "id": "inclusionai/ling-2.6-flash",
-    "lab": "inclusionai",
-    "name": "Ling 2.6 Flash",
-    "family": "ling",
-    "released": "2026-04-21",
-    "updated": "2026-04-21",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 262144,
-      "output": 262144
-    },
-    "providers": [
-      "opencode",
-      "requesty"
+      "opencode"
     ]
   },
   "inclusionai/ling-3.0-flash": {
     "id": "inclusionai/ling-3.0-flash",
     "lab": "inclusionai",
     "name": "Ling 3.0 Flash",
-    "family": "ling",
+    "family": "ling-flash",
     "released": "2026-07-23",
     "updated": "2026-07-23",
     "open_weights": true,
@@ -117,6 +66,9 @@
       }
     ],
     "providers": [
+      "bailing",
+      "deepinfra",
+      "huggingface",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
@@ -131,7 +83,7 @@
     "id": "inclusionai/ling-3.0-flash-fin",
     "lab": "inclusionai",
     "name": "Ling 3.0 Flash Fin",
-    "family": "ling",
+    "family": "ling-flash",
     "released": "2026-08-27",
     "updated": "2026-09-03",
     "open_weights": true,
@@ -159,6 +111,7 @@
       }
     ],
     "providers": [
+      "kilo",
       "novita-ai",
       "opencode",
       "vercel"
@@ -168,7 +121,7 @@
     "id": "inclusionai/ling-3.0-flash-sante",
     "lab": "inclusionai",
     "name": "Ling 3.0 Flash Sante",
-    "family": "ling",
+    "family": "ling-flash",
     "released": "2026-09-04",
     "updated": "2026-09-04",
     "open_weights": false,
@@ -189,6 +142,8 @@
       "output": 32768
     },
     "providers": [
+      "kilo",
+      "nano-gpt",
       "novita-ai",
       "vercel"
     ]
@@ -197,7 +152,7 @@
     "id": "inclusionai/ling-3.0-flash-vl",
     "lab": "inclusionai",
     "name": "Ling 3.0 Flash VL",
-    "family": "ling",
+    "family": "ling-flash",
     "released": "2026-09-10",
     "updated": "2026-09-10",
     "open_weights": true,
@@ -227,12 +182,12 @@
       }
     ],
     "providers": [
+      "bailing",
+      "deepinfra",
+      "huggingface",
       "kilo",
-      "llmgateway",
-      "llmgateway-providers",
       "nano-gpt",
       "novita-ai",
-      "openrouter",
       "vercel"
     ]
   },
@@ -240,15 +195,15 @@
     "id": "inclusionai/ling-3.0-tiny",
     "lab": "inclusionai",
     "name": "Ling 3.0 Tiny",
-    "family": "ling",
-    "released": "2026-08-06",
-    "updated": "2026-08-06",
-    "open_weights": false,
+    "family": "ling-tiny",
+    "released": "2026-08-07",
+    "updated": "2026-08-07",
+    "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": false,
-      "structured_output": true,
       "temperature": true,
       "input": [
         "text"
@@ -258,22 +213,25 @@
       ]
     },
     "limit": {
-      "context": 262144,
-      "output": 250000
+      "context": 131072,
+      "output": 32768
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.0-tiny"
+      }
+    ],
     "providers": [
-      "kilo",
-      "nano-gpt",
-      "opencode",
-      "openrouter",
-      "requesty"
+      "bailing",
+      "opencode"
     ]
   },
   "inclusionai/ling-3.1-flash": {
     "id": "inclusionai/ling-3.1-flash",
     "lab": "inclusionai",
     "name": "Ling 3.1 Flash",
-    "family": "ling",
+    "family": "ling-flash",
     "released": "2026-09-29",
     "updated": "2026-09-29",
     "open_weights": true,
@@ -293,13 +251,24 @@
       "context": 262144,
       "output": 32768
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash"
+      }
+    ],
     "providers": [
+      "alibaba-cn",
+      "bailing",
       "commandcode",
+      "concentrate",
       "kilo",
+      "llmgateway",
+      "llmgateway-providers",
       "nano-gpt",
-      "novita-ai",
       "opencode",
       "openrouter",
+      "tokenharbor",
       "vercel"
     ]
   },
@@ -307,14 +276,16 @@
     "id": "inclusionai/ling-3.1-flash-1019",
     "lab": "inclusionai",
     "name": "Ling 3.1 Flash 1019",
-    "family": "ling",
+    "family": "ling-flash",
     "released": "2026-10-30",
     "updated": "2026-10-30",
-    "open_weights": false,
+    "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": false,
+      "temperature": true,
       "input": [
         "text"
       ],
@@ -326,15 +297,115 @@
       "context": 1000000,
       "output": 262144
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.1-flash-1019"
+      }
+    ],
     "providers": [
+      "kilo",
+      "novita-ai",
+      "tokenharbor",
       "vercel"
+    ]
+  },
+  "inclusionai/ling-3.2-air": {
+    "id": "inclusionai/ling-3.2-air",
+    "lab": "inclusionai",
+    "name": "Ling 3.2 Air",
+    "family": "ling-air",
+    "released": "2026-11-24",
+    "updated": "2026-11-24",
+    "open_weights": true,
+    "license": "MIT",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 32768
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.2-air"
+      }
+    ],
+    "providers": [
+      "alibaba-cn",
+      "kilo",
+      "nano-gpt",
+      "openrouter"
+    ]
+  },
+  "inclusionai/ling-3.2-flash": {
+    "id": "inclusionai/ling-3.2-flash",
+    "lab": "inclusionai",
+    "name": "Ling 3.2 Flash",
+    "family": "ling-flash",
+    "released": "2026-11-05",
+    "updated": "2026-11-05",
+    "open_weights": true,
+    "license": "MIT",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1000000,
+      "output": 32768
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+      }
+    ],
+    "links": [
+      {
+        "label": "Model card",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash",
+        "type": "model_card"
+      }
+    ],
+    "providers": [
+      "bailing",
+      "concentrate",
+      "deepinfra",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "nano-gpt",
+      "openrouter"
     ]
   },
   "inclusionai/ling-flash-2.0": {
     "id": "inclusionai/ling-flash-2.0",
     "lab": "inclusionai",
     "name": "Ling Flash 2.0",
-    "family": "ling",
+    "family": "ling-flash",
     "released": "2025-09-18",
     "updated": "2025-11-25",
     "open_weights": true,
@@ -360,18 +431,58 @@
       "siliconflow-cn"
     ]
   },
-  "inclusionai/ring-1t": {
-    "id": "inclusionai/ring-1t",
+  "inclusionai/lingsante-3.1-air-vl": {
+    "id": "inclusionai/lingsante-3.1-air-vl",
     "lab": "inclusionai",
-    "name": "Ring 1T",
-    "family": "ring",
-    "released": "2025-10-12",
-    "updated": "2025-10-12",
-    "knowledge": "2024-06",
+    "name": "LingSante 3.1 Air VL",
+    "family": "lingsante",
+    "released": "2026-11-19",
+    "updated": "2026-11-19",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
-      "tools": false,
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 32768
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/inclusionAI/LingSante-3.1-air-VL"
+      }
+    ],
+    "providers": [
+      "deepinfra",
+      "huggingface",
+      "kilo",
+      "nano-gpt",
+      "openrouter"
+    ]
+  },
+  "inclusionai/ring-2.6-1t": {
+    "id": "inclusionai/ring-2.6-1t",
+    "lab": "inclusionai",
+    "name": "Ring 2.6 1T",
+    "family": "ring",
+    "released": "2026-05-14",
+    "updated": "2026-05-14",
+    "open_weights": true,
+    "license": "MIT",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
       "attachments": false,
       "temperature": true,
       "input": [
@@ -382,41 +493,17 @@
       ]
     },
     "limit": {
-      "context": 128000,
-      "output": 32000
+      "context": 131072,
+      "output": 65536
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/inclusionAI/Ring-2.6-1T"
+      }
+    ],
     "providers": [
-      "bailing"
-    ]
-  },
-  "inclusionai/ring-2.6-1t": {
-    "id": "inclusionai/ring-2.6-1t",
-    "lab": "inclusionai",
-    "name": "Ring 2.6 1T",
-    "family": "ring",
-    "released": "2026-05-08",
-    "updated": "2026-05-08",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 262144,
-      "output": 262144
-    },
-    "providers": [
-      "opencode",
-      "requesty",
-      "zenmux"
+      "opencode"
     ]
   }
 }

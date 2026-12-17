@@ -17,7 +17,7 @@
   "models": {
     "alibaba/qwen-max": {
       "name": "Qwen Max",
-      "family": "qwen",
+      "family": "qwen-max",
       "released": "2024-04-03",
       "updated": "2025-01-25",
       "knowledge": "2024-04",
@@ -50,7 +50,7 @@
     },
     "alibaba/qwen-turbo": {
       "name": "Qwen Turbo",
-      "family": "qwen",
+      "family": "qwen-turbo",
       "released": "2024-11-01",
       "updated": "2025-04-28",
       "knowledge": "2024-04",
@@ -120,7 +120,7 @@
     },
     "alibaba/qwen2-5-vl-72b-instruct": {
       "name": "Qwen2.5 VL 72B Instruct",
-      "family": "qwen",
+      "family": "qwen-vl",
       "released": "2025-01-26",
       "updated": "2025-01-26",
       "knowledge": "2024-04",
@@ -158,7 +158,6 @@
       "family": "qwen",
       "released": "2025-04-28",
       "updated": "2025-04-28",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -358,7 +357,6 @@
       "family": "qwen",
       "released": "2025-04-28",
       "updated": "2025-04-28",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -391,10 +389,9 @@
     },
     "alibaba/qwen3-coder-480b-a35b-instruct": {
       "name": "Qwen3 Coder 480B A35B Instruct",
-      "family": "qwen",
+      "family": "qwen-coder",
       "released": "2025-07-22",
       "updated": "2025-07-22",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -436,10 +433,9 @@
     },
     "alibaba/qwen3-max": {
       "name": "Qwen3 Max",
-      "family": "qwen",
+      "family": "qwen-max",
       "released": "2025-09-23",
       "updated": "2025-09-23",
-      "knowledge": "2025-04",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -481,10 +477,9 @@
     },
     "alibaba/qwen3-max-preview": {
       "name": "Qwen3 Max Preview",
-      "family": "qwen",
+      "family": "qwen-max",
       "released": "2025-09-05",
       "updated": "2025-09-23",
-      "knowledge": "2025-04",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -529,7 +524,6 @@
       "family": "qwen",
       "released": "2025-09-12",
       "updated": "2025-09-12",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -562,7 +556,6 @@
       "family": "qwen",
       "released": "2025-09-12",
       "updated": "2025-09-12",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -667,306 +660,8 @@
         ]
       }
     },
-    "anthropic/claude-3-5-haiku-20241022": {
-      "name": "Claude 3.5 Haiku 20241022",
-      "family": "claude-haiku",
-      "released": "2024-10-22",
-      "updated": "2024-10-22",
-      "knowledge": "2024-07-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "claude-3.5-haiku",
-        "name": "Claude 3.5 Haiku"
-      },
-      "status": "deprecated"
-    },
-    "anthropic/claude-3-5-sonnet-20241022": {
-      "name": "Claude 3.5 Sonnet 20241022",
-      "family": "claude-sonnet",
-      "released": "2024-10-22",
-      "updated": "2024-10-22",
-      "knowledge": "2024-04-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "claude-3.5-sonnet",
-        "name": "Claude 3.5 Sonnet"
-      },
-      "status": "deprecated"
-    },
-    "anthropic/claude-3-7-sonnet-20250219": {
-      "name": "Claude 3.7 Sonnet 20250219",
-      "family": "claude-sonnet",
-      "released": "2025-02-19",
-      "updated": "2025-02-19",
-      "knowledge": "2024-10-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 128000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false
-      },
-      "provider_options": {
-        "id": "claude-3.7-sonnet",
-        "name": "Claude 3.7 Sonnet"
-      },
-      "status": "deprecated"
-    },
-    "anthropic/claude-haiku-4-5": {
-      "name": "Claude Haiku 4.5",
-      "family": "claude-haiku",
-      "released": "2025-10-15",
-      "updated": "2025-10-15",
-      "knowledge": "2025-02-28",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 64000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false
-      },
-      "provider_options": {
-        "id": "claude-4.5-haiku",
-        "name": "Claude 4.5 Haiku"
-      },
-      "status": "deprecated"
-    },
-    "anthropic/claude-opus-4-0": {
-      "name": "Claude Opus 4.0",
-      "family": "claude-opus",
-      "released": "2025-05-22",
-      "updated": "2025-05-22",
-      "knowledge": "2025-03-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 32000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false
-      },
-      "provider_options": {
-        "id": "claude-4.0-opus",
-        "name": "Claude 4.0 Opus"
-      },
-      "status": "deprecated"
-    },
-    "anthropic/claude-opus-4-1": {
-      "name": "Claude Opus 4.1",
-      "family": "claude-opus",
-      "released": "2025-08-05",
-      "updated": "2025-08-05",
-      "knowledge": "2025-03-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 32000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false
-      },
-      "provider_options": {
-        "id": "claude-4.1-opus",
-        "name": "Claude 4.1 Opus"
-      },
-      "status": "deprecated"
-    },
-    "anthropic/claude-opus-4-5": {
-      "name": "Claude Opus 4.5",
-      "family": "claude-opus",
-      "released": "2025-11-24",
-      "updated": "2025-11-24",
-      "knowledge": "2025-05",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 200000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false
-      },
-      "provider_options": {
-        "id": "claude-4.5-opus",
-        "name": "Claude 4.5 Opus"
-      },
-      "status": "deprecated"
-    },
-    "anthropic/claude-sonnet-4-0": {
-      "name": "Claude Sonnet 4.0",
-      "family": "claude-sonnet",
-      "released": "2025-05-22",
-      "updated": "2025-05-22",
-      "knowledge": "2025-03-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 64000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false
-      },
-      "provider_options": {
-        "id": "claude-4.0-sonnet",
-        "name": "Claude 4.0 Sonnet"
-      },
-      "status": "deprecated"
-    },
-    "anthropic/claude-sonnet-4-5": {
-      "name": "Claude Sonnet 4.5",
-      "family": "claude-sonnet",
-      "released": "2025-09-29",
-      "updated": "2025-09-29",
-      "knowledge": "2025-07-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 64000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false
-      },
-      "provider_options": {
-        "id": "claude-4.5-sonnet",
-        "name": "Claude 4.5 Sonnet"
-      },
-      "status": "deprecated"
-    },
     "bytedance-seed/doubao-1.5-pro-32k": {
-      "name": "Doubao 1.5 Pro 32K",
+      "name": "Doubao 1.5 Pro 32k",
       "released": "2025-08-05",
       "updated": "2025-08-05",
       "open_weights": false,
@@ -993,38 +688,6 @@
       "price": {
         "input": 0.11594203,
         "output": 0.28985507
-      },
-      "status": "deprecated"
-    },
-    "bytedance-seed/doubao-1.5-thinking-pro": {
-      "name": "Doubao 1.5 Thinking Pro",
-      "released": "2025-08-05",
-      "updated": "2025-08-05",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 16000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "doubao-1.5-thinking-pro",
-        "name": "Doubao 1.5 Thinking Pro"
-      },
-      "price": {
-        "input": 0.57971014,
-        "output": 2.31884058
       },
       "status": "deprecated"
     },
@@ -1139,7 +802,7 @@
     },
     "bytedance-seed/seed-1-6-flash": {
       "name": "Seed 1.6 Flash",
-      "family": "seed",
+      "family": "seed-flash",
       "released": "2025-08-28",
       "updated": "2025-08-28",
       "open_weights": false,
@@ -1188,7 +851,7 @@
     },
     "bytedance-seed/seed-2.0-code": {
       "name": "Seed 2.0 Code",
-      "family": "seed",
+      "family": "seed-code",
       "released": "2026-02-14",
       "updated": "2026-02-14",
       "open_weights": false,
@@ -1240,7 +903,7 @@
     },
     "bytedance-seed/seed-2.0-lite": {
       "name": "Seed 2.0 Lite",
-      "family": "seed",
+      "family": "seed-lite",
       "released": "2026-02-14",
       "updated": "2026-02-14",
       "open_weights": false,
@@ -1252,6 +915,7 @@
         "input": [
           "text",
           "image",
+          "audio",
           "video"
         ],
         "output": [
@@ -1259,8 +923,9 @@
         ]
       },
       "limit": {
-        "context": 256000,
-        "output": 32000
+        "context": 262144,
+        "input": 229376,
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false
@@ -1291,7 +956,7 @@
     },
     "bytedance-seed/seed-2.0-mini": {
       "name": "Seed 2.0 Mini",
-      "family": "seed",
+      "family": "seed-mini",
       "released": "2026-02-14",
       "updated": "2026-02-14",
       "open_weights": false,
@@ -1303,6 +968,7 @@
         "input": [
           "text",
           "image",
+          "audio",
           "video"
         ],
         "output": [
@@ -1310,8 +976,9 @@
         ]
       },
       "limit": {
-        "context": 256000,
-        "output": 32000
+        "context": 262144,
+        "input": 229376,
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false
@@ -1342,7 +1009,7 @@
     },
     "bytedance-seed/seed-2.0-pro": {
       "name": "Seed 2.0 Pro",
-      "family": "seed",
+      "family": "seed-pro",
       "released": "2026-02-14",
       "updated": "2026-02-14",
       "open_weights": false,
@@ -1361,8 +1028,9 @@
         ]
       },
       "limit": {
-        "context": 256000,
-        "output": 128000
+        "context": 262144,
+        "input": 229376,
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false
@@ -1389,101 +1057,6 @@
             "cache_read": 0.27826087
           }
         ]
-      },
-      "status": "deprecated"
-    },
-    "deepseek/deepseek-math-v2": {
-      "name": "DeepSeek Math V2",
-      "released": "2025-12-04",
-      "updated": "2025-12-04",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 160000,
-        "output": 160000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "deepseek/deepseek-math-v2",
-        "name": "Deepseek/Deepseek-Math-V2"
-      },
-      "status": "deprecated"
-    },
-    "deepseek/deepseek-r1": {
-      "name": "DeepSeek R1",
-      "family": "deepseek-thinking",
-      "released": "2025-01-20",
-      "updated": "2025-05-29",
-      "knowledge": "2024-07",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 32000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "deepseek-r1",
-        "name": "DeepSeek-R1"
-      },
-      "price": {
-        "input": 0.57971014,
-        "output": 2.31884058
-      },
-      "status": "deprecated"
-    },
-    "deepseek/deepseek-r1-0528": {
-      "name": "DeepSeek R1 0528",
-      "family": "deepseek-thinking",
-      "released": "2025-05-28",
-      "updated": "2025-05-28",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 32000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "deepseek-r1-0528",
-        "name": "DeepSeek-R1-0528"
-      },
-      "price": {
-        "input": 0.57971014,
-        "output": 2.31884058
       },
       "status": "deprecated"
     },
@@ -1552,52 +1125,6 @@
       },
       "status": "deprecated"
     },
-    "deepseek/deepseek-v3.1-terminus": {
-      "name": "DeepSeek V3.1 Terminus",
-      "released": "2025-09-22",
-      "updated": "2025-09-22",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 32000
-      },
-      "provider_options": {
-        "id": "deepseek/deepseek-v3.1-terminus",
-        "name": "DeepSeek/DeepSeek-V3.1-Terminus"
-      },
-      "price": {
-        "input": 0.57971014,
-        "output": 1.73913043
-      },
-      "status": "deprecated",
-      "variants": {
-        "thinking": {
-          "name": "DeepSeek V3.1 Terminus Thinking",
-          "mode": "thinking",
-          "provider_options": {
-            "id": "deepseek/deepseek-v3.1-terminus-thinking",
-            "name": "DeepSeek/DeepSeek-V3.1-Terminus-Thinking"
-          },
-          "price": {
-            "input": 0.57971014,
-            "output": 1.73913043
-          },
-          "status": "deprecated"
-        }
-      }
-    },
     "deepseek/deepseek-v3.2": {
       "name": "DeepSeek V3.2",
       "family": "deepseek",
@@ -1635,9 +1162,10 @@
     },
     "deepseek/deepseek-v3.2-exp": {
       "name": "DeepSeek V3.2 Exp",
+      "family": "deepseek",
       "released": "2025-09-29",
       "updated": "2025-09-29",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": false,
@@ -1654,321 +1182,14 @@
         "context": 128000,
         "output": 32000
       },
+      "reasoning": {},
       "provider_options": {
-        "id": "deepseek/deepseek-v3.2-exp",
-        "name": "DeepSeek/DeepSeek-V3.2-Exp"
+        "id": "deepseek/deepseek-v3.2-exp-thinking",
+        "name": "DeepSeek/DeepSeek-V3.2-Exp-Thinking"
       },
       "price": {
         "input": 0.28985507,
         "output": 0.43478261
-      },
-      "status": "deprecated",
-      "variants": {
-        "thinking": {
-          "name": "DeepSeek V3.2 Exp Thinking",
-          "mode": "thinking",
-          "provider_options": {
-            "id": "deepseek/deepseek-v3.2-exp-thinking",
-            "name": "DeepSeek/DeepSeek-V3.2-Exp-Thinking"
-          },
-          "price": {
-            "input": 0.28985507,
-            "output": 0.43478261
-          },
-          "status": "deprecated"
-        }
-      }
-    },
-    "google/gemini-2.0-flash": {
-      "name": "Gemini 2.0 Flash",
-      "family": "gemini-flash",
-      "released": "2024-12-11",
-      "updated": "2024-12-11",
-      "knowledge": "2024-06",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "audio",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "gemini-2.0-flash",
-        "name": "Gemini 2.0 Flash"
-      },
-      "status": "deprecated"
-    },
-    "google/gemini-2.0-flash-lite": {
-      "name": "Gemini 2.0 Flash Lite",
-      "family": "gemini-flash-lite",
-      "released": "2024-12-11",
-      "updated": "2024-12-11",
-      "knowledge": "2024-06",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "audio",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "gemini-2.0-flash-lite",
-        "name": "Gemini 2.0 Flash Lite"
-      },
-      "status": "deprecated"
-    },
-    "google/gemini-2.5-flash": {
-      "name": "Gemini 2.5 Flash",
-      "family": "gemini-flash",
-      "released": "2025-06-17",
-      "updated": "2025-06-17",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "audio",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 64000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "gemini-2.5-flash",
-        "name": "Gemini 2.5 Flash"
-      },
-      "status": "deprecated"
-    },
-    "google/gemini-2.5-flash-image": {
-      "name": "Gemini 2.5 Flash Image",
-      "family": "gemini-flash",
-      "type": "image",
-      "released": "2025-08-26",
-      "updated": "2025-08-26",
-      "knowledge": "2024-06",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ]
-      },
-      "limit": {
-        "context": 32768,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "gemini-2.5-flash-image",
-        "name": "Gemini 2.5 Flash Image"
-      },
-      "status": "deprecated"
-    },
-    "google/gemini-2.5-flash-lite": {
-      "name": "Gemini 2.5 Flash Lite",
-      "family": "gemini-flash-lite",
-      "released": "2025-06-17",
-      "updated": "2025-06-17",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "audio",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 64000
-      },
-      "provider_options": {
-        "id": "gemini-2.5-flash-lite",
-        "name": "Gemini 2.5 Flash Lite"
-      },
-      "status": "deprecated"
-    },
-    "google/gemini-2.5-pro": {
-      "name": "Gemini 2.5 Pro",
-      "family": "gemini-pro",
-      "released": "2025-06-17",
-      "updated": "2025-06-17",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video",
-          "audio"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 65536
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "gemini-2.5-pro",
-        "name": "Gemini 2.5 Pro"
-      },
-      "status": "deprecated"
-    },
-    "google/gemini-3-flash-preview": {
-      "name": "Gemini 3 Flash Preview",
-      "family": "gemini-flash",
-      "released": "2025-12-17",
-      "updated": "2025-12-17",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "audio",
-          "video",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 64000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "gemini-3.0-flash-preview",
-        "name": "Gemini 3.0 Flash Preview"
-      },
-      "status": "deprecated"
-    },
-    "google/gemini-3-pro-image-preview": {
-      "name": "Gemini 3 Pro Image Preview",
-      "family": "gemini-pro",
-      "type": "image",
-      "released": "2025-11-20",
-      "updated": "2025-11-20",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text",
-          "image"
-        ]
-      },
-      "limit": {
-        "context": 32768,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "gemini-3.0-pro-image-preview",
-        "name": "Gemini 3.0 Pro Image Preview"
-      },
-      "status": "deprecated"
-    },
-    "google/gemini-3-pro-preview": {
-      "name": "Gemini 3 Pro Preview",
-      "family": "gemini-pro",
-      "released": "2025-11-18",
-      "updated": "2025-11-18",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video",
-          "pdf",
-          "audio"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 64000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "gemini-3.0-pro-preview",
-        "name": "Gemini 3.0 Pro Preview"
       },
       "status": "deprecated"
     },
@@ -2001,33 +1222,6 @@
         "name": "Kling-V2 6"
       }
     },
-    "meituan/longcat-flash-chat": {
-      "name": "LongCat Flash Chat",
-      "released": "2025-11-05",
-      "updated": "2025-11-05",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 131072
-      },
-      "provider_options": {
-        "id": "meituan/longcat-flash-chat",
-        "name": "Meituan/Longcat-Flash-Chat"
-      },
-      "status": "deprecated"
-    },
     "meituan/longcat-flash-lite": {
       "name": "LongCat Flash Lite",
       "released": "2026-02-06",
@@ -2047,7 +1241,7 @@
       },
       "limit": {
         "context": 256000,
-        "output": 320000
+        "output": 256000
       },
       "reasoning": {},
       "provider_options": {
@@ -2062,7 +1256,7 @@
     },
     "minimax/minimax-m1-80k": {
       "name": "MiniMax M1 80K",
-      "family": "minimax",
+      "family": "minimax-m",
       "released": "2025-06-17",
       "updated": "2025-06-17",
       "open_weights": true,
@@ -2095,7 +1289,7 @@
     },
     "minimax/minimax-m2": {
       "name": "MiniMax M2",
-      "family": "minimax",
+      "family": "minimax-m",
       "released": "2025-10-27",
       "updated": "2025-10-27",
       "open_weights": true,
@@ -2128,7 +1322,7 @@
     },
     "minimax/minimax-m2.1": {
       "name": "MiniMax M2.1",
-      "family": "minimax",
+      "family": "minimax-m",
       "released": "2025-12-23",
       "updated": "2025-12-23",
       "open_weights": true,
@@ -2161,7 +1355,7 @@
     },
     "minimax/minimax-m2.5": {
       "name": "MiniMax M2.5",
-      "family": "minimax",
+      "family": "minimax-m",
       "released": "2026-02-12",
       "updated": "2026-02-12",
       "open_weights": true,
@@ -2193,7 +1387,7 @@
     },
     "minimax/minimax-m2.5-highspeed": {
       "name": "MiniMax M2.5 Highspeed",
-      "family": "minimax",
+      "family": "minimax-m",
       "released": "2026-02-13",
       "updated": "2026-02-13",
       "open_weights": true,
@@ -2226,7 +1420,7 @@
     },
     "moonshotai/kimi-k2": {
       "name": "Kimi K2",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2025-07-11",
       "updated": "2025-07-11",
       "knowledge": "2024-12-31",
@@ -2257,37 +1451,9 @@
       },
       "status": "deprecated"
     },
-    "moonshotai/kimi-k2-0905": {
-      "name": "Kimi K2 0905",
-      "family": "kimi-k2",
-      "released": "2025-09-05",
-      "updated": "2025-09-05",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 256000,
-        "output": 100000
-      },
-      "provider_options": {
-        "id": "moonshotai/kimi-k2-0905",
-        "name": "Kimi K2 0905"
-      },
-      "status": "deprecated"
-    },
     "moonshotai/kimi-k2-thinking": {
       "name": "Kimi K2 Thinking",
-      "family": "kimi-thinking",
+      "family": "kimi",
       "released": "2025-11-06",
       "updated": "2025-11-06",
       "knowledge": "2024-08",
@@ -2321,7 +1487,7 @@
     },
     "moonshotai/kimi-k2.5": {
       "name": "Kimi K2.5",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2026-01-27",
       "updated": "2026-01-27",
       "knowledge": "2025-01",
@@ -2352,402 +1518,6 @@
       "price": {
         "input": 0.57971014,
         "output": 3.04347826
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-5": {
-      "name": "GPT-5",
-      "family": "gpt",
-      "released": "2025-08-07",
-      "updated": "2025-08-07",
-      "knowledge": "2024-09-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "provider_options": {
-        "id": "openai/gpt-5",
-        "name": "OpenAI/GPT-5"
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-5.2": {
-      "name": "GPT-5.2",
-      "family": "gpt",
-      "released": "2025-12-11",
-      "updated": "2025-12-11",
-      "knowledge": "2025-08-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "openai/gpt-5.2",
-        "name": "OpenAI/GPT-5.2"
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-oss-20b": {
-      "name": "GPT OSS 20B",
-      "family": "gpt-oss",
-      "released": "2025-08-05",
-      "updated": "2025-08-05",
-      "knowledge": "2024-06",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 4096
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "gpt-oss-20b",
-        "name": "gpt-oss-20b"
-      },
-      "status": "deprecated"
-    },
-    "stepfun/gelab-zero-4b-preview": {
-      "name": "Gelab Zero 4B Preview",
-      "released": "2025-12-23",
-      "updated": "2025-12-23",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 8192,
-        "output": 4096
-      },
-      "provider_options": {
-        "id": "stepfun-ai/gelab-zero-4b-preview",
-        "name": "Stepfun-Ai/Gelab Zero 4b Preview"
-      },
-      "status": "deprecated"
-    },
-    "stepfun/step-3.5-flash": {
-      "name": "Step 3.5 Flash",
-      "family": "step",
-      "released": "2026-01-29",
-      "updated": "2026-02-13",
-      "knowledge": "2025-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 64000,
-        "input": 256000,
-        "output": 4096
-      },
-      "provider_options": {
-        "id": "stepfun/step-3.5-flash",
-        "name": "Stepfun/Step-3.5 Flash"
-      },
-      "status": "deprecated"
-    },
-    "xai/grok-4-fast": {
-      "name": "Grok 4 Fast",
-      "released": "2025-09-20",
-      "updated": "2025-09-20",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "audio",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 2000000,
-        "output": 2000000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "x-ai/grok-4-fast",
-        "name": "x-AI/Grok-4-Fast"
-      },
-      "status": "deprecated"
-    },
-    "xai/grok-4-fast-non-reasoning": {
-      "name": "Grok 4 Fast Non Reasoning",
-      "family": "grok",
-      "released": "2025-12-18",
-      "updated": "2025-12-18",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "audio",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 2000000,
-        "output": 2000000
-      },
-      "provider_options": {
-        "id": "x-ai/grok-4-fast-non-reasoning",
-        "name": "X-Ai/Grok-4-Fast-Non-Reasoning"
-      },
-      "status": "deprecated"
-    },
-    "xai/grok-4-fast-reasoning": {
-      "name": "Grok 4 Fast Reasoning",
-      "family": "grok",
-      "released": "2025-12-18",
-      "updated": "2025-12-18",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "audio",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 2000000,
-        "output": 2000000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "x-ai/grok-4-fast-reasoning",
-        "name": "X-Ai/Grok-4-Fast-Reasoning"
-      },
-      "status": "deprecated"
-    },
-    "xai/grok-4.1-fast": {
-      "name": "Grok 4.1 Fast",
-      "released": "2025-11-20",
-      "updated": "2025-11-20",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 2000000,
-        "output": 2000000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "x-ai/grok-4.1-fast",
-        "name": "x-AI/Grok-4.1-Fast"
-      },
-      "status": "deprecated",
-      "aliases": [
-        "x-ai/grok-4.1-fast-non-reasoning"
-      ]
-    },
-    "xai/grok-4.1-fast-reasoning": {
-      "name": "Grok 4.1 Fast Reasoning",
-      "family": "grok",
-      "released": "2025-11-19",
-      "updated": "2025-11-19",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 20000000,
-        "output": 2000000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "x-ai/grok-4.1-fast-reasoning",
-        "name": "X-Ai/Grok 4.1 Fast Reasoning"
-      },
-      "status": "deprecated"
-    },
-    "xai/grok-code-fast-1": {
-      "name": "Grok Code Fast 1",
-      "family": "grok",
-      "released": "2025-09-02",
-      "updated": "2025-09-02",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 256000,
-        "output": 10000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "x-ai/grok-code-fast-1",
-        "name": "x-AI/Grok-Code-Fast 1"
-      },
-      "status": "deprecated"
-    },
-    "xiaomi/mimo-v2-flash": {
-      "name": "MiMo V2 Flash",
-      "family": "mimo",
-      "released": "2025-12-16",
-      "updated": "2026-02-04",
-      "knowledge": "2024-12-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 256000,
-        "output": 256000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "mimo-v2-flash",
-        "name": "Mimo-V2-Flash"
-      },
-      "price": {
-        "input": 0.1,
-        "output": 0.3,
-        "cache_read": 0.01
-      },
-      "status": "deprecated"
-    },
-    "zhipuai/autoglm-phone-9b": {
-      "name": "AutoGLM Phone 9B",
-      "released": "2025-12-23",
-      "updated": "2025-12-23",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 12800,
-        "output": 4096
-      },
-      "provider_options": {
-        "id": "z-ai/autoglm-phone-9b",
-        "name": "Z-Ai/Autoglm Phone 9b"
       },
       "status": "deprecated"
     },
@@ -2784,38 +1554,6 @@
       "price": {
         "input": 0.57971014,
         "output": 2.31884058
-      },
-      "status": "deprecated"
-    },
-    "zhipuai/glm-4.5-air": {
-      "name": "GLM 4.5 Air",
-      "family": "glm-air",
-      "released": "2025-07-28",
-      "updated": "2025-07-28",
-      "knowledge": "2025-04",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131000,
-        "output": 4096
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "provider_options": {
-        "id": "glm-4.5-air",
-        "name": "GLM 4.5 Air"
       },
       "status": "deprecated"
     },

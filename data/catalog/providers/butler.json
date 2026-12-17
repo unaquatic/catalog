@@ -1,0 +1,18 @@
+{
+  "id": "butler",
+  "name": "Butler",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.butlercompute.com/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "BUTLER_API_KEY"
+    ]
+  },
+  "doc": "https://butlercompute.com/platform/",
+  "models": {}
+}

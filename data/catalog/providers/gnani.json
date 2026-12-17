@@ -1,0 +1,59 @@
+{
+  "id": "gnani",
+  "name": "Gnani AI",
+  "kind": "lab",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.vachana.ai/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "GNANI_API_KEY"
+    ]
+  },
+  "doc": "https://docs.gnani.ai/api/LLM/overview",
+  "models": {
+    "gnani/evon-v3.5": {
+      "name": "Evon V3.5",
+      "family": "evon",
+      "released": "2026-12-03",
+      "updated": "2026-12-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 65536,
+        "input": 63488,
+        "output": 16384
+      },
+      "reasoning": {
+        "mandatory": false,
+        "budget": {
+          "min": 1,
+          "max": 65536
+        }
+      },
+      "provider_options": {
+        "id": "evon-v3.5",
+        "name": "Evon v3.5"
+      },
+      "price": {
+        "input": 0.15055523,
+        "output": 0.59146698,
+        "cache_read": 0.04301578
+      }
+    }
+  }
+}

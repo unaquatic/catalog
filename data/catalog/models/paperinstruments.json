@@ -1,0 +1,35 @@
+{
+  "paperinstruments/ultramarine-1-flash": {
+    "id": "paperinstruments/ultramarine-1-flash",
+    "lab": "paperinstruments",
+    "name": "Ultramarine 1 Flash",
+    "family": "ultramarine",
+    "released": "2026-11-12",
+    "updated": "2026-11-12",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131072
+    },
+    "providers": [
+      "concentrate",
+      "fireworks-ai",
+      "kilo",
+      "nano-gpt",
+      "vercel"
+    ]
+  }
+}

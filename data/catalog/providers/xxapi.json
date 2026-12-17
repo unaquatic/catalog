@@ -1,0 +1,984 @@
+{
+  "id": "xxapi",
+  "name": "xxapi",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://xxapi.ai/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "XXAPI_API_KEY"
+    ]
+  },
+  "doc": "https://docs.xxapi.ai/opencode",
+  "models": {
+    "anthropic/claude-fable-5": {
+      "name": "Claude Fable 5",
+      "family": "claude-fable",
+      "released": "2026-06-09",
+      "updated": "2026-06-09",
+      "knowledge": "2026-01-31",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_effort": "high"
+      },
+      "provider_options": {
+        "id": "claude-fable-5",
+        "name": "Claude Fable 5",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "header",
+            "header": "x-api-key"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 3.846,
+        "output": 19.23,
+        "cache_read": 0.3846,
+        "cache_write": 4.808
+      }
+    },
+    "anthropic/claude-fable-5-1": {
+      "name": "Claude Fable 5.1",
+      "family": "claude-fable",
+      "released": "2026-09-01",
+      "updated": "2026-09-01",
+      "knowledge": "2026-06",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_effort": "high"
+      },
+      "provider_options": {
+        "id": "claude-fable-5-1",
+        "name": "Claude Fable 5.1",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "header",
+            "header": "x-api-key"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 3.846,
+        "output": 19.23,
+        "cache_read": 0.09615,
+        "cache_write": 4.808
+      }
+    },
+    "anthropic/claude-haiku-4-5": {
+      "name": "Claude Haiku 4.5",
+      "family": "claude-haiku",
+      "released": "2025-10-15",
+      "updated": "2025-10-15",
+      "knowledge": "2025-02-28",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 200000,
+        "output": 64000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": false,
+        "budget": {
+          "min": 1024
+        }
+      },
+      "provider_options": {
+        "id": "claude-haiku-4-5",
+        "name": "Claude Haiku 4.5 (latest)",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "header",
+            "header": "x-api-key"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.3846,
+        "output": 1.923,
+        "cache_read": 0.03846,
+        "cache_write": 0.4808
+      }
+    },
+    "anthropic/claude-haiku-4-5-20251001": {
+      "name": "Claude Haiku 4.5 20251001",
+      "family": "claude-haiku",
+      "released": "2025-10-15",
+      "updated": "2025-10-15",
+      "knowledge": "2025-02-28",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 200000,
+        "output": 64000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": false,
+        "budget": {
+          "min": 1024
+        }
+      },
+      "provider_options": {
+        "id": "claude-haiku-4-5-20251001",
+        "name": "Claude Haiku 4.5",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "header",
+            "header": "x-api-key"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.3846,
+        "output": 1.923,
+        "cache_read": 0.03846,
+        "cache_write": 0.4808
+      }
+    },
+    "anthropic/claude-opus-4-7": {
+      "name": "Claude Opus 4.7",
+      "family": "claude-opus",
+      "released": "2026-04-16",
+      "updated": "2026-04-16",
+      "knowledge": "2026-01-31",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_effort": "high"
+      },
+      "provider_options": {
+        "id": "claude-opus-4-7",
+        "name": "Claude Opus 4.7",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "header",
+            "header": "x-api-key"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 1.923,
+        "output": 9.615,
+        "cache_read": 0.1923,
+        "cache_write": 2.404
+      }
+    },
+    "anthropic/claude-opus-4-8": {
+      "name": "Claude Opus 4.8",
+      "family": "claude-opus",
+      "released": "2026-05-28",
+      "updated": "2026-05-28",
+      "knowledge": "2026-01",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_effort": "high"
+      },
+      "provider_options": {
+        "id": "claude-opus-4-8",
+        "name": "Claude Opus 4.8",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "header",
+            "header": "x-api-key"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 1.923,
+        "output": 9.615,
+        "cache_read": 0.1923,
+        "cache_write": 2.404
+      }
+    },
+    "anthropic/claude-opus-5": {
+      "name": "Claude Opus 5",
+      "family": "claude-opus",
+      "released": "2026-07-24",
+      "updated": "2026-07-24",
+      "knowledge": "2026-05",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_effort": "high"
+      },
+      "provider_options": {
+        "id": "claude-opus-5",
+        "name": "Claude Opus 5",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "header",
+            "header": "x-api-key"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 1.923,
+        "output": 9.615,
+        "cache_read": 0.1923,
+        "cache_write": 2.404
+      }
+    },
+    "anthropic/claude-opus-5-5": {
+      "name": "Claude Opus 5.5",
+      "family": "claude-opus",
+      "released": "2026-09-22",
+      "updated": "2026-09-22",
+      "knowledge": "2026-06",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "header",
+            "header": "x-api-key"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 1.538,
+        "output": 7.692,
+        "cache_read": 0.07692,
+        "cache_write": 1.923
+      }
+    },
+    "anthropic/claude-sonnet-5": {
+      "name": "Claude Sonnet 5",
+      "family": "claude-sonnet",
+      "released": "2026-06-30",
+      "updated": "2026-06-30",
+      "knowledge": "2026-01-31",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_effort": "high"
+      },
+      "provider_options": {
+        "id": "claude-sonnet-5",
+        "name": "Claude Sonnet 5",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "header",
+            "header": "x-api-key"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.7692,
+        "output": 3.846,
+        "cache_read": 0.07692,
+        "cache_write": 0.9615
+      }
+    },
+    "anthropic/claude-sonnet-5-5": {
+      "name": "Claude Sonnet 5.5",
+      "family": "claude-sonnet",
+      "released": "2026-09-28",
+      "updated": "2026-09-28",
+      "knowledge": "2026-06",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_effort": "high"
+      },
+      "provider_options": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "header",
+            "header": "x-api-key"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.7692,
+        "output": 3.846,
+        "cache_read": 0.03846,
+        "cache_write": 0.9615
+      }
+    },
+    "openai/gpt-5.6-luna": {
+      "name": "GPT-5.6 Luna",
+      "family": "gpt-luna",
+      "released": "2026-07-09",
+      "updated": "2026-07-09",
+      "knowledge": "2026-02-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-5.6-luna",
+        "name": "GPT-5.6 Luna",
+        "endpoint": {
+          "format": "openai-responses",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.01231,
+        "output": 0.07385,
+        "cache_read": 0.001231,
+        "cache_write": 0.01538,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 0.02462,
+            "output": 0.1108,
+            "cache_read": 0.002462,
+            "cache_write": 0.03077
+          }
+        ]
+      }
+    },
+    "openai/gpt-5.6-sol": {
+      "name": "GPT-5.6 Sol",
+      "family": "gpt-sol",
+      "released": "2026-07-09",
+      "updated": "2026-07-09",
+      "knowledge": "2026-02-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-5.6-sol",
+        "name": "GPT-5.6 Sol",
+        "endpoint": {
+          "format": "openai-responses",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.2462,
+        "output": 1.231,
+        "cache_read": 0.02462,
+        "cache_write": 0.3077,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 0.4923,
+            "output": 1.846,
+            "cache_read": 0.04923,
+            "cache_write": 0.6154
+          }
+        ]
+      }
+    },
+    "openai/gpt-5.6-terra": {
+      "name": "GPT-5.6 Terra",
+      "family": "gpt-terra",
+      "released": "2026-07-09",
+      "updated": "2026-07-09",
+      "knowledge": "2026-02-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-5.6-terra",
+        "name": "GPT-5.6 Terra",
+        "endpoint": {
+          "format": "openai-responses",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.1231,
+        "output": 0.7385,
+        "cache_read": 0.01231,
+        "cache_write": 0.1538,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 0.2462,
+            "output": 1.108,
+            "cache_read": 0.02462,
+            "cache_write": 0.3077
+          }
+        ]
+      }
+    },
+    "openai/gpt-6-astra": {
+      "name": "GPT-6 Astra",
+      "family": "gpt-astra",
+      "released": "2026-09-04",
+      "updated": "2026-09-04",
+      "knowledge": "2026-04-30",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra",
+        "endpoint": {
+          "format": "openai-responses",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.6154,
+        "output": 3.077,
+        "cache_read": 0.06154,
+        "cache_write": 0.7692,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 1.231,
+            "output": 4.615,
+            "cache_read": 0.1231,
+            "cache_write": 1.538
+          }
+        ]
+      }
+    },
+    "openai/gpt-6-sol": {
+      "name": "GPT-6 Sol",
+      "family": "gpt-sol",
+      "released": "2026-09-22",
+      "updated": "2026-09-22",
+      "knowledge": "2026-04-20",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6-sol",
+        "name": "GPT-6 Sol",
+        "endpoint": {
+          "format": "openai-responses",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.1231,
+        "output": 0.6154,
+        "cache_read": 0.01231,
+        "cache_write": 0.1538,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 0.2462,
+            "output": 0.9231,
+            "cache_read": 0.02462,
+            "cache_write": 0.3077
+          }
+        ]
+      }
+    },
+    "openai/gpt-6.1-sol": {
+      "name": "GPT-6.1 Sol",
+      "family": "gpt-sol",
+      "released": "2026-09-29",
+      "updated": "2026-09-29",
+      "knowledge": "2026-04-30",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.1-sol",
+        "name": "GPT-6.1 Sol",
+        "endpoint": {
+          "format": "openai-responses",
+          "api": "https://xxapi.ai/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "XXAPI_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.1231,
+        "output": 0.6154,
+        "cache_read": 0.006154,
+        "cache_write": 0.1538,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 0.2462,
+            "output": 0.9231,
+            "cache_read": 0.01231,
+            "cache_write": 0.3077
+          }
+        ]
+      }
+    }
+  }
+}

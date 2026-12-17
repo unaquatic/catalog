@@ -3,6 +3,7 @@
     "id": "undi95/remm-slerp-l2-13b",
     "lab": "undi95",
     "name": "ReMM SLERP L2 13B",
+    "family": "remm",
     "released": "2023-07-22",
     "updated": "2023-07-22",
     "knowledge": "2023-06-30",
@@ -23,11 +24,12 @@
       "context": 6144,
       "output": 5529
     },
-    "providers": [
-      "aimlapi",
-      "kilo",
-      "nano-gpt",
-      "openrouter"
-    ]
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/Undi95/ReMM-SLERP-L2-13B"
+      }
+    ],
+    "providers": []
   }
 }

@@ -24,10 +24,8 @@
       "output": 50000
     },
     "providers": [
-      "aimlapi",
       "inception",
-      "nano-gpt",
-      "vercel"
+      "nano-gpt"
     ]
   },
   "inception/mercury-2.5": {
@@ -55,9 +53,7 @@
       "output": 65536
     },
     "providers": [
-      "aimlapi",
-      "inception",
-      "vercel"
+      "inception"
     ]
   },
   "inception/mercury-2.5-preview": {
@@ -114,6 +110,7 @@
       "output": 131072
     },
     "providers": [
+      "concentrate",
       "inception",
       "nano-gpt",
       "vercel"
@@ -123,7 +120,7 @@
     "id": "inception/mercury-coder-small",
     "lab": "inception",
     "name": "Mercury Coder Small",
-    "family": "mercury",
+    "family": "mercury-coder",
     "released": "2024-01-01",
     "updated": "2024-01-01",
     "open_weights": false,
@@ -145,15 +142,14 @@
       "output": 16384
     },
     "providers": [
-      "nano-gpt",
-      "vercel"
+      "nano-gpt"
     ]
   },
   "inception/mercury-edit-2": {
     "id": "inception/mercury-edit-2",
     "lab": "inception",
     "name": "Mercury Edit 2",
-    "family": "mercury",
+    "family": "mercury-edit",
     "released": "2026-03-30",
     "updated": "2026-03-30",
     "open_weights": false,

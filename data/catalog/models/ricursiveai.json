@@ -1,0 +1,57 @@
+{
+  "ricursiveai/ripple-65b-preview": {
+    "id": "ricursiveai/ripple-65b-preview",
+    "lab": "ricursiveai",
+    "name": "Ripple 65B Preview",
+    "released": "2026-11-04",
+    "updated": "2026-11-04",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131072
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview"
+      },
+      {
+        "label": "Hugging Face (NVFP4)",
+        "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview-NVFP4",
+        "quantization": "nvfp4"
+      }
+    ],
+    "links": [
+      {
+        "label": "Model card",
+        "url": "https://huggingface.co/ricursiveAI/Ripple-65B-Preview",
+        "type": "model_card"
+      },
+      {
+        "label": "Launch announcement",
+        "url": "https://www.ricursive.com/ripple",
+        "type": "announcement"
+      }
+    ],
+    "providers": [
+      "kilo",
+      "nano-gpt",
+      "openrouter",
+      "prime",
+      "togetherai"
+    ]
+  }
+}

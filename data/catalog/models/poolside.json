@@ -3,7 +3,7 @@
     "id": "poolside/laguna-m.1",
     "lab": "poolside",
     "name": "Laguna M.1",
-    "family": "laguna",
+    "family": "laguna-m",
     "released": "2026-04-28",
     "updated": "2026-06-13",
     "open_weights": true,
@@ -23,16 +23,21 @@
       "context": 262144,
       "output": 32768
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/poolside/Laguna-M.1"
+      }
+    ],
     "providers": [
-      "poolside",
-      "requesty"
+      "poolside"
     ]
   },
   "poolside/laguna-s-2.1": {
     "id": "poolside/laguna-s-2.1",
     "lab": "poolside",
     "name": "Laguna S 2.1",
-    "family": "laguna",
+    "family": "laguna-s",
     "released": "2026-07-21",
     "updated": "2026-07-21",
     "open_weights": true,
@@ -52,18 +57,22 @@
       "context": 1048576,
       "output": 32768
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/poolside/Laguna-S-2.1"
+      }
+    ],
     "providers": [
       "opencode",
-      "poolside",
-      "vercel",
-      "vultr"
+      "poolside"
     ]
   },
   "poolside/laguna-xs-2.1": {
     "id": "poolside/laguna-xs-2.1",
     "lab": "poolside",
     "name": "Laguna XS 2.1",
-    "family": "laguna",
+    "family": "laguna-xs",
     "released": "2026-07-02",
     "updated": "2026-07-02",
     "open_weights": true,
@@ -83,9 +92,15 @@
       "context": 262144,
       "output": 32768
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/poolside/Laguna-XS-2.1"
+      }
+    ],
     "providers": [
-      "llmtr",
       "nvidia",
+      "ovhcloud",
       "poolside"
     ]
   },
@@ -93,7 +108,7 @@
     "id": "poolside/laguna-xs.2",
     "lab": "poolside",
     "name": "Laguna XS.2",
-    "family": "laguna",
+    "family": "laguna-xs",
     "released": "2026-04-28",
     "updated": "2026-06-13",
     "open_weights": true,
@@ -113,8 +128,12 @@
       "context": 262144,
       "output": 32768
     },
-    "providers": [
-      "requesty"
-    ]
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/poolside/Laguna-XS.2"
+      }
+    ],
+    "providers": []
   }
 }

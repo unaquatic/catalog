@@ -3,6 +3,7 @@
     "id": "quiverai/arrow-2",
     "lab": "quiverai",
     "name": "Arrow 2",
+    "family": "arrow",
     "released": "2026-09-16",
     "updated": "2026-09-16",
     "open_weights": false,
@@ -25,6 +26,7 @@
       "output": 65536
     },
     "providers": [
+      "kilo",
       "vercel"
     ]
   },
@@ -32,6 +34,7 @@
     "id": "quiverai/arrow-2-telos",
     "lab": "quiverai",
     "name": "Arrow 2 Telos",
+    "family": "arrow",
     "released": "2026-09-16",
     "updated": "2026-09-16",
     "open_weights": false,
@@ -54,6 +57,69 @@
       "output": 65536
     },
     "providers": [
+      "kilo",
+      "vercel"
+    ]
+  },
+  "quiverai/arrow-2.5": {
+    "id": "quiverai/arrow-2.5",
+    "lab": "quiverai",
+    "name": "Arrow 2.5",
+    "family": "arrow",
+    "released": "2026-12-15",
+    "updated": "2026-12-15",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": false,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 131072,
+      "output": 65536
+    },
+    "providers": [
+      "kilo",
+      "vercel"
+    ]
+  },
+  "quiverai/arrow-2.5-telos": {
+    "id": "quiverai/arrow-2.5-telos",
+    "lab": "quiverai",
+    "name": "Arrow 2.5 Telos",
+    "family": "arrow",
+    "released": "2026-12-15",
+    "updated": "2026-12-15",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": false,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 131072,
+      "output": 125000
+    },
+    "providers": [
+      "kilo",
       "vercel"
     ]
   }

@@ -147,6 +147,35 @@
       "opencode"
     ]
   },
+  "opencode/hungerg-free": {
+    "id": "opencode/hungerg-free",
+    "lab": "opencode",
+    "name": "HungerG Free",
+    "released": "2026-11-24",
+    "updated": "2026-11-24",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1000000,
+      "input": 1000000,
+      "output": 65536
+    },
+    "providers": [
+      "opencode-go"
+    ]
+  },
   "opencode/iceman-contributor-free": {
     "id": "opencode/iceman-contributor-free",
     "lab": "opencode",
@@ -256,6 +285,33 @@
       "opencode"
     ]
   },
+  "opencode/seaglass-alpha-free": {
+    "id": "opencode/seaglass-alpha-free",
+    "lab": "opencode",
+    "name": "Seaglass Alpha Free",
+    "released": "2026-11-26",
+    "updated": "2026-11-26",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131072
+    },
+    "providers": [
+      "opencode"
+    ]
+  },
   "opencode/space-bunny": {
     "id": "opencode/space-bunny",
     "lab": "opencode",
@@ -284,6 +340,65 @@
     "providers": [
       "opencode",
       "opencode-go"
+    ]
+  },
+  "opencode/tidepool-alpha-free": {
+    "id": "opencode/tidepool-alpha-free",
+    "lab": "opencode",
+    "name": "Tidepool Alpha Free",
+    "released": "2026-11-18",
+    "updated": "2026-11-18",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131072
+    },
+    "providers": [
+      "opencode"
+    ]
+  },
+  "opencode/tinsel-alpha-free": {
+    "id": "opencode/tinsel-alpha-free",
+    "lab": "opencode",
+    "name": "Tinsel Alpha Free",
+    "released": "2026-12-04",
+    "updated": "2026-12-04",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "video",
+        "audio",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 524288
+    },
+    "providers": [
+      "opencode"
     ]
   },
   "opencode/x-preview-f-free": {

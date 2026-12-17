@@ -1,47 +1,17 @@
 {
-  "moondream/moondream3-preview": {
-    "id": "moondream/moondream3-preview",
-    "lab": "moondream",
-    "name": "Moondream 3 Preview",
-    "released": "2026-10-15",
-    "updated": "2026-10-15",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "structured_output": false,
-      "temperature": true,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32000,
-      "output": 4096
-    },
-    "providers": [
-      "kilo",
-      "nano-gpt",
-      "openrouter"
-    ]
-  },
   "moondream/moondream3.1-9b-a2b": {
     "id": "moondream/moondream3.1-9b-a2b",
     "lab": "moondream",
     "name": "Moondream 3.1 9B A2B",
-    "released": "2026-10-15",
-    "updated": "2026-10-15",
-    "open_weights": false,
+    "family": "moondream",
+    "released": "2026-07-07",
+    "updated": "2026-07-07",
+    "open_weights": true,
+    "license": "Moondream Model License 1.0",
     "reasoning": true,
     "capabilities": {
       "tools": false,
       "attachments": true,
-      "structured_output": false,
       "temperature": true,
       "input": [
         "text",
@@ -52,13 +22,22 @@
       ]
     },
     "limit": {
-      "context": 32000,
-      "output": 4096
+      "context": 32768,
+      "output": 0
     },
-    "providers": [
-      "kilo",
-      "nano-gpt",
-      "openrouter"
-    ]
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/moondream/moondream3.1-9B-A2B"
+      }
+    ],
+    "links": [
+      {
+        "label": "Release notes",
+        "url": "https://moondream.ai/blog/moondream-3-1-beyond-benchmarks",
+        "type": "blog"
+      }
+    ],
+    "providers": []
   }
 }

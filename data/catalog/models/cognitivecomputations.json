@@ -3,7 +3,7 @@
     "id": "cognitivecomputations/dolphin-mistral-24b-venice-edition",
     "lab": "cognitivecomputations",
     "name": "Dolphin Mistral 24B Venice Edition",
-    "family": "mistral",
+    "family": "dolphin",
     "released": "2025-07-09",
     "updated": "2025-07-09",
     "knowledge": "2024-04-30",
@@ -24,9 +24,18 @@
       "context": 128000,
       "output": 8192
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/dphn/Dolphin-Mistral-24B-Venice-Edition"
+      }
+    ],
     "providers": [
       "aimlapi",
+      "huggingface",
       "kilo",
+      "moneo",
+      "nano-gpt",
       "openrouter"
     ]
   }

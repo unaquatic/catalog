@@ -3,14 +3,16 @@
     "id": "lightonai/lightonocr-2-1b",
     "lab": "lightonai",
     "name": "LightOnOCR 2 1B",
-    "released": "2026-09-10",
-    "updated": "2026-09-10",
+    "family": "lightonocr",
+    "released": "2026-01-16",
+    "updated": "2026-01-16",
     "open_weights": true,
+    "license": "apache-2.0",
     "reasoning": false,
     "capabilities": {
-      "tools": true,
+      "tools": false,
       "attachments": true,
-      "structured_output": false,
+      "temperature": true,
       "input": [
         "text",
         "image"
@@ -20,18 +22,32 @@
       ]
     },
     "limit": {
-      "context": 32768,
-      "input": 32768,
-      "output": 8192
+      "context": 16384,
+      "output": 0
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/lightonai/LightOnOCR-2-1B"
+      }
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2601.14251",
+        "type": "paper"
+      }
+    ],
     "providers": [
-      "nano-gpt"
+      "nano-gpt",
+      "stepping-stone"
     ]
   },
   "lightonai/lightonocr-3-0.8b": {
     "id": "lightonai/lightonocr-3-0.8b",
     "lab": "lightonai",
     "name": "LightOnOCR 3 0.8B",
+    "family": "lightonocr",
     "released": "2026-10-08",
     "updated": "2026-10-14",
     "open_weights": true,

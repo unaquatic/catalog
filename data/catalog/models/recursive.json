@@ -52,19 +52,20 @@
       "opencode"
     ]
   },
-  "recursive/flint-v1.0-free": {
-    "id": "recursive/flint-v1.0-free",
+  "recursive/flint-v1.1": {
+    "id": "recursive/flint-v1.1",
     "lab": "recursive",
-    "name": "Flint V1.0 Free",
+    "name": "Flint V1.1",
     "family": "flint",
-    "released": "2026-10-21",
-    "updated": "2026-10-21",
+    "released": "2026-12-02",
+    "updated": "2026-12-02",
+    "knowledge": "2026-06",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": false,
-      "structured_output": false,
       "temperature": true,
       "input": [
         "text"
@@ -75,10 +76,26 @@
     },
     "limit": {
       "context": 262144,
-      "output": 235929
+      "output": 262144
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/RecursiveSI/flint-v1.1"
+      }
+    ],
+    "links": [
+      {
+        "label": "Model card",
+        "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+        "type": "model_card"
+      }
+    ],
     "providers": [
-      "openrouter"
+      "kilo",
+      "opencode",
+      "openrouter",
+      "vercel"
     ]
   }
 }

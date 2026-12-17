@@ -1,0 +1,70 @@
+{
+  "id": "nodecode",
+  "name": "Nodecode",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.nodecode.ai/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "NODECODE_API_KEY"
+    ]
+  },
+  "doc": "https://nodecode.ai/docs/cyber",
+  "models": {
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "family": "deepseek-flash",
+      "released": "2026-10-19",
+      "updated": "2026-10-19",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "nodecode-cyber-v1",
+        "name": "Cyber v1"
+      },
+      "price": {
+        "input": 0.33,
+        "output": 1.32,
+        "cache_read": 0.009,
+        "tiers": [
+          {
+            "above": 262144,
+            "input": 0.33,
+            "output": 1.32,
+            "cache_read": 0.036
+          }
+        ]
+      }
+    }
+  }
+}

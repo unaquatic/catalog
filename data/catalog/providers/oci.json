@@ -35,7 +35,7 @@
       },
       "limit": {
         "context": 128000,
-        "output": 4096
+        "output": 4000
       },
       "provider_options": {
         "id": "meta.llama-3.3-70b-instruct",
@@ -68,7 +68,7 @@
       },
       "limit": {
         "context": 512000,
-        "output": 16384
+        "output": 4000
       },
       "provider_options": {
         "id": "meta.llama-4-maverick-17b-128e-instruct-fp8",
@@ -100,7 +100,7 @@
       },
       "limit": {
         "context": 192000,
-        "output": 16384
+        "output": 4000
       },
       "provider_options": {
         "id": "meta.llama-4-scout-17b-16e-instruct",
@@ -234,6 +234,31 @@
             "cache_read": 0.4
           }
         ]
+      },
+      "variants": {
+        "fast": {
+          "name": "Grok 4.20 0309 Non Reasoning Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 2.5,
+            "output": 5,
+            "cache_read": 0.4,
+            "tiers": [
+              {
+                "above": 200000,
+                "input": 5,
+                "output": 10,
+                "cache_read": 0.8,
+                "estimated": true
+              }
+            ]
+          }
+        }
       }
     },
     "xai/grok-4.20-0309-reasoning": {
@@ -276,6 +301,31 @@
             "cache_read": 0.4
           }
         ]
+      },
+      "variants": {
+        "fast": {
+          "name": "Grok 4.20 0309 Reasoning Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 2.5,
+            "output": 5,
+            "cache_read": 0.4,
+            "tiers": [
+              {
+                "above": 200000,
+                "input": 5,
+                "output": 10,
+                "cache_read": 0.8,
+                "estimated": true
+              }
+            ]
+          }
+        }
       }
     },
     "xai/grok-4.3": {
@@ -307,7 +357,8 @@
           "none",
           "low",
           "medium",
-          "high"
+          "high",
+          "xhigh"
         ]
       },
       "provider_options": {
@@ -326,6 +377,31 @@
             "cache_read": 0.4
           }
         ]
+      },
+      "variants": {
+        "fast": {
+          "name": "Grok 4.3 Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 2.5,
+            "output": 5,
+            "cache_read": 0.4,
+            "tiers": [
+              {
+                "above": 200000,
+                "input": 5,
+                "output": 10,
+                "cache_read": 0.8,
+                "estimated": true
+              }
+            ]
+          }
+        }
       }
     },
     "xai/grok-4.6": {
@@ -376,6 +452,106 @@
             "cache_read": 1
           }
         ]
+      },
+      "variants": {
+        "fast": {
+          "name": "Grok 4.6 Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 4,
+            "output": 12,
+            "cache_read": 1,
+            "tiers": [
+              {
+                "above": 200000,
+                "input": 8,
+                "output": 24,
+                "cache_read": 2,
+                "estimated": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "xai/grok-4.7": {
+      "name": "Grok 4.7",
+      "family": "grok",
+      "released": "2026-09-21",
+      "updated": "2026-09-21",
+      "knowledge": "2026-05",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 500000,
+        "output": 500000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "xai.grok-4.7",
+        "name": "Grok 4.7"
+      },
+      "price": {
+        "input": 2,
+        "output": 6,
+        "cache_read": 0.5,
+        "tiers": [
+          {
+            "above": 200000,
+            "input": 4,
+            "output": 12,
+            "cache_read": 1
+          }
+        ]
+      },
+      "variants": {
+        "fast": {
+          "name": "Grok 4.7 Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 4,
+            "output": 12,
+            "cache_read": 1,
+            "tiers": [
+              {
+                "above": 200000,
+                "input": 8,
+                "output": 24,
+                "cache_read": 2,
+                "estimated": true
+              }
+            ]
+          }
+        }
       }
     }
   }

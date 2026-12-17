@@ -5,7 +5,7 @@
   "type": "community",
   "endpoint": {
     "format": "openai-chat",
-    "api": "https://inference.hetzner.com/api/v1",
+    "api": "https://inference.hetzner.com/v1",
     "auth": {
       "scheme": "bearer"
     },
@@ -13,22 +13,22 @@
       "HETZNER_API_KEY"
     ]
   },
-  "doc": "https://experiments.hetzner.com/docs/inference",
+  "doc": "https://docs.hetzner.com/ai/inference-api/overview",
   "models": {
-    "alibaba/qwen3.6-35b-a3b": {
-      "name": "Qwen3.6 35B A3B",
-      "family": "qwen",
-      "released": "2026-04-17",
-      "updated": "2026-04-17",
+    "aleph-alpha/kolibri-1": {
+      "name": "Kolibri 1",
+      "family": "kolibri",
+      "released": "2026-10-03",
+      "updated": "2026-10-03",
+      "knowledge": "2026-06-18",
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "structured_output": true,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -38,26 +38,75 @@
         "context": 262144,
         "output": 262144
       },
-      "reasoning": {},
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "provider_options": {
-        "id": "Qwen/Qwen3.6-35B-A3B-FP8",
-        "name": "Qwen3.6 35B A3B FP8"
+        "id": "Aleph-Alpha/Kolibri-1",
+        "name": "Kolibri 1"
       },
       "price": {
-        "input": 0,
-        "output": 0,
-        "cache_read": 0
-      },
-      "status": "beta"
+        "input": 0.08,
+        "output": 0.33,
+        "cache_read": 0.021
+      }
     },
-    "alibaba/qwen3.8-27b": {
-      "name": "Qwen3.8 27B",
-      "family": "qwen",
+    "zhipuai/glm-5.3": {
+      "name": "GLM 5.3",
+      "family": "glm",
       "released": "2026-08-14",
       "updated": "2026-08-14",
       "open_weights": true,
       "capabilities": {
         "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "zai-org/GLM-5.3",
+        "name": "GLM-5.3"
+      },
+      "price": {
+        "input": 0.74,
+        "output": 2.97,
+        "cache_read": 0.186
+      }
+    },
+    "zhipuai/glm-5.3-flash": {
+      "name": "GLM 5.3 Flash",
+      "family": "glm-flash",
+      "released": "2026-08-26",
+      "updated": "2026-08-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
         "attachments": true,
         "structured_output": true,
         "temperature": true,
@@ -70,20 +119,28 @@
         ]
       },
       "limit": {
-        "context": 262144,
-        "output": 262144
+        "context": 1048576,
+        "output": 131072
       },
-      "reasoning": {},
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "provider_options": {
-        "id": "Qwen3.8-27B",
-        "name": "Qwen3.8-27B"
+        "id": "zai-org/GLM-5.3-Flash",
+        "name": "GLM-5.3-Flash"
       },
       "price": {
-        "input": 0,
-        "output": 0,
-        "cache_read": 0
-      },
-      "status": "beta"
+        "input": 0.12,
+        "output": 0.47,
+        "cache_read": 0.03
+      }
     }
   }
 }

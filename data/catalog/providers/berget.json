@@ -15,50 +15,6 @@
   },
   "doc": "https://api.berget.ai",
   "models": {
-    "alibaba/qwen3.8-27b": {
-      "name": "Qwen3.8 27B",
-      "family": "qwen",
-      "released": "2026-08-14",
-      "updated": "2026-08-14",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "xhigh"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "Qwen/Qwen3.8-27B-FP8",
-        "name": "Qwen3.8 27B"
-      },
-      "price": {
-        "input": 0.46,
-        "output": 3.48
-      }
-    },
     "google/gemma-4-31b-it": {
       "name": "Gemma 4 31B IT",
       "family": "gemma",
@@ -82,7 +38,7 @@
         ]
       },
       "limit": {
-        "context": 128000,
+        "context": 262144,
         "output": 8192
       },
       "reasoning": {},
@@ -115,8 +71,8 @@
         ]
       },
       "limit": {
-        "context": 32000,
-        "output": 8192
+        "context": 32768,
+        "output": 16384
       },
       "reasoning": {},
       "provider_options": {
@@ -128,11 +84,11 @@
         "output": 0.33645
       }
     },
-    "moonshotai/kimi-k3": {
-      "name": "Kimi K3",
-      "family": "kimi-k3",
-      "released": "2026-07-16",
-      "updated": "2026-07-16",
+    "moonshotai/kimi-k3.1-pro": {
+      "name": "Kimi K3.1 Pro",
+      "family": "kimi-pro",
+      "released": "2026-10-23",
+      "updated": "2026-10-23",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -162,53 +118,14 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "moonshotai/Kimi-K3",
-        "name": "Kimi K3"
+        "id": "moonshotai/Kimi-K3.1-Pro",
+        "name": "Kimi K3.1 Pro"
       },
       "price": {
-        "input": 3.3645,
-        "output": 16.8225,
-        "cache_read": 1.00935
+        "input": 3.2967,
+        "output": 10.989,
+        "cache_read": 0.98901
       }
-    },
-    "zhipuai/glm-5.2": {
-      "name": "GLM 5.2",
-      "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 524288,
-        "output": 32768
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "zai-org/GLM-5.2",
-        "name": "GLM-5.2"
-      },
-      "price": {
-        "input": 1.54,
-        "output": 4.84
-      },
-      "status": "deprecated"
     },
     "zhipuai/glm-5.3-flash": {
       "name": "GLM 5.3 Flash",
@@ -232,7 +149,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 16384
+        "output": 32768
       },
       "reasoning": {
         "efforts": [

@@ -31,7 +31,7 @@
   "bytedance-seed/doubao-1.5-pro-32k": {
     "id": "bytedance-seed/doubao-1.5-pro-32k",
     "lab": "bytedance-seed",
-    "name": "Doubao 1.5 Pro 32K",
+    "name": "Doubao 1.5 Pro 32k",
     "released": "2025-08-05",
     "updated": "2025-08-05",
     "open_weights": false,
@@ -51,34 +51,6 @@
     "limit": {
       "context": 128000,
       "output": 12000
-    },
-    "providers": [
-      "qiniu-ai"
-    ]
-  },
-  "bytedance-seed/doubao-1.5-thinking-pro": {
-    "id": "bytedance-seed/doubao-1.5-thinking-pro",
-    "lab": "bytedance-seed",
-    "name": "Doubao 1.5 Thinking Pro",
-    "released": "2025-08-05",
-    "updated": "2025-08-05",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 16000
     },
     "providers": [
       "qiniu-ai"
@@ -197,18 +169,14 @@
       "output": 64000
     },
     "providers": [
-      "kilo",
-      "openrouter",
-      "qiniu-ai",
-      "vercel",
-      "volcengine"
+      "qiniu-ai"
     ]
   },
   "bytedance-seed/seed-1-6-flash": {
     "id": "bytedance-seed/seed-1-6-flash",
     "lab": "bytedance-seed",
     "name": "Seed 1.6 Flash",
-    "family": "seed",
+    "family": "seed-flash",
     "released": "2025-08-28",
     "updated": "2025-08-28",
     "open_weights": false,
@@ -231,11 +199,7 @@
       "output": 32000
     },
     "providers": [
-      "aimlapi",
-      "kilo",
-      "openrouter",
-      "qiniu-ai",
-      "volcengine"
+      "qiniu-ai"
     ]
   },
   "bytedance-seed/seed-1-6-vision": {
@@ -264,8 +228,7 @@
       "output": 32000
     },
     "providers": [
-      "302ai",
-      "volcengine"
+      "302ai"
     ]
   },
   "bytedance-seed/seed-1-8": {
@@ -295,141 +258,14 @@
     },
     "providers": [
       "302ai",
-      "requesty",
-      "vercel",
-      "volcengine",
       "zenmux"
-    ]
-  },
-  "bytedance-seed/seed-1.6-250615": {
-    "id": "bytedance-seed/seed-1.6-250615",
-    "lab": "bytedance-seed",
-    "name": "Seed 1.6 250615",
-    "family": "seed",
-    "released": "2025-06-25",
-    "updated": "2025-06-25",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 256000,
-      "output": 8192
-    },
-    "providers": [
-      "llmgateway",
-      "llmgateway-providers"
-    ]
-  },
-  "bytedance-seed/seed-1.6-250915": {
-    "id": "bytedance-seed/seed-1.6-250915",
-    "lab": "bytedance-seed",
-    "name": "Seed 1.6 250915",
-    "family": "seed",
-    "released": "2025-09-15",
-    "updated": "2025-09-15",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 256000,
-      "output": 8192
-    },
-    "providers": [
-      "llmgateway",
-      "llmgateway-providers"
-    ]
-  },
-  "bytedance-seed/seed-1.6-flash-250715": {
-    "id": "bytedance-seed/seed-1.6-flash-250715",
-    "lab": "bytedance-seed",
-    "name": "Seed 1.6 Flash 250715",
-    "family": "seed",
-    "released": "2025-07-26",
-    "updated": "2025-07-26",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 256000,
-      "output": 8192
-    },
-    "providers": [
-      "llmgateway",
-      "llmgateway-providers"
-    ]
-  },
-  "bytedance-seed/seed-1.8-251228": {
-    "id": "bytedance-seed/seed-1.8-251228",
-    "lab": "bytedance-seed",
-    "name": "Seed 1.8 251228",
-    "family": "seed",
-    "released": "2025-12-18",
-    "updated": "2025-12-18",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 256000,
-      "output": 8192
-    },
-    "providers": [
-      "llmgateway",
-      "llmgateway-providers"
     ]
   },
   "bytedance-seed/seed-2.0-code": {
     "id": "bytedance-seed/seed-2.0-code",
     "lab": "bytedance-seed",
     "name": "Seed 2.0 Code",
-    "family": "seed",
+    "family": "seed-code",
     "released": "2026-02-14",
     "updated": "2026-02-14",
     "open_weights": false,
@@ -452,17 +288,15 @@
       "output": 131072
     },
     "providers": [
-      "aimlapi",
+      "byteplus",
       "deepinfra",
       "edenai",
       "empiriolabs",
-      "kilo",
+      "moneo",
       "nano-gpt",
       "ofox",
-      "openrouter",
       "qiniu-ai",
       "requesty",
-      "volcengine",
       "zenmux"
     ]
   },
@@ -501,7 +335,7 @@
     "id": "bytedance-seed/seed-2.0-lite",
     "lab": "bytedance-seed",
     "name": "Seed 2.0 Lite",
-    "family": "seed",
+    "family": "seed-lite",
     "released": "2026-02-14",
     "updated": "2026-02-14",
     "open_weights": false,
@@ -513,6 +347,7 @@
       "input": [
         "text",
         "image",
+        "audio",
         "video"
       ],
       "output": [
@@ -520,19 +355,20 @@
       ]
     },
     "limit": {
-      "context": 256000,
-      "output": 32000
+      "context": 262144,
+      "input": 229376,
+      "output": 131072
     },
     "providers": [
+      "adzuki",
       "aimlapi",
+      "byteplus",
       "empiriolabs",
       "kilo",
       "nano-gpt",
-      "ofox",
       "openrouter",
       "qiniu-ai",
       "volcengine",
-      "volcengine-coding-plan",
       "zenmux"
     ]
   },
@@ -571,7 +407,7 @@
     "id": "bytedance-seed/seed-2.0-mini",
     "lab": "bytedance-seed",
     "name": "Seed 2.0 Mini",
-    "family": "seed",
+    "family": "seed-mini",
     "released": "2026-02-14",
     "updated": "2026-02-14",
     "open_weights": false,
@@ -583,6 +419,7 @@
       "input": [
         "text",
         "image",
+        "audio",
         "video"
       ],
       "output": [
@@ -590,21 +427,20 @@
       ]
     },
     "limit": {
-      "context": 256000,
-      "output": 32000
+      "context": 262144,
+      "input": 229376,
+      "output": 131072
     },
     "providers": [
       "aimlapi",
-      "deepinfra",
-      "edenai",
+      "byteplus",
       "empiriolabs",
       "kilo",
       "nano-gpt",
-      "ofox",
       "openrouter",
       "qiniu-ai",
-      "requesty",
       "volcengine",
+      "volcengine-coding-plan",
       "zenmux"
     ]
   },
@@ -643,7 +479,7 @@
     "id": "bytedance-seed/seed-2.0-pro",
     "lab": "bytedance-seed",
     "name": "Seed 2.0 Pro",
-    "family": "seed",
+    "family": "seed-pro",
     "released": "2026-02-14",
     "updated": "2026-02-14",
     "open_weights": false,
@@ -662,10 +498,12 @@
       ]
     },
     "limit": {
-      "context": 256000,
-      "output": 128000
+      "context": 262144,
+      "input": 229376,
+      "output": 131072
     },
     "providers": [
+      "byteplus",
       "deepinfra",
       "empiriolabs",
       "nano-gpt",
@@ -707,11 +545,43 @@
       "llmgateway-providers"
     ]
   },
+  "bytedance-seed/seed-2.1-lite": {
+    "id": "bytedance-seed/seed-2.1-lite",
+    "lab": "bytedance-seed",
+    "name": "Seed 2.1 Lite",
+    "family": "seed-lite",
+    "released": "2026-09-15",
+    "updated": "2026-09-15",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 262144
+    },
+    "providers": [
+      "volcengine",
+      "volcengine-coding-plan"
+    ]
+  },
   "bytedance-seed/seed-2.1-pro": {
     "id": "bytedance-seed/seed-2.1-pro",
     "lab": "bytedance-seed",
     "name": "Seed 2.1 Pro",
-    "family": "seed",
+    "family": "seed-pro",
     "released": "2026-06-23",
     "updated": "2026-06-23",
     "open_weights": false,
@@ -730,19 +600,21 @@
       ]
     },
     "limit": {
-      "context": 256000,
-      "output": 256000
+      "context": 1048576,
+      "output": 262144
     },
     "providers": [
+      "adzuki",
       "ofox",
-      "volcengine"
+      "volcengine",
+      "volcengine-coding-plan"
     ]
   },
   "bytedance-seed/seed-2.1-turbo": {
     "id": "bytedance-seed/seed-2.1-turbo",
     "lab": "bytedance-seed",
     "name": "Seed 2.1 Turbo",
-    "family": "seed",
+    "family": "seed-turbo",
     "released": "2026-06-23",
     "updated": "2026-06-23",
     "open_weights": false,
@@ -761,18 +633,49 @@
       ]
     },
     "limit": {
-      "context": 256000,
-      "output": 256000
+      "context": 262144,
+      "output": 262144
     },
     "providers": [
+      "byteplus",
       "empiriolabs",
       "kilo",
       "nano-gpt",
       "ofox",
       "openrouter",
       "vercel",
-      "volcengine",
-      "volcengine-coding-plan"
+      "volcengine"
+    ]
+  },
+  "bytedance-seed/seed-2.2-turbo": {
+    "id": "bytedance-seed/seed-2.2-turbo",
+    "lab": "bytedance-seed",
+    "name": "Seed 2.2 Turbo",
+    "family": "seed-turbo",
+    "released": "2026-12-15",
+    "updated": "2026-12-15",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 262144
+    },
+    "providers": [
+      "volcengine"
     ]
   },
   "bytedance-seed/seed-character": {
@@ -798,8 +701,9 @@
       ]
     },
     "limit": {
-      "context": 256000,
-      "output": 256000
+      "context": 131072,
+      "input": 131072,
+      "output": 32768
     },
     "providers": [
       "nano-gpt",
@@ -813,7 +717,7 @@
     "name": "Seed Evolving",
     "family": "seed",
     "released": "2026-06-23",
-    "updated": "2026-06-23",
+    "updated": "2026-12-16",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
@@ -823,6 +727,7 @@
       "input": [
         "text",
         "image",
+        "audio",
         "video"
       ],
       "output": [
@@ -830,8 +735,8 @@
       ]
     },
     "limit": {
-      "context": 256000,
-      "output": 256000
+      "context": 1048576,
+      "output": 262144
     },
     "providers": [
       "ofox",
@@ -843,7 +748,7 @@
     "id": "bytedance-seed/seed-oss-36b-instruct",
     "lab": "bytedance-seed",
     "name": "Seed OSS 36B Instruct",
-    "family": "seed",
+    "family": "seed-oss",
     "released": "2025-08-20",
     "updated": "2025-08-20",
     "knowledge": "2024-07",
@@ -876,11 +781,70 @@
       "siliconflow-cn"
     ]
   },
+  "bytedance-seed/seed-translation": {
+    "id": "bytedance-seed/seed-translation",
+    "lab": "bytedance-seed",
+    "name": "Seed Translation",
+    "family": "seed-translation",
+    "released": "2025-09-15",
+    "updated": "2025-09-15",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 4000,
+      "input": 1000,
+      "output": 3000
+    },
+    "providers": [
+      "volcengine"
+    ]
+  },
+  "bytedance-seed/seedance-1.0-pro": {
+    "id": "bytedance-seed/seedance-1.0-pro",
+    "lab": "bytedance-seed",
+    "name": "Seedance 1.0 Pro",
+    "family": "seedance-pro",
+    "type": "video",
+    "released": "2025-06-11",
+    "updated": "2025-06-11",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "video"
+      ]
+    },
+    "limit": {
+      "context": 0,
+      "output": 0
+    },
+    "providers": [
+      "vercel"
+    ]
+  },
   "bytedance-seed/seedance-2.0": {
     "id": "bytedance-seed/seedance-2.0",
     "lab": "bytedance-seed",
     "name": "Seedance 2.0",
-    "family": "seed",
+    "family": "seedance",
     "type": "video",
     "released": "2026-02-12",
     "updated": "2026-10-04",
@@ -920,7 +884,7 @@
     "id": "bytedance-seed/seedance-2.0-fast",
     "lab": "bytedance-seed",
     "name": "Seedance 2.0 Fast",
-    "family": "seed",
+    "family": "seedance",
     "type": "video",
     "released": "2026-04-14",
     "updated": "2026-04-14",
@@ -952,7 +916,7 @@
     "id": "bytedance-seed/seedance-2.0-mini",
     "lab": "bytedance-seed",
     "name": "Seedance 2.0 Mini",
-    "family": "seed",
+    "family": "seedance-mini",
     "type": "video",
     "released": "2026-06-22",
     "updated": "2026-06-22",
@@ -984,7 +948,7 @@
     "id": "bytedance-seed/seedance-2.5",
     "lab": "bytedance-seed",
     "name": "Seedance 2.5",
-    "family": "seed",
+    "family": "seedance",
     "type": "video",
     "released": "2026-07-31",
     "updated": "2026-10-04",
@@ -1019,71 +983,11 @@
       "vercel"
     ]
   },
-  "bytedance-seed/seedance-v1.0-pro": {
-    "id": "bytedance-seed/seedance-v1.0-pro",
-    "lab": "bytedance-seed",
-    "name": "Seedance V1.0 Pro",
-    "family": "seed",
-    "type": "video",
-    "released": "2025-06-11",
-    "updated": "2025-06-11",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "temperature": false,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "video"
-      ]
-    },
-    "limit": {
-      "context": 0,
-      "output": 0
-    },
-    "providers": [
-      "vercel"
-    ]
-  },
-  "bytedance-seed/seedance-v1.5-pro": {
-    "id": "bytedance-seed/seedance-v1.5-pro",
-    "lab": "bytedance-seed",
-    "name": "Seedance V1.5 Pro",
-    "family": "seed",
-    "type": "video",
-    "released": "2025-12-16",
-    "updated": "2025-12-16",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "temperature": false,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "video"
-      ]
-    },
-    "limit": {
-      "context": 0,
-      "output": 0
-    },
-    "providers": [
-      "vercel"
-    ]
-  },
   "bytedance-seed/seedream-4.0": {
     "id": "bytedance-seed/seedream-4.0",
     "lab": "bytedance-seed",
     "name": "Seedream 4.0",
-    "family": "seed",
+    "family": "seedream",
     "type": "image",
     "released": "2025-09-09",
     "updated": "2025-09-09",
@@ -1113,7 +1017,7 @@
     "id": "bytedance-seed/seedream-4.5",
     "lab": "bytedance-seed",
     "name": "Seedream 4.5",
-    "family": "seed",
+    "family": "seedream",
     "type": "image",
     "released": "2025-12-03",
     "updated": "2025-12-03",
@@ -1143,7 +1047,7 @@
     "id": "bytedance-seed/seedream-5.0-lite",
     "lab": "bytedance-seed",
     "name": "Seedream 5.0 Lite",
-    "family": "seed",
+    "family": "seedream-lite",
     "type": "image",
     "released": "2026-02-13",
     "updated": "2026-02-13",
@@ -1173,7 +1077,7 @@
     "id": "bytedance-seed/seedream-5.0-pro",
     "lab": "bytedance-seed",
     "name": "Seedream 5.0 Pro",
-    "family": "seed",
+    "family": "seedream-pro",
     "type": "image",
     "released": "2026-07-11",
     "updated": "2026-07-11",
@@ -1203,18 +1107,19 @@
     "id": "bytedance-seed/ui-tars-1.5-7b",
     "lab": "bytedance-seed",
     "name": "UI TARS 1.5 7B",
-    "released": "2025-07-22",
-    "updated": "2025-07-22",
-    "open_weights": false,
+    "family": "ui-tars",
+    "released": "2025-04-16",
+    "updated": "2025-04-16",
+    "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": false,
       "attachments": true,
-      "structured_output": true,
       "temperature": true,
       "input": [
-        "image",
-        "text"
+        "text",
+        "image"
       ],
       "output": [
         "text"
@@ -1222,9 +1127,16 @@
     },
     "limit": {
       "context": 128000,
-      "output": 2048
+      "output": 128000
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/ByteDance-Seed/UI-TARS-1.5-7B"
+      }
+    ],
     "providers": [
+      "huggingface",
       "kilo",
       "openrouter"
     ]

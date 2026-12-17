@@ -57,8 +57,8 @@
     "id": "nvidia/cosmos-reason2-8b",
     "lab": "nvidia",
     "name": "Cosmos Reason2 8B",
-    "released": "2025-12-01",
-    "updated": "2025-12-01",
+    "released": "2025-12-19",
+    "updated": "2025-12-19",
     "open_weights": true,
     "reasoning": true,
     "capabilities": {
@@ -78,36 +78,45 @@
       "context": 131072,
       "output": 16384
     },
-    "providers": [
-      "nvidia"
-    ]
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/Cosmos-Reason2-8B"
+      }
+    ],
+    "providers": []
   },
-  "nvidia/cosmos-transfer2-5-2b": {
-    "id": "nvidia/cosmos-transfer2-5-2b",
+  "nvidia/ising-calibration-1.5-31b": {
+    "id": "nvidia/ising-calibration-1.5-31b",
     "lab": "nvidia",
-    "name": "Cosmos Transfer2.5 2B",
-    "type": "video",
-    "released": "2026-02-26",
-    "updated": "2026-02-26",
+    "name": "Ising Calibration 1.5 31B",
+    "released": "2026-07-20",
+    "updated": "2026-07-20",
     "open_weights": true,
+    "license": "OpenMDW-1.1",
     "reasoning": false,
     "capabilities": {
       "tools": false,
       "attachments": true,
-      "temperature": false,
+      "temperature": true,
       "input": [
         "text",
-        "image",
-        "video"
+        "image"
       ],
       "output": [
-        "video"
+        "text"
       ]
     },
     "limit": {
-      "context": 0,
-      "output": 4096
+      "context": 262144,
+      "output": 32768
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Ising-Calibration-1.5-31B-BF16"
+      }
+    ],
     "providers": [
       "nvidia"
     ]
@@ -136,17 +145,22 @@
       "context": 128000,
       "output": 8192
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/Llama-3.1-Nemotron-70B-Instruct-HF"
+      }
+    ],
     "providers": [
       "edenai",
-      "nano-gpt",
-      "nvidia"
+      "nano-gpt"
     ]
   },
   "nvidia/llama-3.1-nemotron-safety-guard-8b-v3": {
     "id": "nvidia/llama-3.1-nemotron-safety-guard-8b-v3",
     "lab": "nvidia",
     "name": "Llama 3.1 Nemotron Safety Guard 8B V3",
-    "family": "nemotron",
+    "family": "nemotron-safety",
     "released": "2025-10-28",
     "updated": "2025-10-28",
     "open_weights": true,
@@ -166,6 +180,12 @@
       "context": 128000,
       "output": 4096
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/Llama-3.1-Nemotron-Safety-Guard-8B-v3"
+      }
+    ],
     "providers": [
       "nvidia"
     ]
@@ -174,7 +194,7 @@
     "id": "nvidia/llama-3.1-nemotron-ultra-253b",
     "lab": "nvidia",
     "name": "Llama 3.1 Nemotron Ultra 253B",
-    "family": "nemotron",
+    "family": "nemotron-ultra",
     "released": "2025-04-07",
     "updated": "2025-04-07",
     "open_weights": true,
@@ -194,15 +214,19 @@
       "context": 128000,
       "output": 8192
     },
-    "providers": [
-      "nvidia"
-    ]
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/Llama-3_1-Nemotron-Ultra-253B-v1"
+      }
+    ],
+    "providers": []
   },
   "nvidia/llama-3.3-nemotron-super-49b-v1": {
     "id": "nvidia/llama-3.3-nemotron-super-49b-v1",
     "lab": "nvidia",
     "name": "Llama 3.3 Nemotron Super 49B V1",
-    "family": "nemotron",
+    "family": "nemotron-super",
     "released": "2025-03-18",
     "updated": "2025-03-18",
     "open_weights": true,
@@ -222,15 +246,19 @@
       "context": 131072,
       "output": 131072
     },
-    "providers": [
-      "nano-gpt"
-    ]
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/Llama-3_3-Nemotron-Super-49B-v1"
+      }
+    ],
+    "providers": []
   },
   "nvidia/llama-3.3-nemotron-super-49b-v1.5": {
     "id": "nvidia/llama-3.3-nemotron-super-49b-v1.5",
     "lab": "nvidia",
     "name": "Llama 3.3 Nemotron Super 49B V1.5",
-    "family": "nemotron",
+    "family": "nemotron-super",
     "released": "2025-07-25",
     "updated": "2025-07-25",
     "open_weights": true,
@@ -250,15 +278,19 @@
       "context": 131072,
       "output": 131072
     },
-    "providers": [
-      "deepinfra"
-    ]
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/Llama-3_3-Nemotron-Super-49B-v1_5"
+      }
+    ],
+    "providers": []
   },
   "nvidia/llama-nemotron-embed-1b-v2": {
     "id": "nvidia/llama-nemotron-embed-1b-v2",
     "lab": "nvidia",
     "name": "Llama Nemotron Embed 1B V2",
-    "family": "nemotron",
+    "family": "nemotron-embed",
     "type": "embedding",
     "released": "2025-10-16",
     "updated": "2025-10-16",
@@ -292,7 +324,7 @@
     "id": "nvidia/llama-nemotron-embed-vl-1b-v2",
     "lab": "nvidia",
     "name": "Llama Nemotron Embed VL 1B V2",
-    "family": "nemotron",
+    "family": "nemotron-embed",
     "type": "embedding",
     "released": "2025-12-18",
     "updated": "2025-12-18",
@@ -314,15 +346,19 @@
       "context": 10240,
       "output": 2048
     },
-    "providers": [
-      "nvidia"
-    ]
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/llama-nemotron-embed-vl-1b-v2"
+      }
+    ],
+    "providers": []
   },
   "nvidia/llama-nemotron-rerank-vl-1b-v2": {
     "id": "nvidia/llama-nemotron-rerank-vl-1b-v2",
     "lab": "nvidia",
     "name": "Llama Nemotron Rerank VL 1B V2",
-    "family": "nemotron",
+    "family": "nemotron-rerank",
     "type": "reranking",
     "released": "2025-12-18",
     "updated": "2025-12-18",
@@ -344,9 +380,13 @@
       "context": 10240,
       "output": 4096
     },
-    "providers": [
-      "nvidia"
-    ]
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/llama-nemotron-rerank-vl-1b-v2"
+      }
+    ],
+    "providers": []
   },
   "nvidia/magpie-tts-zeroshot": {
     "id": "nvidia/magpie-tts-zeroshot",
@@ -407,7 +447,7 @@
     "id": "nvidia/nemotron-3-content-safety",
     "lab": "nvidia",
     "name": "Nemotron 3 Content Safety",
-    "family": "nemotron",
+    "family": "nemotron-safety",
     "released": "2026-03-16",
     "updated": "2026-03-16",
     "open_weights": true,
@@ -427,13 +467,19 @@
       "context": 128000,
       "output": 4096
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/Nemotron-3-Content-Safety"
+      }
+    ],
     "providers": []
   },
   "nvidia/nemotron-3-nano-30b-a3b": {
     "id": "nvidia/nemotron-3-nano-30b-a3b",
     "lab": "nvidia",
     "name": "Nemotron 3 Nano 30B A3B",
-    "family": "nemotron",
+    "family": "nemotron-nano",
     "released": "2025-12-15",
     "updated": "2025-12-15",
     "knowledge": "2025-06-25",
@@ -454,27 +500,32 @@
       "context": 262144,
       "output": 262144
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
+      }
+    ],
     "providers": [
+      "concentrate",
       "cortecs",
       "crusoe",
-      "deepinfra",
       "edenai",
+      "huggingface",
       "infomaniak",
-      "kenari",
       "kilo",
       "nano-gpt",
-      "novita-ai",
+      "nebius",
       "ollama-cloud",
       "openrouter",
-      "thinkingmachines",
-      "vercel"
+      "ovhcloud"
     ]
   },
   "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
     "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
     "lab": "nvidia",
     "name": "Nemotron 3 Nano Omni 30B A3B Reasoning",
-    "family": "nemotron",
+    "family": "nemotron-nano",
     "released": "2026-04-28",
     "updated": "2026-04-28",
     "open_weights": true,
@@ -497,13 +548,20 @@
       "context": 256000,
       "output": 65536
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/Nemotron-3-Nano-Omni-30B-A3B-Reasoning-BF16"
+      }
+    ],
     "providers": [
       "crusoe",
-      "deepinfra",
       "digitalocean",
+      "kenari",
       "kilo",
       "nvidia",
       "openrouter",
+      "ovhcloud",
       "requesty",
       "vultr"
     ]
@@ -512,7 +570,7 @@
     "id": "nvidia/nemotron-3-super-120b-a12b",
     "lab": "nvidia",
     "name": "Nemotron 3 Super 120B A12B",
-    "family": "nemotron",
+    "family": "nemotron-super",
     "released": "2026-03-11",
     "updated": "2026-03-11",
     "knowledge": "2025-06",
@@ -533,11 +591,19 @@
       "context": 262144,
       "output": 262144
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16"
+      }
+    ],
     "providers": [
       "boundless",
-      "cloudflare-workers-ai",
+      "concentrate",
       "crusoe",
+      "deepinfra",
       "edenai",
+      "huggingface",
       "kenari",
       "kilo",
       "nano-gpt",
@@ -545,9 +611,8 @@
       "ollama-cloud",
       "opencode",
       "openrouter",
-      "perplexity-agent",
       "requesty",
-      "synthetic",
+      "stepping-stone",
       "thinkingmachines",
       "vercel"
     ]
@@ -556,7 +621,7 @@
     "id": "nvidia/nemotron-3-ultra-550b-a55b",
     "lab": "nvidia",
     "name": "Nemotron 3 Ultra 550B A55B",
-    "family": "nemotron",
+    "family": "nemotron-ultra",
     "released": "2026-06-04",
     "updated": "2026-06-04",
     "knowledge": "2025-09",
@@ -577,12 +642,27 @@
       "context": 1000000,
       "output": 128000
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Ultra-550B-A55B-BF16"
+      }
+    ],
     "providers": [
+      "azure",
+      "azure-cognitive-services",
       "baseten",
       "bothub",
       "commandcode",
+      "concentrate",
+      "deepinfra",
       "digitalocean",
+      "doubleword",
       "edenai",
+      "fireworks-ai",
+      "huggingface",
+      "inferall",
+      "keln",
       "kenari",
       "kilo",
       "llmgateway",
@@ -595,8 +675,6 @@
       "openrouter",
       "requesty",
       "routing-run",
-      "thinkingmachines",
-      "togetherai",
       "unorouter",
       "vercel",
       "wandb"
@@ -606,7 +684,7 @@
     "id": "nvidia/nemotron-3-ultra-nvfp4",
     "lab": "nvidia",
     "name": "Nemotron 3 Ultra NVFP4",
-    "family": "nemotron",
+    "family": "nemotron-ultra",
     "released": "2026-06-13",
     "updated": "2026-06-13",
     "open_weights": false,
@@ -630,11 +708,46 @@
       "requesty"
     ]
   },
+  "nvidia/nemotron-3.5-bolt-e4b": {
+    "id": "nvidia/nemotron-3.5-bolt-e4b",
+    "lab": "nvidia",
+    "name": "Nemotron 3.5 Bolt E4B",
+    "family": "nemotron-bolt",
+    "released": "2026-10-23",
+    "updated": "2026-10-23",
+    "open_weights": true,
+    "license": "OpenMDW-1.1",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 65536,
+      "output": 65536
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Bolt-E4B-BF16"
+      }
+    ],
+    "providers": [
+      "nvidia"
+    ]
+  },
   "nvidia/nemotron-3.5-content-safety": {
     "id": "nvidia/nemotron-3.5-content-safety",
     "lab": "nvidia",
     "name": "Nemotron 3.5 Content Safety",
-    "family": "nemotron",
+    "family": "nemotron-safety",
     "released": "2026-06-02",
     "updated": "2026-06-02",
     "open_weights": true,
@@ -655,12 +768,15 @@
       "context": 128000,
       "output": 8192
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/Nemotron-3.5-Content-Safety"
+      }
+    ],
     "providers": [
-      "kilo",
       "nano-gpt",
       "nvidia",
-      "openrouter",
-      "requesty",
       "vultr"
     ]
   },
@@ -668,7 +784,7 @@
     "id": "nvidia/nemotron-3.5-lightning",
     "lab": "nvidia",
     "name": "Nemotron 3.5 Lightning",
-    "family": "nemotron",
+    "family": "nemotron-lightning",
     "released": "2026-08-11",
     "updated": "2026-08-11",
     "knowledge": "2025-09",
@@ -689,14 +805,32 @@
       "context": 262144,
       "output": 262144
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"
+      }
+    ],
     "providers": [
+      "azure",
+      "azure-cognitive-services",
+      "concentrate",
+      "cortecs",
+      "crusoe",
+      "deepinfra",
+      "fireworks-ai",
+      "huggingface",
+      "inferall",
+      "kenari",
       "kilo",
+      "modular",
       "nano-gpt",
       "nebius",
       "nvidia",
       "opencode",
       "openrouter",
       "pioneer",
+      "primalabs",
       "requesty",
       "runinfra",
       "thinkingmachines",
@@ -708,7 +842,7 @@
     "id": "nvidia/nemotron-3.5-super-120b-a12b",
     "lab": "nvidia",
     "name": "Nemotron 3.5 Super 120B A12B",
-    "family": "nemotron",
+    "family": "nemotron-super",
     "released": "2026-10-15",
     "updated": "2026-10-15",
     "open_weights": true,
@@ -728,15 +862,51 @@
       "context": 1048576,
       "output": 131072
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+      }
+    ],
     "providers": [
       "perplexity-agent"
+    ]
+  },
+  "nvidia/nemotron-3.5-super-vl": {
+    "id": "nvidia/nemotron-3.5-super-vl",
+    "lab": "nvidia",
+    "name": "Nemotron 3.5 Super VL",
+    "family": "nemotron",
+    "released": "2026-10-15",
+    "updated": "2026-10-15",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 262144
+    },
+    "providers": [
+      "llmgateway-providers"
     ]
   },
   "nvidia/nemotron-3.5-super-vl-120b-a12b": {
     "id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
     "lab": "nvidia",
     "name": "Nemotron 3.5 Super VL 120B A12B",
-    "family": "nemotron",
+    "family": "nemotron-super",
     "released": "2026-10-15",
     "updated": "2026-10-15",
     "open_weights": true,
@@ -758,17 +928,37 @@
       "context": 1048576,
       "output": 8192
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B-BF16"
+      }
+    ],
     "providers": [
+      "baseten",
+      "cheapest-token",
+      "commandcode",
+      "concentrate",
+      "cortecs",
+      "crusoe",
+      "deepinfra",
       "digitalocean",
+      "fortytwo",
+      "huggingface",
+      "inferall",
       "kilo",
+      "llmgateway",
+      "llmgateway-providers",
       "nano-gpt",
       "nebius",
       "nvidia",
       "opencode",
       "openrouter",
       "pioneer",
+      "primalabs",
       "thinkingmachines",
       "togetherai",
+      "trustedtokens",
       "vercel",
       "wandb"
     ]
@@ -777,7 +967,7 @@
     "id": "nvidia/nemotron-cascade-2-30b-a3b",
     "lab": "nvidia",
     "name": "Nemotron Cascade 2 30B A3B",
-    "family": "nemotron",
+    "family": "nemotron-cascade",
     "released": "2026-03-19",
     "updated": "2026-04-09",
     "open_weights": true,
@@ -797,13 +987,19 @@
       "context": 256000,
       "output": 32768
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/Nemotron-Cascade-2-30B-A3B"
+      }
+    ],
     "providers": []
   },
   "nvidia/nemotron-content-safety-reasoning-4b": {
     "id": "nvidia/nemotron-content-safety-reasoning-4b",
     "lab": "nvidia",
     "name": "Nemotron Content Safety Reasoning 4B",
-    "family": "nemotron",
+    "family": "nemotron-safety",
     "released": "2026-01-22",
     "updated": "2026-01-22",
     "open_weights": true,
@@ -823,13 +1019,19 @@
       "context": 128000,
       "output": 4096
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/Nemotron-Content-Safety-Reasoning-4B"
+      }
+    ],
     "providers": []
   },
   "nvidia/nemotron-mini-4b-instruct": {
     "id": "nvidia/nemotron-mini-4b-instruct",
     "lab": "nvidia",
     "name": "Nemotron Mini 4B Instruct",
-    "family": "nemotron",
+    "family": "nemotron-mini",
     "released": "2024-08-21",
     "updated": "2024-08-26",
     "open_weights": true,
@@ -849,13 +1051,19 @@
       "context": 128000,
       "output": 8192
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/Nemotron-Mini-4B-Instruct"
+      }
+    ],
     "providers": []
   },
   "nvidia/nemotron-nano-12b-v2-vl": {
     "id": "nvidia/nemotron-nano-12b-v2-vl",
     "lab": "nvidia",
     "name": "Nemotron Nano 12B V2 VL",
-    "family": "nemotron",
+    "family": "nemotron-nano",
     "released": "2025-10-28",
     "updated": "2025-10-28",
     "open_weights": true,
@@ -877,9 +1085,16 @@
       "context": 128000,
       "output": 128000
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-12B-v2-VL-BF16"
+      }
+    ],
     "providers": [
       "cortecs",
       "digitalocean",
+      "kilo",
       "vercel"
     ]
   },
@@ -887,7 +1102,7 @@
     "id": "nvidia/nemotron-nano-9b-v2",
     "lab": "nvidia",
     "name": "Nemotron Nano 9B V2",
-    "family": "nemotron",
+    "family": "nemotron-nano",
     "released": "2025-08-18",
     "updated": "2025-08-18",
     "knowledge": "2024-09",
@@ -908,7 +1123,14 @@
       "context": 131072,
       "output": 131072
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Nano-9B-v2"
+      }
+    ],
     "providers": [
+      "kilo",
       "vercel"
     ]
   },
@@ -916,7 +1138,7 @@
     "id": "nvidia/nemotron-voicechat",
     "lab": "nvidia",
     "name": "Nemotron VoiceChat",
-    "family": "nemotron",
+    "family": "nemotron-voice",
     "released": "2026-03-16",
     "updated": "2026-03-16",
     "open_weights": true,
@@ -937,23 +1159,27 @@
       "context": 128000,
       "output": 8192
     },
-    "providers": [
-      "nvidia"
-    ]
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/NVIDIA-NemotronLabs-VoiceChat-11B"
+      }
+    ],
+    "providers": []
   },
-  "nvidia/rerank-qa-mistral-4b": {
-    "id": "nvidia/rerank-qa-mistral-4b",
+  "nvidia/riva-translate-4b-instruct-v2": {
+    "id": "nvidia/riva-translate-4b-instruct-v2",
     "lab": "nvidia",
-    "name": "Rerank QA Mistral 4B",
-    "type": "reranking",
-    "released": "2024-03-17",
-    "updated": "2025-01-17",
+    "name": "Riva Translate 4B Instruct V2",
+    "released": "2026-07-27",
+    "updated": "2026-07-27",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": false,
     "capabilities": {
       "tools": false,
       "attachments": false,
-      "temperature": false,
+      "temperature": true,
       "input": [
         "text"
       ],
@@ -962,36 +1188,15 @@
       ]
     },
     "limit": {
-      "context": 128000,
+      "context": 8192,
       "output": 4096
     },
-    "providers": [
-      "nvidia"
-    ]
-  },
-  "nvidia/riva-translate-4b-instruct-v1.1": {
-    "id": "nvidia/riva-translate-4b-instruct-v1.1",
-    "lab": "nvidia",
-    "name": "Riva Translate 4B Instruct V1.1",
-    "released": "2025-12-12",
-    "updated": "2025-12-12",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "temperature": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 4096
-    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/nvidia/Riva-Translate-4B-Instruct-v2"
+      }
+    ],
     "providers": [
       "nvidia"
     ]
@@ -1091,60 +1296,6 @@
       "temperature": false,
       "input": [
         "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 0,
-      "output": 4096
-    },
-    "providers": [
-      "nvidia"
-    ]
-  },
-  "nvidia/usdcode": {
-    "id": "nvidia/usdcode",
-    "lab": "nvidia",
-    "name": "Usdcode",
-    "released": "2026-01-01",
-    "updated": "2026-01-01",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 4096
-    },
-    "providers": [
-      "nvidia"
-    ]
-  },
-  "nvidia/usdvalidate": {
-    "id": "nvidia/usdvalidate",
-    "lab": "nvidia",
-    "name": "Usdvalidate",
-    "released": "2024-07-24",
-    "updated": "2025-01-08",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "temperature": false,
-      "input": [
-        "text"
       ],
       "output": [
         "text"

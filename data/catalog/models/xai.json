@@ -64,11 +64,11 @@
     "lab": "xai",
     "name": "Grok 4",
     "family": "grok",
-    "released": "2025-07-09",
-    "updated": "2025-07-09",
-    "knowledge": "2025-07",
+    "released": "2024-07-09",
+    "updated": "2024-07-09",
+    "knowledge": "2024-07",
     "open_weights": false,
-    "reasoning": true,
+    "reasoning": false,
     "capabilities": {
       "tools": true,
       "attachments": false,
@@ -82,10 +82,9 @@
     },
     "limit": {
       "context": 256000,
-      "output": 64000
+      "output": 256000
     },
     "providers": [
-      "fastrouter",
       "helicone",
       "llmgateway",
       "llmgateway-providers",
@@ -104,6 +103,7 @@
     "capabilities": {
       "tools": true,
       "attachments": true,
+      "structured_output": true,
       "temperature": true,
       "input": [
         "text",
@@ -115,10 +115,9 @@
     },
     "limit": {
       "context": 256000,
-      "output": 16384
+      "output": 8192
     },
     "providers": [
-      "abacus",
       "jiekou"
     ]
   },
@@ -149,7 +148,8 @@
     },
     "providers": [
       "azure",
-      "azure-cognitive-services"
+      "azure-cognitive-services",
+      "kilo"
     ]
   },
   "xai/grok-4-20-reasoning": {
@@ -179,38 +179,8 @@
     },
     "providers": [
       "azure",
-      "azure-cognitive-services"
-    ]
-  },
-  "xai/grok-4-fast": {
-    "id": "xai/grok-4-fast",
-    "lab": "xai",
-    "name": "Grok 4 Fast",
-    "released": "2025-09-20",
-    "updated": "2025-09-20",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": false,
-      "temperature": true,
-      "input": [
-        "text",
-        "image",
-        "audio",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 2000000,
-      "output": 2000000
-    },
-    "providers": [
-      "qiniu-ai"
+      "azure-cognitive-services",
+      "kilo"
     ]
   },
   "xai/grok-4-fast-non-reasoning": {
@@ -218,8 +188,8 @@
     "lab": "xai",
     "name": "Grok 4 Fast Non Reasoning",
     "family": "grok",
-    "released": "2025-12-18",
-    "updated": "2025-12-18",
+    "released": "2025-09-19",
+    "updated": "2025-09-19",
     "open_weights": false,
     "reasoning": false,
     "capabilities": {
@@ -228,9 +198,7 @@
       "temperature": true,
       "input": [
         "text",
-        "image",
-        "audio",
-        "video"
+        "image"
       ],
       "output": [
         "text"
@@ -238,17 +206,14 @@
     },
     "limit": {
       "context": 2000000,
-      "output": 2000000
+      "output": 30000
     },
     "providers": [
       "302ai",
-      "abacus",
       "aimlapi",
       "edenai",
       "helicone",
-      "jiekou",
-      "poe",
-      "qiniu-ai"
+      "poe"
     ]
   },
   "xai/grok-4-fast-reasoning": {
@@ -256,8 +221,8 @@
     "lab": "xai",
     "name": "Grok 4 Fast Reasoning",
     "family": "grok",
-    "released": "2025-12-18",
-    "updated": "2025-12-18",
+    "released": "2025-09-19",
+    "updated": "2025-09-19",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
@@ -266,9 +231,7 @@
       "temperature": true,
       "input": [
         "text",
-        "image",
-        "audio",
-        "video"
+        "image"
       ],
       "output": [
         "text"
@@ -276,14 +239,12 @@
     },
     "limit": {
       "context": 2000000,
-      "output": 2000000
+      "output": 30000
     },
     "providers": [
       "302ai",
       "helicone",
-      "jiekou",
-      "poe",
-      "qiniu-ai"
+      "poe"
     ]
   },
   "xai/grok-4.1": {
@@ -341,17 +302,13 @@
       "output": 30000
     },
     "providers": [
-      "abacus",
       "azure",
       "azure-cognitive-services",
       "frogbot",
-      "google-vertex",
       "helicone",
       "jiekou",
       "ofox",
-      "perplexity-agent",
-      "poe",
-      "qiniu-ai"
+      "poe"
     ]
   },
   "xai/grok-4.1-fast-reasoning": {
@@ -384,13 +341,11 @@
       "azure",
       "azure-cognitive-services",
       "frogbot",
-      "google-vertex",
       "helicone",
       "jiekou",
       "llmgateway",
       "llmgateway-providers",
-      "poe",
-      "qiniu-ai"
+      "poe"
     ]
   },
   "xai/grok-4.20": {
@@ -454,13 +409,15 @@
     },
     "providers": [
       "aimlapi",
+      "concentrate",
       "edenai",
       "google-vertex",
       "impossibl",
       "llmgateway",
       "llmgateway-providers",
       "oci",
-      "tempr",
+      "perplexity-agent",
+      "tokenlab",
       "vercel",
       "xai",
       "zenmux"
@@ -494,15 +451,15 @@
     },
     "providers": [
       "302ai",
+      "concentrate",
       "edenai",
       "google-vertex",
       "impossibl",
       "llmgateway",
       "llmgateway-providers",
       "oci",
-      "ofox",
+      "perplexity-agent",
       "requesty",
-      "tempr",
       "vercel",
       "xai",
       "zenmux"
@@ -521,11 +478,9 @@
       "tools": false,
       "attachments": true,
       "structured_output": true,
-      "temperature": true,
       "input": [
         "text",
-        "image",
-        "pdf"
+        "image"
       ],
       "output": [
         "text"
@@ -533,12 +488,11 @@
     },
     "limit": {
       "context": 2000000,
-      "output": 1800000
+      "input": 2000000,
+      "output": 131072
     },
     "providers": [
-      "kilo",
       "nano-gpt",
-      "openrouter",
       "poe",
       "vercel"
     ]
@@ -555,7 +509,6 @@
     "capabilities": {
       "tools": false,
       "attachments": true,
-      "structured_output": true,
       "temperature": true,
       "input": [
         "text",
@@ -571,6 +524,11 @@
       "output": 30000
     },
     "providers": [
+      "concentrate",
+      "edenai",
+      "kilo",
+      "openrouter",
+      "perplexity-agent",
       "xai"
     ]
   },
@@ -586,6 +544,8 @@
     "capabilities": {
       "tools": true,
       "attachments": true,
+      "structured_output": true,
+      "temperature": true,
       "input": [
         "text",
         "image",
@@ -600,6 +560,7 @@
       "output": 2000000
     },
     "providers": [
+      "kilo",
       "vercel"
     ]
   },
@@ -615,6 +576,8 @@
     "capabilities": {
       "tools": true,
       "attachments": true,
+      "structured_output": true,
+      "temperature": true,
       "input": [
         "text",
         "image",
@@ -629,6 +592,7 @@
       "output": 2000000
     },
     "providers": [
+      "kilo",
       "vercel"
     ]
   },
@@ -644,6 +608,8 @@
     "capabilities": {
       "tools": true,
       "attachments": true,
+      "structured_output": true,
+      "temperature": true,
       "input": [
         "text",
         "image",
@@ -658,6 +624,7 @@
       "output": 2000000
     },
     "providers": [
+      "kilo",
       "vercel"
     ]
   },
@@ -692,6 +659,9 @@
       "abacus",
       "anyapi",
       "auriko",
+      "azure",
+      "azure-cognitive-services",
+      "concentrate",
       "crossmodel",
       "daoxe",
       "edenai",
@@ -708,9 +678,9 @@
       "openrouter",
       "opper",
       "orcarouter",
+      "perplexity-agent",
       "requesty",
       "standardcompute",
-      "tempr",
       "vercel",
       "xai",
       "zenmux"
@@ -745,9 +715,11 @@
       "302ai",
       "abacus",
       "commandcode",
+      "concentrate",
       "crossmodel",
       "daoxe",
       "edenai",
+      "frogbot",
       "github-copilot",
       "impossibl",
       "kenari",
@@ -762,7 +734,7 @@
       "orcarouter",
       "perplexity-agent",
       "requesty",
-      "tempr",
+      "tokenharbor",
       "vercel",
       "xai",
       "zenmux"
@@ -799,10 +771,13 @@
       "abacus",
       "azure",
       "azure-cognitive-services",
+      "cheapest-token",
       "commandcode",
+      "concentrate",
       "crossmodel",
+      "databricks",
       "edenai",
-      "github-copilot",
+      "fastrouter",
       "google-vertex",
       "kenari",
       "kilo",
@@ -820,7 +795,7 @@
       "perplexity-agent",
       "prime",
       "requesty",
-      "tempr",
+      "tokenharbor",
       "vercel",
       "xai",
       "zenmux"
@@ -842,8 +817,7 @@
       "temperature": true,
       "input": [
         "text",
-        "image",
-        "pdf"
+        "image"
       ],
       "output": [
         "text"
@@ -855,27 +829,40 @@
     },
     "providers": [
       "302ai",
+      "aigrow",
       "azure",
       "azure-cognitive-services",
+      "cheapaimodel",
+      "cheapest-token",
       "commandcode",
+      "concentrate",
       "crossmodel",
+      "databricks",
       "edenai",
+      "fastrouter",
       "github-copilot",
       "google-vertex",
+      "infer",
+      "jzstoken",
+      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
       "nearai",
       "neon",
+      "obscurify",
+      "oci",
       "ofox",
       "opencode",
       "opencode-go",
       "openrouter",
+      "orcarouter",
       "perplexity-agent",
       "prime",
       "requesty",
-      "tempr",
+      "steadyrouter",
+      "tokenharbor",
       "vercel",
       "xai"
     ]
@@ -908,31 +895,18 @@
     },
     "providers": [
       "crossmodel",
-      "edenai",
       "fastrouter",
-      "impossibl",
-      "kenari",
-      "kilo",
-      "llmgateway",
-      "llmgateway-providers",
-      "nano-gpt",
       "opencode",
-      "openrouter",
-      "opper",
-      "requesty",
-      "tempr",
-      "vercel",
-      "xai",
-      "zenmux"
+      "opper"
     ]
   },
   "xai/grok-code-fast-1": {
     "id": "xai/grok-code-fast-1",
     "lab": "xai",
     "name": "Grok Code Fast 1",
-    "family": "grok",
-    "released": "2025-09-02",
-    "updated": "2025-09-02",
+    "family": "grok-code",
+    "released": "2025-08-28",
+    "updated": "2025-08-28",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
@@ -951,20 +925,18 @@
       "output": 10000
     },
     "providers": [
-      "abacus",
       "frogbot",
       "helicone",
       "jiekou",
       "opencode",
-      "poe",
-      "qiniu-ai"
+      "poe"
     ]
   },
   "xai/grok-imagine-image": {
     "id": "xai/grok-imagine-image",
     "lab": "xai",
     "name": "Grok Imagine Image",
-    "family": "grok",
+    "family": "grok-imagine-image",
     "type": "image",
     "released": "2026-01-28",
     "updated": "2026-01-28",
@@ -996,7 +968,7 @@
     "id": "xai/grok-imagine-image-2.0",
     "lab": "xai",
     "name": "Grok Imagine Image 2.0",
-    "family": "grok",
+    "family": "grok-imagine-image",
     "type": "image",
     "released": "2026-08-07",
     "updated": "2026-08-07",
@@ -1028,7 +1000,7 @@
     "id": "xai/grok-imagine-image-quality",
     "lab": "xai",
     "name": "Grok Imagine Image Quality",
-    "family": "grok",
+    "family": "grok-imagine-image",
     "type": "image",
     "released": "2026-04-03",
     "updated": "2026-04-03",
@@ -1050,13 +1022,15 @@
       "context": 16000,
       "output": 0
     },
-    "providers": []
+    "providers": [
+      "kenari"
+    ]
   },
   "xai/grok-imagine-video": {
     "id": "xai/grok-imagine-video",
     "lab": "xai",
     "name": "Grok Imagine Video",
-    "family": "grok",
+    "family": "grok-imagine-video",
     "type": "video",
     "released": "2026-01-28",
     "updated": "2026-01-28",
@@ -1076,7 +1050,7 @@
       ]
     },
     "limit": {
-      "context": 1024,
+      "context": 0,
       "output": 0
     },
     "providers": [
@@ -1088,7 +1062,7 @@
     "id": "xai/grok-imagine-video-1.5",
     "lab": "xai",
     "name": "Grok Imagine Video 1.5",
-    "family": "grok",
+    "family": "grok-imagine-video",
     "type": "video",
     "released": "2026-05-30",
     "updated": "2026-05-30",
@@ -1120,7 +1094,7 @@
     "id": "xai/grok-imagine-video-1.5-lite",
     "lab": "xai",
     "name": "Grok Imagine Video 1.5 Lite",
-    "family": "grok",
+    "family": "grok-imagine-video-lite",
     "type": "video",
     "released": "2026-10-01",
     "updated": "2026-10-01",
@@ -1151,7 +1125,7 @@
     "id": "xai/grok-stt",
     "lab": "xai",
     "name": "Grok STT",
-    "family": "grok",
+    "family": "grok-transcribe",
     "type": "transcription",
     "released": "2026-03-16",
     "updated": "2026-03-16",
@@ -1180,6 +1154,7 @@
     "id": "xai/grok-tts",
     "lab": "xai",
     "name": "Grok TTS",
+    "family": "grok-tts",
     "type": "speech",
     "released": "2026-03-16",
     "updated": "2026-03-16",
@@ -1209,7 +1184,7 @@
     "id": "xai/grok-voice-transcribe-2.0",
     "lab": "xai",
     "name": "Grok Voice Transcribe 2.0",
-    "family": "grok",
+    "family": "grok-transcribe",
     "type": "transcription",
     "released": "2026-09-17",
     "updated": "2026-09-17",

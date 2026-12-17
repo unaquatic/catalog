@@ -166,7 +166,7 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek V4 Pro",
-      "family": "deepseek-thinking",
+      "family": "deepseek-pro",
       "released": "2026-04-24",
       "updated": "2026-04-24",
       "knowledge": "2025-05",
@@ -206,7 +206,7 @@
     },
     "minimax/minimax-m2.5": {
       "name": "MiniMax M2.5",
-      "family": "minimax",
+      "family": "minimax-m",
       "released": "2026-02-12",
       "updated": "2026-02-12",
       "open_weights": true,
@@ -238,7 +238,7 @@
     },
     "moonshotai/kimi-k2.6": {
       "name": "Kimi K2.6",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2026-04-20",
       "updated": "2026-04-20",
       "knowledge": "2025-01",
@@ -276,7 +276,7 @@
     },
     "moonshotai/kimi-k3": {
       "name": "Kimi K3",
-      "family": "kimi-k3",
+      "family": "kimi",
       "released": "2026-07-16",
       "updated": "2026-07-16",
       "open_weights": true,
@@ -296,7 +296,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 1048576
       },
       "reasoning": {
         "mandatory": false,
@@ -335,7 +335,7 @@
         ]
       },
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -370,7 +370,7 @@
         ]
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -389,8 +389,8 @@
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
       "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
+      "released": "2026-06-16",
+      "updated": "2026-06-16",
       "open_weights": true,
       "capabilities": {
         "tools": true,

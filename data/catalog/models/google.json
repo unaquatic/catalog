@@ -1,38 +1,9 @@
 {
-  "google/amoral-gemma3-27b-v2": {
-    "id": "google/amoral-gemma3-27b-v2",
-    "lab": "google",
-    "name": "Amoral Gemma 3 27B V2",
-    "family": "gemma",
-    "released": "2025-05-23",
-    "updated": "2025-05-23",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "input": 32768,
-      "output": 8192
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
   "google/deep-research-max-preview-04-2026": {
     "id": "google/deep-research-max-preview-04-2026",
     "lab": "google",
     "name": "Deep Research Max Preview 04 2026",
-    "family": "gemini-pro",
+    "family": "gemini-deep-research-max",
     "released": "2026-04-21",
     "updated": "2026-04-21",
     "knowledge": "2025-01",
@@ -67,7 +38,7 @@
     "id": "google/deep-research-preview-04-2026",
     "lab": "google",
     "name": "Deep Research Preview 04 2026",
-    "family": "gemini-pro",
+    "family": "gemini-deep-research",
     "released": "2026-04-21",
     "updated": "2026-04-21",
     "knowledge": "2025-01",
@@ -102,7 +73,7 @@
     "id": "google/diffusiongemma-26b-a4b-it",
     "lab": "google",
     "name": "DiffusionGemma 26B A4B IT",
-    "family": "gemma",
+    "family": "gemma-diffusion",
     "released": "2026-06-09",
     "updated": "2026-07-15",
     "knowledge": "2025-01",
@@ -133,7 +104,7 @@
     ],
     "providers": [
       "nano-gpt",
-      "nvidia"
+      "trustedtokens"
     ]
   },
   "google/gemini-2.0-flash": {
@@ -141,8 +112,8 @@
     "lab": "google",
     "name": "Gemini 2.0 Flash",
     "family": "gemini-flash",
-    "released": "2024-12-11",
-    "updated": "2024-12-11",
+    "released": "2025-02-05",
+    "updated": "2025-02-05",
     "knowledge": "2024-06",
     "open_weights": false,
     "reasoning": false,
@@ -166,8 +137,7 @@
       "output": 8192
     },
     "providers": [
-      "poe",
-      "qiniu-ai"
+      "poe"
     ]
   },
   "google/gemini-2.0-flash-lite": {
@@ -175,8 +145,8 @@
     "lab": "google",
     "name": "Gemini 2.0 Flash Lite",
     "family": "gemini-flash-lite",
-    "released": "2024-12-11",
-    "updated": "2024-12-11",
+    "released": "2025-02-25",
+    "updated": "2025-02-25",
     "knowledge": "2024-06",
     "open_weights": false,
     "reasoning": false,
@@ -201,76 +171,14 @@
     },
     "providers": [
       "302ai",
-      "poe",
-      "qiniu-ai"
-    ]
-  },
-  "google/gemini-2.0-pro-exp-02-05": {
-    "id": "google/gemini-2.0-pro-exp-02-05",
-    "lab": "google",
-    "name": "Gemini 2.0 Pro Exp 02 05",
-    "family": "gemini",
-    "released": "2025-02-05",
-    "updated": "2025-02-05",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 2097152,
-      "input": 2097152,
-      "output": 8192
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
-  "google/gemini-2.0-pro-reasoner": {
-    "id": "google/gemini-2.0-pro-reasoner",
-    "lab": "google",
-    "name": "Gemini 2.0 Pro Reasoner",
-    "family": "gemini",
-    "released": "2024-01-01",
-    "updated": "2025-02-05",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "input": 128000,
-      "output": 65536
-    },
-    "providers": [
-      "nano-gpt"
+      "poe"
     ]
   },
   "google/gemini-2.5-computer-use-preview-10-2025": {
     "id": "google/gemini-2.5-computer-use-preview-10-2025",
     "lab": "google",
     "name": "Gemini 2.5 Computer Use Preview 10 2025",
-    "family": "gemini-pro",
+    "family": "gemini-computer-use",
     "released": "2025-10-07",
     "updated": "2025-10-07",
     "knowledge": "2025-01",
@@ -292,9 +200,7 @@
       "context": 128000,
       "output": 64000
     },
-    "providers": [
-      "google"
-    ]
+    "providers": []
   },
   "google/gemini-2.5-flash": {
     "id": "google/gemini-2.5-flash",
@@ -332,27 +238,18 @@
       "auriko",
       "cortecs",
       "crossmodel",
-      "databricks",
       "fastrouter",
       "frogbot",
       "google",
-      "google-vertex",
       "helicone",
       "impossibl",
-      "jiekou",
-      "kenari",
       "kilo",
       "modelis",
-      "nano-gpt",
-      "nearai",
       "ofox",
-      "openrouter",
       "orcarouter",
       "poe",
       "qihang-ai",
-      "qiniu-ai",
       "requesty",
-      "standardcompute",
       "vercel",
       "zenmux"
     ]
@@ -361,11 +258,11 @@
     "id": "google/gemini-2.5-flash-image",
     "lab": "google",
     "name": "Gemini 2.5 Flash Image",
-    "family": "gemini-flash",
+    "family": "nano-banana",
     "type": "image",
-    "released": "2025-08-26",
-    "updated": "2025-08-26",
-    "knowledge": "2024-06",
+    "released": "2025-10-02",
+    "updated": "2025-10-02",
+    "knowledge": "2025-06",
     "open_weights": false,
     "reasoning": false,
     "capabilities": {
@@ -382,7 +279,7 @@
       ]
     },
     "limit": {
-      "context": 32768,
+      "context": 65536,
       "output": 32768
     },
     "providers": [
@@ -394,7 +291,6 @@
       "kilo",
       "openrouter",
       "poe",
-      "qiniu-ai",
       "vercel"
     ]
   },
@@ -403,8 +299,8 @@
     "lab": "google",
     "name": "Gemini 2.5 Flash Lite",
     "family": "gemini-flash-lite",
-    "released": "2025-06-17",
-    "updated": "2025-06-17",
+    "released": "2025-07-22",
+    "updated": "2025-07-22",
     "knowledge": "2025-01",
     "open_weights": false,
     "reasoning": true,
@@ -431,20 +327,16 @@
       "anyapi",
       "crossmodel",
       "google",
-      "google-vertex",
       "helicone",
       "impossibl",
-      "jiekou",
-      "kenari",
       "kilo",
-      "llmtr",
+      "lowrouter",
       "nano-gpt",
       "nearai",
       "ofox",
       "openrouter",
       "orcarouter",
       "poe",
-      "qiniu-ai",
       "requesty",
       "vercel",
       "zenmux"
@@ -479,10 +371,7 @@
       "context": 1048576,
       "output": 65536
     },
-    "providers": [
-      "jiekou",
-      "nano-gpt"
-    ]
+    "providers": []
   },
   "google/gemini-2.5-flash-lite-preview-09-2025": {
     "id": "google/gemini-2.5-flash-lite-preview-09-2025",
@@ -514,40 +403,7 @@
       "output": 65536
     },
     "providers": [
-      "302ai",
-      "jiekou",
-      "nano-gpt"
-    ]
-  },
-  "google/gemini-2.5-flash-preview-04-17": {
-    "id": "google/gemini-2.5-flash-preview-04-17",
-    "lab": "google",
-    "name": "Gemini 2.5 Flash Preview 04 17",
-    "family": "gemini",
-    "released": "2025-04-17",
-    "updated": "2025-04-17",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 1048576,
-      "input": 1048576,
-      "output": 65536
-    },
-    "providers": [
-      "nano-gpt"
+      "302ai"
     ]
   },
   "google/gemini-2.5-flash-preview-05-20": {
@@ -579,10 +435,7 @@
       "context": 1048576,
       "output": 65536
     },
-    "providers": [
-      "jiekou",
-      "nano-gpt"
-    ]
+    "providers": []
   },
   "google/gemini-2.5-flash-preview-09-2025": {
     "id": "google/gemini-2.5-flash-preview-09-2025",
@@ -610,15 +463,14 @@
       "output": 65536
     },
     "providers": [
-      "302ai",
-      "nano-gpt"
+      "302ai"
     ]
   },
   "google/gemini-2.5-flash-preview-tts": {
     "id": "google/gemini-2.5-flash-preview-tts",
     "lab": "google",
     "name": "Gemini 2.5 Flash Preview TTS",
-    "family": "gemini-flash",
+    "family": "gemini-tts-flash",
     "type": "speech",
     "released": "2025-05-01",
     "updated": "2025-05-01",
@@ -648,7 +500,7 @@
     "id": "google/gemini-2.5-flash-tts",
     "lab": "google",
     "name": "Gemini 2.5 Flash TTS",
-    "family": "gemini-flash",
+    "family": "gemini-tts-flash",
     "type": "speech",
     "released": "2025-09-30",
     "updated": "2025-12-10",
@@ -710,65 +562,25 @@
       "auriko",
       "cortecs",
       "crossmodel",
-      "databricks",
       "fastrouter",
       "frogbot",
       "google",
-      "google-vertex",
       "helicone",
       "impossibl",
-      "jiekou",
       "kilo",
       "modelis",
-      "nano-gpt",
-      "nearai",
       "ofox",
-      "openrouter",
       "orcarouter",
       "poe",
-      "qiniu-ai",
       "requesty",
-      "standardcompute",
-      "vercel",
-      "zenmux"
-    ]
-  },
-  "google/gemini-2.5-pro-exp-03-25": {
-    "id": "google/gemini-2.5-pro-exp-03-25",
-    "lab": "google",
-    "name": "Gemini 2.5 Pro Exp 03 25",
-    "family": "gemini",
-    "released": "2025-03-25",
-    "updated": "2025-03-25",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 1048576,
-      "input": 1048576,
-      "output": 65536
-    },
-    "providers": [
-      "nano-gpt"
+      "vercel"
     ]
   },
   "google/gemini-2.5-pro-preview": {
     "id": "google/gemini-2.5-pro-preview",
     "lab": "google",
     "name": "Gemini 2.5 Pro Preview",
-    "family": "gemini",
+    "family": "gemini-pro",
     "released": "2025-06-05",
     "updated": "2025-06-05",
     "knowledge": "2025-01-31",
@@ -793,79 +605,15 @@
       "output": 65536
     },
     "providers": [
-      "jiekou",
       "kilo",
-      "nano-gpt",
       "openrouter"
-    ]
-  },
-  "google/gemini-2.5-pro-preview-03-25": {
-    "id": "google/gemini-2.5-pro-preview-03-25",
-    "lab": "google",
-    "name": "Gemini 2.5 Pro Preview 03 25",
-    "family": "gemini",
-    "released": "2025-03-25",
-    "updated": "2025-03-25",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 1048576,
-      "input": 1048576,
-      "output": 65536
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
-  "google/gemini-2.5-pro-preview-05-06": {
-    "id": "google/gemini-2.5-pro-preview-05-06",
-    "lab": "google",
-    "name": "Gemini 2.5 Pro Preview 05 06",
-    "family": "gemini",
-    "released": "2025-05-06",
-    "updated": "2025-05-06",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 1048576,
-      "input": 1048576,
-      "output": 65536
-    },
-    "providers": [
-      "nano-gpt"
     ]
   },
   "google/gemini-2.5-pro-preview-tts": {
     "id": "google/gemini-2.5-pro-preview-tts",
     "lab": "google",
     "name": "Gemini 2.5 Pro Preview TTS",
-    "family": "gemini-flash",
+    "family": "gemini-tts-pro",
     "type": "speech",
     "released": "2025-05-01",
     "updated": "2025-05-01",
@@ -895,7 +643,7 @@
     "id": "google/gemini-2.5-pro-tts",
     "lab": "google",
     "name": "Gemini 2.5 Pro TTS",
-    "family": "gemini-pro",
+    "family": "gemini-tts-pro",
     "type": "speech",
     "released": "2025-09-30",
     "updated": "2025-12-10",
@@ -954,6 +702,7 @@
       "302ai",
       "abacus",
       "anyapi",
+      "concentrate",
       "crossmodel",
       "databricks",
       "edenai",
@@ -964,6 +713,7 @@
       "kilo",
       "llmgateway",
       "llmgateway-providers",
+      "lowrouter",
       "nano-gpt",
       "neon",
       "ofox",
@@ -975,8 +725,6 @@
       "poe",
       "prime",
       "qihang-ai",
-      "qiniu-ai",
-      "tempr",
       "vercel",
       "zenmux"
     ]
@@ -985,7 +733,7 @@
     "id": "google/gemini-3-pro-image",
     "lab": "google",
     "name": "Gemini 3 Pro Image",
-    "family": "gemini-pro",
+    "family": "nano-banana-pro",
     "type": "image",
     "released": "2026-05-28",
     "updated": "2026-05-28",
@@ -1018,6 +766,8 @@
       "kilo",
       "openrouter",
       "requesty",
+      "saygm",
+      "steadyrouter",
       "vercel"
     ]
   },
@@ -1025,7 +775,7 @@
     "id": "google/gemini-3-pro-image-preview",
     "lab": "google",
     "name": "Gemini 3 Pro Image Preview",
-    "family": "gemini-pro",
+    "family": "nano-banana-pro",
     "type": "image",
     "released": "2025-11-20",
     "updated": "2025-11-20",
@@ -1051,14 +801,12 @@
     },
     "providers": [
       "302ai",
-      "abacus",
       "edenai",
       "fastrouter",
       "kilo",
       "nano-gpt",
       "openrouter",
-      "poe",
-      "qiniu-ai"
+      "poe"
     ]
   },
   "google/gemini-3-pro-preview": {
@@ -1093,19 +841,16 @@
     "providers": [
       "302ai",
       "anyapi",
-      "databricks",
       "helicone",
-      "jiekou",
       "opencode",
-      "qihang-ai",
-      "qiniu-ai"
+      "qihang-ai"
     ]
   },
   "google/gemini-3.1-flash-image": {
     "id": "google/gemini-3.1-flash-image",
     "lab": "google",
     "name": "Gemini 3.1 Flash Image",
-    "family": "gemini-flash",
+    "family": "nano-banana",
     "type": "image",
     "released": "2026-05-28",
     "updated": "2026-05-28",
@@ -1132,7 +877,6 @@
       "output": 32768
     },
     "providers": [
-      "abacus",
       "edenai",
       "google",
       "google-vertex",
@@ -1140,6 +884,8 @@
       "kilo",
       "openrouter",
       "requesty",
+      "saygm",
+      "steadyrouter",
       "vercel"
     ]
   },
@@ -1147,7 +893,7 @@
     "id": "google/gemini-3.1-flash-image-preview",
     "lab": "google",
     "name": "Gemini 3.1 Flash Image Preview",
-    "family": "gemini-flash",
+    "family": "nano-banana",
     "type": "image",
     "released": "2026-02-26",
     "updated": "2026-02-26",
@@ -1174,7 +920,6 @@
     },
     "providers": [
       "302ai",
-      "abacus",
       "edenai",
       "fastrouter",
       "kilo",
@@ -1215,11 +960,11 @@
       "abacus",
       "commandcode",
       "cortecs",
+      "databricks",
       "edenai",
       "google",
       "google-vertex",
       "impossibl",
-      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
@@ -1230,7 +975,8 @@
       "orcarouter",
       "poe",
       "requesty",
-      "tempr",
+      "saygm",
+      "sparrowcodes",
       "vercel",
       "zenmux"
     ]
@@ -1239,7 +985,7 @@
     "id": "google/gemini-3.1-flash-lite-image",
     "lab": "google",
     "name": "Gemini 3.1 Flash Lite Image",
-    "family": "gemini-flash-lite",
+    "family": "nano-banana-lite",
     "type": "image",
     "released": "2026-06-30",
     "updated": "2026-06-30",
@@ -1252,7 +998,9 @@
       "temperature": true,
       "input": [
         "text",
-        "image"
+        "image",
+        "video",
+        "pdf"
       ],
       "output": [
         "text",
@@ -1270,6 +1018,8 @@
       "kenari",
       "kilo",
       "openrouter",
+      "saygm",
+      "steadyrouter",
       "vercel"
     ]
   },
@@ -1304,23 +1054,20 @@
     },
     "providers": [
       "302ai",
-      "abacus",
       "aimlapi",
-      "databricks",
+      "concentrate",
       "edenai",
-      "google",
       "kilo",
       "neon",
       "openrouter",
-      "orcarouter",
-      "vivgrid"
+      "orcarouter"
     ]
   },
   "google/gemini-3.1-flash-live-preview": {
     "id": "google/gemini-3.1-flash-live-preview",
     "lab": "google",
     "name": "Gemini 3.1 Flash Live Preview",
-    "family": "gemini-flash",
+    "family": "gemini-live",
     "type": "realtime",
     "released": "2026-03-26",
     "updated": "2026-03-26",
@@ -1354,7 +1101,7 @@
     "id": "google/gemini-3.1-flash-tts-preview",
     "lab": "google",
     "name": "Gemini 3.1 Flash TTS Preview",
-    "family": "gemini-flash",
+    "family": "gemini-tts-flash",
     "type": "speech",
     "released": "2026-04-15",
     "updated": "2026-04-15",
@@ -1377,8 +1124,7 @@
       "output": 16384
     },
     "providers": [
-      "google",
-      "kenari"
+      "google"
     ]
   },
   "google/gemini-3.1-pro-preview": {
@@ -1415,19 +1161,23 @@
       "abacus",
       "aimlapi",
       "auriko",
+      "bumo",
+      "concentrate",
       "crossmodel",
       "daoxe",
       "databricks",
       "edenai",
       "fastrouter",
       "frogbot",
+      "gisoo",
       "google",
       "google-vertex",
       "impossibl",
-      "kenari",
+      "infer",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
+      "lowrouter",
       "nano-gpt",
       "ofox",
       "opencode",
@@ -1438,11 +1188,12 @@
       "poe",
       "prime",
       "requesty",
+      "respan",
+      "saygm",
       "snowflake-cortex",
       "standardcompute",
-      "tempr",
+      "synthorai",
       "vercel",
-      "vivgrid",
       "zenmux"
     ]
   },
@@ -1484,8 +1235,7 @@
       "nano-gpt",
       "neon",
       "openrouter",
-      "orcarouter",
-      "tempr"
+      "orcarouter"
     ]
   },
   "google/gemini-3.5-flash": {
@@ -1521,21 +1271,19 @@
       "302ai",
       "abacus",
       "commandcode",
+      "concentrate",
       "cortecs",
       "crossmodel",
       "databricks",
       "edenai",
       "fastrouter",
-      "github-copilot",
       "google",
       "google-vertex",
       "impossibl",
-      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
-      "nearai",
       "neon",
       "ofox",
       "opencode",
@@ -1545,7 +1293,6 @@
       "poe",
       "prime",
       "requesty",
-      "tempr",
       "unorouter",
       "vercel",
       "xpersona",
@@ -1584,27 +1331,40 @@
     "providers": [
       "302ai",
       "abacus",
+      "aixy",
       "commandcode",
+      "concentrate",
       "cortecs",
       "crossmodel",
+      "databricks",
+      "dothoosh",
       "edenai",
+      "fastrouter",
+      "frogbot",
+      "gisoo",
       "google",
       "google-vertex",
       "impossibl",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
+      "lowrouter",
       "nano-gpt",
+      "nearai",
       "neon",
       "ofox",
       "opencode",
       "openrouter",
       "opper",
       "orcarouter",
+      "perplexity-agent",
       "poe",
       "requesty",
+      "respan",
+      "saygm",
+      "sparrowcodes",
       "standardcompute",
-      "tempr",
+      "uplinkswitch",
       "vercel"
     ]
   },
@@ -1612,7 +1372,7 @@
     "id": "google/gemini-3.5-live-translate-preview",
     "lab": "google",
     "name": "Gemini 3.5 Live Translate Preview",
-    "family": "gemini-pro",
+    "family": "gemini-live-translate",
     "type": "realtime",
     "released": "2026-06-09",
     "updated": "2026-06-09",
@@ -1643,7 +1403,7 @@
     "id": "google/gemini-3.5-transcribe",
     "lab": "google",
     "name": "Gemini 3.5 Transcribe",
-    "family": "gemini",
+    "family": "gemini-transcribe",
     "type": "transcription",
     "released": "2026-08-26",
     "updated": "2026-08-26",
@@ -1672,7 +1432,7 @@
     "id": "google/gemini-3.5-transcribe-live",
     "lab": "google",
     "name": "Gemini 3.5 Transcribe Live",
-    "family": "gemini",
+    "family": "gemini-transcribe",
     "type": "transcription",
     "released": "2026-08-26",
     "updated": "2026-08-26",
@@ -1731,20 +1491,20 @@
       "abacus",
       "aimlapi",
       "commandcode",
+      "concentrate",
       "cortecs",
       "crossmodel",
       "edenai",
-      "github-copilot",
+      "frogbot",
       "google",
       "google-vertex",
       "impossibl",
-      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
+      "lowrouter",
       "nano-gpt",
       "neon",
-      "ofox",
       "opencode",
       "openrouter",
       "orcarouter",
@@ -1752,7 +1512,8 @@
       "poe",
       "prime",
       "requesty",
-      "tempr",
+      "saygm",
+      "tokenharbor",
       "vercel"
     ]
   },
@@ -1790,13 +1551,13 @@
       "abacus",
       "aimlapi",
       "commandcode",
+      "concentrate",
       "cortecs",
       "crossmodel",
+      "databricks",
       "edenai",
-      "github-copilot",
       "google",
       "google-vertex",
-      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
@@ -1810,7 +1571,7 @@
       "poe",
       "prime",
       "requesty",
-      "tempr",
+      "tokenharbor",
       "vercel",
       "vivgrid"
     ]
@@ -1845,31 +1606,48 @@
     },
     "providers": [
       "302ai",
+      "aigrow",
       "aimlapi",
       "aixy",
+      "bumo",
       "commandcode",
+      "concentrate",
       "cortecs",
       "crossmodel",
+      "databricks",
+      "dothoosh",
       "edenai",
-      "github-copilot",
+      "frogbot",
+      "gisoo",
       "google",
       "google-vertex",
+      "infer",
+      "iteracompute",
+      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
+      "lowrouter",
       "nano-gpt",
       "nearai",
       "neon",
+      "obscurify",
       "ofox",
       "opencode",
       "openrouter",
       "opper",
+      "orcarouter",
       "perplexity-agent",
       "poe",
       "prime",
       "requesty",
+      "respan",
+      "saygm",
+      "sparrowcodes",
       "standardcompute",
-      "tempr",
+      "steadyrouter",
+      "tokenharbor",
+      "uplinkswitch",
       "vercel",
       "vivgrid"
     ]
@@ -1878,7 +1656,7 @@
     "id": "google/gemini-3.8-flash-lite-tts",
     "lab": "google",
     "name": "Gemini 3.8 Flash Lite TTS",
-    "family": "gemini-flash-lite",
+    "family": "gemini-tts-flash-lite",
     "type": "speech",
     "released": "2026-09-22",
     "updated": "2026-09-22",
@@ -1887,7 +1665,7 @@
     "capabilities": {
       "tools": false,
       "attachments": false,
-      "temperature": false,
+      "temperature": true,
       "input": [
         "text"
       ],
@@ -1900,6 +1678,7 @@
       "output": 16384
     },
     "providers": [
+      "kenari",
       "vercel"
     ]
   },
@@ -1907,7 +1686,7 @@
     "id": "google/gemini-3.8-flash-tts",
     "lab": "google",
     "name": "Gemini 3.8 Flash TTS",
-    "family": "gemini-flash",
+    "family": "gemini-tts-flash",
     "type": "speech",
     "released": "2026-09-22",
     "updated": "2026-09-22",
@@ -1936,7 +1715,7 @@
     "id": "google/gemini-3.8-live",
     "lab": "google",
     "name": "Gemini 3.8 Live",
-    "family": "gemini-flash",
+    "family": "gemini-live",
     "type": "realtime",
     "released": "2026-09-15",
     "updated": "2026-09-15",
@@ -1967,7 +1746,7 @@
     "id": "google/gemini-3.8-live-extended-thinking",
     "lab": "google",
     "name": "Gemini 3.8 Live Extended Thinking",
-    "family": "gemini-flash",
+    "family": "gemini-live",
     "type": "realtime",
     "released": "2026-09-15",
     "updated": "2026-09-15",
@@ -2025,14 +1804,20 @@
     },
     "providers": [
       "302ai",
+      "aigrow",
       "aixy",
       "commandcode",
+      "concentrate",
       "cortecs",
       "crossmodel",
+      "databricks",
+      "dothoosh",
       "edenai",
-      "github-copilot",
+      "frogbot",
+      "gisoo",
       "google",
       "google-vertex",
+      "iteracompute",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
@@ -2042,9 +1827,15 @@
       "opencode",
       "opencode-go",
       "openrouter",
+      "orcarouter",
       "perplexity-agent",
       "prime",
       "requesty",
+      "saygm",
+      "sparrowcodes",
+      "steadyrouter",
+      "tokenharbor",
+      "uplinkswitch",
       "vercel"
     ]
   },
@@ -2078,17 +1869,213 @@
       "output": 65536
     },
     "providers": [
+      "aixy",
+      "concentrate",
+      "cortecs",
+      "crossmodel",
+      "databricks",
       "edenai",
       "github-copilot",
       "google",
       "google-vertex",
+      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
+      "lowrouter",
       "nano-gpt",
+      "nearai",
       "opencode",
       "openrouter",
+      "orcarouter",
+      "perplexity-agent",
       "prime",
+      "requesty",
+      "saygm",
+      "steadyrouter",
+      "tokenharbor",
+      "vercel",
+      "vivgrid"
+    ]
+  },
+  "google/gemini-4-hydrogen": {
+    "id": "google/gemini-4-hydrogen",
+    "lab": "google",
+    "name": "Gemini 4 Hydrogen",
+    "family": "gemini",
+    "released": "2026-11-12",
+    "updated": "2026-11-12",
+    "knowledge": "2026-03",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image",
+        "video",
+        "audio",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 65536
+    },
+    "providers": [
+      "aigrow",
+      "aixy",
+      "concentrate",
+      "cortecs",
+      "crossmodel",
+      "databricks",
+      "edenai",
+      "github-copilot",
+      "google",
+      "google-vertex",
+      "kenari",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "lowrouter",
+      "nano-gpt",
+      "nearai",
+      "ofox",
+      "opencode",
+      "openrouter",
+      "orcarouter",
+      "perplexity-agent",
+      "prime",
+      "requesty",
+      "saygm",
+      "steadyrouter",
+      "tokenharbor",
+      "vercel",
+      "vivgrid"
+    ]
+  },
+  "google/gemini-4-neon": {
+    "id": "google/gemini-4-neon",
+    "lab": "google",
+    "name": "Gemini 4 Neon",
+    "family": "gemini",
+    "released": "2026-11-18",
+    "updated": "2026-11-18",
+    "knowledge": "2026-03",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image",
+        "video",
+        "audio",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 65536
+    },
+    "providers": [
+      "aigrow",
+      "aixy",
+      "concentrate",
+      "cortecs",
+      "crossmodel",
+      "databricks",
+      "edenai",
+      "github-copilot",
+      "google",
+      "google-vertex",
+      "kenari",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "lowrouter",
+      "nano-gpt",
+      "nearai",
+      "opencode",
+      "openrouter",
+      "perplexity-agent",
+      "prime",
+      "requesty",
+      "saygm",
+      "tokenharbor",
+      "vercel",
+      "vivgrid"
+    ]
+  },
+  "google/gemini-decision-1": {
+    "id": "google/gemini-decision-1",
+    "lab": "google",
+    "name": "Gemini Decision 1",
+    "family": "gemini-decision",
+    "type": "decision",
+    "released": "2026-11-11",
+    "updated": "2026-11-11",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 0
+    },
+    "providers": [
+      "vercel"
+    ]
+  },
+  "google/gemini-decision-2": {
+    "id": "google/gemini-decision-2",
+    "lab": "google",
+    "name": "Gemini Decision 2",
+    "family": "gemini-decision",
+    "type": "decision",
+    "released": "2026-12-15",
+    "updated": "2026-12-15",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 0
+    },
+    "providers": [
       "vercel"
     ]
   },
@@ -2125,10 +2112,10 @@
     "id": "google/gemini-embedding-001",
     "lab": "google",
     "name": "Gemini Embedding 001",
-    "family": "gemini",
+    "family": "gemini-embedding",
     "type": "embedding",
-    "released": "2025-05-20",
-    "updated": "2025-05-20",
+    "released": "2025-07-14",
+    "updated": "2025-07-14",
     "knowledge": "2025-05",
     "open_weights": false,
     "reasoning": false,
@@ -2150,7 +2137,6 @@
     "providers": [
       "google",
       "google-vertex",
-      "tempr",
       "vercel"
     ]
   },
@@ -2158,7 +2144,7 @@
     "id": "google/gemini-embedding-2",
     "lab": "google",
     "name": "Gemini Embedding 2",
-    "family": "gemini",
+    "family": "gemini-embedding",
     "type": "embedding",
     "released": "2026-04-22",
     "updated": "2026-04-22",
@@ -2186,39 +2172,7 @@
     },
     "providers": [
       "google",
-      "tempr",
       "vercel"
-    ]
-  },
-  "google/gemini-exp-1206": {
-    "id": "google/gemini-exp-1206",
-    "lab": "google",
-    "name": "Gemini Exp 1206",
-    "family": "gemini",
-    "released": "2024-12-06",
-    "updated": "2024-12-06",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 2097152,
-      "input": 2097152,
-      "output": 8192
-    },
-    "providers": [
-      "nano-gpt"
     ]
   },
   "google/gemini-flash-latest": {
@@ -2256,8 +2210,7 @@
       "kilo",
       "nano-gpt",
       "openrouter",
-      "orcarouter",
-      "tempr"
+      "orcarouter"
     ]
   },
   "google/gemini-flash-lite-latest": {
@@ -2292,15 +2245,14 @@
     "providers": [
       "google",
       "nano-gpt",
-      "orcarouter",
-      "tempr"
+      "orcarouter"
     ]
   },
   "google/gemini-nano-banana-2.1": {
     "id": "google/gemini-nano-banana-2.1",
     "lab": "google",
     "name": "Gemini Nano Banana 2.1",
-    "family": "gemini-flash",
+    "family": "nano-banana",
     "type": "image",
     "released": "2026-10-06",
     "updated": "2026-10-06",
@@ -2313,7 +2265,8 @@
       "input": [
         "text",
         "image",
-        "video"
+        "video",
+        "pdf"
       ],
       "output": [
         "text",
@@ -2329,6 +2282,43 @@
       "google-vertex",
       "kilo",
       "openrouter",
+      "saygm",
+      "vercel"
+    ]
+  },
+  "google/gemini-nano-banana-3": {
+    "id": "google/gemini-nano-banana-3",
+    "lab": "google",
+    "name": "Gemini Nano Banana 3",
+    "family": "nano-banana",
+    "type": "image",
+    "released": "2026-12-08",
+    "updated": "2026-12-08",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": false,
+      "temperature": true,
+      "input": [
+        "image",
+        "text",
+        "pdf"
+      ],
+      "output": [
+        "text",
+        "image"
+      ]
+    },
+    "limit": {
+      "context": 131072,
+      "output": 65536
+    },
+    "providers": [
+      "kilo",
+      "nano-gpt",
+      "openrouter",
       "vercel"
     ]
   },
@@ -2336,7 +2326,7 @@
     "id": "google/gemini-omni-1.1-flash",
     "lab": "google",
     "name": "Gemini Omni 1.1 Flash",
-    "family": "gemini",
+    "family": "gemini-omni-flash",
     "type": "video",
     "released": "2026-08-27",
     "updated": "2026-08-27",
@@ -2369,7 +2359,7 @@
     "id": "google/gemini-omni-1.2-flash",
     "lab": "google",
     "name": "Gemini Omni 1.2 Flash",
-    "family": "gemini",
+    "family": "gemini-omni-flash",
     "type": "video",
     "released": "2026-11-05",
     "updated": "2026-11-05",
@@ -2387,8 +2377,8 @@
         "pdf"
       ],
       "output": [
-        "text",
-        "video"
+        "video",
+        "text"
       ]
     },
     "limit": {
@@ -2405,7 +2395,7 @@
     "id": "google/gemini-omni-flash-preview",
     "lab": "google",
     "name": "Gemini Omni Flash Preview",
-    "family": "gemini",
+    "family": "gemini-omni-flash",
     "type": "video",
     "released": "2026-06-30",
     "updated": "2026-06-30",
@@ -2429,7 +2419,7 @@
       "output": 57920
     },
     "providers": [
-      "google",
+      "kilo",
       "vercel"
     ]
   },
@@ -2475,7 +2465,7 @@
     "id": "google/gemini-robotics-er-1.6-preview",
     "lab": "google",
     "name": "Gemini Robotics ER 1.6 Preview",
-    "family": "gemini",
+    "family": "gemini-robotics-er",
     "released": "2026-04-14",
     "updated": "2026-04-14",
     "knowledge": "2025-01",
@@ -2507,7 +2497,7 @@
     "id": "google/gemini-robotics-er-2-preview",
     "lab": "google",
     "name": "Gemini Robotics ER 2 Preview",
-    "family": "gemini",
+    "family": "gemini-robotics-er",
     "released": "2026-07-30",
     "updated": "2026-07-30",
     "open_weights": false,
@@ -2561,8 +2551,15 @@
       "context": 8192,
       "output": 2048
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/google/gemma-2-27b-it"
+      }
+    ],
     "providers": [
       "aimlapi",
+      "huggingface",
       "kilo",
       "openrouter"
     ]
@@ -2693,6 +2690,9 @@
     ],
     "providers": [
       "aimlapi",
+      "anonrouter",
+      "concentrate",
+      "databricks",
       "deepinfra",
       "edenai",
       "helicone",
@@ -2701,7 +2701,6 @@
       "nano-gpt",
       "neon",
       "novita-ai",
-      "nvidia",
       "openrouter"
     ]
   },
@@ -2739,19 +2738,17 @@
     ],
     "providers": [
       "aimlapi",
+      "anonrouter",
       "cortecs",
       "deepinfra",
       "edenai",
-      "empiriolabs",
       "greenpt",
       "huggingface",
       "kilo",
       "nano-gpt",
       "nebius",
-      "novita-ai",
       "openrouter",
-      "prime",
-      "stackit"
+      "prime"
     ]
   },
   "google/gemma-3-4b-it": {
@@ -2793,7 +2790,6 @@
       "huggingface",
       "kilo",
       "nano-gpt",
-      "nvidia",
       "openrouter"
     ]
   },
@@ -2901,6 +2897,7 @@
       }
     ],
     "providers": [
+      "kitani",
       "nano-gpt",
       "siliconflow"
     ]
@@ -3027,13 +3024,18 @@
       }
     ],
     "providers": [
+      "adaption",
       "aimlapi",
       "aki-io",
+      "ambient",
+      "chutes",
       "cloudflare-workers-ai",
+      "concentrate",
       "cortecs",
       "deepinfra",
       "empiriolabs",
       "evroc",
+      "frequency",
       "google",
       "google-vertex",
       "greenpt",
@@ -3044,13 +3046,14 @@
       "llmgateway-providers",
       "nan",
       "nano-gpt",
-      "novita-ai",
       "openrouter",
       "orcarouter",
+      "ovhcloud",
+      "powerspring",
       "requesty",
       "scaleway",
       "siliconflow",
-      "tempr",
+      "trustedtokens",
       "vercel",
       "wandb"
     ]
@@ -3183,7 +3186,7 @@
     "released": "2026-07-29",
     "updated": "2026-07-29",
     "open_weights": true,
-    "reasoning": false,
+    "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
@@ -3378,6 +3381,35 @@
     "limit": {
       "context": 65536,
       "input": 65536,
+      "output": 65536
+    },
+    "providers": [
+      "nano-gpt"
+    ]
+  },
+  "google/gemma-4-26b-uncensored": {
+    "id": "google/gemma-4-26b-uncensored",
+    "lab": "google",
+    "name": "Gemma 4 26B Uncensored",
+    "family": "gemma",
+    "released": "2026-12-07",
+    "updated": "2026-12-07",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": false,
+      "structured_output": false,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "input": 262144,
       "output": 65536
     },
     "providers": [
@@ -3778,43 +3810,50 @@
     ],
     "providers": [
       "abacus",
+      "adaption",
       "aiand",
       "aimlapi",
       "amd",
+      "amd-tokenlab",
       "berget",
       "bothub",
       "chutes",
+      "concentrate",
       "cortecs",
       "crusoe",
       "deepinfra",
       "digitalocean",
+      "doubleword",
       "fastrouter",
       "friendli",
       "google",
       "huggingface",
       "inferx",
       "infomaniak",
-      "kenari",
+      "keln",
       "kilo",
-      "lilac",
+      "kimchi",
       "llmgateway",
       "llmgateway-providers",
       "llmtr",
       "modular",
+      "moneo",
       "nano-gpt",
       "neuralwatt",
-      "novita-ai",
-      "nvidia",
       "ollama-cloud",
       "openrouter",
       "opper",
       "orcarouter",
+      "phala",
       "poe",
+      "powerspring",
       "regolo-ai",
       "requesty",
       "sambanova",
+      "sarvam",
+      "saygm",
       "siliconflow",
-      "tempr",
+      "stepping-stone",
       "tinfoil",
       "unorouter",
       "vercel",
@@ -4262,8 +4301,8 @@
       ]
     },
     "limit": {
-      "context": 262144,
-      "input": 262144,
+      "context": 32768,
+      "input": 32768,
       "output": 32768
     },
     "providers": [
@@ -4368,7 +4407,7 @@
     ],
     "providers": [
       "atomic-chat",
-      "deepinfra"
+      "graphn"
     ]
   },
   "google/imagen-3": {
@@ -4490,7 +4529,7 @@
     "id": "google/lyria-3-clip-preview",
     "lab": "google",
     "name": "Lyria 3 Clip Preview",
-    "family": "lyria",
+    "family": "lyria-clip",
     "released": "2026-03-25",
     "updated": "2026-03-25",
     "open_weights": false,
@@ -4522,7 +4561,7 @@
     "id": "google/lyria-3-pro-preview",
     "lab": "google",
     "name": "Lyria 3 Pro Preview",
-    "family": "lyria",
+    "family": "lyria-pro",
     "released": "2026-03-25",
     "updated": "2026-03-25",
     "open_weights": false,
@@ -4550,13 +4589,14 @@
       "openrouter"
     ]
   },
-  "google/medgemma-4b": {
-    "id": "google/medgemma-4b",
+  "google/lyria-3.5": {
+    "id": "google/lyria-3.5",
     "lab": "google",
-    "name": "MedGemma 4B",
-    "released": "2026-04-26",
-    "updated": "2026-08-16",
-    "open_weights": true,
+    "name": "Lyria 3.5",
+    "family": "lyria",
+    "released": "2026-09-03",
+    "updated": "2026-09-03",
+    "open_weights": false,
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -4567,15 +4607,48 @@
         "image"
       ],
       "output": [
-        "text"
+        "text",
+        "audio"
       ]
     },
     "limit": {
-      "context": 8192,
-      "output": 8192
+      "context": 131072,
+      "output": 65536
     },
     "providers": [
-      "llmtr"
+      "kenari"
+    ]
+  },
+  "google/lyria-4": {
+    "id": "google/lyria-4",
+    "lab": "google",
+    "name": "Lyria 4",
+    "family": "lyria",
+    "released": "2026-12-15",
+    "updated": "2026-12-15",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "structured_output": false,
+      "temperature": true,
+      "input": [
+        "text",
+        "audio"
+      ],
+      "output": [
+        "text",
+        "audio"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 65536
+    },
+    "providers": [
+      "kilo",
+      "openrouter"
     ]
   },
   "google/paligemma": {
@@ -4599,7 +4672,7 @@
       ]
     },
     "limit": {
-      "context": 128000,
+      "context": 8192,
       "output": 8192
     },
     "providers": [
@@ -4610,7 +4683,7 @@
     "id": "google/text-embedding-005",
     "lab": "google",
     "name": "Text Embedding 005",
-    "family": "text-embedding",
+    "family": "google-text-embedding",
     "type": "embedding",
     "released": "2024-11-18",
     "updated": "2024-11-18",
@@ -4639,7 +4712,7 @@
     "id": "google/text-multilingual-embedding-002",
     "lab": "google",
     "name": "Text Multilingual Embedding 002",
-    "family": "text-embedding",
+    "family": "google-text-embedding",
     "type": "embedding",
     "released": "2024-05-14",
     "updated": "2024-05-14",
@@ -4750,6 +4823,35 @@
       "poe"
     ]
   },
+  "google/veo-3.1": {
+    "id": "google/veo-3.1",
+    "lab": "google",
+    "name": "Veo 3.1",
+    "family": "veo",
+    "type": "video",
+    "released": "2025-10-15",
+    "updated": "2025-10-15",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": false,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "video"
+      ]
+    },
+    "limit": {
+      "context": 480,
+      "output": 0
+    },
+    "providers": [
+      "poe"
+    ]
+  },
   "google/veo-3.1-fast-generate-preview": {
     "id": "google/veo-3.1-fast-generate-preview",
     "lab": "google",
@@ -4777,9 +4879,7 @@
       "context": 1024,
       "output": 0
     },
-    "providers": [
-      "fastrouter"
-    ]
+    "providers": []
   },
   "google/veo-3.1-generate-001": {
     "id": "google/veo-3.1-generate-001",
@@ -4787,8 +4887,8 @@
     "name": "Veo 3.1 Generate 001",
     "family": "veo",
     "type": "video",
-    "released": "2025-10-15",
-    "updated": "2026-06-08",
+    "released": "2025-11-17",
+    "updated": "2025-11-17",
     "open_weights": false,
     "reasoning": false,
     "capabilities": {
@@ -4805,7 +4905,7 @@
       ]
     },
     "limit": {
-      "context": 0,
+      "context": 1024,
       "output": 0
     },
     "providers": [
@@ -4838,16 +4938,13 @@
       "context": 1024,
       "output": 1
     },
-    "providers": [
-      "fastrouter",
-      "poe"
-    ]
+    "providers": []
   },
   "google/veo-3.1-lite-generate-001": {
     "id": "google/veo-3.1-lite-generate-001",
     "lab": "google",
     "name": "Veo 3.1 Lite Generate 001",
-    "family": "veo",
+    "family": "veo-lite",
     "type": "video",
     "released": "2026-04-02",
     "updated": "2026-04-02",
@@ -4867,7 +4964,7 @@
       ]
     },
     "limit": {
-      "context": 0,
+      "context": 1024,
       "output": 0
     },
     "providers": [
@@ -4878,7 +4975,7 @@
     "id": "google/veo-3.1-lite-generate-preview",
     "lab": "google",
     "name": "Veo 3.1 Lite Generate Preview",
-    "family": "veo",
+    "family": "veo-lite",
     "type": "video",
     "released": "2026-03-31",
     "updated": "2026-03-31",
@@ -4900,8 +4997,6 @@
       "context": 1024,
       "output": 0
     },
-    "providers": [
-      "fastrouter"
-    ]
+    "providers": []
   }
 }

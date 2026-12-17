@@ -32,6 +32,7 @@
     "id": "anthracite-org/magnum-v4-72b",
     "lab": "anthracite-org",
     "name": "Magnum V4 72B",
+    "family": "magnum",
     "released": "2024-10-22",
     "updated": "2024-10-22",
     "knowledge": "2024-06-30",
@@ -52,11 +53,14 @@
       "context": 32768,
       "output": 4096
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/anthracite-org/magnum-v4-72b"
+      }
+    ],
     "providers": [
-      "aimlapi",
-      "kilo",
-      "nano-gpt",
-      "openrouter"
+      "nano-gpt"
     ]
   }
 }

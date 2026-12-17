@@ -1,8 +1,38 @@
 {
+  "cloudflare/clairic-flash": {
+    "id": "cloudflare/clairic-flash",
+    "lab": "cloudflare",
+    "name": "Clairic Flash",
+    "released": "2026-10-29",
+    "updated": "2026-10-29",
+    "open_weights": true,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 65536,
+      "output": 65536
+    },
+    "providers": [
+      "cloudflare-workers-ai"
+    ]
+  },
   "cloudflare/clef": {
     "id": "cloudflare/clef",
     "lab": "cloudflare",
     "name": "Clef",
+    "family": "clef",
     "type": "decision",
     "released": "2026-10-01",
     "updated": "2026-10-01",
@@ -47,10 +77,60 @@
       "cloudflare-workers-ai"
     ]
   },
+  "cloudflare/clef-2": {
+    "id": "cloudflare/clef-2",
+    "lab": "cloudflare",
+    "name": "Clef 2",
+    "family": "clef",
+    "type": "decision",
+    "released": "2026-12-11",
+    "updated": "2026-12-11",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 65536,
+      "output": 0
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/Cloudflare/clef-2"
+      }
+    ],
+    "links": [
+      {
+        "label": "Announcement",
+        "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+        "type": "announcement"
+      },
+      {
+        "label": "Model card",
+        "url": "https://huggingface.co/Cloudflare/clef-2",
+        "type": "model_card"
+      }
+    ],
+    "providers": [
+      "cloudflare-workers-ai"
+    ]
+  },
   "cloudflare/clef-flash": {
     "id": "cloudflare/clef-flash",
     "lab": "cloudflare",
     "name": "Clef Flash",
+    "family": "clef-flash",
     "type": "decision",
     "released": "2026-10-01",
     "updated": "2026-10-01",
@@ -99,6 +179,7 @@
     "id": "cloudflare/clef-omni",
     "lab": "cloudflare",
     "name": "Clef Omni",
+    "family": "clef",
     "type": "decision",
     "released": "2026-10-09",
     "updated": "2026-10-09",
@@ -125,6 +206,36 @@
     },
     "providers": [
       "cloudflare-workers-ai"
+    ]
+  },
+  "cloudflare/deepseek-v4.1-flash-latest": {
+    "id": "cloudflare/deepseek-v4.1-flash-latest",
+    "lab": "cloudflare",
+    "name": "DeepSeek V4.1 Flash Latest",
+    "family": "deepseek",
+    "released": "2026-10-17",
+    "updated": "2026-10-17",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 393216
+    },
+    "providers": [
+      "llmgateway-providers"
     ]
   }
 }

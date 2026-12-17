@@ -15,37 +15,6 @@
   },
   "doc": "https://nan.builders/docs/models",
   "models": {
-    "alibaba/qwen-image-2.1": {
-      "name": "Qwen Image 2.1",
-      "family": "qwen",
-      "type": "image",
-      "released": "2026-09-14",
-      "updated": "2026-09-21",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "temperature": false,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "image"
-        ]
-      },
-      "limit": {
-        "context": 8192,
-        "output": 0
-      },
-      "provider_options": {
-        "id": "qwen-image-2.1",
-        "name": "Qwen-Image-2.1"
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
     "alibaba/qwen3.6-35b-a3b": {
       "name": "Qwen3.6 35B A3B",
       "family": "qwen",
@@ -77,7 +46,10 @@
           "medium",
           "high",
           "max"
-        ]
+        ],
+        "budget": {
+          "max": 32768
+        }
       },
       "provider_options": {
         "id": "qwen3.6",
@@ -90,7 +62,7 @@
     },
     "alibaba/qwen3.8-flash": {
       "name": "Qwen3.8 Flash",
-      "family": "qwen",
+      "family": "qwen-flash",
       "released": "2026-08-26",
       "updated": "2026-08-26",
       "open_weights": false,
@@ -121,22 +93,107 @@
           "high",
           "xhigh",
           "max"
-        ]
+        ],
+        "budget": {
+          "max": 32768
+        }
       },
       "provider_options": {
         "id": "qwen3.8-flash",
         "name": "Qwen3.8 Flash"
       },
       "price": {
-        "input": 0,
-        "output": 0
+        "input": 0.2106,
+        "output": 0.65988,
+        "cache_read": 0.022464
       }
     },
-    "deepseek/deepseek-v4.1-flash": {
-      "name": "DeepSeek V4.1 Flash",
+    "alibaba/qwen3.8-max": {
+      "name": "Qwen3.8 Max",
+      "family": "qwen-max",
+      "released": "2026-08-03",
+      "updated": "2026-08-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "qwen3.8-max",
+        "name": "Qwen3.8 Max"
+      },
+      "price": {
+        "input": 2.808,
+        "output": 8.424,
+        "cache_read": 0.351
+      }
+    },
+    "deepseek/deepseek-v4-pro-0813": {
+      "name": "DeepSeek V4 Pro 0813",
+      "family": "deepseek-pro",
+      "released": "2026-08-13",
+      "updated": "2026-08-22",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-v4-pro",
+        "name": "DeepSeek V4 Pro 0813"
+      },
+      "price": {
+        "input": 1.85328,
+        "output": 5.55984,
+        "cache_read": 0.061776
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
       "family": "deepseek-flash",
-      "released": "2026-09-10",
-      "updated": "2026-09-10",
+      "released": "2026-10-17",
+      "updated": "2026-10-17",
       "knowledge": "2025-05",
       "open_weights": true,
       "capabilities": {
@@ -170,11 +227,12 @@
       },
       "provider_options": {
         "id": "deepseek-v4-flash",
-        "name": "DeepSeek V4.1 Flash"
+        "name": "DeepSeek V4.1 Flash 1017"
       },
       "price": {
-        "input": 0,
-        "output": 0
+        "input": 0.29484,
+        "output": 1.17936,
+        "cache_read": 0.0058968
       }
     },
     "google/gemma-4-26b-a4b-it": {
@@ -208,7 +266,10 @@
           "medium",
           "high",
           "max"
-        ]
+        ],
+        "budget": {
+          "max": 32768
+        }
       },
       "provider_options": {
         "id": "gemma4",
@@ -219,9 +280,90 @@
         "output": 0
       }
     },
+    "moonshotai/kimi-k3.1-pro": {
+      "name": "Kimi K3.1 Pro",
+      "family": "kimi-pro",
+      "released": "2026-10-23",
+      "updated": "2026-10-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro"
+      },
+      "price": {
+        "input": 2.808,
+        "output": 14.04,
+        "cache_read": 0.2808,
+        "cache_write": 2.808
+      }
+    },
+    "tencent/hy4": {
+      "name": "Hy4",
+      "family": "hy",
+      "released": "2026-11-04",
+      "updated": "2026-11-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 983040,
+        "output": 65536
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high"
+        ]
+      },
+      "provider_options": {
+        "id": "hy4",
+        "name": "Hy4"
+      },
+      "price": {
+        "input": 1.170936,
+        "output": 3.511404,
+        "cache_read": 0.058968
+      }
+    },
     "xiaomi/mimo-v2.6-flash": {
       "name": "MiMo V2.6 Flash",
-      "family": "mimo",
+      "family": "mimo-flash",
       "released": "2026-09-22",
       "updated": "2026-09-22",
       "open_weights": true,
@@ -243,22 +385,16 @@
         "output": 131072
       },
       "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high",
-          "max"
-        ]
+        "mandatory": false
       },
       "provider_options": {
         "id": "mimo-v2.6-flash",
         "name": "MiMo-V2.6-Flash"
       },
       "price": {
-        "input": 0,
-        "output": 0
+        "input": 0.19656,
+        "output": 0.39312,
+        "cache_read": 0.0039312
       }
     },
     "zhipuai/glm-5.3": {
@@ -298,8 +434,9 @@
         "name": "GLM-5.3"
       },
       "price": {
-        "input": 0,
-        "output": 0
+        "input": 1.37592,
+        "output": 4.32432,
+        "cache_read": 0.029484
       }
     },
     "zhipuai/glm-5.3-flash": {
@@ -340,8 +477,9 @@
         "name": "GLM-5.3-Flash"
       },
       "price": {
-        "input": 0,
-        "output": 0
+        "input": 0.14742,
+        "output": 0.4914,
+        "cache_read": 0.029484
       }
     }
   }

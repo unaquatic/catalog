@@ -13,11 +13,11 @@
       "EVROC_API_KEY"
     ]
   },
-  "doc": "https://docs.evroc.com/products/think/overview.html",
+  "doc": "https://docs.evroc.com/products/think/think.html",
   "models": {
     "alibaba/qwen3-embedding-8b": {
       "name": "Qwen3 Embedding 8B",
-      "family": "qwen",
+      "family": "qwen-embedding",
       "type": "embedding",
       "released": "2025-06-05",
       "updated": "2025-06-05",
@@ -48,7 +48,7 @@
     },
     "alibaba/qwen3-reranker-4b": {
       "name": "Qwen3 Reranker 4B",
-      "family": "qwen",
+      "family": "qwen-reranker",
       "type": "reranking",
       "released": "2025-07-30",
       "updated": "2025-07-30",
@@ -278,7 +278,7 @@
       },
       "limit": {
         "context": 128000,
-        "output": 4096
+        "output": 128000
       },
       "provider_options": {
         "id": "nvidia/Llama-3.3-70B-Instruct-FP8",
@@ -292,8 +292,8 @@
     "mistral/mistral-medium-2604": {
       "name": "Mistral Medium 2604",
       "family": "mistral-medium",
-      "released": "2026-04-29",
-      "updated": "2026-04-29",
+      "released": "2026-04-28",
+      "updated": "2026-04-28",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -330,7 +330,7 @@
     },
     "mistral/voxtral-small-24b-2507": {
       "name": "Voxtral Small 24B 2507",
-      "family": "voxtral",
+      "family": "voxtral-transcribe",
       "type": "transcription",
       "released": "2025-03-01",
       "updated": "2025-03-01",
@@ -367,7 +367,7 @@
     },
     "moonshotai/kimi-k2.6": {
       "name": "Kimi K2.6",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2026-04-20",
       "updated": "2026-04-20",
       "knowledge": "2025-01",
@@ -496,7 +496,7 @@
       },
       "limit": {
         "context": 448,
-        "output": 4096
+        "output": 448
       },
       "provider_options": {
         "id": "openai/whisper-large-v3",
@@ -563,8 +563,8 @@
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
       "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
+      "released": "2026-06-16",
+      "updated": "2026-06-16",
       "open_weights": true,
       "capabilities": {
         "tools": true,

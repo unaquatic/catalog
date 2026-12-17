@@ -133,6 +133,65 @@
         "cache_write": 12.5
       }
     },
+    "anthropic/claude-fable-5-2": {
+      "name": "Claude Fable 5.2",
+      "family": "claude-fable",
+      "released": "2026-11-09",
+      "updated": "2026-11-09",
+      "knowledge": "2026-06",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_effort": "high"
+      },
+      "provider_options": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://api.vivgrid.com/v1",
+          "auth": {
+            "scheme": "header",
+            "header": "x-api-key"
+          },
+          "env": [
+            "VIVGRID_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 8.8,
+        "output": 44,
+        "cache_read": 0.22,
+        "cache_write": 11
+      }
+    },
     "anthropic/claude-haiku-5-5": {
       "name": "Claude Haiku 5.5",
       "family": "claude-haiku",
@@ -438,58 +497,6 @@
         "cache_write": 2.5
       }
     },
-    "deepseek/deepseek-v3.2": {
-      "name": "DeepSeek V3.2",
-      "family": "deepseek",
-      "released": "2025-12-01",
-      "updated": "2025-12-01",
-      "knowledge": "2024-07",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 128000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "deepseek-v3.2",
-        "name": "DeepSeek-V3.2",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://api.vivgrid.com/v1",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "VIVGRID_API_KEY"
-          ]
-        }
-      },
-      "price": {
-        "input": 0.28,
-        "output": 0.42,
-        "cache_read": 0.03
-      },
-      "status": "deprecated"
-    },
     "deepseek/deepseek-v4-flash-0731": {
       "name": "DeepSeek V4 Flash 0731",
       "family": "deepseek-flash",
@@ -548,7 +555,7 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek V4 Pro",
-      "family": "deepseek-thinking",
+      "family": "deepseek-pro",
       "released": "2026-04-24",
       "updated": "2026-04-24",
       "knowledge": "2025-05",
@@ -603,7 +610,7 @@
     },
     "deepseek/deepseek-v4-pro-0813": {
       "name": "DeepSeek V4 Pro 0813",
-      "family": "deepseek-thinking",
+      "family": "deepseek-pro",
       "released": "2026-08-13",
       "updated": "2026-08-22",
       "open_weights": true,
@@ -710,129 +717,6 @@
         "output": 1.23,
         "cache_read": 0.01
       }
-    },
-    "google/gemini-3.1-flash-lite-preview": {
-      "name": "Gemini 3.1 Flash Lite Preview",
-      "family": "gemini-flash-lite",
-      "released": "2026-03-03",
-      "updated": "2026-03-03",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video",
-          "audio",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gemini-3.1-flash-lite-preview",
-        "name": "Gemini 3.1 Flash Lite Preview",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://api.vivgrid.com/v1",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "VIVGRID_API_KEY"
-          ]
-        }
-      },
-      "price": {
-        "input": 0.25,
-        "output": 1.5,
-        "cache_read": 0.025,
-        "cache_write": 1
-      },
-      "status": "deprecated"
-    },
-    "google/gemini-3.1-pro-preview": {
-      "name": "Gemini 3.1 Pro Preview",
-      "family": "gemini-pro",
-      "released": "2026-02-19",
-      "updated": "2026-02-19",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video",
-          "audio",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gemini-3.1-pro-preview",
-        "name": "Gemini 3.1 Pro Preview",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://api.vivgrid.com/v1",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "VIVGRID_API_KEY"
-          ]
-        }
-      },
-      "price": {
-        "input": 3,
-        "output": 12,
-        "cache_read": 0.3,
-        "tiers": [
-          {
-            "above": 200000,
-            "input": 4,
-            "output": 18,
-            "cache_read": 0.4
-          }
-        ]
-      },
-      "status": "deprecated"
     },
     "google/gemini-3.7-flash": {
       "name": "Gemini 3.7 Flash",
@@ -941,9 +825,219 @@
         "cache_read": 0.15
       }
     },
+    "google/gemini-4-carbon": {
+      "name": "Gemini 4 Carbon",
+      "family": "gemini",
+      "released": "2026-11-10",
+      "updated": "2026-11-10",
+      "knowledge": "2026-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "provider_options": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "endpoint": {
+          "format": "openai-chat",
+          "api": "https://api.vivgrid.com/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "VIVGRID_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2
+      }
+    },
+    "google/gemini-4-hydrogen": {
+      "name": "Gemini 4 Hydrogen",
+      "family": "gemini",
+      "released": "2026-11-12",
+      "updated": "2026-11-12",
+      "knowledge": "2026-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen",
+        "endpoint": {
+          "format": "openai-chat",
+          "api": "https://api.vivgrid.com/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "VIVGRID_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.075
+      }
+    },
+    "google/gemini-4-neon": {
+      "name": "Gemini 4 Neon",
+      "family": "gemini",
+      "released": "2026-11-18",
+      "updated": "2026-11-18",
+      "knowledge": "2026-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "endpoint": {
+          "format": "openai-chat",
+          "api": "https://api.vivgrid.com/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "VIVGRID_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 3,
+        "output": 15,
+        "cache_read": 0.15
+      }
+    },
+    "meta/muse-ember-1.1": {
+      "name": "Muse Ember 1.1",
+      "family": "muse-ember",
+      "released": "2026-12-08",
+      "updated": "2026-12-08",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 524288
+      },
+      "reasoning": {
+        "efforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "muse-ember-1.1",
+        "name": "Muse Ember 1.1"
+      },
+      "price": {
+        "input": 0.077,
+        "output": 0.385,
+        "cache_read": 0.0022
+      }
+    },
     "moonshotai/kimi-k3": {
       "name": "Kimi K3",
-      "family": "kimi-k3",
+      "family": "kimi",
       "released": "2026-07-16",
       "updated": "2026-07-16",
       "open_weights": true,
@@ -963,7 +1057,7 @@
       },
       "limit": {
         "context": 1000000,
-        "output": 131072
+        "output": 128000
       },
       "reasoning": {},
       "provider_options": {
@@ -975,438 +1069,6 @@
         "output": 15,
         "cache_read": 0.3
       }
-    },
-    "openai/gpt-5-mini": {
-      "name": "GPT-5 Mini",
-      "family": "gpt-mini",
-      "released": "2025-08-07",
-      "updated": "2025-08-07",
-      "knowledge": "2024-05-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 272000,
-        "output": 128000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gpt-5-mini",
-        "name": "GPT-5 Mini",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://api.vivgrid.com/v1",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "VIVGRID_API_KEY"
-          ]
-        }
-      },
-      "price": {
-        "input": 0.25,
-        "output": 2,
-        "cache_read": 0.03
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-5.1-codex": {
-      "name": "GPT-5.1 Codex",
-      "family": "gpt-codex",
-      "released": "2025-11-13",
-      "updated": "2025-11-13",
-      "knowledge": "2024-09-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "gpt-5.1-codex",
-        "name": "GPT-5.1 Codex"
-      },
-      "price": {
-        "input": 1.25,
-        "output": 10,
-        "cache_read": 0.125
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-5.1-codex-max": {
-      "name": "GPT-5.1 Codex Max",
-      "family": "gpt-codex",
-      "released": "2025-11-13",
-      "updated": "2025-11-13",
-      "knowledge": "2024-09-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "gpt-5.1-codex-max",
-        "name": "GPT-5.1 Codex Max"
-      },
-      "price": {
-        "input": 1.25,
-        "output": 10,
-        "cache_read": 0.125
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-5.2-codex": {
-      "name": "GPT-5.2 Codex",
-      "family": "gpt-codex",
-      "released": "2025-12-11",
-      "updated": "2025-12-11",
-      "knowledge": "2025-08-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "gpt-5.2-codex",
-        "name": "GPT-5.2 Codex"
-      },
-      "price": {
-        "input": 1.75,
-        "output": 14,
-        "cache_read": 0.175
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-5.3-codex": {
-      "name": "GPT-5.3 Codex",
-      "family": "gpt-codex",
-      "released": "2026-02-05",
-      "updated": "2026-02-05",
-      "knowledge": "2025-08-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "gpt-5.3-codex",
-        "name": "GPT-5.3 Codex"
-      },
-      "price": {
-        "input": 1.75,
-        "output": 14,
-        "cache_read": 0.175
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-5.4": {
-      "name": "GPT-5.4",
-      "family": "gpt",
-      "released": "2026-03-05",
-      "updated": "2026-03-05",
-      "knowledge": "2025-08-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gpt-5.4",
-        "name": "GPT-5.4",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://api.vivgrid.com/v1",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "VIVGRID_API_KEY"
-          ]
-        }
-      },
-      "price": {
-        "input": 2.5,
-        "output": 15,
-        "cache_read": 0.25
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-5.4-mini": {
-      "name": "GPT-5.4 Mini",
-      "family": "gpt-mini",
-      "released": "2026-03-17",
-      "updated": "2026-03-17",
-      "knowledge": "2025-08-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gpt-5.4-mini",
-        "name": "GPT-5.4 Mini",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://api.vivgrid.com/v1",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "VIVGRID_API_KEY"
-          ]
-        }
-      },
-      "price": {
-        "input": 0.75,
-        "output": 4.5,
-        "cache_read": 0.075
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-5.4-nano": {
-      "name": "GPT-5.4 Nano",
-      "family": "gpt-nano",
-      "released": "2026-03-17",
-      "updated": "2026-03-17",
-      "knowledge": "2025-08-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gpt-5.4-nano",
-        "name": "GPT-5.4 Nano",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://api.vivgrid.com/v1",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "VIVGRID_API_KEY"
-          ]
-        }
-      },
-      "price": {
-        "input": 0.2,
-        "output": 1.25,
-        "cache_read": 0.02
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-5.5": {
-      "name": "GPT-5.5",
-      "family": "gpt",
-      "released": "2026-04-23",
-      "updated": "2026-04-23",
-      "knowledge": "2025-12-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1050000,
-        "input": 922000,
-        "output": 128000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gpt-5.5",
-        "name": "GPT-5.5",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://api.vivgrid.com/v1",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "VIVGRID_API_KEY"
-          ]
-        }
-      },
-      "price": {
-        "input": 5,
-        "output": 30,
-        "cache_read": 0.5,
-        "tiers": [
-          {
-            "above": 272000,
-            "input": 10,
-            "output": 45,
-            "cache_read": 1
-          }
-        ]
-      },
-      "status": "deprecated"
     },
     "openai/gpt-5.6-luna": {
       "name": "GPT-5.6 Luna",
@@ -1618,7 +1280,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -1675,7 +1337,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -1787,7 +1449,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -1833,8 +1495,171 @@
         ]
       }
     },
+    "openai/gpt-6.2-astra": {
+      "name": "GPT-6.2 Astra",
+      "family": "gpt-astra",
+      "released": "2026-11-17",
+      "updated": "2026-11-17",
+      "knowledge": "2026-05-18",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.2-astra",
+        "name": "GPT-6.2 Astra"
+      },
+      "price": {
+        "input": 8.8,
+        "output": 44,
+        "cache_read": 0.44,
+        "cache_write": 11,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 17.6,
+            "output": 66,
+            "cache_read": 0.88,
+            "cache_write": 22
+          }
+        ]
+      }
+    },
+    "openai/gpt-6.2-sol": {
+      "name": "GPT-6.2 Sol",
+      "family": "gpt-sol",
+      "released": "2026-11-17",
+      "updated": "2026-11-17",
+      "knowledge": "2026-06-01",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol"
+      },
+      "price": {
+        "input": 2.2,
+        "output": 11,
+        "cache_read": 0.11,
+        "cache_write": 2.75,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 4.4,
+            "output": 16.5,
+            "cache_read": 0.22,
+            "cache_write": 5.5
+          }
+        ]
+      }
+    },
+    "tencent/hy4-flash": {
+      "name": "Hy4 Flash",
+      "family": "hy-flash",
+      "released": "2026-11-16",
+      "updated": "2026-11-16",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 983040,
+        "output": 65536
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "high"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "hy4-flash",
+        "name": "Hy4 flash",
+        "endpoint": {
+          "format": "openai-chat",
+          "api": "https://api.vivgrid.com/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "VIVGRID_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache_read": 0.01
+      }
+    },
     "vivgrid/viv-fast": {
       "name": "Viv Fast",
+      "family": "viv",
       "released": "2026-09-21",
       "updated": "2026-09-21",
       "knowledge": "2026-09",
@@ -1872,58 +1697,6 @@
         "output": 0.4,
         "cache_read": 0.05
       }
-    },
-    "zhipuai/glm-5.2": {
-      "name": "GLM 5.2",
-      "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 128000
-      },
-      "reasoning": {
-        "efforts": [
-          "high",
-          "max"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "glm-5.2",
-        "name": "GLM-5.2",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://api.vivgrid.com/v1",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "VIVGRID_API_KEY"
-          ]
-        }
-      },
-      "price": {
-        "input": 1.2,
-        "output": 4.2,
-        "cache_read": 0.3
-      },
-      "status": "deprecated"
     },
     "zhipuai/glm-5.3": {
       "name": "GLM 5.3",
@@ -2030,6 +1803,59 @@
         "input": 0.15,
         "output": 0.5,
         "cache_read": 0.04
+      }
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm-5.4",
+        "name": "GLM-5.4",
+        "endpoint": {
+          "format": "openai-chat",
+          "api": "https://api.vivgrid.com/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "VIVGRID_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 1.2,
+        "output": 4.2,
+        "cache_read": 0.3
       }
     }
   }

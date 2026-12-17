@@ -1,0 +1,113 @@
+{
+  "id": "anonrouter",
+  "name": "AnonRouter",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.anonrouter.ai/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "ANONROUTER_API_KEY"
+    ]
+  },
+  "doc": "https://docs.anonrouter.ai/models",
+  "models": {
+    "deepseek/deepseek-v3": {
+      "name": "DeepSeek V3",
+      "family": "deepseek",
+      "released": "2024-12-26",
+      "updated": "2024-12-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 163840,
+        "output": 16384
+      },
+      "provider_options": {
+        "id": "deepseek/deepseek-v3",
+        "name": "DeepSeek-V3"
+      },
+      "price": {
+        "input": 0.37,
+        "output": 1.025
+      }
+    },
+    "google/gemma-3-12b-it": {
+      "name": "Gemma 3 12B IT",
+      "family": "gemma",
+      "released": "2025-03-12",
+      "updated": "2025-03-12",
+      "knowledge": "2024-08",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 16384
+      },
+      "provider_options": {
+        "id": "google/gemma-3-12b-it",
+        "name": "Gemma 3 12B IT"
+      },
+      "price": {
+        "input": 0.058,
+        "output": 0.173
+      }
+    },
+    "google/gemma-3-27b-it": {
+      "name": "Gemma 3 27B IT",
+      "family": "gemma",
+      "released": "2025-03-12",
+      "updated": "2025-03-12",
+      "knowledge": "2024-08",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 16384
+      },
+      "provider_options": {
+        "id": "google/gemma-3-27b-it",
+        "name": "Gemma 3 27B IT"
+      },
+      "price": {
+        "input": 0.092,
+        "output": 0.184
+      }
+    }
+  }
+}

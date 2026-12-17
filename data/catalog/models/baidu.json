@@ -3,6 +3,7 @@
     "id": "baidu/cobuddy",
     "lab": "baidu",
     "name": "CoBuddy",
+    "family": "cobuddy",
     "released": "2026-05-06",
     "updated": "2026-05-06",
     "open_weights": false,
@@ -57,9 +58,7 @@
         "url": "https://huggingface.co/baidu/ERNIE-4.5-21B-A3B-PT"
       }
     ],
-    "providers": [
-      "novita-ai"
-    ]
+    "providers": []
   },
   "baidu/ernie-4.5-21b-a3b-thinking": {
     "id": "baidu/ernie-4.5-21b-a3b-thinking",
@@ -121,9 +120,7 @@
         "url": "https://huggingface.co/baidu/ERNIE-4.5-300B-A47B-Paddle"
       }
     ],
-    "providers": [
-      "jiekou"
-    ]
+    "providers": []
   },
   "baidu/ernie-4.5-vl-424b-a47b": {
     "id": "baidu/ernie-4.5-vl-424b-a47b",
@@ -151,39 +148,13 @@
       "context": 123000,
       "output": 16000
     },
-    "providers": [
-      "jiekou"
-    ]
-  },
-  "baidu/ernie-5.0-thinking-preview": {
-    "id": "baidu/ernie-5.0-thinking-preview",
-    "lab": "baidu",
-    "name": "ERNIE 5.0 Thinking Preview",
-    "released": "2026-01-22",
-    "updated": "2026-01-22",
-    "knowledge": "2025-01-01",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "temperature": true,
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 64000
-    },
-    "providers": [
-      "zenmux"
-    ]
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/baidu/ERNIE-4.5-VL-424B-A47B-PT"
+      }
+    ],
+    "providers": []
   },
   "baidu/ernie-5.5-flash-preview": {
     "id": "baidu/ernie-5.5-flash-preview",
@@ -212,6 +183,9 @@
     },
     "providers": [
       "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "nano-gpt",
       "openrouter"
     ]
   },
@@ -242,6 +216,7 @@
     },
     "providers": [
       "kilo",
+      "nano-gpt",
       "openrouter"
     ]
   }

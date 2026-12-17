@@ -15,6 +15,37 @@
   },
   "doc": "https://docs.z.ai/guides/overview/pricing",
   "models": {
+    "zhipuai/glm-4-32b-0414-128k": {
+      "name": "GLM 4 32B 0414 128K",
+      "family": "glm",
+      "released": "2025-04-14",
+      "updated": "2025-04-14",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 128000,
+        "output": 16384
+      },
+      "provider_options": {
+        "id": "glm-4-32b-0414-128k",
+        "name": "GLM-4-32B-0414-128K"
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.1
+      }
+    },
     "zhipuai/glm-4.5": {
       "name": "GLM 4.5",
       "family": "glm",
@@ -134,7 +165,7 @@
     },
     "zhipuai/glm-4.5v": {
       "name": "GLM 4.5V",
-      "family": "glm",
+      "family": "glmv",
       "released": "2025-08-11",
       "updated": "2025-08-11",
       "knowledge": "2025-04",
@@ -192,7 +223,7 @@
         ]
       },
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -214,7 +245,7 @@
     },
     "zhipuai/glm-4.6v": {
       "name": "GLM 4.6V",
-      "family": "glm",
+      "family": "glmv",
       "released": "2025-12-08",
       "updated": "2025-12-08",
       "knowledge": "2025-04",
@@ -233,7 +264,7 @@
         ]
       },
       "limit": {
-        "context": 128000,
+        "context": 131072,
         "output": 32768
       },
       "reasoning": {
@@ -255,7 +286,7 @@
     },
     "zhipuai/glm-4.6v-flash": {
       "name": "GLM 4.6V Flash",
-      "family": "glm-flash",
+      "family": "glmv-flash",
       "released": "2025-12-08",
       "updated": "2025-12-08",
       "open_weights": true,
@@ -273,7 +304,7 @@
         ]
       },
       "limit": {
-        "context": 128000,
+        "context": 131072,
         "output": 32768
       },
       "reasoning": {
@@ -312,7 +343,7 @@
         ]
       },
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -351,7 +382,7 @@
         ]
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -390,7 +421,7 @@
         ]
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -428,7 +459,7 @@
         ]
       },
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -450,9 +481,9 @@
     },
     "zhipuai/glm-5-turbo": {
       "name": "GLM 5 Turbo",
-      "family": "glm",
-      "released": "2026-03-16",
-      "updated": "2026-03-16",
+      "family": "glm-turbo",
+      "released": "2026-03-15",
+      "updated": "2026-03-15",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -467,7 +498,7 @@
         ]
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -506,7 +537,7 @@
         ]
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -529,8 +560,8 @@
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
       "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
+      "released": "2026-06-16",
+      "updated": "2026-06-16",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -657,16 +688,151 @@
         "output": 0.5,
         "cache_read": 0.03,
         "cache_write": 0
+      }
+    },
+    "zhipuai/glm-5.3-flashx": {
+      "name": "GLM 5.3 FlashX",
+      "family": "glm-flash",
+      "released": "2026-09-18",
+      "updated": "2026-09-18",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
       },
-      "aliases": [
-        "glm-5.3-flashx"
-      ]
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm-5.3-flashx",
+        "name": "GLM-5.3-FlashX"
+      },
+      "price": {
+        "input": 0.37,
+        "output": 1.25,
+        "cache_read": 0.075,
+        "cache_write": 0
+      }
+    },
+    "zhipuai/glm-5.3-flashx-legal": {
+      "name": "GLM 5.3 FlashX Legal",
+      "family": "glm-flash-legal",
+      "released": "2026-11-02",
+      "updated": "2026-11-02",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm-5.3-flashx-legal",
+        "name": "GLM-5.3-FlashX-Legal"
+      },
+      "price": {
+        "input": 0.37,
+        "output": 1.25,
+        "cache_read": 0.075,
+        "cache_write": 0
+      }
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm-5.4",
+        "name": "GLM-5.4"
+      },
+      "price": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26,
+        "cache_write": 0
+      }
     },
     "zhipuai/glm-5v-turbo": {
       "name": "GLM 5V Turbo",
-      "family": "glm",
-      "released": "2026-04-01",
-      "updated": "2026-04-01",
+      "family": "glmv-turbo",
+      "released": "2026-04-02",
+      "updated": "2026-04-02",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -683,7 +849,7 @@
         ]
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {

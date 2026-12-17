@@ -100,7 +100,7 @@
     },
     "alibaba/qwen3.8-flash": {
       "name": "Qwen3.8 Flash",
-      "family": "qwen",
+      "family": "qwen-flash",
       "released": "2026-08-26",
       "updated": "2026-08-26",
       "open_weights": false,
@@ -143,7 +143,7 @@
     },
     "alibaba/qwen3.8-max-preview": {
       "name": "Qwen3.8 Max Preview",
-      "family": "qwen",
+      "family": "qwen-max",
       "released": "2026-07-19",
       "updated": "2026-07-19",
       "open_weights": false,
@@ -163,7 +163,16 @@
         "context": 1000000,
         "output": 65536
       },
-      "reasoning": {},
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "provider_options": {
         "id": "qwen3.8-max",
         "name": "Qwen3.8 Max Preview"
@@ -174,9 +183,133 @@
         "cache_read": 0.25
       }
     },
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 256000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "qwen4-35b-a3b",
+        "name": "Qwen4 35B-A3B"
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.4,
+        "cache_read": 0.003
+      }
+    },
+    "alibaba/qwen4-max": {
+      "name": "Qwen4 Max",
+      "family": "qwen-max",
+      "released": "2026-11-16",
+      "updated": "2026-11-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "qwen4-max",
+        "name": "Qwen4 Max"
+      },
+      "price": {
+        "input": 1.5,
+        "output": 4.5,
+        "cache_read": 0.075
+      }
+    },
+    "amazon/ergo-1.0": {
+      "name": "Ergo 1.0",
+      "family": "ergo",
+      "released": "2026-12-01",
+      "updated": "2026-12-01",
+      "knowledge": "2026-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "ergo-1.0",
+        "name": "Ergo 1.0"
+      },
+      "price": {
+        "input": 1.2,
+        "output": 3.6,
+        "cache_read": 0.06
+      }
+    },
     "deepseek/deepseek-v4-pro-0813": {
       "name": "DeepSeek V4 Pro 0813",
-      "family": "deepseek-thinking",
+      "family": "deepseek-pro",
       "released": "2026-08-13",
       "updated": "2026-08-22",
       "open_weights": true,
@@ -254,6 +387,84 @@
         "cache_read": 0.03
       }
     },
+    "deepseek/deepseek-v4.1-flash-1017-economy": {
+      "name": "DeepSeek V4.1 Flash 1017 Economy",
+      "released": "1970-01-01",
+      "updated": "2026-11-14",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-v4.1-flash-1017-economy",
+        "name": "DeepSeek V4.1 Flash 1017 (Economy)"
+      },
+      "price": {
+        "input": 0.2,
+        "output": 0.6,
+        "cache_read": 0.01
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.35,
+        "output": 1.4,
+        "cache_read": 0.01
+      }
+    },
     "google/gemma-4-26b-a4b-it": {
       "name": "Gemma 4 26B A4B IT",
       "family": "gemma",
@@ -276,7 +487,13 @@
         "context": 256000,
         "output": 25600
       },
-      "reasoning": {},
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
       "provider_options": {
         "id": "gemma-4-26b-a4b-it",
         "name": "Gemma 4 26B A4B IT"
@@ -342,9 +559,9 @@
         "name": "Prism Core"
       },
       "price": {
-        "input": 1.52432,
-        "output": 4.79072,
-        "cache_read": 0.283088
+        "input": 1.7,
+        "output": 5,
+        "cache_read": 0.16
       }
     },
     "hyper/prism-flash": {
@@ -379,7 +596,7 @@
     },
     "meta/muse-spark-open": {
       "name": "Muse Spark Open",
-      "family": "muse",
+      "family": "muse-spark",
       "released": "2026-10-15",
       "updated": "2026-10-15",
       "knowledge": "2026-01-04",
@@ -420,7 +637,7 @@
     },
     "minimax/minimax-m3": {
       "name": "MiniMax M3",
-      "family": "minimax",
+      "family": "minimax-m",
       "released": "2026-06-01",
       "updated": "2026-06-01",
       "open_weights": true,
@@ -459,7 +676,7 @@
     },
     "moonshotai/kimi-k3": {
       "name": "Kimi K3",
-      "family": "kimi-k3",
+      "family": "kimi",
       "released": "2026-07-16",
       "updated": "2026-07-16",
       "open_weights": true,
@@ -499,7 +716,7 @@
     },
     "moonshotai/kimi-k3.1-pro": {
       "name": "Kimi K3.1 Pro",
-      "family": "kimi-k3",
+      "family": "kimi-pro",
       "released": "2026-10-23",
       "updated": "2026-10-23",
       "open_weights": true,
@@ -536,6 +753,43 @@
         "cache_read": 0.22
       }
     },
+    "moonshotai/kimi-k3.1-pro-economy": {
+      "name": "Kimi K3.1 Pro Economy",
+      "released": "1970-01-01",
+      "updated": "2026-12-11",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "kimi-k3.1-pro-economy",
+        "name": "Kimi K3.1 Pro (Economy)"
+      },
+      "price": {
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
+      }
+    },
     "openai/gpt-oss-120b": {
       "name": "GPT OSS 120B",
       "family": "gpt-oss",
@@ -560,10 +814,15 @@
         "output": 13107
       },
       "reasoning": {
+        "mandatory": false,
         "efforts": [
+          "none",
+          "minimal",
           "low",
           "medium",
-          "high"
+          "high",
+          "xhigh",
+          "max"
         ]
       },
       "provider_options": {
@@ -574,45 +833,6 @@
         "input": 0.178,
         "output": 0.68,
         "cache_read": 0.089
-      }
-    },
-    "thinkingmachines/inkling": {
-      "name": "Inkling",
-      "family": "ling",
-      "released": "2026-07-15",
-      "updated": "2026-07-15",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 65536
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "inkling",
-        "name": "Inkling"
-      },
-      "price": {
-        "input": 1.0888,
-        "output": 4.40964,
-        "cache_read": 0.185096
       }
     },
     "zhipuai/glm-5.3": {
@@ -692,6 +912,83 @@
         "input": 0.16332,
         "output": 0.5444,
         "cache_read": 0.031575
+      }
+    },
+    "zhipuai/glm-5.3-flash-economy": {
+      "name": "GLM 5.3 Flash Economy",
+      "released": "1970-01-01",
+      "updated": "2026-12-11",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "glm-5.3-flash-economy",
+        "name": "GLM 5.3 Flash (Economy)"
+      },
+      "price": {
+        "input": 0.065,
+        "output": 0.21,
+        "cache_read": 0.0125
+      }
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "glm-5.4",
+        "name": "GLM-5.4"
+      },
+      "price": {
+        "input": 1.7,
+        "output": 5,
+        "cache_read": 0.16
       }
     }
   }

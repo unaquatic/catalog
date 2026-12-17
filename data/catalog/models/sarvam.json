@@ -23,71 +23,16 @@
       "context": 131072,
       "output": 131072
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/sarvamai/sarvam-105b"
+      }
+    ],
     "providers": [
       "fastrouter",
       "nano-gpt",
       "sarvam"
     ]
-  },
-  "sarvam/sarvam-30b": {
-    "id": "sarvam/sarvam-30b",
-    "lab": "sarvam",
-    "name": "Sarvam 30B",
-    "family": "sarvam",
-    "released": "2026-02-18",
-    "updated": "2026-02-18",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 128000
-    },
-    "providers": [
-      "sarvam"
-    ]
-  },
-  "sarvam/sarvam-m": {
-    "id": "sarvam/sarvam-m",
-    "lab": "sarvam",
-    "name": "Sarvam M",
-    "family": "sarvam",
-    "released": "2025-05-20",
-    "updated": "2025-05-20",
-    "open_weights": true,
-    "license": "Apache 2.0",
-    "reasoning": true,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "output": 32768
-    },
-    "weights": [
-      {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/sarvamai/sarvam-m"
-      }
-    ],
-    "providers": []
   }
 }

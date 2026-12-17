@@ -1,0 +1,49 @@
+{
+  "id": "meragpt",
+  "name": "meraGPT",
+  "kind": "lab",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://meragpt.com/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "MERAGPT_API_KEY"
+    ]
+  },
+  "doc": "https://meragpt.com/docs/models",
+  "models": {
+    "meragpt/restyler-1": {
+      "name": "Restyler 1",
+      "family": "restyler",
+      "released": "2026-09-02",
+      "updated": "2026-09-02",
+      "open_weights": false,
+      "capabilities": {
+        "tools": false,
+        "attachments": false,
+        "temperature": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 4096,
+        "output": 2048
+      },
+      "provider_options": {
+        "id": "restyler-1",
+        "name": "Restyler 1"
+      },
+      "price": {
+        "input": 0.04,
+        "output": 0.16
+      }
+    }
+  }
+}

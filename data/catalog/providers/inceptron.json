@@ -15,20 +15,21 @@
   },
   "doc": "https://docs.inceptron.io",
   "models": {
-    "deepseek/deepseek-v4-flash-0731": {
-      "name": "DeepSeek V4 Flash 0731",
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
       "family": "deepseek-flash",
-      "released": "2026-07-31",
-      "updated": "2026-07-31",
+      "released": "2026-10-17",
+      "updated": "2026-10-17",
       "knowledge": "2025-05",
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": false,
+        "attachments": true,
         "structured_output": true,
         "temperature": true,
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "text"
@@ -40,7 +41,9 @@
       },
       "reasoning": {
         "efforts": [
+          "low",
           "high",
+          "xhigh",
           "max"
         ]
       },
@@ -48,19 +51,19 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
-        "name": "DeepSeek V4 Flash 0731"
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017"
       },
       "price": {
-        "input": 0.13,
-        "output": 0.495,
-        "cache_read": 0.027,
+        "input": 0.15,
+        "output": 0.8,
+        "cache_read": 0.006,
         "cache_write": 0
       }
     },
     "moonshotai/kimi-k2.6": {
       "name": "Kimi K2.6",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2026-04-20",
       "updated": "2026-04-20",
       "knowledge": "2025-01",
@@ -91,15 +94,15 @@
         "name": "Kimi K2.6"
       },
       "price": {
-        "input": 0.7995,
-        "output": 3.75,
-        "cache_read": 0.156,
+        "input": 0.7695,
+        "output": 3.5,
+        "cache_read": 0.16,
         "cache_write": 0
       }
     },
     "moonshotai/kimi-k2.7-code": {
       "name": "Kimi K2.7 Code",
-      "family": "kimi-k2",
+      "family": "kimi-code",
       "released": "2026-06-12",
       "updated": "2026-06-12",
       "knowledge": "2025-01",
@@ -130,51 +133,9 @@
         "name": "Kimi K2.7 Code"
       },
       "price": {
-        "input": 0.6,
+        "input": 0.63,
         "output": 3.5,
-        "cache_read": 0.16,
-        "cache_write": 0
-      }
-    },
-    "zhipuai/glm-5.2": {
-      "name": "GLM 5.2",
-      "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 1048576
-      },
-      "reasoning": {
-        "efforts": [
-          "high",
-          "max"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "zai-org/GLM-5.2",
-        "name": "GLM 5.2"
-      },
-      "price": {
-        "input": 1.4,
-        "output": 4.4,
-        "cache_read": 0.26,
+        "cache_read": 0.15,
         "cache_write": 0
       }
     },
@@ -215,9 +176,9 @@
         "name": "GLM 5.3"
       },
       "price": {
-        "input": 1,
-        "output": 4.9,
-        "cache_read": 0.14,
+        "input": 0.8,
+        "output": 2.665,
+        "cache_read": 0.0974,
         "cache_write": 0
       }
     },
@@ -258,8 +219,8 @@
         "name": "GLM 5.3 Flash"
       },
       "price": {
-        "input": 0.175,
-        "output": 0.45,
+        "input": 0.13,
+        "output": 0.5,
         "cache_read": 0.03,
         "cache_write": 0
       }

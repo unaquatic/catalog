@@ -3,6 +3,7 @@
     "id": "aion-labs/aion-2.0",
     "lab": "aion-labs",
     "name": "Aion 2.0",
+    "family": "aion",
     "released": "2025-12-21",
     "updated": "2025-12-21",
     "open_weights": false,
@@ -32,6 +33,7 @@
     "id": "aion-labs/aion-3.0",
     "lab": "aion-labs",
     "name": "Aion 3.0",
+    "family": "aion",
     "released": "2026-05-05",
     "updated": "2026-05-05",
     "open_weights": false,
@@ -61,6 +63,7 @@
     "id": "aion-labs/aion-3.0-mini",
     "lab": "aion-labs",
     "name": "Aion 3.0 Mini",
+    "family": "aion-mini",
     "released": "2026-05-14",
     "updated": "2026-05-14",
     "open_weights": false,
@@ -90,6 +93,7 @@
     "id": "aion-labs/aion-3.5",
     "lab": "aion-labs",
     "name": "Aion 3.5",
+    "family": "aion",
     "released": "2026-09-23",
     "updated": "2026-09-23",
     "open_weights": false,
@@ -120,6 +124,7 @@
     "id": "aion-labs/aion-3.5-mini",
     "lab": "aion-labs",
     "name": "Aion 3.5 Mini",
+    "family": "aion",
     "released": "2026-09-23",
     "updated": "2026-09-23",
     "open_weights": false,
@@ -150,7 +155,7 @@
     "id": "aion-labs/aion-rp-llama-3.1-8b",
     "lab": "aion-labs",
     "name": "Aion RP Llama 3.1 8B",
-    "family": "llama",
+    "family": "aion-rp",
     "released": "2025-02-04",
     "updated": "2025-02-04",
     "knowledge": "2023-12-31",
@@ -171,6 +176,12 @@
       "context": 32768,
       "output": 29491
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/aion-labs/Aion-RP-Llama-3.1-8B"
+      }
+    ],
     "providers": [
       "aimlapi",
       "kilo",

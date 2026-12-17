@@ -15,9 +15,42 @@
   },
   "doc": "https://platform.stepfun.com/docs/zh/overview/concept",
   "models": {
+    "stepfun/step-1o-turbo-vision": {
+      "name": "Step 1o Turbo Vision",
+      "family": "step-vision",
+      "released": "2025-01-21",
+      "updated": "2025-01-21",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "provider_options": {
+        "id": "step-1o-turbo-vision",
+        "name": "Step-1o Turbo Vision"
+      },
+      "price": {
+        "input": 0.37429,
+        "output": 1.1977,
+        "cache_read": 0.074858
+      }
+    },
     "stepfun/step-3.5-flash": {
       "name": "Step 3.5 Flash",
-      "family": "step",
+      "family": "step-flash",
       "released": "2026-01-29",
       "updated": "2026-02-13",
       "knowledge": "2025-01",
@@ -60,11 +93,11 @@
     },
     "stepfun/step-3.5-flash-2603": {
       "name": "Step 3.5 Flash 2603",
-      "family": "step",
+      "family": "step-flash",
       "released": "2026-04-02",
       "updated": "2026-04-02",
       "knowledge": "2025-01",
-      "open_weights": true,
+      "open_weights": false,
       "capabilities": {
         "tools": true,
         "attachments": false,
@@ -103,6 +136,7 @@
     },
     "stepfun/step-3.7-flash": {
       "name": "Step 3.7 Flash",
+      "family": "step-flash",
       "released": "2026-05-29",
       "updated": "2026-05-29",
       "knowledge": "2026-03-01",
@@ -146,8 +180,56 @@
         "cache_read": 0.04035
       }
     },
+    "stepfun/step-5": {
+      "name": "Step 5",
+      "family": "step",
+      "released": "2026-12-01",
+      "updated": "2026-12-01",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "input": 1000000,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "step-5",
+        "name": "Step 5"
+      },
+      "price": {
+        "input": 1.05043,
+        "output": 3.00124,
+        "cache_read": 0.10504
+      }
+    },
     "stepfun/step-5-preview": {
       "name": "Step 5 Preview",
+      "family": "step",
       "released": "2026-09-16",
       "updated": "2026-09-20",
       "open_weights": true,
@@ -192,7 +274,7 @@
     },
     "stepfun/step-tts-2": {
       "name": "Step TTS 2",
-      "family": "step",
+      "family": "step-tts",
       "type": "speech",
       "released": "2026-03-01",
       "updated": "2026-07-02",
@@ -225,11 +307,12 @@
             "STEPFUN_API_KEY"
           ]
         }
-      }
+      },
+      "status": "deprecated"
     },
     "stepfun/stepaudio-2.5-asr": {
       "name": "StepAudio 2.5 ASR",
-      "family": "step",
+      "family": "step-asr",
       "type": "transcription",
       "released": "2026-04-24",
       "updated": "2026-07-02",
@@ -264,9 +347,41 @@
         }
       }
     },
+    "stepfun/stepaudio-2.5-chat": {
+      "name": "StepAudio 2.5 Chat",
+      "family": "step-audio",
+      "released": "2026-05-09",
+      "updated": "2026-05-09",
+      "open_weights": false,
+      "capabilities": {
+        "tools": false,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "provider_options": {
+        "id": "stepaudio-2.5-chat",
+        "name": "StepAudio 2.5 Chat"
+      },
+      "price": {
+        "input": 1.9463,
+        "output": 4.7909,
+        "cache_read": 0.44915
+      }
+    },
     "stepfun/stepaudio-2.5-tts": {
       "name": "StepAudio 2.5 TTS",
-      "family": "step",
+      "family": "step-tts",
       "type": "speech",
       "released": "2026-04-16",
       "updated": "2026-07-02",

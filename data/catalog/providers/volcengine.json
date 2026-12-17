@@ -15,243 +15,9 @@
   },
   "doc": "https://www.volcengine.com/docs/82379/1330310",
   "models": {
-    "bytedance-seed/seed-1-6": {
-      "name": "Seed 1.6",
-      "family": "seed",
-      "released": "2025-10-15",
-      "updated": "2025-10-15",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 256000,
-        "output": 64000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "doubao-seed-1-6-251015",
-        "name": "Seed 1.6"
-      },
-      "price": {
-        "input": 0.11875,
-        "output": 1.18747,
-        "cache_read": 0.02375,
-        "tiers": [
-          {
-            "above": 32000,
-            "input": 0.17812,
-            "output": 2.37494,
-            "cache_read": 0.02375
-          },
-          {
-            "above": 128000,
-            "input": 0.35624,
-            "output": 3.56241,
-            "cache_read": 0.02375
-          }
-        ]
-      },
-      "status": "deprecated"
-    },
-    "bytedance-seed/seed-1-6-flash": {
-      "name": "Seed 1.6 Flash",
-      "family": "seed",
-      "released": "2025-08-28",
-      "updated": "2025-08-28",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 256000,
-        "output": 32000
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "doubao-seed-1-6-flash-250828",
-        "name": "Seed 1.6 Flash"
-      },
-      "price": {
-        "input": 0.02227,
-        "output": 0.22265,
-        "cache_read": 0.00445,
-        "tiers": [
-          {
-            "above": 32000,
-            "input": 0.04453,
-            "output": 0.4453,
-            "cache_read": 0.00445
-          },
-          {
-            "above": 128000,
-            "input": 0.08906,
-            "output": 0.8906,
-            "cache_read": 0.00445
-          }
-        ]
-      },
-      "status": "deprecated"
-    },
-    "bytedance-seed/seed-1-6-vision": {
-      "name": "Seed 1.6 Vision",
-      "family": "seed",
-      "released": "2025-08-15",
-      "updated": "2025-08-15",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 256000,
-        "output": 32000
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "doubao-seed-1-6-vision-250815",
-        "name": "Seed 1.6 Vision"
-      },
-      "price": {
-        "input": 0.11875,
-        "output": 1.18747,
-        "cache_read": 0.02375,
-        "tiers": [
-          {
-            "above": 32000,
-            "input": 0.17812,
-            "output": 2.37494,
-            "cache_read": 0.02375
-          },
-          {
-            "above": 128000,
-            "input": 0.35624,
-            "output": 3.56241,
-            "cache_read": 0.02375
-          }
-        ]
-      },
-      "status": "deprecated"
-    },
-    "bytedance-seed/seed-1-8": {
-      "name": "Seed 1.8",
-      "family": "seed",
-      "released": "2025-12-28",
-      "updated": "2025-12-28",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 256000,
-        "output": 64000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "minimal",
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "doubao-seed-1-8-251228",
-        "name": "Seed 1.8"
-      },
-      "price": {
-        "input": 0.11875,
-        "output": 1.18747,
-        "cache_read": 0.02375,
-        "tiers": [
-          {
-            "above": 32000,
-            "input": 0.17812,
-            "output": 2.37494,
-            "cache_read": 0.02375
-          },
-          {
-            "above": 128000,
-            "input": 0.35624,
-            "output": 3.56241,
-            "cache_read": 0.02375
-          }
-        ]
-      },
-      "status": "deprecated"
-    },
-    "bytedance-seed/seed-2.0-code": {
-      "name": "Seed 2.0 Code",
-      "family": "seed",
+    "bytedance-seed/seed-2.0-lite": {
+      "name": "Seed 2.0 Lite",
+      "family": "seed-lite",
       "released": "2026-02-14",
       "updated": "2026-02-14",
       "open_weights": false,
@@ -263,7 +29,9 @@
         "input": [
           "text",
           "image",
-          "video"
+          "audio",
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
@@ -271,82 +39,16 @@
       },
       "limit": {
         "context": 262144,
+        "input": 229376,
         "output": 131072
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
-          "minimal",
           "low",
           "medium",
-          "high",
-          "xhigh",
-          "max"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "doubao-seed-2-0-code-preview-260215",
-        "name": "Seed 2.0 Code"
-      },
-      "price": {
-        "input": 0.47499,
-        "output": 2.37494,
-        "cache_read": 0.095,
-        "tiers": [
-          {
-            "above": 32000,
-            "input": 0.71248,
-            "output": 3.56241,
-            "cache_read": 0.1425
-          },
-          {
-            "above": 128000,
-            "input": 1.42496,
-            "output": 7.12482,
-            "cache_read": 0.28499
-          }
-        ]
-      },
-      "status": "deprecated"
-    },
-    "bytedance-seed/seed-2.0-lite": {
-      "name": "Seed 2.0 Lite",
-      "family": "seed",
-      "released": "2026-02-14",
-      "updated": "2026-02-14",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 256000,
-        "output": 131072
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "minimal",
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
+          "high"
         ]
       },
       "interleaved": {
@@ -360,15 +62,16 @@
         "input": 0.08906,
         "output": 0.53436,
         "cache_read": 0.01781,
+        "input_audio": 1.3359,
         "tiers": [
           {
-            "above": 32000,
+            "above": 32768,
             "input": 0.13359,
             "output": 0.80154,
             "cache_read": 0.02672
           },
           {
-            "above": 128000,
+            "above": 131072,
             "input": 0.26718,
             "output": 1.60308,
             "cache_read": 0.05344
@@ -378,7 +81,7 @@
     },
     "bytedance-seed/seed-2.0-mini": {
       "name": "Seed 2.0 Mini",
-      "family": "seed",
+      "family": "seed-mini",
       "released": "2026-02-14",
       "updated": "2026-02-14",
       "open_weights": false,
@@ -390,26 +93,26 @@
         "input": [
           "text",
           "image",
-          "video"
+          "audio",
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 256000,
+        "context": 262144,
+        "input": 229376,
         "output": 131072
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
-          "minimal",
           "low",
           "medium",
-          "high",
-          "xhigh",
-          "max"
+          "high"
         ]
       },
       "interleaved": {
@@ -423,15 +126,16 @@
         "input": 0.02969,
         "output": 0.29687,
         "cache_read": 0.00594,
+        "input_audio": 0.4453,
         "tiers": [
           {
-            "above": 32000,
+            "above": 32768,
             "input": 0.05937,
             "output": 0.59374,
             "cache_read": 0.01187
           },
           {
-            "above": 128000,
+            "above": 131072,
             "input": 0.11875,
             "output": 1.18747,
             "cache_read": 0.02375
@@ -441,7 +145,7 @@
     },
     "bytedance-seed/seed-2.0-pro": {
       "name": "Seed 2.0 Pro",
-      "family": "seed",
+      "family": "seed-pro",
       "released": "2026-02-14",
       "updated": "2026-02-14",
       "open_weights": false,
@@ -453,26 +157,25 @@
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 256000,
-        "output": 128000
+        "context": 262144,
+        "input": 229376,
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
-          "minimal",
           "low",
           "medium",
-          "high",
-          "xhigh",
-          "max"
+          "high"
         ]
       },
       "interleaved": {
@@ -488,13 +191,13 @@
         "cache_read": 0.095,
         "tiers": [
           {
-            "above": 32000,
+            "above": 32768,
             "input": 0.71248,
             "output": 3.56241,
             "cache_read": 0.1425
           },
           {
-            "above": 128000,
+            "above": 131072,
             "input": 1.42496,
             "output": 7.12482,
             "cache_read": 0.28499
@@ -503,9 +206,59 @@
       },
       "status": "deprecated"
     },
+    "bytedance-seed/seed-2.1-lite": {
+      "name": "Seed 2.1 Lite",
+      "family": "seed-lite",
+      "released": "2026-09-15",
+      "updated": "2026-09-15",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "doubao-seed-2-1-lite-260915",
+        "name": "Seed 2.1 Lite"
+      },
+      "price": {
+        "input": 0.11977,
+        "output": 0.40423,
+        "cache_read": 0.02395,
+        "input_audio": 1.7966
+      }
+    },
     "bytedance-seed/seed-2.1-pro": {
       "name": "Seed 2.1 Pro",
-      "family": "seed",
+      "family": "seed-pro",
       "released": "2026-06-23",
       "updated": "2026-06-23",
       "open_weights": false,
@@ -517,26 +270,25 @@
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 256000,
-        "output": 256000
+        "context": 262144,
+        "input": 262144,
+        "output": 262144
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
-          "minimal",
           "low",
           "medium",
-          "high",
-          "xhigh",
-          "max"
+          "high"
         ]
       },
       "interleaved": {
@@ -550,11 +302,14 @@
         "input": 0.8906,
         "output": 4.45301,
         "cache_read": 0.17812
-      }
+      },
+      "aliases": [
+        "doubao-seed-2-1-pro-260915"
+      ]
     },
     "bytedance-seed/seed-2.1-turbo": {
       "name": "Seed 2.1 Turbo",
-      "family": "seed",
+      "family": "seed-turbo",
       "released": "2026-06-23",
       "updated": "2026-06-23",
       "open_weights": false,
@@ -566,26 +321,24 @@
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 256000,
-        "output": 256000
+        "context": 262144,
+        "output": 262144
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
-          "minimal",
           "low",
           "medium",
-          "high",
-          "xhigh",
-          "max"
+          "high"
         ]
       },
       "interleaved": {
@@ -599,6 +352,55 @@
         "input": 0.4453,
         "output": 2.22651,
         "cache_read": 0.08906
+      }
+    },
+    "bytedance-seed/seed-2.2-turbo": {
+      "name": "Seed 2.2 Turbo",
+      "family": "seed-turbo",
+      "released": "2026-12-15",
+      "updated": "2026-12-15",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "doubao-seed-2-2-turbo-261215",
+        "name": "Seed 2.2 Turbo"
+      },
+      "price": {
+        "input": 0.44765,
+        "output": 2.23823,
+        "cache_read": 0.02238,
+        "input_audio": 6.71468
       }
     },
     "bytedance-seed/seed-character": {
@@ -615,22 +417,24 @@
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 256000,
-        "output": 256000
+        "context": 131072,
+        "input": 131072,
+        "output": 32768
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
-          "minimal",
           "low",
+          "medium",
           "high"
         ]
       },
@@ -647,7 +451,7 @@
         "cache_read": 0.02375,
         "tiers": [
           {
-            "above": 32000,
+            "above": 32768,
             "input": 0.17812,
             "output": 0.8906,
             "cache_read": 0.02375
@@ -659,7 +463,7 @@
       "name": "Seed Evolving",
       "family": "seed",
       "released": "2026-06-23",
-      "updated": "2026-06-23",
+      "updated": "2026-12-16",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -669,25 +473,25 @@
         "input": [
           "text",
           "image",
-          "video"
+          "audio",
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 256000,
-        "output": 256000
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
-          "minimal",
           "low",
-          "medium",
           "high",
-          "xhigh",
           "max"
         ]
       },
@@ -699,9 +503,51 @@
         "name": "Seed Evolving"
       },
       "price": {
-        "input": 0.8906,
-        "output": 4.45301,
-        "cache_read": 0.17812
+        "input": 0.44765,
+        "output": 2.23823,
+        "cache_read": 0.02238,
+        "input_audio": 6.71468
+      }
+    },
+    "bytedance-seed/seed-translation": {
+      "name": "Seed Translation",
+      "family": "seed-translation",
+      "released": "2025-09-15",
+      "updated": "2025-09-15",
+      "open_weights": false,
+      "capabilities": {
+        "tools": false,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 4000,
+        "input": 1000,
+        "output": 3000
+      },
+      "provider_options": {
+        "id": "doubao-seed-translation-250915",
+        "name": "Seed Translation",
+        "endpoint": {
+          "format": "openai-responses",
+          "api": "https://ark.cn-beijing.volces.com/api/v3",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "ARK_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.17989,
+        "output": 0.53966
       }
     },
     "deepseek/deepseek-v4-flash-0731": {
@@ -724,17 +570,17 @@
         ]
       },
       "limit": {
-        "context": 1000000,
-        "output": 384000
+        "context": 1048576,
+        "input": 1048576,
+        "output": 393216
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
-          "minimal",
           "low",
-          "medium",
-          "high"
+          "high",
+          "max"
         ]
       },
       "interleaved": {
@@ -752,7 +598,7 @@
     },
     "deepseek/deepseek-v4-pro-0813": {
       "name": "DeepSeek V4 Pro 0813",
-      "family": "deepseek-thinking",
+      "family": "deepseek-pro",
       "released": "2026-08-13",
       "updated": "2026-08-22",
       "open_weights": true,
@@ -769,17 +615,17 @@
         ]
       },
       "limit": {
-        "context": 1000000,
-        "output": 384000
+        "context": 1048576,
+        "input": 1048576,
+        "output": 393216
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
-          "minimal",
           "low",
-          "medium",
-          "high"
+          "high",
+          "max"
         ]
       },
       "interleaved": {
@@ -795,16 +641,214 @@
         "cache_read": 0.04453
       }
     },
+    "deepseek/deepseek-v4.1-flash": {
+      "name": "DeepSeek V4.1 Flash",
+      "family": "deepseek-flash",
+      "released": "2026-09-10",
+      "updated": "2026-09-10",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-v4-1-flash-260910",
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "price": {
+        "input": 0.14972,
+        "output": 0.59886,
+        "cache_read": 0.00299
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "family": "deepseek-flash",
+      "released": "2026-10-17",
+      "updated": "2026-10-17",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-v4-1-flash-261017",
+        "name": "DeepSeek V4.1 Flash 1017"
+      },
+      "price": {
+        "input": 0.14972,
+        "output": 0.59886,
+        "cache_read": 0.00299
+      },
+      "aliases": [
+        "deepseek-v4-1-flash-economy-261017"
+      ]
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-v4-1-flash-261214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.14922,
+        "output": 0.59686,
+        "cache_read": 0.00298
+      },
+      "aliases": [
+        "deepseek-v4-1-flash-economy-261214"
+      ]
+    },
+    "moonshotai/kimi-k3.1-pro": {
+      "name": "Kimi K3.1 Pro",
+      "family": "kimi-pro",
+      "released": "2026-10-23",
+      "updated": "2026-10-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "kimi-k3-1-pro-261024",
+        "name": "Kimi K3.1 Pro"
+      },
+      "price": {
+        "input": 1.94631,
+        "output": 10.18071,
+        "cache_read": 0.19463
+      }
+    },
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
       "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
+      "released": "2026-06-16",
+      "updated": "2026-06-16",
       "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": false,
-        "structured_output": true,
         "temperature": true,
         "input": [
           "text"
@@ -814,17 +858,16 @@
         ]
       },
       "limit": {
-        "context": 1000000,
+        "context": 1048576,
+        "input": 1048576,
         "output": 131072
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
-          "minimal",
-          "low",
-          "medium",
-          "high"
+          "high",
+          "max"
         ]
       },
       "interleaved": {
@@ -862,7 +905,8 @@
         ]
       },
       "limit": {
-        "context": 1000000,
+        "context": 1048576,
+        "input": 1048576,
         "output": 131072
       },
       "reasoning": {
@@ -883,6 +927,52 @@
         "input": 0.11875,
         "output": 0.41563,
         "cache_read": 0.03414
+      }
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm-5-4-261123",
+        "name": "GLM-5.4"
+      },
+      "price": {
+        "input": 1.19808,
+        "output": 4.19328,
+        "cache_read": 0.29952
       }
     }
   }

@@ -3,7 +3,7 @@
     "id": "xiaomi/mimo-v2-flash",
     "lab": "xiaomi",
     "name": "MiMo V2 Flash",
-    "family": "mimo",
+    "family": "mimo-flash",
     "released": "2025-12-16",
     "updated": "2026-02-04",
     "knowledge": "2024-12-01",
@@ -32,16 +32,14 @@
     ],
     "providers": [
       "jiekou",
-      "meganova",
-      "opencode",
-      "qiniu-ai"
+      "opencode"
     ]
   },
   "xiaomi/mimo-v2-omni": {
     "id": "xiaomi/mimo-v2-omni",
     "lab": "xiaomi",
     "name": "MiMo V2 Omni",
-    "family": "mimo",
+    "family": "mimo-omni",
     "released": "2026-03-18",
     "updated": "2026-03-18",
     "knowledge": "2024-12",
@@ -74,7 +72,7 @@
     "id": "xiaomi/mimo-v2-pro",
     "lab": "xiaomi",
     "name": "MiMo V2 Pro",
-    "family": "mimo",
+    "family": "mimo-pro",
     "released": "2026-03-18",
     "updated": "2026-03-18",
     "knowledge": "2024-12",
@@ -96,36 +94,8 @@
       "output": 131072
     },
     "providers": [
-      "abacus",
       "opencode"
     ]
-  },
-  "xiaomi/mimo-v2-tts": {
-    "id": "xiaomi/mimo-v2-tts",
-    "lab": "xiaomi",
-    "name": "MiMo V2 TTS",
-    "family": "mimo",
-    "type": "speech",
-    "released": "2026-03-18",
-    "updated": "2026-03-18",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "temperature": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "audio"
-      ]
-    },
-    "limit": {
-      "context": 8192,
-      "output": 8192
-    },
-    "providers": []
   },
   "xiaomi/mimo-v2.5": {
     "id": "xiaomi/mimo-v2.5",
@@ -162,34 +132,19 @@
       }
     ],
     "providers": [
-      "aimlapi",
-      "cline-pass",
-      "deepinfra",
-      "huggingface",
-      "impossibl",
+      "adzuki",
       "inferx",
-      "kenari",
-      "kilo",
-      "llmtr",
-      "nano-gpt",
-      "novita-ai",
       "opencode",
       "opencode-go",
-      "openrouter",
       "requesty",
-      "standardcompute",
-      "xiaomi",
-      "xiaomi-token-plan-ams",
-      "xiaomi-token-plan-cn",
-      "xiaomi-token-plan-sgp",
-      "zenmux"
+      "tokenharbor"
     ]
   },
   "xiaomi/mimo-v2.5-pro": {
     "id": "xiaomi/mimo-v2.5-pro",
     "lab": "xiaomi",
     "name": "MiMo V2.5 Pro",
-    "family": "mimo",
+    "family": "mimo-pro",
     "released": "2026-04-22",
     "updated": "2026-04-22",
     "knowledge": "2024-12",
@@ -217,32 +172,18 @@
       }
     ],
     "providers": [
-      "aimlapi",
-      "cline-pass",
-      "deepinfra",
+      "adzuki",
       "digitalocean",
-      "huggingface",
-      "kenari",
-      "kilo",
-      "llmtr",
-      "nano-gpt",
-      "novita-ai",
       "opencode-go",
-      "openrouter",
       "requesty",
-      "standardcompute",
-      "xiaomi",
-      "xiaomi-token-plan-ams",
-      "xiaomi-token-plan-cn",
-      "xiaomi-token-plan-sgp",
-      "zenmux"
+      "tokenharbor"
     ]
   },
   "xiaomi/mimo-v2.5-pro-ultraspeed": {
     "id": "xiaomi/mimo-v2.5-pro-ultraspeed",
     "lab": "xiaomi",
     "name": "MiMo V2.5 Pro UltraSpeed",
-    "family": "mimo",
+    "family": "mimo-pro",
     "released": "2026-06-08",
     "updated": "2026-06-09",
     "knowledge": "2024-12",
@@ -269,108 +210,13 @@
         "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.5-Pro-FP4-DFlash"
       }
     ],
-    "providers": [
-      "xiaomi"
-    ]
-  },
-  "xiaomi/mimo-v2.5-tts": {
-    "id": "xiaomi/mimo-v2.5-tts",
-    "lab": "xiaomi",
-    "name": "MiMo V2.5 TTS",
-    "family": "mimo",
-    "type": "speech",
-    "released": "2026-04-22",
-    "updated": "2026-04-22",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "temperature": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "audio"
-      ]
-    },
-    "limit": {
-      "context": 8192,
-      "output": 8192
-    },
-    "providers": [
-      "xiaomi-token-plan-ams",
-      "xiaomi-token-plan-cn",
-      "xiaomi-token-plan-sgp"
-    ]
-  },
-  "xiaomi/mimo-v2.5-tts-voiceclone": {
-    "id": "xiaomi/mimo-v2.5-tts-voiceclone",
-    "lab": "xiaomi",
-    "name": "MiMo V2.5 TTS VoiceClone",
-    "family": "mimo",
-    "type": "speech",
-    "released": "2026-04-22",
-    "updated": "2026-04-22",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "temperature": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "audio"
-      ]
-    },
-    "limit": {
-      "context": 8192,
-      "output": 8192
-    },
-    "providers": [
-      "xiaomi-token-plan-ams",
-      "xiaomi-token-plan-cn",
-      "xiaomi-token-plan-sgp"
-    ]
-  },
-  "xiaomi/mimo-v2.5-tts-voicedesign": {
-    "id": "xiaomi/mimo-v2.5-tts-voicedesign",
-    "lab": "xiaomi",
-    "name": "MiMo V2.5 TTS VoiceDesign",
-    "family": "mimo",
-    "type": "speech",
-    "released": "2026-04-22",
-    "updated": "2026-04-22",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "temperature": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "audio"
-      ]
-    },
-    "limit": {
-      "context": 8192,
-      "output": 8192
-    },
-    "providers": [
-      "xiaomi-token-plan-ams",
-      "xiaomi-token-plan-cn",
-      "xiaomi-token-plan-sgp"
-    ]
+    "providers": []
   },
   "xiaomi/mimo-v2.6-flash": {
     "id": "xiaomi/mimo-v2.6-flash",
     "lab": "xiaomi",
     "name": "MiMo V2.6 Flash",
-    "family": "mimo",
+    "family": "mimo-flash",
     "released": "2026-09-22",
     "updated": "2026-09-22",
     "open_weights": true,
@@ -404,9 +250,14 @@
       "amd",
       "boundless",
       "cline-pass",
+      "commandcode",
+      "concentrate",
       "crossmodel",
       "deepinfra",
       "empiriolabs",
+      "huggingface",
+      "infersia",
+      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
@@ -417,9 +268,14 @@
       "opencode",
       "opencode-go",
       "openrouter",
+      "orcarouter",
       "requesty",
+      "sparrowcodes",
       "standardcompute",
-      "tempr",
+      "tencent-token-plan",
+      "tencent-token-plan-intl",
+      "tencent-tokenhub",
+      "tokenharbor",
       "vercel",
       "vultr",
       "xiaomi",
@@ -432,7 +288,7 @@
     "id": "xiaomi/mimo-v2.6-flash-abliterated",
     "lab": "xiaomi",
     "name": "MiMo V2.6 Flash Abliterated",
-    "family": "mimo",
+    "family": "mimo-flash",
     "released": "2026-09-25",
     "updated": "2026-09-25",
     "open_weights": true,
@@ -458,22 +314,61 @@
       "nano-gpt"
     ]
   },
+  "xiaomi/mimo-v2.6-flash-mopd": {
+    "id": "xiaomi/mimo-v2.6-flash-mopd",
+    "lab": "xiaomi",
+    "name": "MiMo V2.6 Flash MOPD",
+    "family": "mimo-flash",
+    "released": "2026-09-27",
+    "updated": "2026-09-27",
+    "open_weights": true,
+    "license": "MIT",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131072
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Flash-MOPD"
+      }
+    ],
+    "providers": [
+      "huggingface",
+      "kilo",
+      "openrouter"
+    ]
+  },
   "xiaomi/mimo-v2.6-flash-uncensored": {
     "id": "xiaomi/mimo-v2.6-flash-uncensored",
     "lab": "xiaomi",
     "name": "MiMo V2.6 Flash Uncensored",
-    "family": "mimo",
+    "family": "mimo-flash",
     "released": "2026-09-25",
     "updated": "2026-09-25",
     "open_weights": true,
     "reasoning": true,
     "capabilities": {
       "tools": true,
-      "attachments": true,
+      "attachments": false,
       "structured_output": false,
       "input": [
-        "text",
-        "image"
+        "text"
       ],
       "output": [
         "text"
@@ -492,7 +387,7 @@
     "id": "xiaomi/mimo-v2.6-pro",
     "lab": "xiaomi",
     "name": "MiMo V2.6 Pro",
-    "family": "mimo",
+    "family": "mimo-pro",
     "released": "2026-09-22",
     "updated": "2026-09-22",
     "open_weights": true,
@@ -525,10 +420,16 @@
       "above",
       "boundless",
       "cline-pass",
+      "commandcode",
+      "concentrate",
       "crossmodel",
       "deepinfra",
       "empiriolabs",
+      "huggingface",
+      "infersia",
+      "kenari",
       "kilo",
+      "klavo",
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
@@ -537,9 +438,12 @@
       "ollama-cloud",
       "opencode-go",
       "openrouter",
+      "orcarouter",
+      "primalabs",
       "requesty",
       "standardcompute",
-      "tempr",
+      "tencent-tokenhub",
+      "tokenharbor",
       "vercel",
       "vultr",
       "xiaomi",
@@ -553,9 +457,9 @@
     "id": "xiaomi/mimo-v2.6-pro-ultraspeed",
     "lab": "xiaomi",
     "name": "MiMo V2.6 Pro UltraSpeed",
-    "family": "mimo",
-    "released": "2026-09-21",
-    "updated": "2026-09-21",
+    "family": "mimo-pro",
+    "released": "2026-09-22",
+    "updated": "2026-09-22",
     "open_weights": true,
     "reasoning": true,
     "capabilities": {
@@ -584,20 +488,26 @@
     ],
     "providers": [
       "above",
+      "alibaba-cn",
+      "commandcode",
       "empiriolabs",
       "kilo",
+      "llmgateway",
+      "llmgateway-providers",
       "nano-gpt",
       "openrouter",
-      "tempr",
       "vercel",
-      "xiaomi"
+      "xiaomi",
+      "xiaomi-token-plan-ams",
+      "xiaomi-token-plan-cn",
+      "xiaomi-token-plan-sgp"
     ]
   },
   "xiaomi/orcacyber-mimo-flash": {
     "id": "xiaomi/orcacyber-mimo-flash",
     "lab": "xiaomi",
     "name": "OrcaCyber MiMo Flash",
-    "family": "mimo",
+    "family": "mimo-flash",
     "released": "2026-11-09",
     "updated": "2026-11-09",
     "open_weights": false,

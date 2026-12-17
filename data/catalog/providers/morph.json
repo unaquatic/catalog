@@ -13,8 +13,100 @@
       "MORPH_API_KEY"
     ]
   },
-  "doc": "https://docs.morphllm.com/api-reference/introduction",
+  "doc": "https://docs.morphllm.com/introduction",
   "models": {
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "morph-qwen4-35b-a3b",
+        "name": "Qwen4 35B-A3B"
+      },
+      "price": {
+        "input": 0.06,
+        "output": 0.36,
+        "cache_read": 0.003
+      }
+    },
+    "amazon/ergo-1.0": {
+      "name": "Ergo 1.0",
+      "family": "ergo",
+      "released": "2026-12-01",
+      "updated": "2026-12-01",
+      "knowledge": "2026-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "morph-ergo",
+        "name": "Ergo 1.0"
+      },
+      "price": {
+        "input": 1,
+        "output": 3,
+        "cache_read": 0.03
+      }
+    },
     "deepseek/deepseek-v4-flash-0731": {
       "name": "DeepSeek V4 Flash 0731",
       "family": "deepseek-flash",
@@ -154,9 +246,56 @@
         "cache_read": 0.008
       }
     },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "morph-dsv41flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.12,
+        "output": 0.8,
+        "cache_read": 0.008
+      }
+    },
     "moonshotai/kimi-k3": {
       "name": "Kimi K3",
-      "family": "kimi-k3",
+      "family": "kimi",
       "released": "2026-07-16",
       "updated": "2026-07-16",
       "open_weights": true,
@@ -216,7 +355,7 @@
     },
     "moonshotai/kimi-k3.1-pro": {
       "name": "Kimi K3.1 Pro",
-      "family": "kimi-k3",
+      "family": "kimi-pro",
       "released": "2026-10-23",
       "updated": "2026-10-23",
       "open_weights": true,
@@ -259,7 +398,7 @@
     },
     "morph/morph-v3-fast": {
       "name": "Morph V3 Fast",
-      "family": "morph",
+      "family": "morph-fast",
       "released": "2025-07-07",
       "updated": "2025-07-07",
       "open_weights": false,
@@ -289,7 +428,7 @@
     },
     "morph/morph-v3-large": {
       "name": "Morph V3 Large",
-      "family": "morph",
+      "family": "morph-large",
       "released": "2025-07-07",
       "updated": "2025-07-07",
       "open_weights": false,
@@ -320,8 +459,8 @@
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
       "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
+      "released": "2026-06-16",
+      "updated": "2026-06-16",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -355,9 +494,9 @@
         "name": "GLM-5.2"
       },
       "price": {
-        "input": 1.19,
-        "output": 6,
-        "cache_read": 0.1955
+        "input": 1.68,
+        "output": 5.28,
+        "cache_read": 0.312
       }
     },
     "zhipuai/glm-5.3": {
@@ -399,9 +538,9 @@
         "name": "GLM-5.3"
       },
       "price": {
-        "input": 1.19,
-        "output": 6,
-        "cache_read": 0.1955
+        "input": 1.68,
+        "output": 5.28,
+        "cache_read": 0.312
       }
     },
     "zhipuai/glm-5.3-flash": {
@@ -445,9 +584,9 @@
         "name": "GLM-5.3-Flash"
       },
       "price": {
-        "input": 0.2,
-        "output": 0.7,
-        "cache_read": 0.04
+        "input": 0.18,
+        "output": 0.6,
+        "cache_read": 0.036
       }
     }
   }

@@ -3,11 +3,12 @@
     "id": "moonshotai/kimi-k2",
     "lab": "moonshotai",
     "name": "Kimi K2",
-    "family": "kimi-k2",
+    "family": "kimi",
     "released": "2025-07-11",
     "updated": "2025-07-11",
     "knowledge": "2024-12-31",
     "open_weights": true,
+    "license": "Modified MIT",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -24,13 +25,17 @@
       "context": 131072,
       "output": 98304
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/moonshotai/Kimi-K2-Instruct"
+      }
+    ],
     "providers": [
-      "aimlapi",
       "helicone",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
-      "openrouter",
       "qiniu-ai",
       "vercel"
     ]
@@ -39,7 +44,7 @@
     "id": "moonshotai/kimi-k2-0905",
     "lab": "moonshotai",
     "name": "Kimi K2 0905",
-    "family": "kimi-k2",
+    "family": "kimi",
     "released": "2025-09-05",
     "updated": "2025-09-05",
     "open_weights": true,
@@ -68,25 +73,20 @@
     ],
     "providers": [
       "302ai",
-      "aimlapi",
       "helicone",
-      "huggingface",
       "io-net",
       "jiekou",
-      "kilo",
       "nano-gpt",
       "novita-ai",
-      "opencode",
-      "openrouter",
-      "prime",
-      "qiniu-ai"
+      "obscurify",
+      "opencode"
     ]
   },
   "moonshotai/kimi-k2-instruct": {
     "id": "moonshotai/kimi-k2-instruct",
     "lab": "moonshotai",
     "name": "Kimi K2 Instruct",
-    "family": "kimi-k2",
+    "family": "kimi",
     "released": "2025-07-11",
     "updated": "2025-07-11",
     "open_weights": true,
@@ -114,52 +114,21 @@
       }
     ],
     "providers": [
-      "alibaba-cn",
       "edenai",
-      "huggingface",
       "jiekou",
-      "nano-gpt",
       "novita-ai"
-    ]
-  },
-  "moonshotai/kimi-k2-instruct-fp4": {
-    "id": "moonshotai/kimi-k2-instruct-fp4",
-    "lab": "moonshotai",
-    "name": "Kimi K2 Instruct FP4",
-    "family": "kimi-k2",
-    "released": "2024-01-01",
-    "updated": "2025-07-11",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 131072,
-      "input": 131072,
-      "output": 131072
-    },
-    "providers": [
-      "nano-gpt"
     ]
   },
   "moonshotai/kimi-k2-thinking": {
     "id": "moonshotai/kimi-k2-thinking",
     "lab": "moonshotai",
     "name": "Kimi K2 Thinking",
-    "family": "kimi-thinking",
+    "family": "kimi",
     "released": "2025-11-06",
     "updated": "2025-11-06",
     "knowledge": "2024-08",
     "open_weights": true,
+    "license": "Modified MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -184,61 +153,26 @@
     ],
     "providers": [
       "302ai",
-      "aimlapi",
-      "alibaba-cn",
       "edenai",
       "helicone",
-      "huggingface",
       "io-net",
-      "kilo",
       "meganova",
-      "nano-gpt",
       "novita-ai",
       "opencode",
-      "openrouter",
       "poe",
       "qiniu-ai"
-    ]
-  },
-  "moonshotai/kimi-k2-thinking-maas": {
-    "id": "moonshotai/kimi-k2-thinking-maas",
-    "lab": "moonshotai",
-    "name": "Kimi K2 Thinking Maas",
-    "family": "kimi-thinking",
-    "released": "2025-11-13",
-    "updated": "2025-11-13",
-    "knowledge": "2024-08",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 262144,
-      "output": 262144
-    },
-    "providers": [
-      "google-vertex"
     ]
   },
   "moonshotai/kimi-k2-thinking-turbo": {
     "id": "moonshotai/kimi-k2-thinking-turbo",
     "lab": "moonshotai",
     "name": "Kimi K2 Thinking Turbo",
-    "family": "kimi-thinking",
+    "family": "kimi",
     "released": "2025-11-06",
     "updated": "2025-11-06",
     "knowledge": "2024-08",
     "open_weights": true,
+    "license": "Modified MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -263,43 +197,16 @@
     ],
     "providers": []
   },
-  "moonshotai/kimi-k2-turbo-preview": {
-    "id": "moonshotai/kimi-k2-turbo-preview",
-    "lab": "moonshotai",
-    "name": "Kimi K2 Turbo Preview",
-    "family": "kimi-k2",
-    "released": "2025-07-08",
-    "updated": "2025-07-08",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 256000,
-      "output": 8192
-    },
-    "providers": [
-      "abacus"
-    ]
-  },
   "moonshotai/kimi-k2.5": {
     "id": "moonshotai/kimi-k2.5",
     "lab": "moonshotai",
     "name": "Kimi K2.5",
-    "family": "kimi-k2",
+    "family": "kimi",
     "released": "2026-01-27",
     "updated": "2026-01-27",
     "knowledge": "2025-01",
     "open_weights": true,
+    "license": "Modified MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -326,7 +233,6 @@
     ],
     "providers": [
       "302ai",
-      "abacus",
       "alibaba-cn",
       "alibaba-coding-plan",
       "alibaba-coding-plan-cn",
@@ -335,12 +241,12 @@
       "auriko",
       "azure",
       "azure-cognitive-services",
+      "commandcode",
+      "concentrate",
       "daoxe",
-      "deepinfra",
       "edenai",
-      "frogbot",
-      "hpc-ai",
       "huggingface",
+      "iteracompute",
       "jalapeno",
       "jiekou",
       "kilo",
@@ -348,30 +254,29 @@
       "llmgateway-providers",
       "meganova",
       "nano-gpt",
-      "novita-ai",
       "opencode",
       "openrouter",
-      "orcarouter",
       "poe",
       "qiniu-ai",
       "requesty",
       "scnet-token-plan",
       "siliconflow",
-      "siliconflow-cn",
-      "tencent-coding-plan",
       "tensorx",
-      "vercel"
+      "vercel",
+      "watt",
+      "zenifra"
     ]
   },
   "moonshotai/kimi-k2.6": {
     "id": "moonshotai/kimi-k2.6",
     "lab": "moonshotai",
     "name": "Kimi K2.6",
-    "family": "kimi-k2",
+    "family": "kimi",
     "released": "2026-04-20",
     "updated": "2026-04-20",
     "knowledge": "2025-01",
     "open_weights": true,
+    "license": "Modified MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -405,15 +310,15 @@
       "auriko",
       "azure",
       "azure-cognitive-services",
-      "chutes",
-      "clarifai",
       "cline-pass",
-      "cloudflare-workers-ai",
+      "commandcode",
+      "concentrate",
       "cortecs",
       "crossmodel",
       "crusoe",
       "deepinfra",
       "digitalocean",
+      "dothoosh",
       "ebcloud",
       "edenai",
       "empiriolabs",
@@ -425,9 +330,10 @@
       "huggingface",
       "inceptron",
       "infomaniak",
+      "iteracompute",
+      "jzstoken",
       "kenari",
       "kilo",
-      "lilac",
       "llmgateway",
       "llmgateway-providers",
       "melious",
@@ -437,26 +343,28 @@
       "nano-gpt",
       "nearai",
       "novita-ai",
-      "nvidia",
       "ofox",
       "ollama-cloud",
       "opencode",
       "openrouter",
       "orcarouter",
+      "phala",
       "poe",
-      "privatemode-ai",
       "requesty",
-      "routing-run",
+      "runcrate",
+      "saygm",
       "scnet-token-plan",
       "siliconflow",
       "siliconflow-cn",
-      "tempr",
+      "steadyrouter",
+      "tencent-token-plan-intl",
+      "tencent-tokenhub",
       "tensorx",
       "thinkingmachines",
       "tokengo",
+      "tokenharbor",
       "unorouter",
       "vercel",
-      "wafer.ai",
       "wandb",
       "zenmux"
     ]
@@ -465,11 +373,12 @@
     "id": "moonshotai/kimi-k2.7-code",
     "lab": "moonshotai",
     "name": "Kimi K2.7 Code",
-    "family": "kimi-k2",
+    "family": "kimi-code",
     "released": "2026-06-12",
     "updated": "2026-06-12",
     "knowledge": "2025-01",
     "open_weights": true,
+    "license": "Modified MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -503,50 +412,49 @@
       "azure-cognitive-services",
       "chutes",
       "cline-pass",
-      "cloudflare-workers-ai",
       "commandcode",
+      "concentrate",
       "cortecs",
       "crossmodel",
-      "databricks",
-      "deepinfra",
+      "dothoosh",
       "edenai",
       "empiriolabs",
-      "github-copilot",
       "greenpt",
       "hpc-ai",
       "huggingface",
       "inceptron",
+      "inferenceapis",
       "iteracompute",
       "jalapeno",
       "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
+      "lyceum",
       "melious",
+      "moneo",
       "moonshotai",
       "moonshotai-cn",
       "nano-gpt",
-      "nebius",
-      "neuralwatt",
       "novita-ai",
       "ofox",
       "ollama-cloud",
-      "opencode",
-      "opencode-go",
       "openreason",
       "openrouter",
       "orcarouter",
-      "perplexity-agent",
       "requesty",
       "routing-run",
       "scnet-token-plan",
+      "scx-ai",
       "siliconflow",
-      "synthetic",
-      "tempr",
+      "siliconflow-cn",
+      "tencent-token-plan",
+      "tencent-tokenhub",
       "tensorx",
       "vercel",
-      "volcengine-coding-plan",
       "wandb",
+      "watt",
+      "zenifra",
       "zenmux"
     ]
   },
@@ -554,11 +462,12 @@
     "id": "moonshotai/kimi-k2.7-code-highspeed",
     "lab": "moonshotai",
     "name": "Kimi K2.7 Code Highspeed",
-    "family": "kimi-k2",
+    "family": "kimi-code",
     "released": "2026-06-12",
     "updated": "2026-06-12",
     "knowledge": "2025-01",
     "open_weights": true,
+    "license": "Modified MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -588,21 +497,25 @@
       "edenai",
       "empiriolabs",
       "gmicloud",
+      "kilo",
       "kimi-code-plan-cn",
       "kimi-code-plan-global",
       "llmgateway",
       "llmgateway-providers",
+      "moonshotai",
+      "moonshotai-cn",
       "nano-gpt",
       "ofox",
-      "tempr",
-      "vercel"
+      "tencent-tokenhub",
+      "vercel",
+      "zenmux"
     ]
   },
   "moonshotai/kimi-k2.8-preview": {
     "id": "moonshotai/kimi-k2.8-preview",
     "lab": "moonshotai",
     "name": "Kimi K2.8 Preview",
-    "family": "kimi-k2",
+    "family": "kimi",
     "released": "2026-09-11",
     "updated": "2026-09-11",
     "open_weights": false,
@@ -628,17 +541,21 @@
       "kimi-code-plan-cn",
       "kimi-code-plan-global",
       "llmgateway",
-      "llmgateway-providers"
+      "llmgateway-providers",
+      "tencent-token-plan",
+      "tencent-tokenhub",
+      "volcengine-coding-plan"
     ]
   },
   "moonshotai/kimi-k3": {
     "id": "moonshotai/kimi-k3",
     "lab": "moonshotai",
     "name": "Kimi K3",
-    "family": "kimi-k3",
+    "family": "kimi",
     "released": "2026-07-16",
     "updated": "2026-07-16",
     "open_weights": true,
+    "license": "Kimi K3 License",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -655,46 +572,66 @@
     },
     "limit": {
       "context": 1048576,
-      "output": 131072
+      "output": 1048576
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/moonshotai/Kimi-K3"
+      }
+    ],
     "providers": [
       "302ai",
       "abacus",
+      "abliteratedllm",
+      "adzuki",
       "aiand",
       "aimlapi",
       "ainetcafe",
       "alibaba",
       "alibaba-cn",
       "arcee",
+      "azure",
+      "azure-cognitive-services",
       "baseten",
-      "berget",
       "boundless",
+      "cheapaimodel",
+      "cheapest-token",
       "chutes",
       "cline-pass",
       "commandcode",
+      "concentrate",
       "cortecs",
       "crossmodel",
+      "databricks",
       "deepinfra",
       "digitalocean",
+      "dothoosh",
+      "doubleword",
       "edenai",
       "empiriolabs",
       "engy",
       "fireworks-ai",
+      "frogbot",
       "github-copilot",
       "greenpt",
+      "hostinger-router",
       "huggingface",
       "hyper",
       "impossibl",
-      "inco",
+      "inferris",
       "iteracompute",
       "jalapeno",
+      "jzstoken",
       "kenari",
       "kilo",
+      "kimchi",
       "kimi-code-plan-cn",
       "kimi-code-plan-global",
+      "korouter",
+      "liquid",
       "llmgateway",
       "llmgateway-providers",
-      "melious",
       "moark",
       "modal",
       "moonshotai",
@@ -704,9 +641,7 @@
       "nearai",
       "nebius",
       "neon",
-      "neuralwatt",
       "novita-ai",
-      "nvidia",
       "ofox",
       "ollama-cloud",
       "opencode",
@@ -715,27 +650,36 @@
       "opper",
       "orcarouter",
       "perplexity-agent",
-      "pioneer",
+      "phala",
       "prime",
       "requesty",
+      "respan",
+      "sandbase",
+      "saygm",
       "scnet-token-plan",
+      "scx-ai",
       "sensenova",
       "siliconflow",
       "standardcompute",
-      "synthetic",
-      "tempr",
+      "steadyrouter",
+      "synthorai",
+      "tencent-token-plan",
+      "tencent-token-plan-intl",
+      "tencent-tokenhub",
       "tensorx",
-      "tinfoil",
       "togetherai",
       "tokengo",
-      "umans-ai",
-      "umans-ai-coding-plan",
+      "tokenharbor",
+      "uplinkswitch",
       "vancine",
       "vercel",
       "vivgrid",
       "volcengine-coding-plan",
+      "wafer.ai",
       "wallaby",
       "wally",
+      "watt",
+      "zenifra",
       "zenmux"
     ]
   },
@@ -743,10 +687,11 @@
     "id": "moonshotai/kimi-k3.1-pro",
     "lab": "moonshotai",
     "name": "Kimi K3.1 Pro",
-    "family": "kimi-k3",
+    "family": "kimi-pro",
     "released": "2026-10-23",
     "updated": "2026-10-23",
     "open_weights": true,
+    "license": "Kimi K3.1 Pro License",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -763,54 +708,152 @@
     },
     "limit": {
       "context": 1048576,
-      "output": 131072
+      "output": 1048576
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+      }
+    ],
     "providers": [
       "302ai",
+      "abliteratedllm",
+      "adzuki",
       "aiand",
+      "aigrow",
+      "alibaba",
+      "alibaba-cn",
+      "alibaba-token-plan",
+      "alibaba-token-plan-cn",
+      "arcee",
+      "azure",
+      "azure-cognitive-services",
       "baseten",
+      "berget",
+      "cline-pass",
+      "cloudcode",
+      "commandcode",
+      "concentrate",
+      "cortecs",
       "crossmodel",
+      "databricks",
       "deepinfra",
+      "digitalocean",
+      "dothoosh",
+      "doubleword",
       "edenai",
       "empiriolabs",
+      "engy",
+      "fastrouter",
       "fireworks-ai",
+      "github-copilot",
+      "greenpt",
+      "huggingface",
       "hyper",
+      "inferris",
+      "jzstoken",
+      "keln",
+      "kenari",
       "kilo",
+      "kimchi",
       "kimi-code-plan-cn",
       "kimi-code-plan-global",
+      "liquid",
       "llmgateway",
       "llmgateway-providers",
+      "logits",
+      "lyceum",
+      "melious",
+      "modal",
       "moonshotai",
       "moonshotai-cn",
       "morph",
+      "nan",
       "nano-gpt",
-      "nearai",
+      "nebius",
+      "neuralwatt",
       "novita-ai",
+      "nvidia",
+      "oathbreaker",
       "ofox",
       "ollama-cloud",
+      "opencode",
       "opencode-go",
       "openrouter",
+      "orcarouter",
+      "primalabs",
       "prime",
+      "proxystacks",
       "requesty",
+      "respan",
+      "saygm",
+      "scx-ai",
+      "steadyrouter",
+      "synthetic",
+      "teamorouter",
+      "tencent-token-plan",
+      "tencent-token-plan-intl",
+      "tencent-tokenhub",
+      "thinkingmachines",
       "tinfoil",
       "togetherai",
-      "vercel"
+      "tokenharbor",
+      "umans-ai",
+      "umans-ai-coding-plan",
+      "vercel",
+      "verda",
+      "volcengine",
+      "volcengine-coding-plan",
+      "wafer.ai",
+      "wallaby"
     ]
   },
-  "moonshotai/kimi-k3.1-pro-highspeed": {
-    "id": "moonshotai/kimi-k3.1-pro-highspeed",
+  "moonshotai/kimi-k3.1-pro-abliterated": {
+    "id": "moonshotai/kimi-k3.1-pro-abliterated",
     "lab": "moonshotai",
-    "name": "Kimi K3.1 Pro Highspeed",
-    "family": "kimi-k3",
-    "released": "2026-10-23",
-    "updated": "2026-10-23",
+    "name": "Kimi K3.1 Pro Abliterated",
+    "family": "kimi-pro",
+    "released": "2026-12-05",
+    "updated": "2026-12-05",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 1048576
+    },
+    "providers": [
+      "llmgateway",
+      "llmgateway-providers",
+      "nano-gpt"
+    ]
+  },
+  "moonshotai/kimi-k3.1-pro-cyber": {
+    "id": "moonshotai/kimi-k3.1-pro-cyber",
+    "lab": "moonshotai",
+    "name": "Kimi K3.1 Pro Cyber",
+    "family": "kimi-pro",
+    "released": "2026-12-08",
+    "updated": "2026-12-08",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
       "structured_output": true,
-      "temperature": false,
+      "temperature": true,
       "input": [
         "text",
         "image"
@@ -824,7 +867,177 @@
       "output": 1048576
     },
     "providers": [
+      "llmgateway",
       "llmgateway-providers"
+    ]
+  },
+  "moonshotai/kimi-k3.1-pro-economy": {
+    "id": "moonshotai/kimi-k3.1-pro-economy",
+    "lab": "moonshotai",
+    "name": "Kimi K3.1 Pro Economy",
+    "released": "1970-01-01",
+    "updated": "2026-12-11",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131072
+    },
+    "providers": [
+      "hyper"
+    ]
+  },
+  "moonshotai/kimi-k3.1-pro-highspeed": {
+    "id": "moonshotai/kimi-k3.1-pro-highspeed",
+    "lab": "moonshotai",
+    "name": "Kimi K3.1 Pro Highspeed",
+    "family": "kimi-pro",
+    "released": "2026-10-23",
+    "updated": "2026-10-23",
+    "open_weights": true,
+    "license": "Kimi K3.1 Pro License",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 1048576
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro"
+      }
+    ],
+    "providers": [
+      "alibaba-cn",
+      "concentrate",
+      "edenai",
+      "kilo",
+      "kimi-code-plan-cn",
+      "kimi-code-plan-global",
+      "llmgateway",
+      "llmgateway-providers",
+      "moonshotai",
+      "moonshotai-cn",
+      "nano-gpt",
+      "novita-ai",
+      "requesty",
+      "tencent-tokenhub",
+      "vercel",
+      "wallaby"
+    ]
+  },
+  "moonshotai/kimi-k3.1-pro-obliterated": {
+    "id": "moonshotai/kimi-k3.1-pro-obliterated",
+    "lab": "moonshotai",
+    "name": "Kimi K3.1 Pro Obliterated",
+    "family": "kimi-pro",
+    "released": "2026-12-15",
+    "updated": "2026-12-15",
+    "open_weights": true,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1000000,
+      "input": 1000000,
+      "output": 131072
+    },
+    "providers": [
+      "nano-gpt"
+    ]
+  },
+  "moonshotai/kimi-k3.1-pro-uncensored": {
+    "id": "moonshotai/kimi-k3.1-pro-uncensored",
+    "lab": "moonshotai",
+    "name": "Kimi K3.1 Pro Uncensored",
+    "family": "kimi-pro",
+    "released": "2026-12-05",
+    "updated": "2026-12-05",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "input": 1048576,
+      "output": 131072
+    },
+    "providers": [
+      "nano-gpt"
+    ]
+  },
+  "moonshotai/kimi-k3.1-pro-uncensored-non-zdr": {
+    "id": "moonshotai/kimi-k3.1-pro-uncensored-non-zdr",
+    "lab": "moonshotai",
+    "name": "Kimi K3.1 Pro Uncensored Non ZDR",
+    "family": "kimi-pro",
+    "released": "2026-12-06",
+    "updated": "2026-12-06",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "input": 1048576,
+      "output": 131072
+    },
+    "providers": [
+      "nano-gpt"
     ]
   },
   "moonshotai/kimi-latest": {

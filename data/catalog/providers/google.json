@@ -21,7 +21,7 @@
   "models": {
     "google/deep-research-max-preview-04-2026": {
       "name": "Deep Research Max Preview 04 2026",
-      "family": "gemini-pro",
+      "family": "gemini-deep-research-max",
       "released": "2026-04-21",
       "updated": "2026-04-21",
       "knowledge": "2025-01",
@@ -63,11 +63,12 @@
             "cache_read": 0.4
           }
         ]
-      }
+      },
+      "status": "beta"
     },
     "google/deep-research-preview-04-2026": {
       "name": "Deep Research Preview 04 2026",
-      "family": "gemini-pro",
+      "family": "gemini-deep-research",
       "released": "2026-04-21",
       "updated": "2026-04-21",
       "knowledge": "2025-01",
@@ -109,47 +110,8 @@
             "cache_read": 0.4
           }
         ]
-      }
-    },
-    "google/gemini-2.5-computer-use-preview-10-2025": {
-      "name": "Gemini 2.5 Computer Use Preview 10 2025",
-      "family": "gemini-pro",
-      "released": "2025-10-07",
-      "updated": "2025-10-07",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
       },
-      "limit": {
-        "context": 128000,
-        "output": 64000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "gemini-2.5-computer-use-preview-10-2025",
-        "name": "Gemini 2.5 Computer Use Preview 10-2025"
-      },
-      "price": {
-        "input": 1.25,
-        "output": 10,
-        "tiers": [
-          {
-            "above": 200000,
-            "input": 2.5,
-            "output": 15
-          }
-        ]
-      }
+      "status": "beta"
     },
     "google/gemini-2.5-flash": {
       "name": "Gemini 2.5 Flash",
@@ -192,16 +154,17 @@
         "input": 0.3,
         "output": 2.5,
         "cache_read": 0.03,
-        "input_audio": 1
-      }
+        "input_audio": 0.3
+      },
+      "status": "deprecated"
     },
     "google/gemini-2.5-flash-image": {
       "name": "Gemini 2.5 Flash Image",
-      "family": "gemini-flash",
+      "family": "nano-banana",
       "type": "image",
-      "released": "2025-08-26",
-      "updated": "2025-08-26",
-      "knowledge": "2024-06",
+      "released": "2025-10-02",
+      "updated": "2025-10-02",
+      "knowledge": "2025-06",
       "open_weights": false,
       "capabilities": {
         "tools": false,
@@ -217,7 +180,7 @@
         ]
       },
       "limit": {
-        "context": 32768,
+        "context": 65536,
         "output": 32768
       },
       "provider_options": {
@@ -226,16 +189,15 @@
       },
       "price": {
         "input": 0.3,
-        "output": 30,
-        "cache_read": 0.075
+        "output": 2.5
       },
       "status": "deprecated"
     },
     "google/gemini-2.5-flash-lite": {
       "name": "Gemini 2.5 Flash Lite",
       "family": "gemini-flash-lite",
-      "released": "2025-06-17",
-      "updated": "2025-06-17",
+      "released": "2025-07-22",
+      "updated": "2025-07-22",
       "knowledge": "2025-01",
       "open_weights": false,
       "capabilities": {
@@ -278,7 +240,7 @@
     },
     "google/gemini-2.5-flash-preview-tts": {
       "name": "Gemini 2.5 Flash Preview TTS",
-      "family": "gemini-flash",
+      "family": "gemini-tts-flash",
       "type": "speech",
       "released": "2025-05-01",
       "updated": "2025-05-01",
@@ -306,7 +268,8 @@
       "price": {
         "input": 0.5,
         "output": 10
-      }
+      },
+      "status": "deprecated"
     },
     "google/gemini-2.5-pro": {
       "name": "Gemini 2.5 Pro",
@@ -346,22 +309,15 @@
         "name": "Gemini 2.5 Pro"
       },
       "price": {
-        "input": 1.25,
-        "output": 10,
-        "cache_read": 0.125,
-        "tiers": [
-          {
-            "above": 200000,
-            "input": 2.5,
-            "output": 15,
-            "cache_read": 0.25
-          }
-        ]
-      }
+        "input": 0.75,
+        "output": 3.75,
+        "cache_read": 0.075
+      },
+      "status": "deprecated"
     },
     "google/gemini-2.5-pro-preview-tts": {
       "name": "Gemini 2.5 Pro Preview TTS",
-      "family": "gemini-flash",
+      "family": "gemini-tts-pro",
       "type": "speech",
       "released": "2025-05-01",
       "updated": "2025-05-01",
@@ -389,7 +345,8 @@
       "price": {
         "input": 1,
         "output": 20
-      }
+      },
+      "status": "deprecated"
     },
     "google/gemini-3-flash-preview": {
       "name": "Gemini 3 Flash Preview",
@@ -435,11 +392,12 @@
         "output": 3,
         "cache_read": 0.05,
         "input_audio": 1
-      }
+      },
+      "status": "beta"
     },
     "google/gemini-3-pro-image": {
       "name": "Gemini 3 Pro Image",
-      "family": "gemini-pro",
+      "family": "nano-banana-pro",
       "type": "image",
       "released": "2026-05-28",
       "updated": "2026-05-28",
@@ -474,12 +432,12 @@
       },
       "price": {
         "input": 2,
-        "output": 120
+        "output": 12
       }
     },
     "google/gemini-3.1-flash-image": {
       "name": "Gemini 3.1 Flash Image",
-      "family": "gemini-flash",
+      "family": "nano-banana",
       "type": "image",
       "released": "2026-05-28",
       "updated": "2026-05-28",
@@ -516,8 +474,9 @@
       },
       "price": {
         "input": 0.5,
-        "output": 60
-      }
+        "output": 3
+      },
+      "status": "deprecated"
     },
     "google/gemini-3.1-flash-lite": {
       "name": "Gemini 3.1 Flash Lite",
@@ -563,11 +522,12 @@
         "output": 1.5,
         "cache_read": 0.025,
         "input_audio": 0.5
-      }
+      },
+      "status": "deprecated"
     },
     "google/gemini-3.1-flash-lite-image": {
       "name": "Gemini 3.1 Flash Lite Image",
-      "family": "gemini-flash-lite",
+      "family": "nano-banana-lite",
       "type": "image",
       "released": "2026-06-30",
       "updated": "2026-06-30",
@@ -580,7 +540,9 @@
         "temperature": true,
         "input": [
           "text",
-          "image"
+          "image",
+          "video",
+          "pdf"
         ],
         "output": [
           "text",
@@ -603,59 +565,12 @@
       },
       "price": {
         "input": 0.25,
-        "output": 30
+        "output": 1.5
       }
-    },
-    "google/gemini-3.1-flash-lite-preview": {
-      "name": "Gemini 3.1 Flash Lite Preview",
-      "family": "gemini-flash-lite",
-      "released": "2026-03-03",
-      "updated": "2026-03-03",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video",
-          "audio",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 65536
-      },
-      "reasoning": {
-        "efforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gemini-3.1-flash-lite-preview",
-        "name": "Gemini 3.1 Flash Lite Preview"
-      },
-      "price": {
-        "input": 0.25,
-        "output": 1.5,
-        "cache_read": 0.025,
-        "input_audio": 0.5
-      },
-      "status": "deprecated"
     },
     "google/gemini-3.1-flash-live-preview": {
       "name": "Gemini 3.1 Flash Live Preview",
-      "family": "gemini-flash",
+      "family": "gemini-live",
       "type": "realtime",
       "released": "2026-03-26",
       "updated": "2026-03-26",
@@ -698,11 +613,12 @@
         "output": 4.5,
         "input_audio": 3,
         "output_audio": 12
-      }
+      },
+      "status": "beta"
     },
     "google/gemini-3.1-flash-tts-preview": {
       "name": "Gemini 3.1 Flash TTS Preview",
-      "family": "gemini-flash",
+      "family": "gemini-tts-flash",
       "type": "speech",
       "released": "2026-04-15",
       "updated": "2026-04-15",
@@ -731,7 +647,8 @@
       "price": {
         "input": 1,
         "output": 20
-      }
+      },
+      "status": "deprecated"
     },
     "google/gemini-3.1-pro-preview": {
       "name": "Gemini 3.1 Pro Preview",
@@ -784,6 +701,7 @@
           }
         ]
       },
+      "status": "beta",
       "aliases": [
         "gemini-pro-latest"
       ]
@@ -838,7 +756,8 @@
             "cache_read": 0.4
           }
         ]
-      }
+      },
+      "status": "beta"
     },
     "google/gemini-3.5-flash": {
       "name": "Gemini 3.5 Flash",
@@ -884,7 +803,8 @@
         "output": 9,
         "cache_read": 0.15,
         "input_audio": 1.5
-      }
+      },
+      "status": "deprecated"
     },
     "google/gemini-3.5-flash-lite": {
       "name": "Gemini 3.5 Flash Lite",
@@ -928,12 +848,13 @@
       "price": {
         "input": 0.3,
         "output": 2.5,
-        "cache_read": 0.03
+        "cache_read": 0.03,
+        "input_audio": 0.3
       }
     },
     "google/gemini-3.5-live-translate-preview": {
       "name": "Gemini 3.5 Live Translate Preview",
-      "family": "gemini-pro",
+      "family": "gemini-live-translate",
       "type": "realtime",
       "released": "2026-06-09",
       "updated": "2026-06-09",
@@ -953,7 +874,7 @@
       },
       "limit": {
         "context": 16384,
-        "output": 32768
+        "output": 16384
       },
       "provider_options": {
         "id": "gemini-3.5-live-translate-preview",
@@ -964,7 +885,8 @@
         "output": 21,
         "input_audio": 3.5,
         "output_audio": 21
-      }
+      },
+      "status": "beta"
     },
     "google/gemini-3.6-flash": {
       "name": "Gemini 3.6 Flash",
@@ -1055,7 +977,8 @@
         "output": 3.75,
         "cache_read": 0.075,
         "input_audio": 0.75
-      }
+      },
+      "status": "deprecated"
     },
     "google/gemini-3.8-flash": {
       "name": "Gemini 3.8 Flash",
@@ -1140,11 +1063,12 @@
         "name": "Gemini 4 Argon"
       },
       "price": {
-        "input": 2,
-        "output": 10,
-        "cache_read": 0.1,
-        "input_audio": 2
-      }
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
+        "input_audio": 4
+      },
+      "status": "deprecated"
     },
     "google/gemini-4-carbon": {
       "name": "Gemini 4 Carbon",
@@ -1185,18 +1109,110 @@
         "name": "Gemini 4 Carbon"
       },
       "price": {
-        "input": 2,
-        "output": 10,
-        "cache_read": 0.1,
-        "input_audio": 2
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
+        "input_audio": 4
+      }
+    },
+    "google/gemini-4-hydrogen": {
+      "name": "Gemini 4 Hydrogen",
+      "family": "gemini",
+      "released": "2026-11-12",
+      "updated": "2026-11-12",
+      "knowledge": "2026-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen"
+      },
+      "price": {
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.075,
+        "input_audio": 1.5
+      }
+    },
+    "google/gemini-4-neon": {
+      "name": "Gemini 4 Neon",
+      "family": "gemini",
+      "released": "2026-11-18",
+      "updated": "2026-11-18",
+      "knowledge": "2026-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon"
+      },
+      "price": {
+        "input": 3,
+        "output": 15,
+        "cache_read": 0.15,
+        "input_audio": 3
       }
     },
     "google/gemini-embedding-001": {
       "name": "Gemini Embedding 001",
-      "family": "gemini",
+      "family": "gemini-embedding",
       "type": "embedding",
-      "released": "2025-05-20",
-      "updated": "2025-05-20",
+      "released": "2025-07-14",
+      "updated": "2025-07-14",
       "knowledge": "2025-05",
       "open_weights": false,
       "capabilities": {
@@ -1221,11 +1237,12 @@
       "price": {
         "input": 0.15,
         "output": 0
-      }
+      },
+      "status": "deprecated"
     },
     "google/gemini-embedding-2": {
       "name": "Gemini Embedding 2",
-      "family": "gemini",
+      "family": "gemini-embedding",
       "type": "embedding",
       "released": "2026-04-22",
       "updated": "2026-04-22",
@@ -1263,9 +1280,8 @@
     "google/gemini-flash-latest": {
       "name": "Gemini Flash Latest",
       "family": "gemini-flash",
-      "released": "2026-08-13",
-      "updated": "2026-08-13",
-      "knowledge": "2026-03",
+      "released": "2026-09-02",
+      "updated": "2026-09-02",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -1347,41 +1363,8 @@
       "price": {
         "input": 0.3,
         "output": 2.5,
-        "cache_read": 0.03
-      }
-    },
-    "google/gemini-omni-flash-preview": {
-      "name": "Gemini Omni Flash Preview",
-      "family": "gemini",
-      "type": "video",
-      "released": "2026-06-30",
-      "updated": "2026-06-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "video"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 65536
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "gemini-omni-flash-preview",
-        "name": "Gemini Omni Flash Preview"
-      },
-      "price": {
-        "input": 1.5,
-        "output": 17.5
+        "cache_read": 0.03,
+        "input_audio": 0.3
       }
     },
     "google/gemma-4-26b-a4b-it": {
@@ -1413,6 +1396,10 @@
       "provider_options": {
         "id": "gemma-4-26b-a4b-it",
         "name": "Gemma 4 26B A4B IT"
+      },
+      "price": {
+        "input": 0,
+        "output": 0
       }
     },
     "google/gemma-4-31b-it": {
@@ -1444,11 +1431,15 @@
       "provider_options": {
         "id": "gemma-4-31b-it",
         "name": "Gemma 4 31B IT"
+      },
+      "price": {
+        "input": 0,
+        "output": 0
       }
     },
     "google/lyria-3-clip-preview": {
       "name": "Lyria 3 Clip Preview",
-      "family": "lyria",
+      "family": "lyria-clip",
       "released": "2026-03-25",
       "updated": "2026-03-25",
       "open_weights": false,
@@ -1467,21 +1458,18 @@
         ]
       },
       "limit": {
-        "context": 1048576,
+        "context": 131072,
         "output": 65536
       },
       "provider_options": {
         "id": "lyria-3-clip-preview",
         "name": "Lyria 3 Clip Preview"
       },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
+      "status": "beta"
     },
     "google/lyria-3-pro-preview": {
       "name": "Lyria 3 Pro Preview",
-      "family": "lyria",
+      "family": "lyria-pro",
       "released": "2026-03-25",
       "updated": "2026-03-25",
       "open_weights": false,
@@ -1500,17 +1488,14 @@
         ]
       },
       "limit": {
-        "context": 1048576,
+        "context": 131072,
         "output": 65536
       },
       "provider_options": {
         "id": "lyria-3-pro-preview",
         "name": "Lyria 3 Pro Preview"
       },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
+      "status": "beta"
     }
   }
 }

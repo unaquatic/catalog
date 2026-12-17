@@ -1,0 +1,31 @@
+{
+  "llmgateway/ergo-1.0-abliterated": {
+    "id": "llmgateway/ergo-1.0-abliterated",
+    "lab": "llmgateway",
+    "name": "Ergo 1.0 Abliterated",
+    "family": "ergo",
+    "released": "2026-12-05",
+    "updated": "2026-12-05",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 1048576
+    },
+    "providers": [
+      "llmgateway"
+    ]
+  }
+}
