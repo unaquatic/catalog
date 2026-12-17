@@ -10,6 +10,8 @@
     "capabilities": {
       "tools": true,
       "attachments": true,
+      "structured_output": false,
+      "temperature": true,
       "input": [
         "text",
         "image"
@@ -23,6 +25,7 @@
       "output": 131072
     },
     "providers": [
+      "kilo",
       "vercel"
     ]
   }

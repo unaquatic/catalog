@@ -1,0 +1,90 @@
+{
+  "respan/span-01": {
+    "id": "respan/span-01",
+    "lab": "respan",
+    "name": "Span 01",
+    "family": "span",
+    "type": "decision",
+    "released": "2026-09-24",
+    "updated": "2026-09-24",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": false,
+      "temperature": false,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 0,
+      "output": 0
+    },
+    "links": [
+      {
+        "url": "https://www.respan.ai/docs/documentation/span-01/concept",
+        "type": "docs"
+      },
+      {
+        "url": "https://www.respan.ai/blog/introducing-span-1",
+        "type": "announcement"
+      }
+    ],
+    "providers": []
+  },
+  "respan/span-02": {
+    "id": "respan/span-02",
+    "lab": "respan",
+    "name": "Span 02",
+    "family": "span",
+    "type": "decision",
+    "released": "2026-10-15",
+    "updated": "2026-10-15",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": true,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 131072,
+      "output": 32
+    },
+    "weights": [
+      {
+        "label": "NVFP4/FP8 weights and Rust/CUDA inference engine",
+        "url": "https://huggingface.co/respanai/span-02",
+        "format": "safetensors",
+        "quantization": "NVFP4/FP8"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://www.respan.ai/docs/documentation/span-02/concept",
+        "type": "docs"
+      },
+      {
+        "url": "https://www.respan.ai/blog/introducing-span-2",
+        "type": "announcement"
+      },
+      {
+        "url": "https://huggingface.co/respanai/span-02",
+        "type": "model_card"
+      }
+    ],
+    "providers": []
+  }
+}

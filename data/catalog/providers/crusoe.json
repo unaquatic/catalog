@@ -13,7 +13,7 @@
       "CRUSOE_API_KEY"
     ]
   },
-  "doc": "https://docs.crusoecloud.com/managed-inference/overview",
+  "doc": "https://docs.crusoe.ai/serverless-inference/overview/index.html",
   "models": {
     "alibaba/qwen3-235b-a22b-instruct-2507": {
       "name": "Qwen3 235B A22B Instruct 2507",
@@ -47,6 +47,51 @@
       },
       "status": "deprecated"
     },
+    "alibaba/qwen3.8-27b": {
+      "name": "Qwen3.8 27B",
+      "family": "qwen",
+      "released": "2026-08-14",
+      "updated": "2026-08-14",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "xhigh"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "Qwen/Qwen3.8-27B",
+        "name": "Qwen3.8 27B"
+      },
+      "price": {
+        "input": 0.25,
+        "output": 2,
+        "cache_read": 0.15
+      }
+    },
     "deepseek/deepseek-v3-0324": {
       "name": "DeepSeek V3 0324",
       "family": "deepseek",
@@ -78,6 +123,49 @@
         "cache_read": 0.25
       },
       "status": "deprecated"
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "family": "deepseek-flash",
+      "released": "2026-10-17",
+      "updated": "2026-10-17",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "name": "DeepSeek V4.1 Flash 1017"
+      },
+      "price": {
+        "input": 0.29,
+        "output": 1.2,
+        "cache_read": 0.007
+      }
     },
     "google/gemma-4-31b-it": {
       "name": "Gemma 4 31B IT",
@@ -136,7 +224,7 @@
       },
       "limit": {
         "context": 128000,
-        "output": 4096
+        "output": 128000
       },
       "provider_options": {
         "id": "meta-llama/Llama-3.3-70B-Instruct",
@@ -151,7 +239,7 @@
     },
     "moonshotai/kimi-k2.6": {
       "name": "Kimi K2.6",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2026-04-20",
       "updated": "2026-04-20",
       "knowledge": "2025-01",
@@ -191,7 +279,7 @@
     },
     "nvidia/nemotron-3-nano-30b-a3b": {
       "name": "Nemotron 3 Nano 30B A3B",
-      "family": "nemotron",
+      "family": "nemotron-nano",
       "released": "2025-12-15",
       "updated": "2025-12-15",
       "knowledge": "2025-06-25",
@@ -222,11 +310,12 @@
         "input": 0.05,
         "output": 0.2,
         "cache_read": 0.03
-      }
+      },
+      "status": "deprecated"
     },
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
       "name": "Nemotron 3 Nano Omni 30B A3B Reasoning",
-      "family": "nemotron",
+      "family": "nemotron-nano",
       "released": "2026-04-28",
       "updated": "2026-04-28",
       "open_weights": true,
@@ -265,7 +354,7 @@
     },
     "nvidia/nemotron-3-super-120b-a12b": {
       "name": "Nemotron 3 Super 120B A12B",
-      "family": "nemotron",
+      "family": "nemotron-super",
       "released": "2026-03-11",
       "updated": "2026-03-11",
       "knowledge": "2025-06",
@@ -296,6 +385,79 @@
         "input": 0.3,
         "output": 2.4,
         "cache_read": 0.15
+      },
+      "status": "deprecated"
+    },
+    "nvidia/nemotron-3.5-lightning": {
+      "name": "Nemotron 3.5 Lightning",
+      "family": "nemotron-lightning",
+      "released": "2026-08-11",
+      "updated": "2026-08-11",
+      "knowledge": "2025-09",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "provider_options": {
+        "id": "nvidia/Nemotron-3.5-Lightning-30B-A3B",
+        "name": "Nemotron 3.5 Lightning 30B A3B"
+      },
+      "price": {
+        "input": 0.05,
+        "output": 0.2,
+        "cache_read": 0.03
+      }
+    },
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+      "name": "Nemotron 3.5 Super VL 120B A12B",
+      "family": "nemotron-super",
+      "released": "2026-10-15",
+      "updated": "2026-10-15",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "provider_options": {
+        "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL",
+        "name": "Nemotron 3.5 Super VL 120B A12B"
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.4,
+        "cache_read": 0.08
       }
     },
     "openai/gpt-oss-120b": {
@@ -319,7 +481,7 @@
       },
       "limit": {
         "context": 131072,
-        "output": 32768
+        "output": 131072
       },
       "reasoning": {
         "efforts": [
@@ -358,7 +520,7 @@
         ]
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {},
@@ -377,8 +539,8 @@
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
       "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
+      "released": "2026-06-16",
+      "updated": "2026-06-16",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -410,6 +572,87 @@
         "cache_read": 0.26
       },
       "status": "deprecated"
+    },
+    "zhipuai/glm-5.3": {
+      "name": "GLM 5.3",
+      "family": "glm",
+      "released": "2026-08-14",
+      "updated": "2026-08-14",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "zai-org/GLM-5.3",
+        "name": "GLM-5.3"
+      },
+      "price": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26
+      }
+    },
+    "zhipuai/glm-5.3-flash": {
+      "name": "GLM 5.3 Flash",
+      "family": "glm-flash",
+      "released": "2026-08-26",
+      "updated": "2026-08-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "zai-org/GLM-5.3-Flash",
+        "name": "GLM-5.3-Flash"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.5,
+        "cache_read": 0.03
+      }
     }
   }
 }

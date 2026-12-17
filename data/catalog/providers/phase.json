@@ -1,0 +1,89 @@
+{
+  "id": "phase",
+  "name": "Phase Router",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://router.phase.xyz/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "PHASE_API_KEY"
+    ]
+  },
+  "doc": "https://router.phase.xyz/models",
+  "models": {
+    "alibaba/qwen3-coder-480b-a35b-instruct": {
+      "name": "Qwen3 Coder 480B A35B Instruct",
+      "family": "qwen-coder",
+      "released": "2025-07-22",
+      "updated": "2025-07-22",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 65536
+      },
+      "provider_options": {
+        "id": "qwen3-coder-480b",
+        "name": "Qwen3-Coder 480B-A35B Instruct"
+      },
+      "price": {
+        "input": 0.312,
+        "output": 1.04
+      }
+    },
+    "openai/gpt-oss-120b": {
+      "name": "GPT OSS 120B",
+      "family": "gpt-oss",
+      "released": "2025-08-05",
+      "updated": "2025-08-05",
+      "knowledge": "2024-06",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 4096
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-oss-120b",
+        "name": "GPT OSS 120B"
+      },
+      "price": {
+        "input": 0.0385,
+        "output": 0.1768
+      }
+    }
+  }
+}

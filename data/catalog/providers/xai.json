@@ -1,6 +1,6 @@
 {
   "id": "xai",
-  "name": "xAI",
+  "name": "SpaceXSI",
   "kind": "lab",
   "type": "official",
   "endpoint": {
@@ -355,52 +355,9 @@
         ]
       }
     },
-    "xai/grok-build-0.1": {
-      "name": "Grok Build 0.1",
-      "family": "grok-build",
-      "released": "2026-04-16",
-      "updated": "2026-04-16",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 256000,
-        "output": 256000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "grok-build-0.1",
-        "name": "Grok Build 0.1"
-      },
-      "price": {
-        "input": 1,
-        "output": 2,
-        "cache_read": 0.2,
-        "tiers": [
-          {
-            "above": 200000,
-            "input": 2,
-            "output": 4,
-            "cache_read": 0.4
-          }
-        ]
-      }
-    },
     "xai/grok-imagine-image": {
       "name": "Grok Imagine Image",
-      "family": "grok",
+      "family": "grok-imagine-image",
       "type": "image",
       "released": "2026-01-28",
       "updated": "2026-01-28",
@@ -428,7 +385,7 @@
     },
     "xai/grok-imagine-video": {
       "name": "Grok Imagine Video",
-      "family": "grok",
+      "family": "grok-imagine-video",
       "type": "video",
       "released": "2026-01-28",
       "updated": "2026-01-28",
@@ -447,7 +404,7 @@
         ]
       },
       "limit": {
-        "context": 1024,
+        "context": 0,
         "output": 0
       },
       "provider_options": {
@@ -457,7 +414,7 @@
     },
     "xai/grok-imagine-video-1.5": {
       "name": "Grok Imagine Video 1.5",
-      "family": "grok",
+      "family": "grok-imagine-video",
       "type": "video",
       "released": "2026-05-30",
       "updated": "2026-05-30",
@@ -486,7 +443,7 @@
     },
     "xai/grok-imagine-video-1.5-lite": {
       "name": "Grok Imagine Video 1.5 Lite",
-      "family": "grok",
+      "family": "grok-imagine-video-lite",
       "type": "video",
       "released": "2026-10-01",
       "updated": "2026-10-01",

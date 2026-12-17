@@ -1,0 +1,37 @@
+{
+  "pipecat-ai/phonellm-mini-alpha-2": {
+    "id": "pipecat-ai/phonellm-mini-alpha-2",
+    "lab": "pipecat-ai",
+    "name": "PhoneLLM Mini Alpha 2",
+    "family": "phonellm-mini",
+    "released": "2026-10-15",
+    "updated": "2026-10-15",
+    "open_weights": true,
+    "license": "BSD-2-Clause",
+    "reasoning": false,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 262144
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/pipecat-ai/phonellm-mini-alpha-2"
+      }
+    ],
+    "providers": [
+      "cloudflare-workers-ai"
+    ]
+  }
+}

@@ -415,7 +415,8 @@
         "output": 25,
         "cache_read": 0.5,
         "cache_write": 6.25
-      }
+      },
+      "status": "deprecated"
     },
     "anthropic/claude-opus-4-6": {
       "name": "Claude Opus 4.6",
@@ -697,50 +698,6 @@
       "provider_options": {
         "id": "claude-sonnet-4@20250514",
         "name": "Claude Sonnet 4"
-      },
-      "price": {
-        "input": 3,
-        "output": 15,
-        "cache_read": 0.3,
-        "cache_write": 3.75
-      },
-      "status": "deprecated"
-    },
-    "anthropic/claude-sonnet-4-5-20250929": {
-      "name": "Claude Sonnet 4.5 20250929",
-      "family": "claude-sonnet",
-      "released": "2025-09-29",
-      "updated": "2025-09-29",
-      "knowledge": "2025-07-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 64000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false,
-        "budget": {
-          "min": 1024
-        }
-      },
-      "provider_options": {
-        "id": "claude-sonnet-4-5@20250929",
-        "name": "Claude Sonnet 4.5"
       },
       "price": {
         "input": 3,

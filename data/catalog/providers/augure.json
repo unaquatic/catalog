@@ -1,0 +1,263 @@
+{
+  "id": "augure",
+  "name": "Augure",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.augureai.ca/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "AUGURE_API_KEY"
+    ]
+  },
+  "doc": "https://augureai.ca/docs/api",
+  "models": {
+    "alibaba/qwen3.8-flash-next": {
+      "name": "Qwen3.8 Flash Next",
+      "family": "qwen-flash",
+      "released": "2026-08-27",
+      "updated": "2026-08-27",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "xhigh"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "open-qwen-3.8-flash-next",
+        "name": "Qwen3.8 Flash Next"
+      },
+      "price": {
+        "input": 1.42,
+        "output": 2.85
+      },
+      "status": "beta"
+    },
+    "augure/ossington-4-1": {
+      "name": "Ossington 4.1",
+      "released": "2026-05-29",
+      "updated": "2026-05-29",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "ossington-4-1",
+        "name": "Ossington 4.1"
+      },
+      "price": {
+        "input": 1.78,
+        "output": 4.27
+      }
+    },
+    "augure/ossington-5": {
+      "name": "Ossington 5",
+      "released": "2026-08-13",
+      "updated": "2026-08-13",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "ossington-5",
+        "name": "Ossington 5"
+      },
+      "price": {
+        "input": 1.07,
+        "output": 2.14,
+        "cache_read": 0.43
+      }
+    },
+    "augure/rosedale-1": {
+      "name": "Rosedale 1",
+      "released": "2026-08-01",
+      "updated": "2026-08-01",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 32768
+      },
+      "reasoning": {
+        "efforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "rosedale-1",
+        "name": "Rosedale One"
+      },
+      "price": {
+        "input": 1.78,
+        "output": 4.27
+      }
+    },
+    "augure/tofino-3": {
+      "name": "Tofino 3",
+      "released": "2026-08-20",
+      "updated": "2026-08-20",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 16384
+      },
+      "provider_options": {
+        "id": "tofino-3",
+        "name": "Tofino 3"
+      },
+      "price": {
+        "input": 0.43,
+        "output": 1.42
+      }
+    },
+    "zhipuai/glm-5.3": {
+      "name": "GLM 5.3",
+      "family": "glm",
+      "released": "2026-08-14",
+      "updated": "2026-08-14",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 49152
+      },
+      "reasoning": {},
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "open-glm-5-3",
+        "name": "GLM-5.3"
+      },
+      "price": {
+        "input": 2.14,
+        "output": 4.99
+      },
+      "status": "beta"
+    }
+  }
+}

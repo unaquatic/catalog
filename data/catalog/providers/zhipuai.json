@@ -143,7 +143,7 @@
     },
     "zhipuai/glm-4.5v": {
       "name": "GLM 4.5V",
-      "family": "glm",
+      "family": "glmv",
       "released": "2025-08-11",
       "updated": "2025-08-11",
       "knowledge": "2025-04",
@@ -210,7 +210,7 @@
         ]
       },
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -232,7 +232,7 @@
     },
     "zhipuai/glm-4.6v": {
       "name": "GLM 4.6V",
-      "family": "glm",
+      "family": "glmv",
       "released": "2025-12-08",
       "updated": "2025-12-08",
       "knowledge": "2025-04",
@@ -251,7 +251,7 @@
         ]
       },
       "limit": {
-        "context": 128000,
+        "context": 131072,
         "output": 32768
       },
       "reasoning": {
@@ -282,7 +282,7 @@
     },
     "zhipuai/glm-4.6v-flash": {
       "name": "GLM 4.6V Flash",
-      "family": "glm-flash",
+      "family": "glmv-flash",
       "released": "2025-12-08",
       "updated": "2025-12-08",
       "open_weights": true,
@@ -300,7 +300,7 @@
         ]
       },
       "limit": {
-        "context": 128000,
+        "context": 131072,
         "output": 32768
       },
       "reasoning": {
@@ -339,7 +339,7 @@
         ]
       },
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -387,7 +387,7 @@
         ]
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -426,7 +426,7 @@
         ]
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -464,7 +464,7 @@
         ]
       },
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -512,7 +512,7 @@
         ]
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {
@@ -544,8 +544,8 @@
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
       "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
+      "released": "2026-06-16",
+      "updated": "2026-06-16",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -672,16 +672,151 @@
         "output": 0.41831,
         "cache_read": 0.03436,
         "cache_write": 0
+      }
+    },
+    "zhipuai/glm-5.3-flashx": {
+      "name": "GLM 5.3 FlashX",
+      "family": "glm-flash",
+      "released": "2026-09-18",
+      "updated": "2026-09-18",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
       },
-      "aliases": [
-        "glm-5.3-flashx"
-      ]
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm-5.3-flashx",
+        "name": "GLM-5.3-FlashX"
+      },
+      "price": {
+        "input": 0.29879,
+        "output": 1.04577,
+        "cache_read": 0.08516,
+        "cache_write": 0
+      }
+    },
+    "zhipuai/glm-5.3-flashx-legal": {
+      "name": "GLM 5.3 FlashX Legal",
+      "family": "glm-flash-legal",
+      "released": "2026-11-02",
+      "updated": "2026-11-02",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm-5.3-flashx-legal",
+        "name": "GLM-5.3-FlashX-Legal"
+      },
+      "price": {
+        "input": 0.29943,
+        "output": 1.04801,
+        "cache_read": 0.08534,
+        "cache_write": 0
+      }
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm-5.4",
+        "name": "GLM-5.4"
+      },
+      "price": {
+        "input": 1.19516,
+        "output": 4.18306,
+        "cache_read": 0.29879,
+        "cache_write": 0
+      }
     },
     "zhipuai/glm-5v-turbo": {
       "name": "GLM 5V Turbo",
-      "family": "glm",
-      "released": "2026-04-01",
-      "updated": "2026-04-01",
+      "family": "glmv-turbo",
+      "released": "2026-04-02",
+      "updated": "2026-04-02",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -698,7 +833,7 @@
         ]
       },
       "limit": {
-        "context": 200000,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {

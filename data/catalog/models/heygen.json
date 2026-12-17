@@ -1,8 +1,65 @@
 {
+  "heygen/heygen-decision-1": {
+    "id": "heygen/heygen-decision-1",
+    "lab": "heygen",
+    "name": "HeyGen Decision 1",
+    "type": "decision",
+    "released": "2026-11-16",
+    "updated": "2026-11-16",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 131072,
+      "output": 0
+    },
+    "providers": [
+      "vercel"
+    ]
+  },
+  "heygen/heygen-decision-1-turbo": {
+    "id": "heygen/heygen-decision-1-turbo",
+    "lab": "heygen",
+    "name": "HeyGen Decision 1 Turbo",
+    "type": "decision",
+    "released": "2026-11-16",
+    "updated": "2026-11-16",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 0
+    },
+    "providers": [
+      "vercel"
+    ]
+  },
   "heygen/heygen-video-1": {
     "id": "heygen/heygen-video-1",
     "lab": "heygen",
     "name": "HeyGen Video 1",
+    "family": "heygen-video",
     "type": "video",
     "released": "2026-10-09",
     "updated": "2026-10-09",

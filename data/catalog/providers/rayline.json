@@ -1,0 +1,19 @@
+{
+  "id": "rayline",
+  "name": "Rayline",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "anthropic-messages",
+    "api": "https://api.rayline.ai/v1",
+    "auth": {
+      "scheme": "header",
+      "header": "x-api-key"
+    },
+    "env": [
+      "RAYLINE_API_KEY"
+    ]
+  },
+  "doc": "https://docs.rayline.ai/tools/opencode",
+  "models": {}
+}

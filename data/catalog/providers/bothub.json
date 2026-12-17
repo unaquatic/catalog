@@ -59,7 +59,7 @@
     },
     "deepseek/deepseek-v4-pro-0813": {
       "name": "DeepSeek V4 Pro 0813",
-      "family": "deepseek-thinking",
+      "family": "deepseek-pro",
       "released": "2026-08-13",
       "updated": "2026-08-22",
       "open_weights": true,
@@ -99,7 +99,7 @@
     },
     "google/gemma-4-31b-it": {
       "name": "Gemma 4 31B IT",
-      "family": "gemma",
+      "family": "gemma-free",
       "released": "2026-04-02",
       "updated": "2026-04-02",
       "knowledge": "2025-01",
@@ -136,7 +136,7 @@
     },
     "meta/muse-spark-1.3": {
       "name": "Muse Spark 1.3",
-      "family": "muse",
+      "family": "muse-spark",
       "released": "2026-09-02",
       "updated": "2026-09-02",
       "open_weights": false,
@@ -181,7 +181,7 @@
     },
     "nvidia/nemotron-3-ultra-550b-a55b": {
       "name": "Nemotron 3 Ultra 550B A55B",
-      "family": "nemotron",
+      "family": "nemotron-ultra-free",
       "released": "2026-06-04",
       "updated": "2026-06-04",
       "knowledge": "2025-09",
@@ -230,7 +230,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",

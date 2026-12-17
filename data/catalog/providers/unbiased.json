@@ -1,0 +1,51 @@
+{
+  "id": "unbiased",
+  "name": "Pareto by Unbiased",
+  "kind": "lab",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.unbiased.ai/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "UNBIASED_API_KEY"
+    ]
+  },
+  "doc": "https://unbiased.ai/developers/",
+  "models": {
+    "unbiased/pareto-26.10": {
+      "name": "Pareto 26.10",
+      "family": "pareto",
+      "released": "2026-10-15",
+      "updated": "2026-10-15",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "provider_options": {
+        "id": "pareto",
+        "name": "Pareto 26.10"
+      },
+      "price": {
+        "input": 0.8,
+        "output": 3.2,
+        "cache_read": 0.03
+      }
+    }
+  }
+}

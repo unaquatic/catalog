@@ -7,6 +7,7 @@
     "released": "2026-06-30",
     "updated": "2026-06-30",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -23,14 +24,20 @@
       "context": 1000000,
       "output": 131072
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/meituan-longcat/LongCat-2.0"
+      }
+    ],
     "providers": [
-      "kilo",
+      "commandcode",
       "longcat",
       "nano-gpt",
       "opencode",
       "opencode-go",
-      "openrouter",
-      "siliconflow"
+      "siliconflow",
+      "siliconflow-cn"
     ]
   },
   "meituan/longcat-2.5": {
@@ -40,7 +47,8 @@
     "family": "longcat",
     "released": "2026-11-02",
     "updated": "2026-11-02",
-    "open_weights": false,
+    "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -58,7 +66,16 @@
       "context": 1000000,
       "output": 262144
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/meituan-longcat/LongCat-2.5"
+      }
+    ],
     "providers": [
+      "kilo",
+      "longcat",
+      "nano-gpt",
       "opencode",
       "opencode-go",
       "vercel"
@@ -90,38 +107,8 @@
       "output": 131072
     },
     "providers": [
-      "longcat",
-      "nano-gpt",
       "opencode",
       "opencode-go"
-    ]
-  },
-  "meituan/longcat-flash-chat": {
-    "id": "meituan/longcat-flash-chat",
-    "lab": "meituan",
-    "name": "LongCat Flash Chat",
-    "released": "2025-11-05",
-    "updated": "2025-11-05",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 131072,
-      "output": 131072
-    },
-    "providers": [
-      "qiniu-ai"
     ]
   },
   "meituan/longcat-flash-lite": {
@@ -146,7 +133,7 @@
     },
     "limit": {
       "context": 256000,
-      "output": 320000
+      "output": 256000
     },
     "providers": [
       "qiniu-ai"

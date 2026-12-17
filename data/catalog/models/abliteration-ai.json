@@ -65,13 +65,14 @@
     "lab": "abliteration-ai",
     "name": "Abliterated Model Large Flash",
     "released": "2026-10-23",
-    "updated": "2026-10-23",
+    "updated": "2026-10-24",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
       "structured_output": true,
+      "temperature": true,
       "input": [
         "text",
         "image"
@@ -86,6 +87,7 @@
       "output": 262144
     },
     "providers": [
+      "abliteration-ai",
       "nano-gpt"
     ]
   },

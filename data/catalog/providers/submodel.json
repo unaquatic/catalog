@@ -78,10 +78,9 @@
     },
     "alibaba/qwen3-coder-480b-a35b-instruct": {
       "name": "Qwen3 Coder 480B A35B Instruct",
-      "family": "qwen",
+      "family": "qwen-coder",
       "released": "2025-07-22",
       "updated": "2025-07-22",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -109,7 +108,7 @@
     },
     "deepseek/deepseek-r1-0528": {
       "name": "DeepSeek R1 0528",
-      "family": "deepseek-thinking",
+      "family": "deepseek-r",
       "released": "2025-05-28",
       "updated": "2025-05-28",
       "open_weights": true,
@@ -126,7 +125,7 @@
       },
       "limit": {
         "context": 75000,
-        "output": 163840
+        "output": 75000
       },
       "reasoning": {},
       "provider_options": {
@@ -157,7 +156,7 @@
       },
       "limit": {
         "context": 75000,
-        "output": 163840
+        "output": 75000
       },
       "provider_options": {
         "id": "deepseek-ai/DeepSeek-V3-0324",
@@ -187,7 +186,7 @@
       },
       "limit": {
         "context": 75000,
-        "output": 163840
+        "output": 75000
       },
       "reasoning": {},
       "provider_options": {
@@ -219,7 +218,7 @@
       },
       "limit": {
         "context": 131072,
-        "output": 32768
+        "output": 131072
       },
       "reasoning": {},
       "provider_options": {

@@ -3,7 +3,7 @@
     "id": "minimax/image-01",
     "lab": "minimax",
     "name": "Image 01",
-    "family": "minimax",
+    "family": "minimax-image",
     "type": "image",
     "released": "2025-02-15",
     "updated": "2026-08-25",
@@ -26,41 +26,11 @@
     },
     "providers": []
   },
-  "minimax/minimax-01": {
-    "id": "minimax/minimax-01",
-    "lab": "minimax",
-    "name": "MiniMax 01",
-    "family": "minimax",
-    "released": "2024-01-01",
-    "updated": "2025-01-15",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 1000192,
-      "input": 1000192,
-      "output": 16384
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
   "minimax/minimax-h3": {
     "id": "minimax/minimax-h3",
     "lab": "minimax",
     "name": "MiniMax H3",
-    "family": "minimax",
+    "family": "minimax-h",
     "type": "video",
     "released": "2026-07-31",
     "updated": "2026-10-04",
@@ -119,7 +89,7 @@
     "id": "minimax/minimax-h3-max",
     "lab": "minimax",
     "name": "MiniMax H3 Max",
-    "family": "minimax",
+    "family": "minimax-h-max",
     "type": "video",
     "released": "2026-08-26",
     "updated": "2026-08-26",
@@ -149,7 +119,7 @@
     "id": "minimax/minimax-m1-80k",
     "lab": "minimax",
     "name": "MiniMax M1 80K",
-    "family": "minimax",
+    "family": "minimax-m",
     "released": "2025-06-17",
     "updated": "2025-06-17",
     "open_weights": true,
@@ -178,10 +148,7 @@
     ],
     "providers": [
       "302ai",
-      "huggingface",
       "jiekou",
-      "nano-gpt",
-      "novita-ai",
       "qiniu-ai"
     ]
   },
@@ -189,7 +156,7 @@
     "id": "minimax/minimax-m2",
     "lab": "minimax",
     "name": "MiniMax M2",
-    "family": "minimax",
+    "family": "minimax-m",
     "released": "2025-10-27",
     "updated": "2025-10-27",
     "open_weights": true,
@@ -217,19 +184,16 @@
     ],
     "providers": [
       "302ai",
+      "concentrate",
       "cortecs",
       "edenai",
-      "huggingface",
       "llmgateway",
       "llmgateway-providers",
       "minimax",
       "minimax-cn",
       "minimax-cn-coding-plan",
       "minimax-coding-plan",
-      "nano-gpt",
-      "ofox",
       "qiniu-ai",
-      "vercel",
       "zenmux"
     ]
   },
@@ -237,7 +201,7 @@
     "id": "minimax/minimax-m2-her",
     "lab": "minimax",
     "name": "MiniMax M2 Her",
-    "family": "minimax",
+    "family": "minimax-m",
     "released": "2026-01-23",
     "updated": "2026-01-23",
     "open_weights": false,
@@ -257,15 +221,13 @@
       "context": 65536,
       "output": 2048
     },
-    "providers": [
-      "ofox"
-    ]
+    "providers": []
   },
   "minimax/minimax-m2.1": {
     "id": "minimax/minimax-m2.1",
     "lab": "minimax",
     "name": "MiniMax M2.1",
-    "family": "minimax",
+    "family": "minimax-m",
     "released": "2025-12-23",
     "updated": "2025-12-23",
     "open_weights": true,
@@ -293,10 +255,12 @@
     ],
     "providers": [
       "302ai",
+      "alibaba-cn",
+      "concentrate",
       "cortecs",
       "edenai",
-      "huggingface",
       "jiekou",
+      "kilo",
       "llmgateway",
       "llmgateway-providers",
       "meganova",
@@ -304,9 +268,7 @@
       "minimax-cn",
       "minimax-cn-coding-plan",
       "minimax-coding-plan",
-      "moark",
       "nano-gpt",
-      "ofox",
       "opencode",
       "poe",
       "qiniu-ai",
@@ -314,11 +276,41 @@
       "zenmux"
     ]
   },
+  "minimax/minimax-m2.1-lightning": {
+    "id": "minimax/minimax-m2.1-lightning",
+    "lab": "minimax",
+    "name": "MiniMax M2.1 Lightning",
+    "family": "minimax-m",
+    "released": "2025-12-23",
+    "updated": "2025-12-23",
+    "open_weights": true,
+    "reasoning": true,
+    "capabilities": {
+      "tools": false,
+      "attachments": false,
+      "structured_output": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 196608,
+      "output": 131072
+    },
+    "providers": [
+      "llmgateway",
+      "llmgateway-providers"
+    ]
+  },
   "minimax/minimax-m2.5": {
     "id": "minimax/minimax-m2.5",
     "lab": "minimax",
     "name": "MiniMax M2.5",
-    "family": "minimax",
+    "family": "minimax-m",
     "released": "2026-02-12",
     "updated": "2026-02-12",
     "open_weights": true,
@@ -351,18 +343,11 @@
       "alibaba-coding-plan-cn",
       "alibaba-token-plan",
       "alibaba-token-plan-cn",
-      "clarifai",
-      "cloudferro-sherlock",
       "commandcode",
       "cortecs",
-      "deepinfra",
       "digitalocean",
-      "dinference",
       "drun",
       "edenai",
-      "frogbot",
-      "greenpt",
-      "hpc-ai",
       "huggingface",
       "kilo",
       "llmgateway",
@@ -381,9 +366,8 @@
       "qiniu-ai",
       "scnet-token-plan",
       "siliconflow",
-      "tencent-coding-plan",
+      "stepping-stone",
       "tensorx",
-      "togetherai",
       "tokengo",
       "vercel",
       "zenmux"
@@ -393,7 +377,7 @@
     "id": "minimax/minimax-m2.5-highspeed",
     "lab": "minimax",
     "name": "MiniMax M2.5 Highspeed",
-    "family": "minimax",
+    "family": "minimax-m",
     "released": "2026-02-13",
     "updated": "2026-02-13",
     "open_weights": true,
@@ -426,10 +410,8 @@
       "minimax-cn",
       "minimax-cn-coding-plan",
       "minimax-coding-plan",
-      "ofox",
       "orcarouter",
       "qiniu-ai",
-      "vercel",
       "zenmux"
     ]
   },
@@ -437,7 +419,7 @@
     "id": "minimax/minimax-m2.7",
     "lab": "minimax",
     "name": "MiniMax M2.7",
-    "family": "minimax",
+    "family": "minimax-m",
     "released": "2026-03-18",
     "updated": "2026-03-18",
     "open_weights": true,
@@ -465,18 +447,15 @@
     ],
     "providers": [
       "302ai",
-      "abacus",
       "alibaba-cn",
       "auriko",
       "commandcode",
       "crossmodel",
-      "deepinfra",
       "edenai",
-      "empiriolabs",
       "fastrouter",
-      "frogbot",
       "gmicloud",
       "huggingface",
+      "joingonka",
       "kenari",
       "kilo",
       "llmgateway",
@@ -486,6 +465,7 @@
       "minimax-cn-coding-plan",
       "minimax-coding-plan",
       "moark",
+      "moneo",
       "nano-gpt",
       "novita-ai",
       "ofox",
@@ -495,11 +475,8 @@
       "openrouter",
       "opper",
       "orcarouter",
-      "requesty",
       "scnet-token-plan",
       "scx-ai",
-      "tempr",
-      "togetherai",
       "unorouter",
       "vercel",
       "zenmux"
@@ -509,7 +486,7 @@
     "id": "minimax/minimax-m2.7-highspeed",
     "lab": "minimax",
     "name": "MiniMax M2.7 Highspeed",
-    "family": "minimax",
+    "family": "minimax-m",
     "released": "2026-03-18",
     "updated": "2026-03-18",
     "open_weights": true,
@@ -537,7 +514,7 @@
     ],
     "providers": [
       "auriko",
-      "empiriolabs",
+      "concentrate",
       "fastrouter",
       "kenari",
       "llmgateway",
@@ -547,48 +524,15 @@
       "minimax-cn-coding-plan",
       "minimax-coding-plan",
       "novita-ai",
-      "ofox",
       "orcarouter",
-      "requesty",
-      "tempr",
-      "vercel",
       "zenmux"
-    ]
-  },
-  "minimax/minimax-m2.7-turbo": {
-    "id": "minimax/minimax-m2.7-turbo",
-    "lab": "minimax",
-    "name": "MiniMax M2.7 Turbo",
-    "family": "minimax-m2.7",
-    "released": "2026-03-18",
-    "updated": "2026-03-18",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "structured_output": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 204800,
-      "input": 204800,
-      "output": 131072
-    },
-    "providers": [
-      "nano-gpt"
     ]
   },
   "minimax/minimax-m3": {
     "id": "minimax/minimax-m3",
     "lab": "minimax",
     "name": "MiniMax M3",
-    "family": "minimax",
+    "family": "minimax-m",
     "released": "2026-06-01",
     "updated": "2026-06-01",
     "open_weights": true,
@@ -608,7 +552,7 @@
     },
     "limit": {
       "context": 1048576,
-      "output": 512000
+      "output": 524288
     },
     "weights": [
       {
@@ -619,25 +563,32 @@
     "providers": [
       "302ai",
       "abacus",
+      "abliteratedllm",
+      "adzuki",
+      "alibaba-cn",
       "ambient",
       "boundless",
       "cline-pass",
       "commandcode",
+      "concentrate",
       "cortecs",
       "crossmodel",
       "deepinfra",
       "edenai",
       "empiriolabs",
       "fireworks-ai",
+      "frogbot",
       "gmicloud",
+      "greenpt",
       "huggingface",
+      "humain",
       "hyper",
-      "inco",
+      "inferenceapis",
       "iteracompute",
       "jalapeno",
       "kenari",
       "kilo",
-      "lilac",
+      "kimchi",
       "llmgateway",
       "llmgateway-providers",
       "minimax",
@@ -656,22 +607,20 @@
       "opper",
       "orcarouter",
       "requesty",
-      "sambanova",
       "scnet-token-plan",
       "siliconflow",
       "standardcompute",
-      "synthetic",
-      "tempr",
+      "steadyrouter",
+      "tencent-token-plan",
+      "tencent-token-plan-intl",
+      "tencent-tokenhub",
       "tensorx",
       "the-grid-ai",
-      "togetherai",
       "vancine",
       "vercel",
-      "volcengine-coding-plan",
-      "vultr",
-      "wafer.ai",
       "wally",
       "wandb",
+      "watt",
       "zenmux"
     ]
   },
@@ -679,7 +628,7 @@
     "id": "minimax/minimax-m3.1-flash",
     "lab": "minimax",
     "name": "MiniMax M3.1 Flash",
-    "family": "minimax",
+    "family": "minimax-m-flash",
     "released": "2026-10-19",
     "updated": "2026-10-19",
     "open_weights": true,
@@ -699,18 +648,36 @@
     },
     "limit": {
       "context": 1000000,
-      "output": 512000
+      "output": 524288
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/MiniMaxAI/MiniMax-M3.1-Flash"
+      }
+    ],
     "providers": [
+      "302ai",
+      "alibaba-cn",
+      "cheapest-token",
+      "cline-pass",
+      "commandcode",
+      "concentrate",
       "cortecs",
       "digitalocean",
       "edenai",
       "empiriolabs",
       "fireworks-ai",
       "huggingface",
+      "infersia",
+      "keln",
+      "kenari",
       "kilo",
+      "kimchi",
+      "klavo",
       "llmgateway",
       "llmgateway-providers",
+      "lyceum",
       "minimax",
       "minimax-cn",
       "minimax-cn-coding-plan",
@@ -720,11 +687,21 @@
       "nebius",
       "novita-ai",
       "nvidia",
+      "obscurify",
       "ollama-cloud",
       "opencode",
       "opencode-go",
       "openrouter",
+      "orcarouter",
+      "refuseless",
       "requesty",
+      "sambanova",
+      "tencent-token-plan",
+      "tencent-token-plan-intl",
+      "tencent-tokenhub",
+      "tenstorrent",
+      "togetherai",
+      "tokenharbor",
       "vercel",
       "zenmux"
     ]
@@ -733,7 +710,7 @@
     "id": "minimax/minimax-m3.1-flash-preview",
     "lab": "minimax",
     "name": "MiniMax M3.1 Flash Preview",
-    "family": "minimax",
+    "family": "minimax-m-flash",
     "released": "2026-09-27",
     "updated": "2026-09-27",
     "open_weights": false,
@@ -753,11 +730,97 @@
     },
     "limit": {
       "context": 1000000,
-      "output": 512000
+      "output": 524288
     },
     "providers": [
       "minimax-cn-coding-plan",
       "minimax-coding-plan"
+    ]
+  },
+  "minimax/minimax-m4": {
+    "id": "minimax/minimax-m4",
+    "lab": "minimax",
+    "name": "MiniMax M4",
+    "family": "minimax-m",
+    "released": "2026-12-03",
+    "updated": "2026-12-03",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1000000,
+      "output": 262144
+    },
+    "providers": [
+      "alibaba-cn",
+      "concentrate",
+      "crossmodel",
+      "edenai",
+      "empiriolabs",
+      "fireworks-ai",
+      "kenari",
+      "kilo",
+      "minimax",
+      "minimax-cn",
+      "minimax-cn-coding-plan",
+      "minimax-coding-plan",
+      "nano-gpt",
+      "ofox",
+      "opencode-go",
+      "openrouter",
+      "orcarouter",
+      "tencent-token-plan",
+      "tencent-tokenhub",
+      "vercel"
+    ]
+  },
+  "minimax/minimax-m4-highspeed": {
+    "id": "minimax/minimax-m4-highspeed",
+    "lab": "minimax",
+    "name": "MiniMax M4 Highspeed",
+    "family": "minimax-m",
+    "released": "2026-12-14",
+    "updated": "2026-12-14",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1000000,
+      "output": 262144
+    },
+    "providers": [
+      "concentrate",
+      "edenai",
+      "empiriolabs",
+      "minimax",
+      "minimax-cn",
+      "nano-gpt",
+      "tencent-token-plan",
+      "tencent-tokenhub"
     ]
   },
   "minimax/minimax-text-01": {
@@ -767,7 +830,8 @@
     "family": "minimax",
     "released": "2025-01-15",
     "updated": "2025-01-15",
-    "open_weights": false,
+    "open_weights": true,
+    "license": "MiniMax Model License",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -784,16 +848,19 @@
       "context": 1000000,
       "output": 131072
     },
-    "providers": [
-      "llmgateway",
-      "llmgateway-providers"
-    ]
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/MiniMaxAI/MiniMax-Text-01"
+      }
+    ],
+    "providers": []
   },
   "minimax/orcacyber-minimax-m3.1-flash": {
     "id": "minimax/orcacyber-minimax-m3.1-flash",
     "lab": "minimax",
     "name": "OrcaCyber MiniMax M3.1 Flash",
-    "family": "minimax-m3",
+    "family": "minimax-m-flash",
     "released": "2026-11-02",
     "updated": "2026-11-02",
     "open_weights": false,

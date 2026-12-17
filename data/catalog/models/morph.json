@@ -1,9 +1,38 @@
 {
+  "morph/ergo-1.0-abliterated": {
+    "id": "morph/ergo-1.0-abliterated",
+    "lab": "morph",
+    "name": "Ergo 1.0 Abliterated",
+    "family": "ergo",
+    "released": "2026-12-05",
+    "updated": "2026-12-05",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131072
+    },
+    "providers": [
+      "llmgateway-providers"
+    ]
+  },
   "morph/morph-v3-fast": {
     "id": "morph/morph-v3-fast",
     "lab": "morph",
     "name": "Morph V3 Fast",
-    "family": "morph",
+    "family": "morph-fast",
     "released": "2025-07-07",
     "updated": "2025-07-07",
     "open_weights": false,
@@ -35,7 +64,7 @@
     "id": "morph/morph-v3-large",
     "lab": "morph",
     "name": "Morph V3 Large",
-    "family": "morph",
+    "family": "morph-large",
     "released": "2025-07-07",
     "updated": "2025-07-07",
     "open_weights": false,

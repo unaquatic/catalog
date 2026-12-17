@@ -39,36 +39,6 @@
       "orcarouter"
     ]
   },
-  "deepseek/deepseek-chat-cheaper": {
-    "id": "deepseek/deepseek-chat-cheaper",
-    "lab": "deepseek",
-    "name": "DeepSeek Chat Cheaper",
-    "family": "deepseek",
-    "released": "2025-04-15",
-    "updated": "2025-04-15",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": true,
-      "input": [
-        "text",
-        "pdf"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "input": 128000,
-      "output": 8192
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
   "deepseek/deepseek-chat-v3-0324": {
     "id": "deepseek/deepseek-chat-v3-0324",
     "lab": "deepseek",
@@ -94,6 +64,12 @@
       "context": 163840,
       "output": 147456
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3-0324"
+      }
+    ],
     "providers": [
       "aimlapi",
       "kilo",
@@ -124,6 +100,74 @@
     "limit": {
       "context": 163840,
       "output": 32768
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1"
+      }
+    ],
+    "providers": [
+      "kilo",
+      "openrouter"
+    ]
+  },
+  "deepseek/deepseek-flash-latest": {
+    "id": "deepseek/deepseek-flash-latest",
+    "lab": "deepseek",
+    "name": "DeepSeek Flash Latest",
+    "family": "deepseek-flash",
+    "released": "2026-09-14",
+    "updated": "2026-09-14",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 393216
+    },
+    "providers": [
+      "kilo",
+      "openrouter"
+    ]
+  },
+  "deepseek/deepseek-flash-latest-tee": {
+    "id": "deepseek/deepseek-flash-latest-tee",
+    "lab": "deepseek",
+    "name": "DeepSeek Flash Latest TEE",
+    "family": "deepseek-flash",
+    "released": "2026-09-14",
+    "updated": "2026-09-14",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 943718
     },
     "providers": [
       "kilo",
@@ -159,41 +203,12 @@
       "nano-gpt"
     ]
   },
-  "deepseek/deepseek-math-v2": {
-    "id": "deepseek/deepseek-math-v2",
-    "lab": "deepseek",
-    "name": "DeepSeek Math V2",
-    "released": "2025-12-04",
-    "updated": "2025-12-04",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 160000,
-      "output": 160000
-    },
-    "providers": [
-      "qiniu-ai"
-    ]
-  },
   "deepseek/deepseek-ocr": {
     "id": "deepseek/deepseek-ocr",
     "lab": "deepseek",
     "name": "DeepSeek OCR",
-    "family": "deepseek",
     "released": "2025-10-20",
-    "updated": "2026-02-25",
+    "updated": "2025-10-20",
     "open_weights": true,
     "reasoning": false,
     "capabilities": {
@@ -202,7 +217,8 @@
       "temperature": true,
       "input": [
         "text",
-        "image"
+        "image",
+        "pdf"
       ],
       "output": [
         "text"
@@ -213,7 +229,6 @@
       "output": 8192
     },
     "providers": [
-      "clarifai",
       "siliconflow-cn"
     ]
   },
@@ -221,9 +236,11 @@
     "id": "deepseek/deepseek-ocr-2",
     "lab": "deepseek",
     "name": "DeepSeek OCR 2",
+    "family": "deepseek-ocr",
     "released": "2026-01-27",
     "updated": "2026-01-27",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -241,48 +258,22 @@
       "context": 8192,
       "output": 8192
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-OCR-2"
+      }
+    ],
     "providers": [
-      "novita-ai",
       "privatemode-ai",
       "regolo-ai"
-    ]
-  },
-  "deepseek/deepseek-pro-latest": {
-    "id": "deepseek/deepseek-pro-latest",
-    "lab": "deepseek",
-    "name": "DeepSeek Pro Latest",
-    "family": "deepseek",
-    "released": "2026-09-14",
-    "updated": "2026-09-14",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 1048576,
-      "output": 393216
-    },
-    "providers": [
-      "kilo",
-      "openrouter",
-      "the-grid-ai"
     ]
   },
   "deepseek/deepseek-r1": {
     "id": "deepseek/deepseek-r1",
     "lab": "deepseek",
     "name": "DeepSeek R1",
-    "family": "deepseek-thinking",
+    "family": "deepseek-r",
     "released": "2025-01-20",
     "updated": "2025-05-29",
     "knowledge": "2024-07",
@@ -310,16 +301,12 @@
       }
     ],
     "providers": [
-      "abacus",
-      "alibaba-cn",
-      "cloudflare-workers-ai",
+      "concentrate",
       "drun",
       "edenai",
-      "huggingface",
+      "kilo",
       "novita-ai",
-      "qiniu-ai",
       "snowflake-cortex",
-      "togetherai",
       "vercel"
     ]
   },
@@ -327,7 +314,7 @@
     "id": "deepseek/deepseek-r1-0528",
     "lab": "deepseek",
     "name": "DeepSeek R1 0528",
-    "family": "deepseek-thinking",
+    "family": "deepseek-r",
     "released": "2025-05-28",
     "updated": "2025-05-28",
     "open_weights": true,
@@ -356,28 +343,28 @@
     ],
     "providers": [
       "alibaba-cn",
+      "concentrate",
       "deepinfra",
       "edenai",
       "huggingface",
       "io-net",
-      "jiekou",
       "kilo",
       "meganova",
       "nano-gpt",
       "novita-ai",
       "openrouter",
-      "qiniu-ai",
       "siliconflow",
       "siliconflow-cn",
       "submodel",
-      "tensorx"
+      "tensorx",
+      "tokenharbor"
     ]
   },
   "deepseek/deepseek-r1-0528-qwen3-8b": {
     "id": "deepseek/deepseek-r1-0528-qwen3-8b",
     "lab": "deepseek",
     "name": "DeepSeek R1 0528 Qwen3 8B",
-    "family": "deepseek-thinking",
+    "family": "deepseek-r",
     "released": "2025-05-29",
     "updated": "2025-05-29",
     "open_weights": true,
@@ -412,10 +399,11 @@
     "id": "deepseek/deepseek-r1-distill-llama-70b",
     "lab": "deepseek",
     "name": "DeepSeek R1 Distill Llama 70B",
-    "family": "deepseek-thinking",
-    "released": "2025-01-01",
-    "updated": "2025-01-01",
-    "open_weights": false,
+    "family": "deepseek-r",
+    "released": "2025-01-20",
+    "updated": "2025-01-20",
+    "open_weights": true,
+    "license": "MIT License",
     "reasoning": true,
     "capabilities": {
       "tools": false,
@@ -429,11 +417,16 @@
       ]
     },
     "limit": {
-      "context": 32768,
-      "output": 16384
+      "context": 131072,
+      "output": 32768
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-70B"
+      }
+    ],
     "providers": [
-      "alibaba-cn",
       "helicone"
     ]
   },
@@ -441,7 +434,7 @@
     "id": "deepseek/deepseek-r1-distill-llama-70b-abliterated",
     "lab": "deepseek",
     "name": "DeepSeek R1 Distill Llama 70B Abliterated",
-    "family": "deepseek",
+    "family": "deepseek-r",
     "released": "2024-01-01",
     "updated": "2025-01-20",
     "open_weights": true,
@@ -466,95 +459,11 @@
       "nano-gpt"
     ]
   },
-  "deepseek/deepseek-r1-distill-llama-8b": {
-    "id": "deepseek/deepseek-r1-distill-llama-8b",
-    "lab": "deepseek",
-    "name": "DeepSeek R1 Distill Llama 8B",
-    "family": "deepseek-thinking",
-    "released": "2025-01-01",
-    "updated": "2025-01-01",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "output": 16384
-    },
-    "providers": [
-      "alibaba-cn"
-    ]
-  },
-  "deepseek/deepseek-r1-distill-qwen-1-5b": {
-    "id": "deepseek/deepseek-r1-distill-qwen-1-5b",
-    "lab": "deepseek",
-    "name": "DeepSeek R1 Distill Qwen 1 5B",
-    "family": "qwen",
-    "released": "2025-01-01",
-    "updated": "2025-01-01",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "output": 16384
-    },
-    "providers": [
-      "alibaba-cn"
-    ]
-  },
-  "deepseek/deepseek-r1-distill-qwen-14b": {
-    "id": "deepseek/deepseek-r1-distill-qwen-14b",
-    "lab": "deepseek",
-    "name": "DeepSeek R1 Distill Qwen 14B",
-    "family": "qwen",
-    "released": "2025-01-01",
-    "updated": "2025-01-01",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "output": 16384
-    },
-    "providers": [
-      "alibaba-cn"
-    ]
-  },
   "deepseek/deepseek-r1-distill-qwen-32b": {
     "id": "deepseek/deepseek-r1-distill-qwen-32b",
     "lab": "deepseek",
     "name": "DeepSeek R1 Distill Qwen 32B",
-    "family": "deepseek-thinking",
+    "family": "deepseek-r",
     "released": "2025-01-20",
     "updated": "2025-01-20",
     "open_weights": true,
@@ -580,15 +489,13 @@
         "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-32B"
       }
     ],
-    "providers": [
-      "alibaba-cn"
-    ]
+    "providers": []
   },
   "deepseek/deepseek-r1-distill-qwen-32b-abliterated": {
     "id": "deepseek/deepseek-r1-distill-qwen-32b-abliterated",
     "lab": "deepseek",
     "name": "DeepSeek R1 Distill Qwen 32B Abliterated",
-    "family": "qwen",
+    "family": "deepseek-r",
     "released": "2024-01-01",
     "updated": "2025-01-20",
     "open_weights": true,
@@ -613,39 +520,11 @@
       "nano-gpt"
     ]
   },
-  "deepseek/deepseek-r1-distill-qwen-7b": {
-    "id": "deepseek/deepseek-r1-distill-qwen-7b",
-    "lab": "deepseek",
-    "name": "DeepSeek R1 Distill Qwen 7B",
-    "family": "qwen",
-    "released": "2025-01-01",
-    "updated": "2025-01-01",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "output": 16384
-    },
-    "providers": [
-      "alibaba-cn"
-    ]
-  },
   "deepseek/deepseek-reasoner": {
     "id": "deepseek/deepseek-reasoner",
     "lab": "deepseek",
     "name": "DeepSeek Reasoner",
-    "family": "deepseek-thinking",
+    "family": "deepseek",
     "released": "2025-12-01",
     "updated": "2026-02-28",
     "knowledge": "2025-09",
@@ -676,35 +555,6 @@
       "anyapi",
       "helicone",
       "orcarouter"
-    ]
-  },
-  "deepseek/deepseek-tng-r1t2-chimera": {
-    "id": "deepseek/deepseek-tng-r1t2-chimera",
-    "lab": "deepseek",
-    "name": "DeepSeek TNG R1T2 Chimera",
-    "family": "deepseek-thinking",
-    "released": "2025-07-02",
-    "updated": "2025-07-02",
-    "knowledge": "2025-07",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 130000,
-      "output": 163840
-    },
-    "providers": [
-      "helicone"
     ]
   },
   "deepseek/deepseek-v3": {
@@ -739,15 +589,13 @@
       }
     ],
     "providers": [
-      "alibaba-cn",
+      "anonrouter",
       "deepinfra",
       "drun",
       "edenai",
       "helicone",
       "huggingface",
-      "novita-ai",
-      "qiniu-ai",
-      "togetherai"
+      "qiniu-ai"
     ]
   },
   "deepseek/deepseek-v3-0324": {
@@ -784,10 +632,8 @@
     "providers": [
       "alibaba-cn",
       "crusoe",
-      "deepinfra",
       "edenai",
       "huggingface",
-      "jiekou",
       "meganova",
       "nano-gpt",
       "siliconflow",
@@ -827,37 +673,32 @@
       }
     ],
     "providers": [
-      "abacus",
-      "alibaba-cn",
+      "concentrate",
       "deepinfra",
       "huggingface",
-      "jiekou",
       "meganova",
       "nano-gpt",
       "qiniu-ai",
-      "sambanova",
       "siliconflow",
       "submodel",
-      "thinkingmachines",
-      "togetherai",
       "tokengo",
       "vercel",
       "wandb"
     ]
   },
-  "deepseek/deepseek-v3.1-maas": {
-    "id": "deepseek/deepseek-v3.1-maas",
+  "deepseek/deepseek-v3.1-terminus": {
+    "id": "deepseek/deepseek-v3.1-terminus",
     "lab": "deepseek",
-    "name": "DeepSeek V3.1 Maas",
+    "name": "DeepSeek V3.1 Terminus",
     "family": "deepseek",
-    "released": "2025-08-28",
-    "updated": "2025-08-28",
+    "released": "2025-09-22",
+    "updated": "2025-09-22",
     "open_weights": true,
+    "license": "MIT License",
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": false,
-      "structured_output": true,
       "temperature": true,
       "input": [
         "text"
@@ -868,44 +709,20 @@
     },
     "limit": {
       "context": 163840,
-      "output": 32768
+      "output": 163840
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.1-Terminus"
+      }
+    ],
     "providers": [
-      "google-vertex"
-    ]
-  },
-  "deepseek/deepseek-v3.1-terminus": {
-    "id": "deepseek/deepseek-v3.1-terminus",
-    "lab": "deepseek",
-    "name": "DeepSeek V3.1 Terminus",
-    "family": "deepseek",
-    "released": "2025-06-01",
-    "updated": "2025-06-01",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 8192
-    },
-    "providers": [
-      "abacus",
       "alibaba-cn",
       "helicone",
       "kilo",
       "nano-gpt",
       "openrouter",
-      "qiniu-ai",
       "siliconflow",
       "siliconflow-cn"
     ]
@@ -944,14 +761,9 @@
     ],
     "providers": [
       "302ai",
-      "abacus",
       "alibaba-cn",
-      "alibaba-token-plan",
-      "alibaba-token-plan-cn",
       "azure",
       "azure-cognitive-services",
-      "chutes",
-      "cortecs",
       "deepinfra",
       "digitalocean",
       "helicone",
@@ -962,17 +774,18 @@
       "meganova",
       "nano-gpt",
       "nearai",
-      "ofox",
       "openrouter",
+      "phala",
       "poe",
       "qiniu-ai",
-      "sambanova",
+      "runcrate",
+      "saygm",
       "siliconflow",
       "siliconflow-cn",
       "tensorx",
       "tokengo",
+      "tokenharbor",
       "vercel",
-      "vivgrid",
       "zenmux"
     ]
   },
@@ -981,49 +794,14 @@
     "lab": "deepseek",
     "name": "DeepSeek V3.2 Exp",
     "family": "deepseek",
-    "released": "2025-01-01",
-    "updated": "2025-01-01",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 131072,
-      "output": 65536
-    },
-    "providers": [
-      "alibaba-cn",
-      "kilo",
-      "meganova",
-      "nano-gpt",
-      "openrouter",
-      "qiniu-ai",
-      "siliconflow",
-      "zenmux"
-    ]
-  },
-  "deepseek/deepseek-v3.2-maas": {
-    "id": "deepseek/deepseek-v3.2-maas",
-    "lab": "deepseek",
-    "name": "DeepSeek V3.2 Maas",
-    "family": "deepseek",
-    "released": "2025-12-17",
-    "updated": "2026-04-04",
+    "released": "2025-09-29",
+    "updated": "2025-09-29",
     "open_weights": true,
+    "license": "MIT License",
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": false,
-      "structured_output": true,
       "temperature": true,
       "input": [
         "text"
@@ -1034,10 +812,21 @@
     },
     "limit": {
       "context": 163840,
-      "output": 65536
+      "output": 163840
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V3.2-Exp"
+      }
+    ],
     "providers": [
-      "google-vertex"
+      "kilo",
+      "meganova",
+      "nano-gpt",
+      "openrouter",
+      "qiniu-ai",
+      "siliconflow"
     ]
   },
   "deepseek/deepseek-v3.2-speciale": {
@@ -1079,6 +868,7 @@
     "updated": "2026-04-24",
     "knowledge": "2025-05",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -1102,56 +892,56 @@
       }
     ],
     "providers": [
-      "abacus",
       "agentrouter",
       "aimlapi",
-      "alibaba-cn",
-      "alibaba-token-plan",
-      "alibaba-token-plan-cn",
       "anyapi",
       "auriko",
       "azure",
       "azure-cognitive-services",
+      "byteplus",
       "cline-pass",
       "commandcode",
-      "crossmodel",
       "deepinfra",
       "digitalocean",
       "ebcloud",
       "edenai",
       "gmicloud",
       "hpc-ai",
+      "huawei-maas",
       "huggingface",
       "impossibl",
+      "inferenceapis",
       "inferx",
       "jalapeno",
-      "kenari",
+      "jzstoken",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
       "moark",
       "modelis",
+      "moneo",
       "nano-gpt",
-      "neuralwatt",
-      "ofox",
+      "obscurify",
       "openrouter",
       "opper",
       "orcarouter",
       "pendra",
-      "pioneer",
       "poe",
       "prime",
       "requesty",
-      "routing-run",
+      "sandbase",
       "scnet-token-plan",
+      "scx-ai",
       "sensenova",
       "siliconflow",
       "siliconflow-cn",
       "standardcompute",
+      "steadyrouter",
       "tokengo",
+      "tokenharbor",
       "unorouter",
       "vercel",
-      "volcengine-coding-plan",
+      "watt",
       "zenmux"
     ]
   },
@@ -1188,8 +978,10 @@
       }
     ],
     "providers": [
+      "concentrate",
       "nano-gpt",
-      "ofox"
+      "ofox",
+      "wafer.ai"
     ]
   },
   "deepseek/deepseek-v4-flash-0731": {
@@ -1225,60 +1017,75 @@
       }
     ],
     "providers": [
+      "adaption",
       "alibaba",
+      "alibaba-cn",
       "alibaba-token-plan",
       "alibaba-token-plan-cn",
       "amd",
+      "amd-tokenlab",
       "arcee",
+      "azure",
+      "azure-cognitive-services",
       "baseten",
       "bothub",
       "boundless",
-      "chutes",
-      "cloudflare-workers-ai",
+      "byteplus",
+      "concentrate",
+      "confidential-ai",
       "cortecs",
       "deepinfra",
       "digitalocean",
+      "doubleword",
       "edenai",
       "empiriolabs",
       "engy",
       "greenpt",
       "huggingface",
-      "inceptron",
+      "joingonka",
+      "kenari",
       "kilo",
+      "kimchi",
+      "klavo",
       "llmgateway",
       "llmgateway-providers",
+      "lyceum",
       "melious",
       "moark",
       "morph",
       "munito",
       "munito-eu",
       "nano-gpt",
-      "nebius",
-      "neuralwatt",
       "novita-ai",
       "ofox",
       "opencode",
       "openreason",
       "openrouter",
       "orcarouter",
-      "perplexity-agent",
+      "phala",
       "prime",
       "requesty",
-      "runinfra",
+      "sagg",
+      "saygm",
       "scaleway",
       "scnet-token-plan",
       "siliconflow",
       "standardcompute",
+      "stepping-stone",
+      "teamorouter",
       "tensorx",
-      "togetherai",
+      "tokenify",
       "umans-ai",
       "umans-ai-coding-plan",
       "vercel",
       "vivgrid",
       "volcengine",
-      "vultr",
+      "volcengine-coding-plan",
+      "wafer.ai",
       "wally",
-      "wandb"
+      "wandb",
+      "watt",
+      "zenifra"
     ]
   },
   "deepseek/deepseek-v4-flash-vision-exp": {
@@ -1317,11 +1124,13 @@
       "aimlapi",
       "amd",
       "commandcode",
-      "crossmodel",
+      "concentrate",
       "deepinfra",
       "edenai",
       "huggingface",
       "kilo",
+      "llmgateway",
+      "llmgateway-providers",
       "nano-gpt",
       "opencode",
       "openrouter",
@@ -1334,11 +1143,12 @@
     "id": "deepseek/deepseek-v4-pro",
     "lab": "deepseek",
     "name": "DeepSeek V4 Pro",
-    "family": "deepseek-thinking",
+    "family": "deepseek-pro",
     "released": "2026-04-24",
     "updated": "2026-04-24",
     "knowledge": "2025-05",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -1362,33 +1172,39 @@
       }
     ],
     "providers": [
-      "abacus",
-      "aiand",
+      "adzuki",
       "aimlapi",
       "alibaba-cn",
       "alibaba-token-plan",
       "alibaba-token-plan-cn",
       "anyapi",
-      "arcee",
+      "apiko",
       "auriko",
       "azure",
       "azure-cognitive-services",
+      "byteplus",
       "cline-pass",
       "commandcode",
+      "concentrate",
       "cortecs",
       "crossmodel",
       "deepinfra",
       "digitalocean",
+      "dothoosh",
       "ebcloud",
       "edenai",
       "empiriolabs",
+      "ezkielyna",
       "fastrouter",
       "frogbot",
+      "gisoo",
       "gmicloud",
       "hpc-ai",
       "huggingface",
       "impossibl",
+      "inferenceapis",
       "jalapeno",
+      "jzstoken",
       "kenari",
       "kilo",
       "llmgateway",
@@ -1396,10 +1212,7 @@
       "moark",
       "model-oracle-ai",
       "modelis",
-      "nano-gpt",
-      "nebius",
       "novita-ai",
-      "ofox",
       "ollama-cloud",
       "opencode",
       "opencode-go",
@@ -1409,18 +1222,23 @@
       "poe",
       "prime",
       "requesty",
+      "respan",
       "routing-run",
+      "sandbase",
       "scnet-token-plan",
+      "scx-ai",
       "siliconflow",
       "siliconflow-cn",
       "standardcompute",
+      "tencent-tokenhub",
       "tensorx",
       "tokengo",
+      "tokenharbor",
       "unorouter",
       "vercel",
       "vivgrid",
-      "volcengine-coding-plan",
       "wally",
+      "watt",
       "zenmux"
     ]
   },
@@ -1428,11 +1246,12 @@
     "id": "deepseek/deepseek-v4-pro-0423",
     "lab": "deepseek",
     "name": "DeepSeek V4 Pro 0423",
-    "family": "deepseek-thinking",
+    "family": "deepseek-pro",
     "released": "2026-04-23",
     "updated": "2026-04-23",
     "knowledge": "2025-05",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -1449,6 +1268,12 @@
       "context": 1000000,
       "output": 384000
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro"
+      }
+    ],
     "providers": [
       "ofox"
     ]
@@ -1457,7 +1282,7 @@
     "id": "deepseek/deepseek-v4-pro-0813",
     "lab": "deepseek",
     "name": "DeepSeek V4 Pro 0813",
-    "family": "deepseek-thinking",
+    "family": "deepseek-pro",
     "released": "2026-08-13",
     "updated": "2026-08-22",
     "open_weights": true,
@@ -1486,53 +1311,103 @@
     ],
     "providers": [
       "above",
+      "aiand",
       "aimlapi",
+      "aixy",
+      "alibaba-cn",
       "alibaba-token-plan",
       "alibaba-token-plan-cn",
       "arcee",
       "baseten",
       "bothub",
       "boundless",
+      "byteplus",
+      "cheapest-token",
       "chutes",
-      "cloudflare-workers-ai",
+      "cloudcode",
+      "concentrate",
       "cortecs",
       "deepinfra",
       "deepseek",
       "digitalocean",
+      "doubleword",
       "edenai",
       "empiriolabs",
       "huggingface",
       "hyper",
       "iteracompute",
+      "keln",
       "kilo",
+      "kitani",
+      "llmgateway",
+      "llmgateway-providers",
+      "nan",
       "nano-gpt",
       "nebius",
       "novita-ai",
+      "obscurify",
       "ofox",
       "ollama-cloud",
       "openrouter",
       "orcarouter",
       "perplexity-agent",
       "requesty",
-      "runinfra",
+      "ruapi",
       "scnet-token-plan",
       "sensenova",
       "siliconflow",
       "standardcompute",
-      "tempr",
+      "synthorai",
+      "teamorouter",
+      "tencent-token-plan",
+      "tencent-token-plan-intl",
+      "tencent-tokenhub",
       "tensorx",
-      "togetherai",
+      "the-grid-ai",
+      "tokenify",
       "vercel",
       "vivgrid",
       "volcengine",
-      "wandb"
+      "volcengine-coding-plan",
+      "wafer.ai",
+      "wandb",
+      "zenifra"
+    ]
+  },
+  "deepseek/deepseek-v4-pro-20260423": {
+    "id": "deepseek/deepseek-v4-pro-20260423",
+    "lab": "deepseek",
+    "name": "DeepSeek V4 Pro 20260423",
+    "family": "deepseek-pro",
+    "released": "2026-04-24",
+    "updated": "2026-04-24",
+    "open_weights": true,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "input": 1048576,
+      "output": 384000
+    },
+    "providers": [
+      "nano-gpt"
     ]
   },
   "deepseek/deepseek-v4-pro-qwen3.5-9b-uncensored-heretic": {
     "id": "deepseek/deepseek-v4-pro-qwen3.5-9b-uncensored-heretic",
     "lab": "deepseek",
     "name": "DeepSeek V4 Pro Qwen3.5 9B Uncensored Heretic",
-    "family": "deepseek",
+    "family": "deepseek-pro",
     "released": "2026-11-07",
     "updated": "2026-11-07",
     "open_weights": true,
@@ -1592,7 +1467,9 @@
     ],
     "providers": [
       "302ai",
+      "abliteratedllm",
       "above",
+      "adzuki",
       "aimlapi",
       "aki-io",
       "alibaba-cn",
@@ -1603,55 +1480,115 @@
       "azure-cognitive-services",
       "baseten",
       "boundless",
+      "byteplus",
+      "cheapaimodel",
+      "claudinio",
       "cline-pass",
+      "cloudcode",
       "commandcode",
+      "concentrate",
       "coralbricks",
       "cortecs",
       "crossmodel",
       "deepinfra",
       "digitalocean",
+      "doubleword",
       "edenai",
       "engy",
+      "ezkielyna",
       "fireworks-ai",
+      "google-vertex",
       "greenpt",
+      "hostinger-router",
+      "huawei-maas",
       "huggingface",
       "inco",
+      "inference-coop",
+      "inferenceapis",
       "iteracompute",
-      "kenari",
       "kilo",
+      "kimchi",
+      "klavo",
+      "korouter",
+      "liquid",
       "llmgateway",
       "llmgateway-providers",
+      "logits",
       "melious",
       "modal",
       "morph",
-      "nan",
       "nano-gpt",
-      "nebius",
       "neon",
       "novita-ai",
-      "nvidia",
       "ofox",
       "ollama-cloud",
       "openrouter",
-      "prime",
+      "orcarouter",
+      "pareto",
+      "powerspring",
       "requesty",
+      "respan",
+      "runcrate",
+      "saygm",
       "scnet-token-plan",
+      "scx-ai",
       "sensenova",
+      "siliconflow-cn",
+      "sparrowcodes",
       "standardcompute",
+      "steadyrouter",
       "subconscious",
-      "synthetic",
-      "tempr",
-      "tensorx",
+      "superbot-gg",
+      "synthorai",
+      "tencent-tokenhub",
       "thinkingmachines",
       "tinfoil",
       "togetherai",
+      "tokenharbor",
+      "tokenify",
       "vancine",
       "vercel",
       "vivgrid",
+      "volcengine",
+      "volcengine-coding-plan",
       "vultr",
+      "wafer.ai",
       "wally",
       "wandb",
-      "zenmux"
+      "watt",
+      "zenmux",
+      "zerogpu",
+      "zro"
+    ]
+  },
+  "deepseek/deepseek-v4.1-flash-0910-uncensored": {
+    "id": "deepseek/deepseek-v4.1-flash-0910-uncensored",
+    "lab": "deepseek",
+    "name": "DeepSeek V4.1 Flash 0910 Uncensored",
+    "family": "deepseek",
+    "released": "2026-10-27",
+    "updated": "2026-10-27",
+    "open_weights": true,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 524288,
+      "input": 524288,
+      "output": 32768
+    },
+    "providers": [
+      "nano-gpt"
     ]
   },
   "deepseek/deepseek-v4.1-flash-1017": {
@@ -1688,68 +1625,158 @@
       }
     ],
     "providers": [
+      "abliteratedllm",
       "aiand",
+      "aixy",
+      "aki-io",
       "alibaba-token-plan",
       "alibaba-token-plan-cn",
+      "ambient",
       "amd",
+      "amd-tokenlab",
       "arcee",
+      "azure",
+      "azure-cognitive-services",
       "baseten",
+      "byteplus",
+      "cheapest-token",
+      "cheapllm",
       "chutes",
+      "cline-pass",
       "cloudflare-workers-ai",
+      "concentrate",
       "cortecs",
+      "crusoe",
+      "databricks",
       "deepinfra",
-      "deepseek",
       "digitalocean",
+      "dothoosh",
+      "doubleword",
       "edenai",
       "empiriolabs",
       "engy",
+      "entrim",
+      "fiftyx",
       "fireworks-ai",
+      "frogbot",
+      "google-vertex",
+      "graphn",
       "greenpt",
       "hopper",
+      "huawei-maas",
       "huggingface",
       "hyper",
+      "inceptron",
+      "infersia",
+      "isoquant",
+      "iteracompute",
+      "jzstoken",
+      "keln",
+      "kenari",
       "kilo",
+      "kimchi",
+      "kitani",
+      "klavo",
+      "liquid",
+      "lithosai",
       "llmgateway",
       "llmgateway-providers",
+      "lyceum",
       "melious",
       "mistral",
       "modular",
       "morph",
       "munito",
+      "nan",
       "nano-gpt",
       "nearai",
       "nebius",
       "neuralwatt",
+      "nodecode",
       "novita-ai",
+      "oathbreaker",
       "ofox",
       "ollama-cloud",
-      "opencode",
-      "opencode-go",
       "openrouter",
+      "orcarouter",
+      "ovhcloud",
+      "phala",
+      "primalabs",
       "prime",
+      "proxystacks",
+      "refuseless",
       "requesty",
+      "ruapi",
+      "runcrate",
+      "sarvam",
+      "saygm",
       "scaleway",
+      "scx-ai",
       "synthetic",
+      "teamorouter",
+      "tencent-token-plan",
+      "tencent-token-plan-intl",
+      "tencent-tokenhub",
+      "tensorx",
       "thinkingmachines",
+      "togetherai",
+      "tokenharbor",
+      "trustedtokens",
       "umans-ai",
       "umans-ai-coding-plan",
+      "uncensuredai",
       "vercel",
-      "wandb"
+      "verda",
+      "volcengine",
+      "wafer.ai",
+      "wally",
+      "wandb",
+      "watt"
     ]
   },
   "deepseek/deepseek-v4.1-flash-1017-abliterated": {
     "id": "deepseek/deepseek-v4.1-flash-1017-abliterated",
     "lab": "deepseek",
     "name": "DeepSeek V4.1 Flash 1017 Abliterated",
-    "family": "deepseek-flash",
-    "released": "2026-10-29",
-    "updated": "2026-10-29",
+    "family": "deepseek",
+    "released": "2026-11-16",
+    "updated": "2026-11-16",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": false,
-      "temperature": true,
+      "structured_output": false,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1000000,
+      "input": 1000000,
+      "output": 131072
+    },
+    "providers": [
+      "nano-gpt",
+      "nearai"
+    ]
+  },
+  "deepseek/deepseek-v4.1-flash-1017-abliterated-lossless-csf": {
+    "id": "deepseek/deepseek-v4.1-flash-1017-abliterated-lossless-csf",
+    "lab": "deepseek",
+    "name": "DeepSeek V4.1 Flash 1017 Abliterated Lossless CSF",
+    "family": "deepseek",
+    "released": "2026-11-18",
+    "updated": "2026-11-18",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": true,
       "input": [
         "text"
       ],
@@ -1759,25 +1786,24 @@
     },
     "limit": {
       "context": 1048576,
-      "output": 384000
+      "input": 1048576,
+      "output": 943718
     },
     "providers": [
-      "nearai"
+      "nano-gpt"
     ]
   },
-  "deepseek/deepseek-v4.1-flash-1017-heretic": {
-    "id": "deepseek/deepseek-v4.1-flash-1017-heretic",
+  "deepseek/deepseek-v4.1-flash-1017-economy": {
+    "id": "deepseek/deepseek-v4.1-flash-1017-economy",
     "lab": "deepseek",
-    "name": "DeepSeek V4.1 Flash 1017 Heretic",
-    "family": "deepseek",
-    "released": "2026-10-31",
-    "updated": "2026-10-31",
-    "open_weights": true,
+    "name": "DeepSeek V4.1 Flash 1017 Economy",
+    "released": "1970-01-01",
+    "updated": "2026-11-14",
+    "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
-      "structured_output": false,
       "input": [
         "text",
         "image"
@@ -1787,12 +1813,11 @@
       ]
     },
     "limit": {
-      "context": 512000,
-      "input": 512000,
-      "output": 128000
+      "context": 1000000,
+      "output": 384000
     },
     "providers": [
-      "nano-gpt"
+      "hyper"
     ]
   },
   "deepseek/deepseek-v4.1-flash-1017-uncensored": {
@@ -1800,17 +1825,16 @@
     "lab": "deepseek",
     "name": "DeepSeek V4.1 Flash 1017 Uncensored",
     "family": "deepseek",
-    "released": "2026-10-27",
-    "updated": "2026-10-27",
+    "released": "2026-11-29",
+    "updated": "2026-11-29",
     "open_weights": true,
     "reasoning": true,
     "capabilities": {
       "tools": true,
-      "attachments": true,
-      "structured_output": false,
+      "attachments": false,
+      "structured_output": true,
       "input": [
-        "text",
-        "image"
+        "text"
       ],
       "output": [
         "text"
@@ -1822,6 +1846,189 @@
       "output": 65536
     },
     "providers": [
+      "nano-gpt",
+      "nokeep"
+    ]
+  },
+  "deepseek/deepseek-v4.1-flash-1214": {
+    "id": "deepseek/deepseek-v4.1-flash-1214",
+    "lab": "deepseek",
+    "name": "DeepSeek V4.1 Flash 1214",
+    "family": "deepseek-flash",
+    "released": "2026-12-14",
+    "updated": "2026-12-14",
+    "knowledge": "2025-05",
+    "open_weights": true,
+    "license": "MIT",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1000000,
+      "output": 384000
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      }
+    ],
+    "providers": [
+      "aiand",
+      "alibaba",
+      "alibaba-cn",
+      "alibaba-token-plan",
+      "alibaba-token-plan-cn",
+      "baseten",
+      "chutes",
+      "cloudflare-workers-ai",
+      "concentrate",
+      "cortecs",
+      "deepinfra",
+      "deepseek",
+      "edenai",
+      "empiriolabs",
+      "engy",
+      "fireworks-ai",
+      "greenpt",
+      "huggingface",
+      "hyper",
+      "keln",
+      "kenari",
+      "kilo",
+      "kimchi",
+      "llmgateway",
+      "llmgateway-providers",
+      "lyceum",
+      "melious",
+      "minimax",
+      "minimax-cn",
+      "minimax-cn-coding-plan",
+      "minimax-coding-plan",
+      "morph",
+      "nano-gpt",
+      "nearai",
+      "novita-ai",
+      "ofox",
+      "ollama-cloud",
+      "opencode",
+      "opencode-go",
+      "openrouter",
+      "orcarouter",
+      "prime",
+      "privatemode-ai",
+      "requesty",
+      "sarvam",
+      "tencent-token-plan",
+      "tencent-tokenhub",
+      "tensorx",
+      "thinkingmachines",
+      "tinfoil",
+      "togetherai",
+      "vercel",
+      "volcengine",
+      "volcengine-coding-plan",
+      "wandb"
+    ]
+  },
+  "deepseek/deepseek-v4.1-flash-1214-abliterated": {
+    "id": "deepseek/deepseek-v4.1-flash-1214-abliterated",
+    "lab": "deepseek",
+    "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+    "family": "deepseek",
+    "released": "2026-12-15",
+    "updated": "2026-12-15",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "input": 1048576,
+      "output": 262144
+    },
+    "providers": [
+      "nano-gpt"
+    ]
+  },
+  "deepseek/deepseek-v4.1-flash-1214-uncensored": {
+    "id": "deepseek/deepseek-v4.1-flash-1214-uncensored",
+    "lab": "deepseek",
+    "name": "DeepSeek V4.1 Flash 1214 Uncensored",
+    "family": "deepseek",
+    "released": "2026-12-16",
+    "updated": "2026-12-16",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": false,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "input": 262144,
+      "output": 128000
+    },
+    "providers": [
+      "nano-gpt"
+    ]
+  },
+  "deepseek/deepseek-v4.1-flash-abliterated": {
+    "id": "deepseek/deepseek-v4.1-flash-abliterated",
+    "lab": "deepseek",
+    "name": "DeepSeek V4.1 Flash Abliterated",
+    "family": "deepseek",
+    "released": "2026-12-05",
+    "updated": "2026-12-05",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 1048576
+    },
+    "providers": [
+      "llmgateway",
+      "llmgateway-providers",
       "nano-gpt"
     ]
   },
@@ -1856,6 +2063,37 @@
       "llmgateway-providers"
     ]
   },
+  "deepseek/deepseek-v4.1-flash-latest": {
+    "id": "deepseek/deepseek-v4.1-flash-latest",
+    "lab": "deepseek",
+    "name": "DeepSeek V4.1 Flash Latest",
+    "family": "deepseek",
+    "released": "2026-10-17",
+    "updated": "2026-10-17",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1050000,
+      "output": 1050000
+    },
+    "providers": [
+      "llmgateway",
+      "llmgateway-providers"
+    ]
+  },
   "deepseek/deepseek-v4.1-flash-uncensored": {
     "id": "deepseek/deepseek-v4.1-flash-uncensored",
     "lab": "deepseek",
@@ -1884,7 +2122,10 @@
     },
     "providers": [
       "llmgateway",
-      "llmgateway-providers"
+      "llmgateway-providers",
+      "nano-gpt",
+      "nokeep",
+      "unrestricted"
     ]
   }
 }

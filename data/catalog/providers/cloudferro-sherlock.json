@@ -13,7 +13,7 @@
       "CLOUDFERRO_SHERLOCK_API_KEY"
     ]
   },
-  "doc": "https://docs.sherlock.cloudferro.com/",
+  "doc": "https://docs.cloudferro.com/en/latest/sherlock/sherlock.html",
   "models": {
     "meta/llama-3.3-70b-instruct": {
       "name": "Llama 3.3 70B Instruct",
@@ -44,40 +44,6 @@
       "price": {
         "input": 2.92,
         "output": 2.92
-      }
-    },
-    "minimax/minimax-m2.5": {
-      "name": "MiniMax M2.5",
-      "family": "minimax",
-      "released": "2026-02-12",
-      "updated": "2026-02-12",
-      "knowledge": "2026-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 196000,
-        "input": 180000,
-        "output": 16000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "MiniMaxAI/MiniMax-M2.5",
-        "name": "MiniMax-M2.5"
-      },
-      "price": {
-        "input": 0.3,
-        "output": 1.2
       }
     },
     "openai/gpt-oss-120b": {

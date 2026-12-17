@@ -22,6 +22,7 @@
       "family": "claude-fable",
       "released": "2026-06-07",
       "updated": "2026-06-09",
+      "knowledge": "2026-01-31",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -368,13 +369,14 @@
         "output": 25,
         "cache_read": 0.5,
         "cache_write": 6.25
-      }
+      },
+      "status": "deprecated"
     },
     "anthropic/claude-opus-4-5-20251101": {
       "name": "Claude Opus 4.5 20251101",
       "family": "claude-opus",
       "released": "2025-11-24",
-      "updated": "2025-11-01",
+      "updated": "2025-11-24",
       "knowledge": "2025-05",
       "open_weights": false,
       "capabilities": {
@@ -418,7 +420,8 @@
         "output": 25,
         "cache_read": 0.5,
         "cache_write": 6.25
-      }
+      },
+      "status": "deprecated"
     },
     "anthropic/claude-opus-4-6": {
       "name": "Claude Opus 4.6",
@@ -567,26 +570,6 @@
         "output": 25,
         "cache_read": 0.5,
         "cache_write": 6.25
-      },
-      "variants": {
-        "fast": {
-          "name": "Claude Opus 4.8 Fast",
-          "tier": "fast",
-          "provider_options": {
-            "body": {
-              "speed": "fast"
-            },
-            "headers": {
-              "anthropic-beta": "fast-mode-2026-02-01"
-            }
-          },
-          "price": {
-            "input": 10,
-            "output": 50,
-            "cache_read": 1,
-            "cache_write": 12.5
-          }
-        }
       }
     },
     "anthropic/claude-opus-5": {
@@ -711,9 +694,6 @@
           "provider_options": {
             "body": {
               "speed": "fast"
-            },
-            "headers": {
-              "anthropic-beta": "fast-mode-2026-02-01"
             }
           },
           "price": {
@@ -724,94 +704,6 @@
           }
         }
       }
-    },
-    "anthropic/claude-sonnet-4-5": {
-      "name": "Claude Sonnet 4.5",
-      "family": "claude-sonnet",
-      "released": "2025-09-29",
-      "updated": "2025-09-29",
-      "knowledge": "2025-07-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 64000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false,
-        "budget": {
-          "min": 1024
-        }
-      },
-      "provider_options": {
-        "id": "claude-sonnet-4-5",
-        "name": "Claude Sonnet 4.5 (latest)"
-      },
-      "price": {
-        "input": 3,
-        "output": 15,
-        "cache_read": 0.3,
-        "cache_write": 3.75
-      },
-      "status": "deprecated"
-    },
-    "anthropic/claude-sonnet-4-5-20250929": {
-      "name": "Claude Sonnet 4.5 20250929",
-      "family": "claude-sonnet",
-      "released": "2025-09-29",
-      "updated": "2025-09-29",
-      "knowledge": "2025-07-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 64000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "default_enabled": false,
-        "budget": {
-          "min": 1024
-        }
-      },
-      "provider_options": {
-        "id": "claude-sonnet-4-5-20250929",
-        "name": "Claude Sonnet 4.5"
-      },
-      "price": {
-        "input": 3,
-        "output": 15,
-        "cache_read": 0.3,
-        "cache_write": 3.75
-      },
-      "status": "deprecated"
     },
     "anthropic/claude-sonnet-4-6": {
       "name": "Claude Sonnet 4.6",

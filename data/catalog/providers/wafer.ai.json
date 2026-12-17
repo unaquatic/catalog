@@ -13,13 +13,193 @@
       "WAFER_API_KEY"
     ]
   },
-  "doc": "https://docs.wafer.ai/wafer-pass",
+  "doc": "https://docs.wafer.ai/serverless/models",
   "models": {
-    "minimax/minimax-m3": {
-      "name": "MiniMax M3",
-      "family": "minimax",
-      "released": "2026-06-01",
-      "updated": "2026-06-01",
+    "alibaba/qwen3.8-27b": {
+      "name": "Qwen3.8 27B",
+      "family": "qwen",
+      "released": "2026-08-14",
+      "updated": "2026-08-14",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "xhigh"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "Qwen3.8-27B",
+        "name": "Qwen3.8 27B"
+      },
+      "price": {
+        "input": 0.06,
+        "output": 2.3,
+        "cache_read": 0.05
+      }
+    },
+    "deepseek/deepseek-v4-flash-0423": {
+      "name": "DeepSeek V4 Flash 0423",
+      "family": "deepseek-flash",
+      "released": "2026-04-23",
+      "updated": "2026-04-23",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "DeepSeek-V4-Flash-0423",
+        "name": "DeepSeek V4 Flash 0423"
+      },
+      "price": {
+        "input": 0.14,
+        "output": 0.28,
+        "cache_read": 0.028
+      }
+    },
+    "deepseek/deepseek-v4-flash-0731": {
+      "name": "DeepSeek V4 Flash 0731",
+      "family": "deepseek-flash",
+      "released": "2026-07-31",
+      "updated": "2026-07-31",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "DeepSeek-V4-Flash-0731-Fast",
+        "name": "DeepSeek V4 Flash 0731 Fast"
+      },
+      "price": {
+        "input": 0.13,
+        "output": 0.23,
+        "cache_read": 0.028
+      }
+    },
+    "deepseek/deepseek-v4-pro-0813": {
+      "name": "DeepSeek V4 Pro 0813",
+      "family": "deepseek-pro",
+      "released": "2026-08-13",
+      "updated": "2026-08-22",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "DeepSeek-V4-Pro",
+        "name": "DeepSeek V4 Pro 0813"
+      },
+      "price": {
+        "input": 0.28,
+        "output": 3.96,
+        "cache_read": 0.044
+      }
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "name": "DeepSeek V4.1 Flash",
+      "family": "deepseek-flash",
+      "released": "2026-09-10",
+      "updated": "2026-09-10",
+      "knowledge": "2025-05",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -36,91 +216,175 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 512000
+        "output": 384000
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
           "low",
-          "medium",
           "high",
           "max"
         ]
       },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "provider_options": {
-        "id": "MiniMax-M3",
-        "name": "MiniMax-M3"
+        "id": "DeepSeek-V4.1-Flash",
+        "name": "DeepSeek V4.1 Flash"
       },
       "price": {
-        "input": 0.33,
-        "output": 1.32,
-        "cache_read": 0.07,
-        "cache_write": 0,
-        "tiers": [
-          {
-            "above": 512000,
-            "input": 0.66,
-            "output": 2.64,
-            "cache_read": 0.13,
-            "cache_write": 0
-          }
-        ]
-      },
-      "status": "deprecated"
+        "input": 0.19,
+        "output": 0.65,
+        "cache_read": 0.012
+      }
     },
-    "moonshotai/kimi-k2.6": {
-      "name": "Kimi K2.6",
-      "family": "kimi-k2",
-      "released": "2026-04-20",
-      "updated": "2026-04-20",
-      "knowledge": "2025-01",
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "family": "deepseek-flash",
+      "released": "2026-10-17",
+      "updated": "2026-10-17",
+      "knowledge": "2025-05",
       "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
-          "image",
-          "video"
+          "image"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 262144,
-        "output": 65536
+        "context": 1048576,
+        "output": 384000
       },
       "reasoning": {
-        "mandatory": false
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "Kimi-K2.6",
-        "name": "Kimi K2.6"
+        "id": "DeepSeek-V4.1-Flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017"
       },
       "price": {
-        "input": 1.14,
-        "output": 4.8,
-        "cache_read": 0.19,
-        "cache_write": 0
-      },
-      "status": "deprecated"
+        "input": 0.13,
+        "output": 0.5,
+        "cache_read": 0.008
+      }
     },
-    "zhipuai/glm-5.1": {
-      "name": "GLM 5.1",
+    "moonshotai/kimi-k3": {
+      "name": "Kimi K3",
+      "family": "kimi",
+      "released": "2026-07-16",
+      "updated": "2026-07-16",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "Kimi-K3",
+        "name": "Kimi K3"
+      },
+      "price": {
+        "input": 0.6,
+        "output": 15,
+        "cache_read": 0.2
+      }
+    },
+    "moonshotai/kimi-k3.1-pro": {
+      "name": "Kimi K3.1 Pro",
+      "family": "kimi-pro",
+      "released": "2026-10-23",
+      "updated": "2026-10-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "Kimi-K3.1-Pro",
+        "name": "Kimi K3.1 Pro"
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.2
+      }
+    },
+    "zhipuai/glm-5.2": {
+      "name": "GLM 5.2",
       "family": "glm",
-      "released": "2026-04-07",
-      "updated": "2026-04-07",
-      "knowledge": "2025-04",
+      "released": "2026-06-16",
+      "updated": "2026-06-16",
       "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": false,
         "structured_output": true,
-        "temperature": true,
+        "temperature": false,
         "input": [
           "text"
         ],
@@ -129,29 +393,36 @@
         ]
       },
       "limit": {
-        "context": 202752,
+        "context": 1048576,
         "output": 131072
       },
       "reasoning": {
-        "mandatory": false
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "GLM-5.1",
-        "name": "GLM-5.1"
+        "id": "GLM-5.2",
+        "name": "GLM-5.2"
       },
       "price": {
-        "input": 1,
-        "output": 3.2,
-        "cache_read": 0.1,
-        "cache_write": 0
-      },
-      "status": "deprecated"
+        "input": 0.19,
+        "output": 4.4,
+        "cache_read": 0.18
+      }
     },
-    "zhipuai/glm-5.2": {
-      "name": "GLM 5.2",
+    "zhipuai/glm-5.3": {
+      "name": "GLM 5.3",
       "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
+      "released": "2026-08-14",
+      "updated": "2026-08-14",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -170,13 +441,9 @@
         "output": 131072
       },
       "reasoning": {
-        "mandatory": false,
         "efforts": [
-          "none",
           "low",
-          "medium",
           "high",
-          "xhigh",
           "max"
         ]
       },
@@ -184,18 +451,57 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "GLM-5.2",
-        "name": "GLM-5.2"
+        "id": "GLM-5.3",
+        "name": "GLM-5.3"
       },
       "price": {
-        "input": 1.4,
-        "output": 4.4,
-        "cache_read": 0.26,
-        "cache_write": 0
+        "input": 0.2,
+        "output": 1.8,
+        "cache_read": 0.18
+      }
+    },
+    "zhipuai/glm-5.3-flash": {
+      "name": "GLM 5.3 Flash",
+      "family": "glm-flash",
+      "released": "2026-08-26",
+      "updated": "2026-08-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
       },
-      "aliases": [
-        "glm5.2-fast"
-      ]
+      "limit": {
+        "context": 1048576,
+        "output": 196608
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "GLM-5.3-Flash",
+        "name": "GLM-5.3-Flash"
+      },
+      "price": {
+        "input": 0.05,
+        "output": 0.2,
+        "cache_read": 0.03
+      }
     }
   }
 }

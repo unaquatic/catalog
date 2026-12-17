@@ -1,0 +1,60 @@
+{
+  "id": "tokenlab",
+  "name": "TokenLab",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.tokenlab.sh/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "TOKENLAB_API_KEY"
+    ]
+  },
+  "doc": "https://tokenlab.sh/docs",
+  "models": {
+    "xai/grok-4.20-0309-non-reasoning": {
+      "name": "Grok 4.20 0309 Non Reasoning",
+      "family": "grok",
+      "released": "2026-03-09",
+      "updated": "2026-03-09",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 30000
+      },
+      "provider_options": {
+        "id": "grok-4.20-non-reasoning",
+        "name": "Grok 4.20 (Non-Reasoning)"
+      },
+      "price": {
+        "input": 0.625,
+        "output": 1.25,
+        "cache_read": 0.1,
+        "tiers": [
+          {
+            "above": 200000,
+            "input": 1.25,
+            "output": 2.5,
+            "cache_read": 0.2
+          }
+        ]
+      }
+    }
+  }
+}

@@ -58,11 +58,12 @@
         "input": 0.13,
         "output": 0.26,
         "cache_read": 0.028
-      }
+      },
+      "status": "deprecated"
     },
     "deepseek/deepseek-v4-pro-0813": {
       "name": "DeepSeek V4 Pro 0813",
-      "family": "deepseek-thinking",
+      "family": "deepseek-pro",
       "released": "2026-08-13",
       "updated": "2026-08-22",
       "open_weights": true,
@@ -80,7 +81,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 262144
+        "output": 384000
       },
       "reasoning": {
         "mandatory": false,
@@ -126,7 +127,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 32768
+        "output": 262144
       },
       "reasoning": {
         "mandatory": false,
@@ -148,6 +149,7 @@
         "output": 1.2,
         "cache_read": 0.007
       },
+      "status": "deprecated",
       "aliases": [
         "deepseek-ai/DeepSeek-V4.1-Flash-Fast"
       ]
@@ -181,10 +183,10 @@
         "efforts": [
           "none",
           "low",
-          "medium",
           "high",
           "max"
-        ]
+        ],
+        "budget": {}
       },
       "interleaved": {
         "field": "reasoning_content"
@@ -202,11 +204,12 @@
         "deepseek-ai/DeepSeek-V4.1-Flash-1017-Fast"
       ]
     },
-    "moonshotai/kimi-k3": {
-      "name": "Kimi K3",
-      "family": "kimi-k3",
-      "released": "2026-07-16",
-      "updated": "2026-07-16",
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -232,6 +235,101 @@
           "low",
           "high",
           "max"
+        ],
+        "budget": {}
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.25,
+        "output": 1,
+        "cache_read": 0.005
+      },
+      "aliases": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214-Fast"
+      ]
+    },
+    "meta/muse-spark-open": {
+      "name": "Muse Spark Open",
+      "family": "muse-spark",
+      "released": "2026-10-15",
+      "updated": "2026-10-15",
+      "knowledge": "2026-01-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "meta-models/muse-spark-open",
+        "name": "Muse Spark Open"
+      },
+      "price": {
+        "input": 1.25,
+        "output": 4.25,
+        "cache_read": 0.15
+      }
+    },
+    "moonshotai/kimi-k3": {
+      "name": "Kimi K3",
+      "family": "kimi",
+      "released": "2026-07-16",
+      "updated": "2026-07-16",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
         ]
       },
       "interleaved": {
@@ -249,7 +347,7 @@
     },
     "moonshotai/kimi-k3.1-pro": {
       "name": "Kimi K3.1 Pro",
-      "family": "kimi-k3",
+      "family": "kimi-pro",
       "released": "2026-10-23",
       "updated": "2026-10-23",
       "open_weights": true,
@@ -260,17 +358,30 @@
         "temperature": true,
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 1000000,
-        "output": 262144
+        "context": 1048576,
+        "output": 131072
       },
-      "reasoning": {},
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "provider_options": {
         "id": "moonshotai/Kimi-K3.1-Pro",
         "name": "Kimi K3.1 Pro"
@@ -283,7 +394,7 @@
     },
     "nvidia/nemotron-3-ultra-550b-a55b": {
       "name": "Nemotron 3 Ultra 550B A55B",
-      "family": "nemotron",
+      "family": "nemotron-ultra",
       "released": "2026-06-04",
       "updated": "2026-06-04",
       "knowledge": "2025-09",
@@ -322,6 +433,47 @@
         "input": 0.6,
         "output": 2.4,
         "cache_read": 0.12
+      },
+      "status": "deprecated"
+    },
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+      "name": "Nemotron 3.5 Super VL 120B A12B",
+      "family": "nemotron-super",
+      "released": "2026-10-15",
+      "updated": "2026-10-15",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "nvidia/NVIDIA-Nemotron-3.5-Super-VL-120B-A12B",
+        "name": "Nemotron 3.5 Super VL"
+      },
+      "price": {
+        "input": 0.2,
+        "output": 0.5,
+        "cache_read": 0.04
       }
     },
     "openai/gpt-oss-120b": {
@@ -344,8 +496,8 @@
         ]
       },
       "limit": {
-        "context": 128072,
-        "output": 128072
+        "context": 131072,
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -372,11 +524,57 @@
         "cache_read": 0.1
       }
     },
+    "reflection/beam-1.0-501b-a23b": {
+      "name": "Beam 1.0 501B A23B",
+      "family": "beam",
+      "released": "2026-10-05",
+      "updated": "2026-10-16",
+      "knowledge": "2026-06-30",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "reflection/Beam-1.0",
+        "name": "Beam"
+      },
+      "price": {
+        "input": 0.4,
+        "output": 1.2,
+        "cache_read": 0.04
+      }
+    },
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
       "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
+      "released": "2026-06-16",
+      "updated": "2026-06-16",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -393,13 +591,12 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 262144
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
-          "low",
           "high",
           "max"
         ]
@@ -441,7 +638,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 262144
+        "output": 131072
       },
       "reasoning": {
         "efforts": [
@@ -479,7 +676,52 @@
         "temperature": true,
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 524288
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "zai-org/GLM-5.3-Flash",
+        "name": "GLM 5.3 Flash"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.5,
+        "cache_read": 0.03
+      }
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -500,13 +742,13 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "zai-org/GLM-5.3-Flash",
-        "name": "GLM 5.3 Flash"
+        "id": "zai-org/GLM-5.4",
+        "name": "GLM 5.4"
       },
       "price": {
-        "input": 0.15,
-        "output": 0.5,
-        "cache_read": 0.03
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.18
       }
     }
   }

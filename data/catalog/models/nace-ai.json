@@ -1,11 +1,12 @@
 {
-  "nace-ai/drex-max-finance": {
-    "id": "nace-ai/drex-max-finance",
+  "nace-ai/drex-max-v1.2": {
+    "id": "nace-ai/drex-max-v1.2",
     "lab": "nace-ai",
-    "name": "Drex Max Finance",
+    "name": "Drex Max V1.2",
+    "family": "drex",
     "type": "decision",
-    "released": "2026-11-09",
-    "updated": "2026-11-09",
+    "released": "2026-11-25",
+    "updated": "2026-11-25",
     "open_weights": false,
     "reasoning": false,
     "capabilities": {
@@ -27,18 +28,20 @@
       "vercel"
     ]
   },
-  "nace-ai/drex-max-v1.1": {
-    "id": "nace-ai/drex-max-v1.1",
+  "nace-ai/drex-max-v2": {
+    "id": "nace-ai/drex-max-v2",
     "lab": "nace-ai",
-    "name": "Drex Max V1.1",
+    "name": "Drex Max V2",
+    "family": "drex",
     "type": "decision",
-    "released": "2026-11-09",
-    "updated": "2026-11-09",
+    "released": "2026-12-11",
+    "updated": "2026-12-11",
     "open_weights": false,
     "reasoning": false,
     "capabilities": {
       "tools": false,
       "attachments": true,
+      "temperature": false,
       "input": [
         "text",
         "image"
@@ -59,6 +62,7 @@
     "id": "nace-ai/drex-v1.5",
     "lab": "nace-ai",
     "name": "Drex V1.5",
+    "family": "drex",
     "type": "decision",
     "released": "2026-09-28",
     "updated": "2026-09-28",
@@ -104,6 +108,7 @@
     "id": "nace-ai/drex-v2.0",
     "lab": "nace-ai",
     "name": "Drex V2.0",
+    "family": "drex",
     "type": "decision",
     "released": "2026-10-06",
     "updated": "2026-10-12",
@@ -143,8 +148,6 @@
         "type": "license"
       }
     ],
-    "providers": [
-      "vercel"
-    ]
+    "providers": []
   }
 }

@@ -1,0 +1,18 @@
+{
+  "id": "aistupidlevel",
+  "name": "AI Stupid Level",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://aistupidlevel.info/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "AISTUPIDLEVEL_API_KEY"
+    ]
+  },
+  "doc": "https://aistupidlevel.info/router/docs",
+  "models": {}
+}

@@ -1,0 +1,51 @@
+{
+  "id": "frequency",
+  "name": "Frequency",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://llm.scalefrequency.com/v2",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "FREQUENCY_API_KEY"
+    ]
+  },
+  "doc": "https://docs.miraiminds.co/v2/llm",
+  "models": {
+    "google/gemma-4-26b-a4b-it": {
+      "name": "Gemma 4 26B A4B IT",
+      "family": "gemma",
+      "released": "2026-04-02",
+      "updated": "2026-04-02",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 32768,
+        "output": 8192
+      },
+      "provider_options": {
+        "id": "google/gemma-4-26b-a4b-it",
+        "name": "Gemma 4 26B A4B IT"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.55,
+        "cache_read": 0.093
+      }
+    }
+  }
+}

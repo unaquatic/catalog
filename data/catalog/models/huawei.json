@@ -1,0 +1,72 @@
+{
+  "huawei/openpangu-2.0-flash": {
+    "id": "huawei/openpangu-2.0-flash",
+    "lab": "huawei",
+    "name": "OpenPangu 2.0 Flash",
+    "family": "pangu-flash",
+    "released": "2026-06-30",
+    "updated": "2026-06-30",
+    "knowledge": "2026-06",
+    "open_weights": true,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 524288,
+      "output": 131072
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/openpangu/openPangu-2.0-Flash"
+      }
+    ],
+    "providers": [
+      "huawei-maas"
+    ]
+  },
+  "huawei/openpangu-2.0-pro": {
+    "id": "huawei/openpangu-2.0-pro",
+    "lab": "huawei",
+    "name": "OpenPangu 2.0 Pro",
+    "family": "pangu-pro",
+    "released": "2026-07-31",
+    "updated": "2026-07-31",
+    "knowledge": "2026-06",
+    "open_weights": true,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 524288,
+      "output": 131072
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/openpangu/openPangu-2.0-Pro"
+      }
+    ],
+    "providers": [
+      "huawei-maas"
+    ]
+  }
+}

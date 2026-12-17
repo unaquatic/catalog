@@ -128,7 +128,7 @@
       },
       "limit": {
         "context": 1000000,
-        "output": 64000
+        "output": 128000
       },
       "reasoning": {
         "mandatory": false,
@@ -198,7 +198,7 @@
     },
     "moonshotai/kimi-k2.5": {
       "name": "Kimi K2.5",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2026-01-27",
       "updated": "2026-01-27",
       "knowledge": "2025-01",
@@ -292,7 +292,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",

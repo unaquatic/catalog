@@ -16,143 +16,12 @@
   },
   "doc": "https://platform.openai.com/docs/models",
   "models": {
-    "openai/chatgpt-image-latest": {
-      "name": "ChatGPT Image Latest",
-      "family": "gpt-image",
-      "type": "image",
-      "released": "2025-12-16",
-      "updated": "2025-12-16",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text",
-          "image"
-        ]
-      },
-      "limit": {
-        "context": 0,
-        "output": 0
-      },
-      "provider_options": {
-        "id": "chatgpt-image-latest",
-        "name": "chatgpt-image-latest"
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-3.5-turbo": {
-      "name": "GPT-3.5 Turbo",
-      "family": "gpt",
-      "released": "2023-03-01",
-      "updated": "2023-11-06",
-      "knowledge": "2021-09-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 16385,
-        "output": 4096
-      },
-      "provider_options": {
-        "id": "gpt-3.5-turbo",
-        "name": "GPT-3.5-turbo"
-      },
-      "price": {
-        "input": 0.5,
-        "output": 1.5,
-        "cache_read": 0
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-4": {
-      "name": "GPT-4",
-      "family": "gpt",
-      "released": "2023-11-06",
-      "updated": "2024-04-09",
-      "knowledge": "2023-11",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 8192,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "gpt-4",
-        "name": "GPT-4"
-      },
-      "price": {
-        "input": 30,
-        "output": 60
-      },
-      "status": "deprecated"
-    },
-    "openai/gpt-4-turbo": {
-      "name": "GPT-4 Turbo",
-      "family": "gpt",
-      "released": "2023-11-06",
-      "updated": "2024-04-09",
-      "knowledge": "2023-12",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 4096
-      },
-      "provider_options": {
-        "id": "gpt-4-turbo",
-        "name": "GPT-4 Turbo"
-      },
-      "price": {
-        "input": 10,
-        "output": 30
-      },
-      "status": "deprecated"
-    },
     "openai/gpt-4.1": {
       "name": "GPT-4.1",
       "family": "gpt",
       "released": "2025-04-14",
       "updated": "2025-04-14",
-      "knowledge": "2024-04",
+      "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -181,6 +50,7 @@
         "output": 8,
         "cache_read": 0.5
       },
+      "status": "deprecated",
       "variants": {
         "fast": {
           "name": "GPT-4.1 Fast",
@@ -203,7 +73,7 @@
       "family": "gpt-mini",
       "released": "2025-04-14",
       "updated": "2025-04-14",
-      "knowledge": "2024-04",
+      "knowledge": "2024-06",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -232,6 +102,7 @@
         "output": 1.6,
         "cache_read": 0.1
       },
+      "status": "deprecated",
       "variants": {
         "fast": {
           "name": "GPT-4.1 Mini Fast",
@@ -249,63 +120,12 @@
         }
       }
     },
-    "openai/gpt-4.1-nano": {
-      "name": "GPT-4.1 Nano",
-      "family": "gpt-nano",
-      "released": "2025-04-14",
-      "updated": "2025-04-14",
-      "knowledge": "2024-04",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1047576,
-        "output": 32768
-      },
-      "provider_options": {
-        "id": "gpt-4.1-nano",
-        "name": "GPT-4.1 nano"
-      },
-      "price": {
-        "input": 0.1,
-        "output": 0.4,
-        "cache_read": 0.025
-      },
-      "status": "deprecated",
-      "variants": {
-        "fast": {
-          "name": "GPT-4.1 Nano Fast",
-          "tier": "fast",
-          "provider_options": {
-            "body": {
-              "service_tier": "priority"
-            }
-          },
-          "price": {
-            "input": 0.2,
-            "output": 0.8,
-            "cache_read": 0.05
-          }
-        }
-      }
-    },
     "openai/gpt-4o": {
       "name": "GPT-4o",
       "family": "gpt",
       "released": "2024-05-13",
       "updated": "2024-08-06",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -334,6 +154,7 @@
         "output": 10,
         "cache_read": 1.25
       },
+      "status": "deprecated",
       "variants": {
         "fast": {
           "name": "GPT-4o Fast",
@@ -351,61 +172,12 @@
         }
       }
     },
-    "openai/gpt-4o-2024-05-13": {
-      "name": "GPT-4o 20240513",
-      "family": "gpt",
-      "released": "2024-05-13",
-      "updated": "2024-05-13",
-      "knowledge": "2023-09",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 4096
-      },
-      "provider_options": {
-        "id": "gpt-4o-2024-05-13",
-        "name": "GPT-4o (2024-05-13)"
-      },
-      "price": {
-        "input": 5,
-        "output": 15
-      },
-      "status": "deprecated",
-      "variants": {
-        "fast": {
-          "name": "GPT-4o 20240513 Fast",
-          "tier": "fast",
-          "provider_options": {
-            "body": {
-              "service_tier": "priority"
-            }
-          },
-          "price": {
-            "input": 8.75,
-            "output": 26.25
-          }
-        }
-      }
-    },
     "openai/gpt-4o-2024-08-06": {
       "name": "GPT-4o 20240806",
       "family": "gpt",
       "released": "2024-08-06",
       "updated": "2024-08-06",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -432,14 +204,15 @@
         "input": 2.5,
         "output": 10,
         "cache_read": 1.25
-      }
+      },
+      "status": "deprecated"
     },
     "openai/gpt-4o-2024-11-20": {
       "name": "GPT-4o 20241120",
       "family": "gpt",
       "released": "2024-11-20",
       "updated": "2024-11-20",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -466,14 +239,15 @@
         "input": 2.5,
         "output": 10,
         "cache_read": 1.25
-      }
+      },
+      "status": "deprecated"
     },
     "openai/gpt-4o-mini": {
       "name": "GPT-4o Mini",
       "family": "gpt-mini",
       "released": "2024-07-18",
       "updated": "2024-07-18",
-      "knowledge": "2023-09",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -502,6 +276,7 @@
         "output": 0.6,
         "cache_read": 0.075
       },
+      "status": "deprecated",
       "variants": {
         "fast": {
           "name": "GPT-4o Mini Fast",
@@ -517,250 +292,6 @@
             "cache_read": 0.125
           }
         }
-      }
-    },
-    "openai/gpt-5": {
-      "name": "GPT-5",
-      "family": "gpt",
-      "released": "2025-08-07",
-      "updated": "2025-08-07",
-      "knowledge": "2024-09-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {
-        "efforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gpt-5",
-        "name": "GPT-5"
-      },
-      "price": {
-        "input": 1.25,
-        "output": 10,
-        "cache_read": 0.125
-      },
-      "variants": {
-        "fast": {
-          "name": "GPT-5 Fast",
-          "tier": "fast",
-          "provider_options": {
-            "body": {
-              "service_tier": "priority"
-            }
-          },
-          "price": {
-            "input": 2.5,
-            "output": 20,
-            "cache_read": 0.25
-          }
-        },
-        "flex": {
-          "name": "GPT-5 Flex",
-          "tier": "flex",
-          "provider_options": {
-            "body": {
-              "service_tier": "flex"
-            }
-          },
-          "price": {
-            "input": 0.625,
-            "output": 5,
-            "cache_read": 0.0625
-          }
-        }
-      }
-    },
-    "openai/gpt-5-mini": {
-      "name": "GPT-5 Mini",
-      "family": "gpt-mini",
-      "released": "2025-08-07",
-      "updated": "2025-08-07",
-      "knowledge": "2024-05-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {
-        "efforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gpt-5-mini",
-        "name": "GPT-5 Mini"
-      },
-      "price": {
-        "input": 0.25,
-        "output": 2,
-        "cache_read": 0.025
-      },
-      "variants": {
-        "fast": {
-          "name": "GPT-5 Mini Fast",
-          "tier": "fast",
-          "provider_options": {
-            "body": {
-              "service_tier": "priority"
-            }
-          },
-          "price": {
-            "input": 0.45,
-            "output": 3.6,
-            "cache_read": 0.045
-          }
-        },
-        "flex": {
-          "name": "GPT-5 Mini Flex",
-          "tier": "flex",
-          "provider_options": {
-            "body": {
-              "service_tier": "flex"
-            }
-          },
-          "price": {
-            "input": 0.125,
-            "output": 1,
-            "cache_read": 0.0125
-          }
-        }
-      }
-    },
-    "openai/gpt-5-nano": {
-      "name": "GPT-5 Nano",
-      "family": "gpt-nano",
-      "released": "2025-08-07",
-      "updated": "2025-08-07",
-      "knowledge": "2024-05-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 128000
-      },
-      "reasoning": {
-        "efforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gpt-5-nano",
-        "name": "GPT-5 Nano"
-      },
-      "price": {
-        "input": 0.05,
-        "output": 0.4,
-        "cache_read": 0.005
-      },
-      "variants": {
-        "flex": {
-          "name": "GPT-5 Nano Flex",
-          "tier": "flex",
-          "provider_options": {
-            "body": {
-              "service_tier": "flex"
-            }
-          },
-          "price": {
-            "input": 0.025,
-            "output": 0.2,
-            "cache_read": 0.0025
-          }
-        }
-      }
-    },
-    "openai/gpt-5-pro": {
-      "name": "GPT-5 Pro",
-      "family": "gpt-pro",
-      "released": "2025-10-06",
-      "updated": "2025-10-06",
-      "knowledge": "2024-09-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 400000,
-        "input": 272000,
-        "output": 272000
-      },
-      "reasoning": {
-        "efforts": [
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gpt-5-pro",
-        "name": "GPT-5 Pro"
-      },
-      "price": {
-        "input": 15,
-        "output": 120
       }
     },
     "openai/gpt-5.1": {
@@ -806,6 +337,7 @@
         "output": 10,
         "cache_read": 0.125
       },
+      "status": "deprecated",
       "variants": {
         "fast": {
           "name": "GPT-5.1 Fast",
@@ -998,6 +530,7 @@
         "output": 14,
         "cache_read": 0.175
       },
+      "status": "deprecated",
       "variants": {
         "fast": {
           "name": "GPT-5.3 Codex Fast",
@@ -1013,52 +546,6 @@
             "cache_read": 0.35
           }
         }
-      }
-    },
-    "openai/gpt-5.3-codex-spark": {
-      "name": "GPT-5.3 Codex Spark",
-      "family": "gpt-codex-spark",
-      "released": "2026-02-05",
-      "updated": "2026-02-05",
-      "knowledge": "2025-08-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "input": 100000,
-        "output": 32000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high",
-          "xhigh"
-        ]
-      },
-      "provider_options": {
-        "id": "gpt-5.3-codex-spark",
-        "name": "GPT-5.3 Codex Spark"
-      },
-      "price": {
-        "input": 1.75,
-        "output": 14,
-        "cache_read": 0.175
       }
     },
     "openai/gpt-5.4": {
@@ -1133,6 +620,29 @@
                 "input": 10,
                 "output": 45,
                 "cache_read": 1,
+                "estimated": true
+              }
+            ]
+          }
+        },
+        "flex": {
+          "name": "GPT-5.4 Flex",
+          "tier": "flex",
+          "provider_options": {
+            "body": {
+              "service_tier": "flex"
+            }
+          },
+          "price": {
+            "input": 1.25,
+            "output": 7.5,
+            "cache_read": 0.125,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 2.5,
+                "output": 11.25,
+                "cache_read": 0.25,
                 "estimated": true
               }
             ]
@@ -1259,6 +769,7 @@
         "output": 1.25,
         "cache_read": 0.02
       },
+      "status": "deprecated",
       "variants": {
         "flex": {
           "name": "GPT-5.4 Nano Flex",
@@ -1335,7 +846,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -1396,6 +907,29 @@
                 "input": 25,
                 "output": 112.5,
                 "cache_read": 2.5,
+                "estimated": true
+              }
+            ]
+          }
+        },
+        "flex": {
+          "name": "GPT-5.5 Flex",
+          "tier": "flex",
+          "provider_options": {
+            "body": {
+              "service_tier": "flex"
+            }
+          },
+          "price": {
+            "input": 2.5,
+            "output": 15,
+            "cache_read": 0.25,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 5,
+                "output": 22.5,
+                "cache_read": 0.5,
                 "estimated": true
               }
             ]
@@ -1497,7 +1031,8 @@
         "output": 75,
         "cache_read": 1.25,
         "cache_write": 15.625
-      }
+      },
+      "status": "deprecated"
     },
     "openai/gpt-5.6-luna": {
       "name": "GPT-5.6 Luna",
@@ -1510,7 +1045,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -1580,6 +1115,31 @@
               }
             ]
           }
+        },
+        "flex": {
+          "name": "GPT-5.6 Luna Flex",
+          "tier": "flex",
+          "provider_options": {
+            "body": {
+              "service_tier": "flex"
+            }
+          },
+          "price": {
+            "input": 0.1,
+            "output": 0.6,
+            "cache_read": 0.01,
+            "cache_write": 0.125,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 0.2,
+                "output": 0.9,
+                "cache_read": 0.02,
+                "cache_write": 0.25,
+                "estimated": true
+              }
+            ]
+          }
         }
       }
     },
@@ -1594,7 +1154,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -1656,7 +1216,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -1687,17 +1247,17 @@
         "name": "GPT-5.6 Sol"
       },
       "price": {
-        "input": 4,
-        "output": 20,
-        "cache_read": 0.4,
-        "cache_write": 5,
+        "input": 5,
+        "output": 30,
+        "cache_read": 0.5,
+        "cache_write": 6.25,
         "tiers": [
           {
             "above": 272000,
-            "input": 8,
-            "output": 30,
-            "cache_read": 0.8,
-            "cache_write": 10
+            "input": 10,
+            "output": 45,
+            "cache_read": 1,
+            "cache_write": 12.5
           }
         ]
       },
@@ -1711,17 +1271,42 @@
             }
           },
           "price": {
-            "input": 8,
-            "output": 40,
-            "cache_read": 0.8,
-            "cache_write": 10,
+            "input": 10,
+            "output": 60,
+            "cache_read": 1,
+            "cache_write": 12.5,
             "tiers": [
               {
                 "above": 272000,
-                "input": 16,
-                "output": 60,
-                "cache_read": 1.6,
-                "cache_write": 20,
+                "input": 20,
+                "output": 90,
+                "cache_read": 2,
+                "cache_write": 25,
+                "estimated": true
+              }
+            ]
+          }
+        },
+        "flex": {
+          "name": "GPT-5.6 Sol Flex",
+          "tier": "flex",
+          "provider_options": {
+            "body": {
+              "service_tier": "flex"
+            }
+          },
+          "price": {
+            "input": 2.5,
+            "output": 15,
+            "cache_read": 0.25,
+            "cache_write": 3.125,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 5,
+                "output": 22.5,
+                "cache_read": 0.5,
+                "cache_write": 6.25,
                 "estimated": true
               }
             ]
@@ -1744,7 +1329,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -1780,17 +1365,17 @@
         }
       },
       "price": {
-        "input": 4,
-        "output": 20,
-        "cache_read": 0.4,
-        "cache_write": 5,
+        "input": 5,
+        "output": 30,
+        "cache_read": 0.5,
+        "cache_write": 6.25,
         "tiers": [
           {
             "above": 272000,
-            "input": 8,
-            "output": 30,
-            "cache_read": 0.8,
-            "cache_write": 10
+            "input": 10,
+            "output": 45,
+            "cache_read": 1,
+            "cache_write": 12.5
           }
         ]
       }
@@ -1806,7 +1391,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -1876,6 +1461,31 @@
               }
             ]
           }
+        },
+        "flex": {
+          "name": "GPT-5.6 Terra Flex",
+          "tier": "flex",
+          "provider_options": {
+            "body": {
+              "service_tier": "flex"
+            }
+          },
+          "price": {
+            "input": 1,
+            "output": 6,
+            "cache_read": 0.1,
+            "cache_write": 1.25,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 2,
+                "output": 9,
+                "cache_read": 0.2,
+                "cache_write": 2.5,
+                "estimated": true
+              }
+            ]
+          }
         }
       }
     },
@@ -1890,7 +1500,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -2021,6 +1631,31 @@
             ]
           }
         },
+        "flex": {
+          "name": "GPT-6 Astra Flex",
+          "tier": "flex",
+          "provider_options": {
+            "body": {
+              "service_tier": "flex"
+            }
+          },
+          "price": {
+            "input": 5,
+            "output": 25,
+            "cache_read": 0.5,
+            "cache_write": 6.25,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 10,
+                "output": 37.5,
+                "cache_read": 1,
+                "cache_write": 12.5,
+                "estimated": true
+              }
+            ]
+          }
+        },
         "ultrafast": {
           "name": "GPT-6 Astra Ultrafast",
           "tier": "ultrafast",
@@ -2041,6 +1676,84 @@
                 "output": 450,
                 "cache_read": 12,
                 "cache_write": 150,
+                "estimated": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "openai/gpt-6-astra-healthcare": {
+      "name": "GPT-6 Astra Healthcare",
+      "family": "gpt-astra",
+      "released": "2026-11-24",
+      "updated": "2026-11-24",
+      "knowledge": "2026-04-30",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6-astra-healthcare",
+        "name": "GPT-6 Astra Healthcare"
+      },
+      "price": {
+        "input": 10,
+        "output": 50,
+        "cache_read": 1,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 20,
+            "output": 75,
+            "cache_read": 2
+          }
+        ]
+      },
+      "variants": {
+        "fast": {
+          "name": "GPT-6 Astra Healthcare Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 20,
+            "output": 100,
+            "cache_read": 2,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 40,
+                "output": 150,
+                "cache_read": 4,
                 "estimated": true
               }
             ]
@@ -2119,7 +1832,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -2189,6 +1902,115 @@
               }
             ]
           }
+        },
+        "flex": {
+          "name": "GPT-6 Luna Flex",
+          "tier": "flex",
+          "provider_options": {
+            "body": {
+              "service_tier": "flex"
+            }
+          },
+          "price": {
+            "input": 0.05,
+            "output": 0.25,
+            "cache_read": 0.005,
+            "cache_write": 0.0625,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 0.1,
+                "output": 0.375,
+                "cache_read": 0.01,
+                "cache_write": 0.125,
+                "estimated": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "openai/gpt-6-luna-healthcare": {
+      "name": "GPT-6 Luna Healthcare",
+      "family": "gpt-luna",
+      "released": "2026-12-11",
+      "updated": "2026-12-11",
+      "knowledge": "2026-05-18",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6-luna-healthcare",
+        "name": "GPT-6 Luna Healthcare"
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.01,
+        "cache_write": 0.125,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 0.2,
+            "output": 0.75,
+            "cache_read": 0.02,
+            "cache_write": 0.25
+          }
+        ]
+      },
+      "variants": {
+        "fast": {
+          "name": "GPT-6 Luna Healthcare Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 0.2,
+            "output": 1,
+            "cache_read": 0.02,
+            "cache_write": 0.25,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 0.4,
+                "output": 1.5,
+                "cache_read": 0.04,
+                "cache_write": 0.5,
+                "estimated": true
+              }
+            ]
+          }
         }
       }
     },
@@ -2203,7 +2025,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -2265,7 +2087,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -2335,6 +2157,31 @@
               }
             ]
           }
+        },
+        "flex": {
+          "name": "GPT-6 Sol Flex",
+          "tier": "flex",
+          "provider_options": {
+            "body": {
+              "service_tier": "flex"
+            }
+          },
+          "price": {
+            "input": 1,
+            "output": 5,
+            "cache_read": 0.1,
+            "cache_write": 1.25,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 2,
+                "output": 7.5,
+                "cache_read": 0.2,
+                "cache_write": 2.5,
+                "estimated": true
+              }
+            ]
+          }
         }
       }
     },
@@ -2349,7 +2196,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -2480,6 +2327,31 @@
             ]
           }
         },
+        "flex": {
+          "name": "GPT-6.1 Sol Flex",
+          "tier": "flex",
+          "provider_options": {
+            "body": {
+              "service_tier": "flex"
+            }
+          },
+          "price": {
+            "input": 1,
+            "output": 5,
+            "cache_read": 0.05,
+            "cache_write": 1.25,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 2,
+                "output": 7.5,
+                "cache_read": 0.1,
+                "cache_write": 2.5,
+                "estimated": true
+              }
+            ]
+          }
+        },
         "ultrafast": {
           "name": "GPT-6.1 Sol Ultrafast",
           "tier": "ultrafast",
@@ -2500,6 +2372,84 @@
                 "output": 90,
                 "cache_read": 1.2,
                 "cache_write": 30,
+                "estimated": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "openai/gpt-6.1-sol-healthcare": {
+      "name": "GPT-6.1 Sol Healthcare",
+      "family": "gpt-sol",
+      "released": "2026-11-24",
+      "updated": "2026-11-24",
+      "knowledge": "2026-04-30",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.1-sol-healthcare",
+        "name": "GPT-6.1 Sol Healthcare"
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 4,
+            "output": 15,
+            "cache_read": 0.2
+          }
+        ]
+      },
+      "variants": {
+        "fast": {
+          "name": "GPT-6.1 Sol Healthcare Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 4,
+            "output": 20,
+            "cache_read": 0.2,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 8,
+                "output": 30,
+                "cache_read": 0.4,
                 "estimated": true
               }
             ]
@@ -2578,7 +2528,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -2648,6 +2598,115 @@
               }
             ]
           }
+        },
+        "flex": {
+          "name": "GPT-6.1 Terra Flex",
+          "tier": "flex",
+          "provider_options": {
+            "body": {
+              "service_tier": "flex"
+            }
+          },
+          "price": {
+            "input": 0.5,
+            "output": 2.5,
+            "cache_read": 0.025,
+            "cache_write": 0.625,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 1,
+                "output": 3.75,
+                "cache_read": 0.05,
+                "cache_write": 1.25,
+                "estimated": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "openai/gpt-6.1-terra-healthcare": {
+      "name": "GPT-6.1 Terra Healthcare",
+      "family": "gpt-terra",
+      "released": "2026-12-11",
+      "updated": "2026-12-11",
+      "knowledge": "2026-06-01",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.1-terra-healthcare",
+        "name": "GPT-6.1 Terra Healthcare"
+      },
+      "price": {
+        "input": 1,
+        "output": 5,
+        "cache_read": 0.05,
+        "cache_write": 1.25,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 2,
+            "output": 7.5,
+            "cache_read": 0.1,
+            "cache_write": 2.5
+          }
+        ]
+      },
+      "variants": {
+        "fast": {
+          "name": "GPT-6.1 Terra Healthcare Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 2,
+            "output": 10,
+            "cache_read": 0.1,
+            "cache_write": 2.5,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 4,
+                "output": 15,
+                "cache_read": 0.2,
+                "cache_write": 5,
+                "estimated": true
+              }
+            ]
+          }
         }
       }
     },
@@ -2662,7 +2721,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -2713,65 +2772,639 @@
         ]
       }
     },
-    "openai/gpt-image-1-mini": {
-      "name": "GPT Image 1 Mini",
-      "family": "gpt-image",
-      "type": "image",
-      "released": "2025-09-26",
-      "updated": "2025-09-26",
+    "openai/gpt-6.2-astra": {
+      "name": "GPT-6.2 Astra",
+      "family": "gpt-astra",
+      "released": "2026-11-17",
+      "updated": "2026-11-17",
+      "knowledge": "2026-05-18",
       "open_weights": false,
       "capabilities": {
-        "tools": false,
+        "tools": true,
         "attachments": true,
+        "structured_output": true,
         "temperature": false,
         "input": [
           "text",
-          "image"
+          "image",
+          "pdf"
         ],
         "output": [
-          "text",
-          "image"
+          "text"
         ]
       },
       "limit": {
-        "context": 0,
-        "output": 0
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "provider_options": {
-        "id": "gpt-image-1-mini",
-        "name": "gpt-image-1-mini"
+        "id": "gpt-6.2-astra",
+        "name": "GPT-6.2 Astra"
       },
-      "status": "deprecated"
+      "price": {
+        "input": 8,
+        "output": 40,
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 16,
+            "output": 60,
+            "cache_read": 0.8,
+            "cache_write": 20
+          }
+        ]
+      },
+      "variants": {
+        "fast": {
+          "name": "GPT-6.2 Astra Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 16,
+            "output": 80,
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 32,
+                "output": 120,
+                "cache_read": 1.6,
+                "cache_write": 40,
+                "estimated": true
+              }
+            ]
+          }
+        },
+        "ultrafast": {
+          "name": "GPT-6.2 Astra Ultrafast",
+          "tier": "ultrafast",
+          "provider_options": {
+            "body": {
+              "service_tier": "ultrafast"
+            }
+          }
+        }
+      }
     },
-    "openai/gpt-image-1.5": {
-      "name": "GPT Image 1.5",
-      "family": "gpt-image",
-      "type": "image",
-      "released": "2025-11-25",
-      "updated": "2025-11-25",
+    "openai/gpt-6.2-astra-healthcare": {
+      "name": "GPT-6.2 Astra Healthcare",
+      "family": "gpt-astra",
+      "released": "2026-11-24",
+      "updated": "2026-11-24",
+      "knowledge": "2026-05-18",
       "open_weights": false,
       "capabilities": {
-        "tools": false,
+        "tools": true,
         "attachments": true,
+        "structured_output": true,
         "temperature": false,
         "input": [
           "text",
-          "image"
+          "image",
+          "pdf"
         ],
         "output": [
-          "text",
-          "image"
+          "text"
         ]
       },
       "limit": {
-        "context": 0,
-        "output": 0
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "provider_options": {
-        "id": "gpt-image-1.5",
-        "name": "gpt-image-1.5"
+        "id": "gpt-6.2-astra-healthcare",
+        "name": "GPT-6.2 Astra Healthcare"
       },
-      "status": "deprecated"
+      "price": {
+        "input": 8,
+        "output": 40,
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 16,
+            "output": 60,
+            "cache_read": 0.8,
+            "cache_write": 20
+          }
+        ]
+      },
+      "variants": {
+        "fast": {
+          "name": "GPT-6.2 Astra Healthcare Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 16,
+            "output": 80,
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 32,
+                "output": 120,
+                "cache_read": 1.6,
+                "cache_write": 40,
+                "estimated": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "openai/gpt-6.2-astra-pro": {
+      "name": "GPT-6.2 Astra Pro",
+      "family": "gpt-astra",
+      "released": "2026-11-17",
+      "updated": "2026-11-17",
+      "knowledge": "2026-05-18",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.2-astra",
+        "name": "GPT-6.2 Astra",
+        "body": {
+          "reasoning": {
+            "mode": "pro"
+          }
+        }
+      },
+      "price": {
+        "input": 8,
+        "output": 40,
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 16,
+            "output": 60,
+            "cache_read": 0.8,
+            "cache_write": 20
+          }
+        ]
+      }
+    },
+    "openai/gpt-6.2-sol": {
+      "name": "GPT-6.2 Sol",
+      "family": "gpt-sol",
+      "released": "2026-11-17",
+      "updated": "2026-11-17",
+      "knowledge": "2026-06-01",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol"
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write": 2.5,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 4,
+            "output": 15,
+            "cache_read": 0.2,
+            "cache_write": 5
+          }
+        ]
+      },
+      "variants": {
+        "fast": {
+          "name": "GPT-6.2 Sol Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 4,
+            "output": 20,
+            "cache_read": 0.2,
+            "cache_write": 5,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 8,
+                "output": 30,
+                "cache_read": 0.4,
+                "cache_write": 10,
+                "estimated": true
+              }
+            ]
+          }
+        },
+        "ultrafast": {
+          "name": "GPT-6.2 Sol Ultrafast",
+          "tier": "ultrafast",
+          "provider_options": {
+            "body": {
+              "service_tier": "ultrafast"
+            }
+          }
+        }
+      }
+    },
+    "openai/gpt-6.2-sol-healthcare": {
+      "name": "GPT-6.2 Sol Healthcare",
+      "family": "gpt-sol",
+      "released": "2026-11-24",
+      "updated": "2026-11-24",
+      "knowledge": "2026-06-01",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.2-sol-healthcare",
+        "name": "GPT-6.2 Sol Healthcare"
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write": 2.5,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 4,
+            "output": 15,
+            "cache_read": 0.2,
+            "cache_write": 5
+          }
+        ]
+      },
+      "variants": {
+        "fast": {
+          "name": "GPT-6.2 Sol Healthcare Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 4,
+            "output": 20,
+            "cache_read": 0.2,
+            "cache_write": 5,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 8,
+                "output": 30,
+                "cache_read": 0.4,
+                "cache_write": 10,
+                "estimated": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "openai/gpt-6.2-sol-pro": {
+      "name": "GPT-6.2 Sol Pro",
+      "family": "gpt-sol",
+      "released": "2026-11-17",
+      "updated": "2026-11-17",
+      "knowledge": "2026-06-01",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol",
+        "body": {
+          "reasoning": {
+            "mode": "pro"
+          }
+        }
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write": 2.5,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 4,
+            "output": 15,
+            "cache_read": 0.2,
+            "cache_write": 5
+          }
+        ]
+      }
+    },
+    "openai/gpt-6.3-astra": {
+      "name": "GPT-6.3 Astra",
+      "family": "gpt-astra",
+      "released": "2026-12-11",
+      "updated": "2026-12-11",
+      "knowledge": "2026-05-18",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra"
+      },
+      "price": {
+        "input": 8,
+        "output": 40,
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "input_audio": 8,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 16,
+            "output": 60,
+            "cache_read": 0.8,
+            "cache_write": 20
+          }
+        ]
+      },
+      "variants": {
+        "fast": {
+          "name": "GPT-6.3 Astra Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 16,
+            "output": 80,
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "input_audio": 16,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 32,
+                "output": 120,
+                "cache_read": 1.6,
+                "cache_write": 40,
+                "estimated": true
+              }
+            ]
+          }
+        }
+      }
+    },
+    "openai/gpt-6.3-astra-healthcare": {
+      "name": "GPT-6.3 Astra Healthcare",
+      "family": "gpt-astra",
+      "released": "2026-12-11",
+      "updated": "2026-12-11",
+      "knowledge": "2026-05-18",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.3-astra-healthcare",
+        "name": "GPT-6.3 Astra Healthcare"
+      },
+      "price": {
+        "input": 8,
+        "output": 40,
+        "cache_read": 0.4,
+        "cache_write": 10,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 16,
+            "output": 60,
+            "cache_read": 0.8,
+            "cache_write": 20
+          }
+        ]
+      },
+      "variants": {
+        "fast": {
+          "name": "GPT-6.3 Astra Healthcare Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 16,
+            "output": 80,
+            "cache_read": 0.8,
+            "cache_write": 20,
+            "tiers": [
+              {
+                "above": 272000,
+                "input": 32,
+                "output": 120,
+                "cache_read": 1.6,
+                "cache_write": 40,
+                "estimated": true
+              }
+            ]
+          }
+        }
+      }
     },
     "openai/gpt-image-2": {
       "name": "GPT Image 2",
@@ -2800,369 +3433,7 @@
         "id": "gpt-image-2",
         "name": "gpt-image-2"
       },
-      "price": {
-        "input": 5,
-        "output": 30,
-        "cache_read": 1.25
-      }
-    },
-    "openai/gpt-realtime-2.1": {
-      "name": "GPT Realtime 2.1",
-      "family": "gpt",
-      "type": "realtime",
-      "released": "2026-07-06",
-      "updated": "2026-07-06",
-      "knowledge": "2024-09-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": false,
-        "input": [
-          "text",
-          "audio",
-          "image"
-        ],
-        "output": [
-          "text",
-          "audio"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "input": 96000,
-        "output": 32000
-      },
-      "reasoning": {
-        "efforts": [
-          "minimal",
-          "low",
-          "medium",
-          "high",
-          "xhigh"
-        ]
-      },
-      "provider_options": {
-        "id": "gpt-realtime-2.1",
-        "name": "GPT-Realtime-2.1"
-      },
-      "price": {
-        "input": 4,
-        "output": 24,
-        "cache_read": 0.4,
-        "input_audio": 32,
-        "output_audio": 64
-      }
-    },
-    "openai/o1": {
-      "name": "o1",
-      "family": "o",
-      "released": "2024-12-05",
-      "updated": "2024-12-05",
-      "knowledge": "2023-09",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "o1",
-        "name": "o1"
-      },
-      "price": {
-        "input": 15,
-        "output": 60,
-        "cache_read": 7.5
-      },
       "status": "deprecated"
-    },
-    "openai/o1-pro": {
-      "name": "o1 Pro",
-      "family": "o-pro",
-      "released": "2025-03-19",
-      "updated": "2025-03-19",
-      "knowledge": "2023-09",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "o1-pro",
-        "name": "o1-pro"
-      },
-      "price": {
-        "input": 150,
-        "output": 600
-      },
-      "status": "deprecated"
-    },
-    "openai/o3": {
-      "name": "o3",
-      "family": "o",
-      "released": "2025-04-16",
-      "updated": "2025-04-16",
-      "knowledge": "2024-05",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "o3",
-        "name": "o3"
-      },
-      "price": {
-        "input": 2,
-        "output": 8,
-        "cache_read": 0.5
-      },
-      "variants": {
-        "fast": {
-          "name": "o3 Fast",
-          "tier": "fast",
-          "provider_options": {
-            "body": {
-              "service_tier": "priority"
-            }
-          },
-          "price": {
-            "input": 3.5,
-            "output": 14,
-            "cache_read": 0.875
-          }
-        },
-        "flex": {
-          "name": "o3 Flex",
-          "tier": "flex",
-          "provider_options": {
-            "body": {
-              "service_tier": "flex"
-            }
-          },
-          "price": {
-            "input": 1,
-            "output": 4,
-            "cache_read": 0.25
-          }
-        }
-      }
-    },
-    "openai/o3-mini": {
-      "name": "o3 Mini",
-      "family": "o-mini",
-      "released": "2024-12-20",
-      "updated": "2025-01-29",
-      "knowledge": "2024-05",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "o3-mini",
-        "name": "o3-mini"
-      },
-      "price": {
-        "input": 1.1,
-        "output": 4.4,
-        "cache_read": 0.55
-      },
-      "status": "deprecated"
-    },
-    "openai/o3-pro": {
-      "name": "o3 Pro",
-      "family": "o-pro",
-      "released": "2025-06-10",
-      "updated": "2025-06-10",
-      "knowledge": "2024-05",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "o3-pro",
-        "name": "o3-pro"
-      },
-      "price": {
-        "input": 20,
-        "output": 80
-      }
-    },
-    "openai/o4-mini": {
-      "name": "o4 Mini",
-      "family": "o-mini",
-      "released": "2025-04-16",
-      "updated": "2025-04-16",
-      "knowledge": "2024-05",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 200000,
-        "output": 100000
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "o4-mini",
-        "name": "o4-mini"
-      },
-      "price": {
-        "input": 1.1,
-        "output": 4.4,
-        "cache_read": 0.275
-      },
-      "status": "deprecated",
-      "variants": {
-        "fast": {
-          "name": "o4 Mini Fast",
-          "tier": "fast",
-          "provider_options": {
-            "body": {
-              "service_tier": "priority"
-            }
-          },
-          "price": {
-            "input": 2,
-            "output": 8,
-            "cache_read": 0.5
-          }
-        },
-        "flex": {
-          "name": "o4 Mini Flex",
-          "tier": "flex",
-          "provider_options": {
-            "body": {
-              "service_tier": "flex"
-            }
-          },
-          "price": {
-            "input": 0.55,
-            "output": 2.2,
-            "cache_read": 0.1375
-          }
-        }
-      }
     },
     "openai/text-embedding-3-large": {
       "name": "Text Embedding 3 Large",

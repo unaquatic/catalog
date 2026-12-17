@@ -1,98 +1,12 @@
 {
-  "tencent/glm-5.3-flashx": {
-    "id": "tencent/glm-5.3-flashx",
-    "lab": "tencent",
-    "name": "GLM 5.3 FlashX",
-    "family": "glm",
-    "released": "2026-09-18",
-    "updated": "2026-09-18",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 1000000,
-      "output": 131072
-    },
-    "providers": [
-      "llmgateway-providers"
-    ]
-  },
-  "tencent/hunyuan-2.0-instruct": {
-    "id": "tencent/hunyuan-2.0-instruct",
-    "lab": "tencent",
-    "name": "Hunyuan 2.0 Instruct",
-    "family": "hunyuan",
-    "released": "2026-03-08",
-    "updated": "2026-03-08",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 131072,
-      "output": 16384
-    },
-    "providers": [
-      "tencent-coding-plan"
-    ]
-  },
-  "tencent/hunyuan-2.0-thinking": {
-    "id": "tencent/hunyuan-2.0-thinking",
-    "lab": "tencent",
-    "name": "Hunyuan 2.0 Thinking",
-    "family": "hunyuan",
-    "released": "2026-03-08",
-    "updated": "2026-03-08",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 131072,
-      "output": 16384
-    },
-    "providers": [
-      "tencent-coding-plan"
-    ]
-  },
   "tencent/hunyuan-a13b-instruct": {
     "id": "tencent/hunyuan-a13b-instruct",
     "lab": "tencent",
     "name": "Hunyuan A13B Instruct",
     "family": "hunyuan",
-    "released": "2025-07-08",
-    "updated": "2025-07-08",
-    "open_weights": false,
+    "released": "2025-06-30",
+    "updated": "2025-11-25",
+    "open_weights": true,
     "reasoning": true,
     "capabilities": {
       "tools": false,
@@ -107,80 +21,22 @@
       ]
     },
     "limit": {
-      "context": 131072,
-      "output": 117964
+      "context": 131000,
+      "output": 131000
     },
     "providers": [
-      "kilo",
-      "openrouter",
-      "siliconflow",
-      "siliconflow-cn"
-    ]
-  },
-  "tencent/hunyuan-t1": {
-    "id": "tencent/hunyuan-t1",
-    "lab": "tencent",
-    "name": "Hunyuan T1",
-    "family": "hunyuan",
-    "released": "2026-03-08",
-    "updated": "2026-03-08",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 131072,
-      "output": 16384
-    },
-    "providers": [
-      "tencent-coding-plan"
-    ]
-  },
-  "tencent/hunyuan-turbos": {
-    "id": "tencent/hunyuan-turbos",
-    "lab": "tencent",
-    "name": "Hunyuan TurboS",
-    "family": "hunyuan",
-    "released": "2026-03-08",
-    "updated": "2026-03-08",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 131072,
-      "output": 16384
-    },
-    "providers": [
-      "tencent-coding-plan"
+      "siliconflow"
     ]
   },
   "tencent/hy-mt2-1.8b": {
     "id": "tencent/hy-mt2-1.8b",
     "lab": "tencent",
     "name": "Hy MT2 1.8B",
-    "family": "Hy",
+    "family": "hy-mt",
     "released": "2026-05-21",
     "updated": "2026-05-21",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -197,20 +53,28 @@
       "context": 8192,
       "output": 4096
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/tencent/Hy-MT2-1.8B"
+      }
+    ],
     "providers": [
       "aimlapi",
       "kilo",
-      "openrouter"
+      "openrouter",
+      "vercel"
     ]
   },
   "tencent/hy-mt2-30b-a3b": {
     "id": "tencent/hy-mt2-30b-a3b",
     "lab": "tencent",
     "name": "Hy MT2 30B A3B",
-    "family": "Hy",
+    "family": "hy-mt",
     "released": "2026-05-21",
     "updated": "2026-05-21",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -227,20 +91,28 @@
       "context": 8192,
       "output": 4096
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/tencent/Hy-MT2-30B-A3B"
+      }
+    ],
     "providers": [
       "aimlapi",
       "kilo",
-      "openrouter"
+      "openrouter",
+      "vercel"
     ]
   },
   "tencent/hy-mt2-7b": {
     "id": "tencent/hy-mt2-7b",
     "lab": "tencent",
     "name": "Hy MT2 7B",
-    "family": "Hy",
+    "family": "hy-mt",
     "released": "2026-05-21",
     "updated": "2026-05-21",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -257,52 +129,34 @@
       "context": 8192,
       "output": 4096
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/tencent/Hy-MT2-7B"
+      }
+    ],
     "providers": [
       "aimlapi",
       "kilo",
-      "openrouter"
+      "llmgateway",
+      "llmgateway-providers",
+      "openrouter",
+      "vercel"
     ]
   },
-  "tencent/hy-mt2-lite": {
-    "id": "tencent/hy-mt2-lite",
+  "tencent/hy-mt3-1.8b": {
+    "id": "tencent/hy-mt3-1.8b",
     "lab": "tencent",
-    "name": "Hy MT2 Lite",
-    "family": "Hy",
-    "released": "2026-06-12",
-    "updated": "2026-06-12",
-    "open_weights": false,
+    "name": "Hy MT3 1.8B",
+    "family": "hy-mt",
+    "released": "2026-11-24",
+    "updated": "2026-11-24",
+    "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": false,
       "attachments": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 8000,
-      "output": 4000
-    },
-    "providers": [
-      "vercel"
-    ]
-  },
-  "tencent/hy-mt2-plus": {
-    "id": "tencent/hy-mt2-plus",
-    "lab": "tencent",
-    "name": "Hy MT2 Plus",
-    "family": "Hy",
-    "released": "2026-05-21",
-    "updated": "2026-05-21",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "structured_output": false,
       "temperature": true,
       "input": [
         "text"
@@ -313,26 +167,44 @@
     },
     "limit": {
       "context": 8192,
-      "output": 8192
+      "output": 4096
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/tencent/Hy-MT3-1.8B"
+      }
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.27673",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Tencent-Hunyuan/Hy-MT3",
+        "type": "docs"
+      }
+    ],
     "providers": [
-      "llmgateway",
-      "llmgateway-providers",
-      "vercel"
+      "tencent-tokenhub"
     ]
   },
-  "tencent/hy-mt2-pro": {
-    "id": "tencent/hy-mt2-pro",
+  "tencent/hy-mt3-30b-a3b": {
+    "id": "tencent/hy-mt3-30b-a3b",
     "lab": "tencent",
-    "name": "Hy MT2 Pro",
-    "family": "Hy",
-    "released": "2026-05-21",
-    "updated": "2026-05-21",
-    "open_weights": false,
+    "name": "Hy MT3 30B A3B",
+    "family": "hy-mt",
+    "released": "2026-11-24",
+    "updated": "2026-11-24",
+    "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": false,
       "attachments": false,
+      "temperature": true,
       "input": [
         "text"
       ],
@@ -341,21 +213,87 @@
       ]
     },
     "limit": {
-      "context": 8000,
-      "output": 4000
+      "context": 8192,
+      "output": 4096
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/tencent/Hy-MT3-30B-A3B"
+      }
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.27673",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Tencent-Hunyuan/Hy-MT3",
+        "type": "docs"
+      }
+    ],
     "providers": [
-      "vercel"
+      "tencent-tokenhub"
+    ]
+  },
+  "tencent/hy-mt3-7b": {
+    "id": "tencent/hy-mt3-7b",
+    "lab": "tencent",
+    "name": "Hy MT3 7B",
+    "family": "hy-mt",
+    "released": "2026-11-24",
+    "updated": "2026-11-24",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 8192,
+      "output": 4096
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/tencent/Hy-MT3-7B"
+      }
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2611.27673",
+        "type": "paper"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Tencent-Hunyuan/Hy-MT3",
+        "type": "docs"
+      }
+    ],
+    "providers": [
+      "tencent-tokenhub"
     ]
   },
   "tencent/hy3": {
     "id": "tencent/hy3",
     "lab": "tencent",
     "name": "Hy3",
-    "family": "Hy",
+    "family": "hy",
     "released": "2026-07-06",
     "updated": "2026-07-06",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -380,14 +318,11 @@
       }
     ],
     "providers": [
-      "aimlapi",
       "commandcode",
+      "concentrate",
       "crossmodel",
-      "deepinfra",
       "edenai",
-      "huggingface",
       "jalapeno",
-      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
@@ -395,9 +330,7 @@
       "novita-ai",
       "opencode",
       "opencode-go",
-      "openrouter",
       "orcarouter",
-      "requesty",
       "siliconflow",
       "tencent-token-plan",
       "tencent-tokenhub",
@@ -408,10 +341,11 @@
     "id": "tencent/hy3-preview",
     "lab": "tencent",
     "name": "Hy3 Preview",
-    "family": "Hy",
+    "family": "hy",
     "released": "2026-04-20",
     "updated": "2026-04-20",
     "open_weights": true,
+    "license": "Tencent Hy Community License Agreement",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -435,20 +369,18 @@
       }
     ],
     "providers": [
-      "kilo",
-      "opencode",
-      "openrouter",
-      "tencent-tokenhub"
+      "opencode"
     ]
   },
   "tencent/hy4": {
     "id": "tencent/hy4",
     "lab": "tencent",
     "name": "Hy4",
-    "family": "Hy",
+    "family": "hy",
     "released": "2026-11-04",
     "updated": "2026-11-04",
-    "open_weights": false,
+    "open_weights": true,
+    "license": "Tencent Hy License, Version 1.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -464,31 +396,108 @@
     },
     "limit": {
       "context": 1048576,
-      "input": 983010,
+      "input": 983040,
       "output": 65536
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/tencent/Hy4"
+      }
+    ],
     "providers": [
-      "chutes",
+      "commandcode",
+      "concentrate",
       "crossmodel",
+      "deepinfra",
       "edenai",
+      "huggingface",
+      "kenari",
       "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "nan",
       "nano-gpt",
       "novita-ai",
+      "ollama-cloud",
       "opencode-go",
       "openrouter",
+      "orcarouter",
+      "requesty",
       "tencent-token-plan",
+      "tencent-token-plan-intl",
       "tencent-tokenhub",
+      "togetherai",
       "vercel"
+    ]
+  },
+  "tencent/hy4-flash": {
+    "id": "tencent/hy4-flash",
+    "lab": "tencent",
+    "name": "Hy4 Flash",
+    "family": "hy-flash",
+    "released": "2026-11-16",
+    "updated": "2026-11-16",
+    "open_weights": true,
+    "license": "Tencent Hy License, Version 1.0",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "input": 983040,
+      "output": 65536
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/tencent/Hy4-flash"
+      }
+    ],
+    "providers": [
+      "amd",
+      "commandcode",
+      "crossmodel",
+      "deepinfra",
+      "fireworks-ai",
+      "huggingface",
+      "kenari",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "nano-gpt",
+      "novita-ai",
+      "opencode",
+      "opencode-go",
+      "openrouter",
+      "orcarouter",
+      "requesty",
+      "tencent-token-plan",
+      "tencent-token-plan-intl",
+      "tencent-tokenhub",
+      "vercel",
+      "vivgrid"
     ]
   },
   "tencent/hy4-preview": {
     "id": "tencent/hy4-preview",
     "lab": "tencent",
     "name": "Hy4 Preview",
-    "family": "Hy",
+    "family": "hy",
     "released": "2026-08-28",
     "updated": "2026-08-28",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -502,27 +511,28 @@
       ]
     },
     "limit": {
-      "context": 1024000,
-      "output": 64000
+      "context": 1048576,
+      "input": 983040,
+      "output": 65536
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/tencent/Hy4-preview"
+      }
+    ],
     "providers": [
-      "aimlapi",
       "commandcode",
-      "crossmodel",
-      "deepinfra",
       "edenai",
-      "huggingface",
+      "infersia",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
-      "nano-gpt",
       "novita-ai",
       "opencode-go",
-      "openrouter",
-      "tencent-token-plan",
-      "tencent-tokenhub",
       "vancine",
-      "vercel"
+      "vercel",
+      "watt"
     ]
   }
 }

@@ -60,6 +60,50 @@
       },
       "status": "beta"
     },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-v4-1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.6,
+        "output": 1.45,
+        "cache_read": 0.01
+      }
+    },
     "google/gemma-4-31b-it": {
       "name": "Gemma 4 31B IT",
       "family": "gemma",
@@ -125,7 +169,7 @@
       },
       "limit": {
         "context": 131072,
-        "output": 4096
+        "output": 128000
       },
       "provider_options": {
         "id": "llama3-3-70b",
@@ -136,50 +180,9 @@
         "output": 2.75
       }
     },
-    "moonshotai/kimi-k3": {
-      "name": "Kimi K3",
-      "family": "kimi-k3",
-      "released": "2026-07-16",
-      "updated": "2026-07-16",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 131072
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "high",
-          "max"
-        ]
-      },
-      "provider_options": {
-        "id": "kimi-k3",
-        "name": "Kimi K3"
-      },
-      "price": {
-        "input": 4,
-        "output": 20,
-        "cache_read": 0.6
-      }
-    },
     "moonshotai/kimi-k3.1-pro": {
       "name": "Kimi K3.1 Pro",
-      "family": "kimi-k3",
+      "family": "kimi-pro",
       "released": "2026-10-23",
       "updated": "2026-10-23",
       "open_weights": true,
@@ -197,8 +200,8 @@
         ]
       },
       "limit": {
-        "context": 262144,
-        "output": 131072
+        "context": 1048576,
+        "output": 262144
       },
       "reasoning": {
         "efforts": [
@@ -268,7 +271,7 @@
       },
       "limit": {
         "context": 131072,
-        "output": 32768
+        "output": 131072
       },
       "reasoning": {
         "efforts": [
@@ -288,7 +291,7 @@
     },
     "openai/gpt-oss-safeguard-120b": {
       "name": "GPT OSS Safeguard 120B",
-      "family": "gpt-oss",
+      "family": "gpt-oss-safeguard",
       "released": "2025-10-29",
       "updated": "2025-10-29",
       "knowledge": "2024-06",
@@ -307,7 +310,7 @@
       },
       "limit": {
         "context": 131072,
-        "output": 32768
+        "output": 131072
       },
       "reasoning": {
         "efforts": [
@@ -323,6 +326,52 @@
       "price": {
         "input": 0.15,
         "output": 0.6
+      }
+    },
+    "thinkingmachines/inkling-2-small": {
+      "name": "Inkling 2 Small",
+      "family": "inkling-small",
+      "released": "2026-11-05",
+      "updated": "2026-11-12",
+      "knowledge": "2026-09",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 524288,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "inkling-2-small",
+        "name": "Inkling 2 Small"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1,
+        "cache_read": 0.03
       }
     },
     "zhipuai/glm-5.3": {

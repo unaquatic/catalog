@@ -1,0 +1,321 @@
+{
+  "id": "kitani",
+  "name": "Kitani",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.kitani.ai/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "KITANI_API_KEY"
+    ]
+  },
+  "doc": "https://kitani.ai/docs",
+  "models": {
+    "deepseek/deepseek-v4-pro-0813": {
+      "name": "DeepSeek V4 Pro 0813",
+      "family": "deepseek-pro",
+      "released": "2026-08-13",
+      "updated": "2026-08-22",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek/deepseek-v4-pro-0813",
+        "name": "DeepSeek V4 Pro 0813"
+      },
+      "price": {
+        "input": 1.2,
+        "output": 3.8,
+        "cache_read": 0.044
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "family": "deepseek-flash",
+      "released": "2026-10-17",
+      "updated": "2026-10-17",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "provider_options": {
+        "id": "deepseek/deepseek-v4.1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017"
+      },
+      "price": {
+        "input": 0.25,
+        "output": 1.1,
+        "cache_read": 0.006
+      },
+      "variants": {
+        "thinking": {
+          "name": "DeepSeek V4.1 Flash 1017 Thinking",
+          "mode": "thinking",
+          "provider_options": {
+            "id": "deepseek/deepseek-v4.1-flash-1017-thinking",
+            "name": "DeepSeek V4.1 Flash 1017"
+          },
+          "price": {
+            "input": 0.25,
+            "output": 1.1,
+            "cache_read": 0.006
+          }
+        }
+      }
+    },
+    "google/gemma-4-12b-it": {
+      "name": "Gemma 4 12B IT",
+      "family": "gemma",
+      "released": "2026-06-09",
+      "updated": "2026-06-09",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 8192,
+        "output": 4096
+      },
+      "provider_options": {
+        "id": "google/gemma-4-12b-it",
+        "name": "Gemma 4 12B IT"
+      },
+      "price": {
+        "input": 0.045,
+        "output": 0.23,
+        "cache_read": 0.0225
+      }
+    },
+    "meta/llama-3.1-8b-instruct": {
+      "name": "Llama 3.1 8B Instruct",
+      "family": "llama",
+      "released": "2024-07-23",
+      "updated": "2024-07-23",
+      "knowledge": "2023-12",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 8192,
+        "output": 4096
+      },
+      "provider_options": {
+        "id": "meta-llama/llama-3.1-8b-instruct",
+        "name": "Llama-3.1-8B-Instruct"
+      },
+      "price": {
+        "input": 0.04896,
+        "output": 0.0765,
+        "cache_read": 0.02448
+      }
+    },
+    "mistral/ministral-8b-2512": {
+      "name": "Ministral 8B 2512",
+      "family": "ministral",
+      "released": "2025-12-02",
+      "updated": "2025-12-02",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 8192,
+        "output": 4096
+      },
+      "provider_options": {
+        "id": "mistralai/ministral-8b-2512",
+        "name": "Ministral 3 8B 2512"
+      },
+      "price": {
+        "input": 0.135,
+        "output": 0.135,
+        "cache_read": 0.0675
+      }
+    },
+    "mistral/mistral-nemo": {
+      "name": "Mistral Nemo",
+      "family": "mistral-nemo",
+      "released": "2024-07-18",
+      "updated": "2024-07-18",
+      "knowledge": "2024-07",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 8192,
+        "output": 4096
+      },
+      "provider_options": {
+        "id": "mistralai/mistral-nemo-instruct-2407",
+        "name": "Mistral Nemo"
+      },
+      "price": {
+        "input": 0.09027,
+        "output": 0.10863,
+        "cache_read": 0.045135
+      }
+    },
+    "zhipuai/glm-5.3": {
+      "name": "GLM 5.3",
+      "family": "glm",
+      "released": "2026-08-14",
+      "updated": "2026-08-14",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "z-ai/glm-5.3",
+        "name": "GLM-5.3"
+      },
+      "price": {
+        "input": 1.3,
+        "output": 4.25,
+        "cache_read": 0.26
+      }
+    },
+    "zhipuai/glm-5.3-flash": {
+      "name": "GLM 5.3 Flash",
+      "family": "glm-flash",
+      "released": "2026-08-26",
+      "updated": "2026-08-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "z-ai/glm-5.3-flash",
+        "name": "GLM-5.3-Flash"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.5,
+        "cache_read": 0.03
+      }
+    }
+  }
+}

@@ -17,7 +17,7 @@
   "models": {
     "alibaba/qwen-image": {
       "name": "Qwen Image",
-      "family": "qwen",
+      "family": "qwen-image",
       "type": "image",
       "released": "2026-03-01",
       "updated": "2026-03-01",
@@ -46,42 +46,9 @@
         "output": 2
       }
     },
-    "alibaba/qwen3-coder-next": {
-      "name": "Qwen3 Coder Next",
-      "family": "qwen",
-      "released": "2026-02-03",
-      "updated": "2026-02-03",
-      "knowledge": "2025-09",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 16384
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "qwen3-coder-next",
-        "name": "Qwen3-Coder-Next"
-      },
-      "price": {
-        "input": 0.3,
-        "output": 1.2
-      },
-      "status": "deprecated"
-    },
     "alibaba/qwen3-embedding-8b": {
       "name": "Qwen3 Embedding 8B",
-      "family": "qwen",
+      "family": "qwen-embedding",
       "type": "embedding",
       "released": "2025-06-05",
       "updated": "2025-06-05",
@@ -112,7 +79,7 @@
     },
     "alibaba/qwen3-reranker-4b": {
       "name": "Qwen3 Reranker 4B",
-      "family": "qwen",
+      "family": "qwen-reranker",
       "type": "reranking",
       "released": "2026-02-01",
       "updated": "2026-02-01",
@@ -243,6 +210,7 @@
     },
     "deepseek/deepseek-ocr-2": {
       "name": "DeepSeek OCR 2",
+      "family": "deepseek-ocr",
       "released": "2026-01-27",
       "updated": "2026-01-27",
       "open_weights": true,
@@ -306,38 +274,6 @@
         "input": 0.46,
         "output": 2.42
       }
-    },
-    "meta/llama-3.3-70b-instruct": {
-      "name": "Llama 3.3 70B Instruct",
-      "family": "llama",
-      "released": "2024-12-06",
-      "updated": "2024-12-06",
-      "knowledge": "2023-12",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 16384
-      },
-      "provider_options": {
-        "id": "llama-3.3-70b-instruct",
-        "name": "Llama 3.3 70B Instruct"
-      },
-      "price": {
-        "input": 0.6,
-        "output": 2.7
-      },
-      "status": "deprecated"
     },
     "mistral/mistral-small-2603": {
       "name": "Mistral Small 2603",
@@ -468,7 +404,7 @@
       },
       "limit": {
         "context": 448,
-        "output": 4096
+        "output": 448
       },
       "provider_options": {
         "id": "faster-whisper-large-v3",
@@ -481,6 +417,7 @@
     },
     "swiss-ai/apertus-70b": {
       "name": "Apertus 70B",
+      "family": "apertus",
       "released": "2025-09-02",
       "updated": "2025-09-02",
       "knowledge": "2025-09",
@@ -512,8 +449,8 @@
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
       "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
+      "released": "2026-06-16",
+      "updated": "2026-06-16",
       "open_weights": true,
       "capabilities": {
         "tools": true,

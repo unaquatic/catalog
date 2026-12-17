@@ -6,8 +6,7 @@
     "family": "ornith",
     "released": "2026-06-25",
     "updated": "2026-06-25",
-    "open_weights": true,
-    "license": "MIT",
+    "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -179,6 +178,42 @@
     ],
     "providers": []
   },
+  "deepreinforce/ornith-1.5-122b": {
+    "id": "deepreinforce/ornith-1.5-122b",
+    "lab": "deepreinforce",
+    "name": "Ornith 1.5 122B",
+    "family": "ornith",
+    "released": "2026-10-20",
+    "updated": "2026-10-20",
+    "open_weights": true,
+    "license": "MIT",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 32768
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/ornith-ai/Ornith-1.5-122B"
+      }
+    ],
+    "providers": [
+      "commandcode"
+    ]
+  },
   "deepreinforce/ornith-1.5-35b-a3b": {
     "id": "deepreinforce/ornith-1.5-35b-a3b",
     "lab": "deepreinforce",
@@ -219,7 +254,6 @@
       }
     ],
     "providers": [
-      "nano-gpt",
       "runinfra"
     ]
   }

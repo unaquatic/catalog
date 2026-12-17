@@ -1,0 +1,245 @@
+{
+  "id": "oathbreaker",
+  "name": "Oathbreaker AI",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://oathbreaker.ai/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "OATHBREAKER_API_KEY"
+    ]
+  },
+  "doc": "https://oathbreaker.ai/docs",
+  "models": {
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-05",
+      "updated": "2026-12-05",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 65536,
+        "output": 24576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "oathbreaker-qwen4-35b-a3b",
+        "name": "Oathbreaker Qwen4 35B-A3B Abliterated"
+      },
+      "price": {
+        "input": 0.16,
+        "output": 0.48,
+        "cache_read": 0.02
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "family": "deepseek-flash",
+      "released": "2026-11-16",
+      "updated": "2026-11-16",
+      "knowledge": "2025-05",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 65536,
+        "output": 32768
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "oathbreaker-deepseek-v4.1-flash",
+        "name": "Oathbreaker DeepSeek V4.1 Flash Abliterated"
+      },
+      "price": {
+        "input": 0.4,
+        "output": 1.2,
+        "cache_read": 0.05
+      },
+      "variants": {
+        "fast": {
+          "name": "DeepSeek V4.1 Flash 1017 Fast",
+          "tier": "fast",
+          "provider_options": {
+            "id": "oathbreaker-deepseek-v4.1-flash-fast",
+            "name": "Oathbreaker DeepSeek V4.1 Flash Abliterated Fast"
+          },
+          "price": {
+            "input": 0.5,
+            "output": 1.5,
+            "cache_read": 0.05
+          }
+        }
+      }
+    },
+    "moonshotai/kimi-k3.1-pro": {
+      "name": "Kimi K3.1 Pro",
+      "family": "kimi-pro",
+      "released": "2026-11-17",
+      "updated": "2026-11-17",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": false,
+        "temperature": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 524288,
+        "output": 24576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "oathbreaker-kimi-k3.1-pro",
+        "name": "Oathbreaker Kimi K3.1 Pro Abliterated"
+      },
+      "price": {
+        "input": 4.5,
+        "output": 7,
+        "cache_read": 0.45
+      }
+    },
+    "zhipuai/glm-5.3": {
+      "name": "GLM 5.3",
+      "family": "glm",
+      "released": "2026-11-09",
+      "updated": "2026-11-09",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 32768
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "oathbreaker-glm-5.3",
+        "name": "Oathbreaker GLM-5.3 Abliterated"
+      },
+      "price": {
+        "input": 3,
+        "output": 4,
+        "cache_read": 0.3
+      }
+    },
+    "zhipuai/glm-5.3-flash": {
+      "name": "GLM 5.3 Flash",
+      "family": "glm-flash",
+      "released": "2026-11-12",
+      "updated": "2026-11-12",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 32768
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "oathbreaker-glm-5.3-flash",
+        "name": "Oathbreaker GLM-5.3 Flash Abliterated"
+      },
+      "price": {
+        "input": 0.4,
+        "output": 1.2,
+        "cache_read": 0.05
+      }
+    }
+  }
+}

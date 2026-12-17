@@ -1,38 +1,40 @@
 {
-  "stepfun/gelab-zero-4b-preview": {
-    "id": "stepfun/gelab-zero-4b-preview",
+  "stepfun/step-1o-turbo-vision": {
+    "id": "stepfun/step-1o-turbo-vision",
     "lab": "stepfun",
-    "name": "Gelab Zero 4B Preview",
-    "released": "2025-12-23",
-    "updated": "2025-12-23",
+    "name": "Step 1o Turbo Vision",
+    "family": "step-vision",
+    "released": "2025-01-21",
+    "updated": "2025-01-21",
     "open_weights": false,
     "reasoning": false,
     "capabilities": {
       "tools": true,
       "attachments": true,
-      "structured_output": false,
       "temperature": true,
       "input": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "limit": {
-      "context": 8192,
-      "output": 4096
+      "context": 32768,
+      "output": 32768
     },
     "providers": [
-      "qiniu-ai"
+      "stepfun",
+      "stepfun-ai"
     ]
   },
   "stepfun/step-3.5-flash": {
     "id": "stepfun/step-3.5-flash",
     "lab": "stepfun",
     "name": "Step 3.5 Flash",
-    "family": "step",
+    "family": "step-flash",
     "released": "2026-01-29",
     "updated": "2026-02-13",
     "knowledge": "2025-01",
@@ -64,13 +66,7 @@
       "commandcode",
       "edenai",
       "empiriolabs",
-      "huggingface",
-      "kilo",
-      "nano-gpt",
-      "openrouter",
-      "qiniu-ai",
       "siliconflow",
-      "siliconflow-cn",
       "stepfun",
       "stepfun-ai",
       "stepfun-ai-step-plan",
@@ -82,11 +78,11 @@
     "id": "stepfun/step-3.5-flash-2603",
     "lab": "stepfun",
     "name": "Step 3.5 Flash 2603",
-    "family": "step",
+    "family": "step-flash",
     "released": "2026-04-02",
     "updated": "2026-04-02",
     "knowledge": "2025-01",
-    "open_weights": true,
+    "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -104,15 +100,8 @@
       "input": 256000,
       "output": 256000
     },
-    "weights": [
-      {
-        "label": "Hugging Face",
-        "url": "https://huggingface.co/stepfun-ai/Step-3.5-Flash"
-      }
-    ],
     "providers": [
       "empiriolabs",
-      "nano-gpt",
       "stepfun",
       "stepfun-ai",
       "stepfun-ai-step-plan",
@@ -123,6 +112,7 @@
     "id": "stepfun/step-3.7-flash",
     "lab": "stepfun",
     "name": "Step 3.7 Flash",
+    "family": "step-flash",
     "released": "2026-05-29",
     "updated": "2026-05-29",
     "knowledge": "2026-03-01",
@@ -153,19 +143,17 @@
       }
     ],
     "providers": [
+      "alibaba-cn",
       "commandcode",
-      "deepinfra",
+      "concentrate",
       "edenai",
       "empiriolabs",
-      "huggingface",
-      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
       "novita-ai",
       "openrouter",
-      "requesty",
       "stepfun",
       "stepfun-ai",
       "stepfun-ai-step-plan",
@@ -175,10 +163,59 @@
       "zenmux"
     ]
   },
+  "stepfun/step-5": {
+    "id": "stepfun/step-5",
+    "lab": "stepfun",
+    "name": "Step 5",
+    "family": "step",
+    "released": "2026-12-01",
+    "updated": "2026-12-01",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1000000,
+      "input": 1000000,
+      "output": 65536
+    },
+    "providers": [
+      "alibaba-cn",
+      "edenai",
+      "empiriolabs",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "nano-gpt",
+      "novita-ai",
+      "opencode-go",
+      "openrouter",
+      "stepfun",
+      "stepfun-ai",
+      "stepfun-ai-step-plan",
+      "stepfun-step-plan",
+      "tencent-token-plan",
+      "tencent-tokenhub",
+      "togetherai",
+      "vercel"
+    ]
+  },
   "stepfun/step-5-preview": {
     "id": "stepfun/step-5-preview",
     "lab": "stepfun",
     "name": "Step 5 Preview",
+    "family": "step",
     "released": "2026-09-16",
     "updated": "2026-09-20",
     "open_weights": true,
@@ -199,7 +236,7 @@
     "limit": {
       "context": 1000000,
       "input": 1000000,
-      "output": 1000000
+      "output": 65536
     },
     "weights": [
       {
@@ -208,11 +245,10 @@
       }
     ],
     "providers": [
-      "aimlapi",
       "commandcode",
-      "deepinfra",
       "edenai",
       "empiriolabs",
+      "ezkielyna",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
@@ -221,12 +257,12 @@
       "nvidia",
       "opencode",
       "opencode-go",
-      "openrouter",
       "requesty",
       "stepfun",
       "stepfun-ai",
       "stepfun-ai-step-plan",
       "stepfun-step-plan",
+      "tencent-tokenhub",
       "vercel"
     ]
   },
@@ -234,7 +270,7 @@
     "id": "stepfun/step-tts-2",
     "lab": "stepfun",
     "name": "Step TTS 2",
-    "family": "step",
+    "family": "step-tts",
     "type": "speech",
     "released": "2026-03-01",
     "updated": "2026-07-02",
@@ -256,15 +292,14 @@
       "output": 0
     },
     "providers": [
-      "stepfun",
-      "stepfun-ai"
+      "stepfun"
     ]
   },
   "stepfun/stepaudio-2.5-asr": {
     "id": "stepfun/stepaudio-2.5-asr",
     "lab": "stepfun",
     "name": "StepAudio 2.5 ASR",
-    "family": "step",
+    "family": "step-asr",
     "type": "transcription",
     "released": "2026-04-24",
     "updated": "2026-07-02",
@@ -290,11 +325,42 @@
       "stepfun-ai"
     ]
   },
+  "stepfun/stepaudio-2.5-chat": {
+    "id": "stepfun/stepaudio-2.5-chat",
+    "lab": "stepfun",
+    "name": "StepAudio 2.5 Chat",
+    "family": "step-audio",
+    "released": "2026-05-09",
+    "updated": "2026-05-09",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 0,
+      "output": 0
+    },
+    "providers": [
+      "stepfun",
+      "stepfun-ai",
+      "stepfun-step-plan"
+    ]
+  },
   "stepfun/stepaudio-2.5-tts": {
     "id": "stepfun/stepaudio-2.5-tts",
     "lab": "stepfun",
     "name": "StepAudio 2.5 TTS",
-    "family": "step",
+    "family": "step-tts",
     "type": "speech",
     "released": "2026-04-16",
     "updated": "2026-07-02",

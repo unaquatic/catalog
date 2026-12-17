@@ -5,7 +5,7 @@
   "type": "community",
   "endpoint": {
     "format": "openai-chat",
-    "api": "https://api.sarvam.ai/v1",
+    "api": "https://api.sarvam.ai/v2",
     "auth": {
       "scheme": "bearer"
     },
@@ -13,8 +13,188 @@
       "SARVAM_API_KEY"
     ]
   },
-  "doc": "https://docs.sarvam.ai/api-reference-docs/getting-started/models",
+  "doc": "https://docs.sarvam.ai/api/token-factory/models",
   "models": {
+    "alibaba/qwen3.8-27b": {
+      "name": "Qwen3.8 27B",
+      "family": "qwen",
+      "released": "2026-08-14",
+      "updated": "2026-08-14",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "qwen38-27b",
+        "name": "Qwen3.8 27B"
+      },
+      "price": {
+        "input": 0.19148936,
+        "output": 2.44680851,
+        "cache_read": 0.05319149
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "family": "deepseek-flash",
+      "released": "2026-10-17",
+      "updated": "2026-10-17",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseekv4.1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017"
+      },
+      "price": {
+        "input": 0.14893617,
+        "output": 0.58510638,
+        "cache_read": 0.00265957
+      },
+      "aliases": [
+        "deepseekv4.1-flash-1017-interactive"
+      ]
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseekv4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.14893617,
+        "output": 0.58510638,
+        "cache_read": 0.00265957
+      }
+    },
+    "google/gemma-4-31b-it": {
+      "name": "Gemma 4 31B IT",
+      "family": "gemma",
+      "released": "2026-04-02",
+      "updated": "2026-04-02",
+      "knowledge": "2025-01",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "gemma4",
+        "name": "Gemma 4 31B IT"
+      },
+      "price": {
+        "input": 0.37234043,
+        "output": 0.95744681,
+        "cache_read": 0.10638298
+      }
+    },
     "sarvam/sarvam-105b": {
       "name": "Sarvam 105B",
       "family": "sarvam",
@@ -24,6 +204,7 @@
       "capabilities": {
         "tools": true,
         "attachments": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text"
@@ -33,8 +214,8 @@
         ]
       },
       "limit": {
-        "context": 131072,
-        "output": 131072
+        "context": 128000,
+        "output": 128000
       },
       "reasoning": {
         "mandatory": false,
@@ -53,20 +234,24 @@
         "name": "Sarvam-105B"
       },
       "price": {
-        "input": 0.15790269,
-        "output": 0.63161075,
-        "cache_read": 0.05263423
-      }
+        "input": 0.10638298,
+        "output": 0.26595745,
+        "cache_read": 0.00265957
+      },
+      "aliases": [
+        "sarvam-105b-conversations"
+      ]
     },
-    "sarvam/sarvam-30b": {
-      "name": "Sarvam 30B",
-      "family": "sarvam",
-      "released": "2026-02-18",
-      "updated": "2026-02-18",
+    "zhipuai/glm-5.3": {
+      "name": "GLM 5.3",
+      "family": "glm",
+      "released": "2026-08-14",
+      "updated": "2026-08-14",
       "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text"
@@ -76,26 +261,71 @@
         ]
       },
       "limit": {
-        "context": 65536,
-        "output": 65536
+        "context": 1048576,
+        "output": 131072
       },
       "reasoning": {
-        "mandatory": false,
         "efforts": [
-          "none",
           "low",
-          "medium",
-          "high"
+          "high",
+          "max"
         ]
       },
       "interleaved": {
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "sarvam-30b",
-        "name": "Sarvam-30B"
+        "id": "glm5.3",
+        "name": "GLM-5.3"
       },
-      "status": "deprecated"
+      "price": {
+        "input": 1.34042553,
+        "output": 4.14893617,
+        "cache_read": 0.21276596
+      }
+    },
+    "zhipuai/glm-5.3-flash": {
+      "name": "GLM 5.3 Flash",
+      "family": "glm-flash",
+      "released": "2026-08-26",
+      "updated": "2026-08-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm5.3-flash",
+        "name": "GLM-5.3-Flash"
+      },
+      "price": {
+        "input": 0.14361702,
+        "output": 0.4787234,
+        "cache_read": 0.02659574
+      }
     }
   }
 }

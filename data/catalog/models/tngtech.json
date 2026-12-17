@@ -1,0 +1,40 @@
+{
+  "tngtech/deepseek-tng-r1t2-chimera": {
+    "id": "tngtech/deepseek-tng-r1t2-chimera",
+    "lab": "tngtech",
+    "name": "DeepSeek TNG R1T2 Chimera",
+    "family": "chimera",
+    "released": "2025-07-02",
+    "updated": "2025-07-02",
+    "open_weights": true,
+    "license": "MIT",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 163840,
+      "output": 163840
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/tngtech/DeepSeek-TNG-R1T2-Chimera"
+      }
+    ],
+    "providers": [
+      "helicone",
+      "huggingface",
+      "kilo",
+      "openrouter"
+    ]
+  }
+}

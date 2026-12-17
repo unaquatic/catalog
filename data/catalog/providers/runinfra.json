@@ -13,48 +13,8 @@
       "RUNINFRA_GATEWAY_KEY"
     ]
   },
-  "doc": "https://runinfra.ai/docs",
+  "doc": "https://www.rightnowai.co/docs/open-models",
   "models": {
-    "alibaba/qwen3.8-2.4t-a95b": {
-      "name": "Qwen3.8 2.4T A95B",
-      "family": "qwen",
-      "released": "2026-08-12",
-      "updated": "2026-08-12",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 32768
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "xhigh"
-        ]
-      },
-      "provider_options": {
-        "id": "Inferact/Qwen3.8-2.4T-A95B-NVFP4",
-        "name": "Qwen3.8 2.4T A95B (NVFP4)"
-      },
-      "price": {
-        "input": 2,
-        "output": 6,
-        "cache_read": 0.2
-      },
-      "status": "deprecated"
-    },
     "alibaba/qwen3.8-27b": {
       "name": "Qwen3.8 27B",
       "family": "qwen",
@@ -76,7 +36,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -136,87 +96,9 @@
         "cache_read": 0.01
       }
     },
-    "deepseek/deepseek-v4-flash-0731": {
-      "name": "DeepSeek V4 Flash 0731",
-      "family": "deepseek-flash",
-      "released": "2026-07-31",
-      "updated": "2026-07-31",
-      "knowledge": "2025-05",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 32768
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "max"
-        ]
-      },
-      "provider_options": {
-        "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
-        "name": "DeepSeek V4 Flash 0731"
-      },
-      "price": {
-        "input": 0.13,
-        "output": 0.27,
-        "cache_read": 0.01
-      },
-      "status": "deprecated"
-    },
-    "deepseek/deepseek-v4-pro-0813": {
-      "name": "DeepSeek V4 Pro 0813",
-      "family": "deepseek-thinking",
-      "released": "2026-08-13",
-      "updated": "2026-08-22",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 32768
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "provider_options": {
-        "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-        "name": "DeepSeek V4 Pro 0813"
-      },
-      "price": {
-        "input": 0.6,
-        "output": 1.9,
-        "cache_read": 0.03
-      },
-      "status": "deprecated"
-    },
     "nvidia/nemotron-3.5-lightning": {
       "name": "Nemotron 3.5 Lightning",
-      "family": "nemotron",
+      "family": "nemotron-lightning",
       "released": "2026-08-11",
       "updated": "2026-08-11",
       "knowledge": "2025-09",

@@ -1,0 +1,60 @@
+{
+  "id": "humain",
+  "name": "HUMAIN",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://api.node.humainaic.com/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "HUMAIN_API_KEY"
+    ]
+  },
+  "doc": "https://platform.node.humain.com",
+  "models": {
+    "minimax/minimax-m3": {
+      "name": "MiniMax M3",
+      "family": "minimax-m",
+      "released": "2026-06-01",
+      "updated": "2026-06-01",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 204800,
+        "output": 16384
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "humain-m3-preview",
+        "name": "HUMAIN M3 Preview"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2
+      },
+      "status": "beta",
+      "aliases": [
+        "humain-m3-research-preview"
+      ]
+    }
+  }
+}

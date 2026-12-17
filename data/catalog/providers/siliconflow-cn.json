@@ -151,7 +151,6 @@
       "family": "qwen",
       "released": "2025-04-28",
       "updated": "2025-04-28",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -223,41 +222,9 @@
         "output": 0
       }
     },
-    "alibaba/qwen3-coder-30b-a3b-instruct": {
-      "name": "Qwen3 Coder 30B A3B Instruct",
-      "family": "qwen",
-      "released": "2025-07-31",
-      "updated": "2025-07-31",
-      "knowledge": "2025-04",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262000,
-        "output": 262000
-      },
-      "provider_options": {
-        "id": "Qwen/Qwen3-Coder-30B-A3B-Instruct",
-        "name": "Qwen/Qwen3-Coder-30B-A3B-Instruct"
-      },
-      "price": {
-        "input": 0.10461323,
-        "output": 0.41845294
-      }
-    },
     "alibaba/qwen3-vl-30b-a3b-instruct": {
       "name": "Qwen3 VL 30B A3B Instruct",
-      "family": "qwen",
+      "family": "qwen-vl",
       "released": "2025-10-04",
       "updated": "2025-10-04",
       "open_weights": true,
@@ -288,48 +255,9 @@
         "output": 0.41845294
       }
     },
-    "alibaba/qwen3-vl-30b-a3b-thinking": {
-      "name": "Qwen3 VL 30B A3B Thinking",
-      "family": "qwen",
-      "released": "2025-10-11",
-      "updated": "2025-11-25",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262000,
-        "output": 262000
-      },
-      "reasoning": {
-        "budget": {
-          "min": 128,
-          "max": 32768
-        }
-      },
-      "provider_options": {
-        "id": "Qwen/Qwen3-VL-30B-A3B-Thinking",
-        "name": "Qwen/Qwen3-VL-30B-A3B-Thinking"
-      },
-      "price": {
-        "input": 0.10461323,
-        "output": 0.41845294
-      }
-    },
     "alibaba/qwen3-vl-32b-instruct": {
       "name": "Qwen3 VL 32B Instruct",
-      "family": "qwen",
+      "family": "qwen-vl",
       "released": "2025-10-21",
       "updated": "2025-11-25",
       "open_weights": true,
@@ -362,7 +290,7 @@
     },
     "alibaba/qwen3-vl-32b-thinking": {
       "name": "Qwen3 VL 32B Thinking",
-      "family": "qwen",
+      "family": "qwen-vl",
       "released": "2025-10-21",
       "updated": "2025-11-25",
       "open_weights": true,
@@ -401,7 +329,7 @@
     },
     "alibaba/qwen3-vl-8b-instruct": {
       "name": "Qwen3 VL 8B Instruct",
-      "family": "qwen",
+      "family": "qwen-vl",
       "released": "2025-10-15",
       "updated": "2025-11-25",
       "open_weights": true,
@@ -432,59 +360,11 @@
         "output": 0.29889496
       }
     },
-    "alibaba/qwen3.5-122b-a10b": {
-      "name": "Qwen3.5 122B A10B",
-      "family": "qwen",
-      "released": "2026-02-23",
-      "updated": "2026-02-23",
-      "knowledge": "2025-04",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false,
-        "budget": {
-          "min": 128,
-          "max": 32768
-        }
-      },
-      "provider_options": {
-        "id": "Qwen/Qwen3.5-122B-A10B",
-        "name": "Qwen/Qwen3.5-122B-A10B"
-      },
-      "price": {
-        "input": 0.11955798,
-        "output": 0.95646386,
-        "tiers": [
-          {
-            "above": 128000,
-            "input": 0.29889496,
-            "output": 2.39115964
-          }
-        ]
-      }
-    },
     "alibaba/qwen3.5-27b": {
       "name": "Qwen3.5 27B",
       "family": "qwen",
       "released": "2026-02-23",
       "updated": "2026-02-23",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -531,7 +411,6 @@
       "family": "qwen",
       "released": "2026-02-23",
       "updated": "2026-02-23",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -578,7 +457,6 @@
       "family": "qwen",
       "released": "2026-03-02",
       "updated": "2026-03-02",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -618,7 +496,6 @@
       "family": "qwen",
       "released": "2026-02-23",
       "updated": "2026-02-23",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -704,7 +581,6 @@
       "family": "qwen",
       "released": "2026-04-17",
       "updated": "2026-04-17",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -753,7 +629,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -779,7 +655,7 @@
     },
     "bytedance-seed/seed-oss-36b-instruct": {
       "name": "Seed OSS 36B Instruct",
-      "family": "seed",
+      "family": "seed-oss",
       "released": "2025-09-04",
       "updated": "2025-11-25",
       "open_weights": true,
@@ -841,7 +717,7 @@
     },
     "deepseek/deepseek-r1-0528": {
       "name": "DeepSeek R1 0528",
-      "family": "deepseek-thinking",
+      "family": "deepseek-r",
       "released": "2025-05-28",
       "updated": "2025-05-28",
       "open_weights": true,
@@ -1036,7 +912,7 @@
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek V4 Pro",
-      "family": "deepseek-thinking",
+      "family": "deepseek-pro",
       "released": "2026-04-24",
       "updated": "2026-04-24",
       "knowledge": "2025-05",
@@ -1073,9 +949,48 @@
         "cache_read": 0.14944748
       }
     },
+    "deepseek/deepseek-v4.1-flash": {
+      "name": "DeepSeek V4.1 Flash",
+      "family": "deepseek-flash",
+      "released": "2026-09-10",
+      "updated": "2026-09-10",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "name": "DeepSeek V4.1 Flash"
+      }
+    },
     "inclusionai/ling-flash-2.0": {
       "name": "Ling Flash 2.0",
-      "family": "ling",
+      "family": "ling-flash",
       "released": "2025-09-18",
       "updated": "2025-11-25",
       "open_weights": true,
@@ -1104,48 +1019,50 @@
         "output": 0.59778991
       }
     },
-    "moonshotai/kimi-k2.5": {
-      "name": "Kimi K2.5",
-      "family": "kimi-k2",
-      "released": "2026-01-27",
-      "updated": "2026-01-27",
-      "knowledge": "2025-01",
+    "meituan/longcat-2.0": {
+      "name": "LongCat 2.0",
+      "family": "longcat",
+      "released": "2026-06-30",
+      "updated": "2026-06-30",
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "structured_output": true,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 262000,
-        "output": 262000
+        "context": 1048576,
+        "output": 131072
       },
-      "reasoning": {},
+      "reasoning": {
+        "budget": {
+          "min": 128,
+          "max": 32768
+        }
+      },
       "interleaved": {
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "Pro/moonshotai/Kimi-K2.5",
-        "name": "Pro/moonshotai/Kimi-K2.5"
+        "id": "meituan-longcat/LongCat-2.0",
+        "name": "LongCat-2.0"
       },
       "price": {
-        "input": 0.45,
-        "output": 2.25,
-        "cache_read": 0.07
-      },
-      "status": "deprecated"
+        "input": 0.74967397,
+        "output": 2.99869587,
+        "cache_read": 0.01499348
+      }
     },
     "moonshotai/kimi-k2.6": {
       "name": "Kimi K2.6",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2026-04-20",
       "updated": "2026-04-20",
       "knowledge": "2025-01",
@@ -1181,6 +1098,49 @@
         "cache_read": 0.16439223
       }
     },
+    "moonshotai/kimi-k2.7-code": {
+      "name": "Kimi K2.7 Code",
+      "family": "kimi-code",
+      "released": "2026-06-12",
+      "updated": "2026-06-12",
+      "knowledge": "2025-01",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "reasoning": {
+        "budget": {
+          "min": 128,
+          "max": 32768
+        }
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "moonshotai/Kimi-K2.7-Code",
+        "name": "Kimi K2.7 Code"
+      },
+      "price": {
+        "input": 0.97457616,
+        "output": 4.04823942,
+        "cache_read": 0.19491523
+      }
+    },
     "paddlepaddle/paddleocr-vl-1.5": {
       "name": "PaddleOCR VL 1.5",
       "released": "2026-01-29",
@@ -1209,73 +1169,6 @@
       "price": {
         "input": 0,
         "output": 0
-      }
-    },
-    "stepfun/step-3.5-flash": {
-      "name": "Step 3.5 Flash",
-      "family": "step",
-      "released": "2026-01-29",
-      "updated": "2026-02-13",
-      "knowledge": "2025-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262000,
-        "output": 262000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "stepfun-ai/Step-3.5-Flash",
-        "name": "stepfun-ai/Step-3.5-Flash"
-      },
-      "price": {
-        "input": 0.10461323,
-        "output": 0.3138397
-      }
-    },
-    "tencent/hunyuan-a13b-instruct": {
-      "name": "Hunyuan A13B Instruct",
-      "family": "hunyuan",
-      "released": "2025-06-30",
-      "updated": "2025-11-25",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131000,
-        "output": 131000
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "provider_options": {
-        "id": "tencent/Hunyuan-A13B-Instruct",
-        "name": "tencent/Hunyuan-A13B-Instruct"
-      },
-      "price": {
-        "input": 0.14944748,
-        "output": 0.59778991
       }
     },
     "zhipuai/glm-4.5-air": {
@@ -1310,133 +1203,11 @@
         "output": 0.89668487
       }
     },
-    "zhipuai/glm-4.5v": {
-      "name": "GLM 4.5V",
-      "family": "glm",
-      "released": "2025-08-11",
-      "updated": "2025-08-11",
-      "knowledge": "2025-04",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 65536,
-        "output": 16384
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "zai-org/GLM-4.5V",
-        "name": "GLM-4.5V"
-      },
-      "price": {
-        "input": 0.14993479,
-        "output": 0.89960876
-      }
-    },
-    "zhipuai/glm-5": {
-      "name": "GLM 5",
-      "family": "glm",
-      "released": "2026-02-12",
-      "updated": "2026-02-12",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 205000,
-        "output": 205000
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "Pro/zai-org/GLM-5",
-        "name": "Pro/zai-org/GLM-5"
-      },
-      "price": {
-        "input": 1,
-        "output": 3.2
-      },
-      "status": "deprecated"
-    },
-    "zhipuai/glm-5.1": {
-      "name": "GLM 5.1",
-      "family": "glm",
-      "released": "2026-04-07",
-      "updated": "2026-04-07",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 205000,
-        "output": 205000
-      },
-      "reasoning": {},
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "Pro/zai-org/GLM-5.1",
-        "name": "Pro/zai-org/GLM-5.1"
-      },
-      "price": {
-        "input": 0.89668487,
-        "output": 3.58673947,
-        "cache_read": 0.19428172,
-        "cache_write": 0,
-        "tiers": [
-          {
-            "above": 32000,
-            "input": 1.19557982,
-            "output": 4.18452938,
-            "cache_read": 0.29889496,
-            "cache_write": 0
-          }
-        ]
-      }
-    },
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
       "family": "glm",
-      "released": "2026-06-13",
-      "updated": "2026-06-13",
+      "released": "2026-06-16",
+      "updated": "2026-06-16",
       "open_weights": true,
       "capabilities": {
         "tools": true,

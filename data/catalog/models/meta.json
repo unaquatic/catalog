@@ -1,33 +1,4 @@
 {
-  "meta/eva-llama-3.33-70b-v0.0": {
-    "id": "meta/eva-llama-3.33-70b-v0.0",
-    "lab": "meta",
-    "name": "EVA Llama 3.33 70B V0.0",
-    "family": "llama",
-    "released": "2025-07-26",
-    "updated": "2025-07-26",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "input": 32768,
-      "output": 16384
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
   "meta/eva-llama-3.33-70b-v0.1": {
     "id": "meta/eva-llama-3.33-70b-v0.1",
     "lab": "meta",
@@ -64,64 +35,6 @@
     "family": "llama",
     "released": "2024-01-01",
     "updated": "2024-07-23",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "input": 32768,
-      "output": 16384
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
-  "meta/l3.3-cu-mai-r1-70b": {
-    "id": "meta/l3.3-cu-mai-r1-70b",
-    "lab": "meta",
-    "name": "L3.3 Cu MAI R1 70B",
-    "family": "llama",
-    "released": "2024-01-01",
-    "updated": "2024-12-06",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "input": 32768,
-      "output": 16384
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
-  "meta/l3.3-electra-r1-70b": {
-    "id": "meta/l3.3-electra-r1-70b",
-    "lab": "meta",
-    "name": "L3.3 Electra R1 70B",
-    "family": "llama",
-    "released": "2024-01-01",
-    "updated": "2024-12-06",
     "open_weights": true,
     "reasoning": false,
     "capabilities": {
@@ -202,92 +115,6 @@
       "nano-gpt"
     ]
   },
-  "meta/llama-3.05-nemotron-tenyxchat-storybreaker-70b": {
-    "id": "meta/llama-3.05-nemotron-tenyxchat-storybreaker-70b",
-    "lab": "meta",
-    "name": "Llama 3.05 Nemotron Tenyxchat Storybreaker 70B",
-    "family": "nemotron",
-    "released": "2024-01-01",
-    "updated": "2024-12-01",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 16384,
-      "input": 16384,
-      "output": 8192
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
-  "meta/llama-3.05-nt-storybreaker-ministral-70b": {
-    "id": "meta/llama-3.05-nt-storybreaker-ministral-70b",
-    "lab": "meta",
-    "name": "Llama 3.05 Nt Storybreaker Ministral 70B",
-    "family": "llama",
-    "released": "2024-01-01",
-    "updated": "2024-12-01",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 16384,
-      "input": 16384,
-      "output": 8192
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
-  "meta/llama-3.1-405b-instruct-turbo": {
-    "id": "meta/llama-3.1-405b-instruct-turbo",
-    "lab": "meta",
-    "name": "Llama 3.1 405B Instruct Turbo",
-    "family": "llama",
-    "released": "2024-07-23",
-    "updated": "2024-07-23",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 4096
-    },
-    "providers": [
-      "abacus"
-    ]
-  },
   "meta/llama-3.1-70b-instruct": {
     "id": "meta/llama-3.1-70b-instruct",
     "lab": "meta",
@@ -320,9 +147,9 @@
       }
     ],
     "providers": [
+      "edenai",
+      "huggingface",
       "kilo",
-      "llmgateway",
-      "llmgateway-providers",
       "openrouter",
       "vercel"
     ]
@@ -359,21 +186,23 @@
       }
     ],
     "providers": [
-      "abacus",
       "atomic-chat",
-      "cloudflare-workers-ai",
+      "databricks",
+      "deepinfra",
+      "edenai",
       "groq",
       "helicone",
       "huggingface",
-      "inference",
       "kilo",
+      "kitani",
       "nano-gpt",
       "neon",
       "novita-ai",
       "openrouter",
       "poe",
       "vercel",
-      "wandb"
+      "wandb",
+      "zerogpu"
     ]
   },
   "meta/llama-3.1-8b-instruct-fp8": {
@@ -403,36 +232,6 @@
     },
     "providers": [
       "nano-gpt"
-    ]
-  },
-  "meta/llama-3.2-11b-instruct": {
-    "id": "meta/llama-3.2-11b-instruct",
-    "lab": "meta",
-    "name": "Llama 3.2 11B Instruct",
-    "family": "llama",
-    "released": "2024-09-25",
-    "updated": "2024-09-25",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 8192
-    },
-    "providers": [
-      "llmgateway",
-      "llmgateway-providers"
     ]
   },
   "meta/llama-3.2-11b-vision-instruct": {
@@ -469,9 +268,7 @@
     ],
     "providers": [
       "cloudflare-workers-ai",
-      "edenai",
-      "inference",
-      "nvidia"
+      "edenai"
     ]
   },
   "meta/llama-3.2-1b": {
@@ -506,9 +303,7 @@
         "url": "https://huggingface.co/meta-llama/Llama-3.2-1B"
       }
     ],
-    "providers": [
-      "cloudflare-workers-ai"
-    ]
+    "providers": []
   },
   "meta/llama-3.2-1b-instruct": {
     "id": "meta/llama-3.2-1b-instruct",
@@ -543,11 +338,7 @@
       }
     ],
     "providers": [
-      "edenai",
-      "inference",
-      "kilo",
-      "novita-ai",
-      "openrouter"
+      "inference"
     ]
   },
   "meta/llama-3.2-3b": {
@@ -582,9 +373,7 @@
         "url": "https://huggingface.co/meta-llama/Llama-3.2-3B"
       }
     ],
-    "providers": [
-      "cloudflare-workers-ai"
-    ]
+    "providers": []
   },
   "meta/llama-3.2-3b-instruct": {
     "id": "meta/llama-3.2-3b-instruct",
@@ -619,7 +408,9 @@
       }
     ],
     "providers": [
+      "autarcho",
       "edenai",
+      "huggingface",
       "inference",
       "kilo",
       "nano-gpt",
@@ -659,10 +450,7 @@
         "url": "https://huggingface.co/meta-llama/Llama-3.2-90B-Vision-Instruct"
       }
     ],
-    "providers": [
-      "io-net",
-      "nvidia"
-    ]
+    "providers": []
   },
   "meta/llama-3.3-70b-instruct": {
     "id": "meta/llama-3.3-70b-instruct",
@@ -687,7 +475,7 @@
     },
     "limit": {
       "context": 128000,
-      "output": 4096
+      "output": 128000
     },
     "weights": [
       {
@@ -696,7 +484,6 @@
       }
     ],
     "providers": [
-      "abacus",
       "aimlapi",
       "azure",
       "azure-cognitive-services",
@@ -704,6 +491,7 @@
       "cloudflare-workers-ai",
       "cortecs",
       "crusoe",
+      "databricks",
       "deepinfra",
       "edenai",
       "evroc",
@@ -711,27 +499,25 @@
       "groq",
       "helicone",
       "huggingface",
+      "inferenceapis",
       "io-net",
       "kilo",
-      "llmgateway",
-      "llmgateway-providers",
       "meganova",
       "nano-gpt",
       "neon",
-      "novita-ai",
+      "obscurify",
       "oci",
       "openrouter",
       "ovhcloud",
       "pendra",
+      "phala",
       "poe",
       "prime",
-      "regolo-ai",
-      "sambanova",
+      "runcrate",
       "scaleway",
       "snowflake-cortex",
       "stackit",
       "tinfoil",
-      "togetherai",
       "vercel",
       "wandb"
     ]
@@ -765,36 +551,6 @@
       "nano-gpt"
     ]
   },
-  "meta/llama-3.3-70b-instruct-maas": {
-    "id": "meta/llama-3.3-70b-instruct-maas",
-    "lab": "meta",
-    "name": "Llama 3.3 70B Instruct Maas",
-    "family": "llama",
-    "released": "2025-04-29",
-    "updated": "2025-04-29",
-    "knowledge": "2023-12",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 8192
-    },
-    "providers": [
-      "google-vertex"
-    ]
-  },
   "meta/llama-4-maverick-17b-128e-instruct-fp8": {
     "id": "meta/llama-4-maverick-17b-128e-instruct-fp8",
     "lab": "meta",
@@ -824,37 +580,6 @@
     "providers": [
       "azure",
       "azure-cognitive-services"
-    ]
-  },
-  "meta/llama-4-maverick-17b-128e-instruct-maas": {
-    "id": "meta/llama-4-maverick-17b-128e-instruct-maas",
-    "lab": "meta",
-    "name": "Llama 4 Maverick 17B 128E Instruct Maas",
-    "family": "llama",
-    "released": "2025-04-29",
-    "updated": "2025-04-29",
-    "knowledge": "2024-08",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 524288,
-      "output": 8192
-    },
-    "providers": [
-      "google-vertex"
     ]
   },
   "meta/llama-4-maverick-17b-instruct": {
@@ -890,17 +615,15 @@
       }
     ],
     "providers": [
-      "abacus",
-      "deepinfra",
+      "databricks",
       "digitalocean",
+      "google-vertex",
       "helicone",
+      "huggingface",
       "io-net",
       "kilo",
-      "llmgateway",
-      "llmgateway-providers",
       "nano-gpt",
       "neon",
-      "novita-ai",
       "oci",
       "openrouter",
       "vercel"
@@ -945,9 +668,8 @@
       "deepinfra",
       "google-vertex",
       "helicone",
+      "huggingface",
       "kilo",
-      "llmgateway",
-      "llmgateway-providers",
       "nano-gpt",
       "novita-ai",
       "oci",
@@ -959,7 +681,7 @@
     "id": "meta/llama-guard-3-8b",
     "lab": "meta",
     "name": "Llama Guard 3 8B",
-    "family": "llama",
+    "family": "llama-guard",
     "released": "2024-07-23",
     "updated": "2024-07-23",
     "knowledge": "2023-12",
@@ -995,7 +717,7 @@
     "id": "meta/llama-guard-4",
     "lab": "meta",
     "name": "Llama Guard 4",
-    "family": "llama",
+    "family": "llama-guard",
     "released": "2025-01-01",
     "updated": "2025-01-01",
     "knowledge": "2025-01",
@@ -1025,7 +747,7 @@
     "id": "meta/llama-guard-4-12b",
     "lab": "meta",
     "name": "Llama Guard 4 12B",
-    "family": "llama",
+    "family": "llama-guard",
     "released": "2025-04-29",
     "updated": "2025-04-29",
     "open_weights": true,
@@ -1058,15 +780,15 @@
       "edenai",
       "huggingface",
       "kilo",
-      "nvidia",
-      "openrouter"
+      "openrouter",
+      "vercel"
     ]
   },
   "meta/llama-prompt-guard-2-22m": {
     "id": "meta/llama-prompt-guard-2-22m",
     "lab": "meta",
     "name": "Llama Prompt Guard 2 22M",
-    "family": "llama",
+    "family": "llama-prompt-guard",
     "released": "2025-04-29",
     "updated": "2025-04-29",
     "open_weights": true,
@@ -1103,7 +825,7 @@
     "id": "meta/llama-prompt-guard-2-86m",
     "lab": "meta",
     "name": "Llama Prompt Guard 2 86M",
-    "family": "llama",
+    "family": "llama-prompt-guard",
     "released": "2025-04-29",
     "updated": "2025-04-29",
     "open_weights": true,
@@ -1136,46 +858,11 @@
       "helicone"
     ]
   },
-  "meta/muse-ember": {
-    "id": "meta/muse-ember",
-    "lab": "meta",
-    "name": "Muse Ember",
-    "family": "muse",
-    "released": "2026-11-09",
-    "updated": "2026-11-09",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 1048576,
-      "output": 943718
-    },
-    "providers": [
-      "kilo",
-      "openrouter",
-      "vercel"
-    ]
-  },
   "meta/muse-ember-1.0": {
     "id": "meta/muse-ember-1.0",
     "lab": "meta",
     "name": "Muse Ember 1.0",
-    "family": "muse",
+    "family": "muse-ember",
     "released": "2026-11-09",
     "updated": "2026-11-09",
     "open_weights": false,
@@ -1207,17 +894,69 @@
       }
     ],
     "providers": [
+      "concentrate",
+      "kenari",
+      "kilo",
       "llmgateway",
       "llmgateway-providers",
       "meta",
-      "opencode"
+      "nano-gpt",
+      "opencode",
+      "openrouter",
+      "tokenharbor",
+      "vercel"
+    ]
+  },
+  "meta/muse-ember-1.1": {
+    "id": "meta/muse-ember-1.1",
+    "lab": "meta",
+    "name": "Muse Ember 1.1",
+    "family": "muse-ember",
+    "released": "2026-12-08",
+    "updated": "2026-12-08",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "video",
+        "pdf",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 524288
+    },
+    "providers": [
+      "commandcode",
+      "concentrate",
+      "empiriolabs",
+      "kenari",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "meta",
+      "nano-gpt",
+      "opencode",
+      "opencode-go",
+      "openrouter",
+      "vercel",
+      "vivgrid"
     ]
   },
   "meta/muse-glimmer-30b": {
     "id": "meta/muse-glimmer-30b",
     "lab": "meta",
     "name": "Muse Glimmer 30B",
-    "family": "muse",
+    "family": "muse-glimmer",
     "released": "2026-08-10",
     "updated": "2026-08-10",
     "knowledge": "2026-01-04",
@@ -1265,25 +1004,27 @@
     ],
     "providers": [
       "aimlapi",
+      "deepinfra",
+      "doubleword",
       "edenai",
       "empiriolabs",
+      "huggingface",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
       "llmtr",
+      "modular",
       "nano-gpt",
-      "nvidia",
       "openrouter",
-      "requesty",
-      "vercel",
-      "vultr"
+      "togetherai",
+      "vercel"
     ]
   },
   "meta/muse-image-1.0": {
     "id": "meta/muse-image-1.0",
     "lab": "meta",
     "name": "Muse Image 1.0",
-    "family": "muse",
+    "family": "muse-image",
     "type": "image",
     "released": "2026-07-07",
     "updated": "2026-07-07",
@@ -1313,7 +1054,7 @@
     "id": "meta/muse-spark-1.1",
     "lab": "meta",
     "name": "Muse Spark 1.1",
-    "family": "muse",
+    "family": "muse-spark",
     "released": "2026-04-08",
     "updated": "2026-07-09",
     "open_weights": false,
@@ -1326,7 +1067,8 @@
         "text",
         "image",
         "pdf",
-        "video"
+        "video",
+        "audio"
       ],
       "output": [
         "text"
@@ -1337,9 +1079,9 @@
       "output": 131072
     },
     "providers": [
-      "abacus",
       "aimlapi",
       "commandcode",
+      "concentrate",
       "edenai",
       "empiriolabs",
       "kilo",
@@ -1349,6 +1091,7 @@
       "nano-gpt",
       "openrouter",
       "orcarouter",
+      "tokenharbor",
       "vercel"
     ]
   },
@@ -1356,7 +1099,7 @@
     "id": "meta/muse-spark-1.2",
     "lab": "meta",
     "name": "Muse Spark 1.2",
-    "family": "muse",
+    "family": "muse-spark",
     "released": "2026-08-05",
     "updated": "2026-08-05",
     "open_weights": false,
@@ -1384,8 +1127,10 @@
       "abacus",
       "aimlapi",
       "commandcode",
+      "concentrate",
       "edenai",
       "empiriolabs",
+      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
@@ -1397,6 +1142,7 @@
       "openrouter",
       "opper",
       "orcarouter",
+      "tokenharbor",
       "vercel"
     ]
   },
@@ -1404,7 +1150,7 @@
     "id": "meta/muse-spark-1.3",
     "lab": "meta",
     "name": "Muse Spark 1.3",
-    "family": "muse",
+    "family": "muse-spark",
     "released": "2026-09-02",
     "updated": "2026-09-02",
     "open_weights": false,
@@ -1435,6 +1181,7 @@
       "commandcode",
       "edenai",
       "empiriolabs",
+      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
@@ -1445,6 +1192,7 @@
       "openrouter",
       "opper",
       "requesty",
+      "tokenharbor",
       "vercel"
     ]
   },
@@ -1452,7 +1200,7 @@
     "id": "meta/muse-spark-open",
     "lab": "meta",
     "name": "Muse Spark Open",
-    "family": "muse",
+    "family": "muse-spark",
     "released": "2026-10-15",
     "updated": "2026-10-15",
     "knowledge": "2026-01-04",
@@ -1510,11 +1258,20 @@
       }
     ],
     "providers": [
+      "abliteratedllm",
       "aiand",
+      "baseten",
+      "commandcode",
+      "concentrate",
+      "doubleword",
       "edenai",
       "fireworks-ai",
+      "huggingface",
       "hyper",
       "kilo",
+      "kimchi",
+      "llmgateway",
+      "llmgateway-providers",
       "modal",
       "nano-gpt",
       "nebius",
@@ -1526,46 +1283,11 @@
       "vercel"
     ]
   },
-  "meta/muse-wonder": {
-    "id": "meta/muse-wonder",
-    "lab": "meta",
-    "name": "Muse Wonder",
-    "family": "muse",
-    "released": "2026-10-12",
-    "updated": "2026-10-12",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text",
-        "image",
-        "video",
-        "pdf",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 1048576,
-      "output": 943718
-    },
-    "providers": [
-      "kilo",
-      "nano-gpt",
-      "openrouter"
-    ]
-  },
   "meta/muse-wonder-1.0": {
     "id": "meta/muse-wonder-1.0",
     "lab": "meta",
     "name": "Muse Wonder 1.0",
-    "family": "muse",
+    "family": "muse-wonder",
     "released": "2026-10-12",
     "updated": "2026-10-12",
     "open_weights": false,
@@ -1603,12 +1325,18 @@
     ],
     "providers": [
       "commandcode",
+      "concentrate",
       "edenai",
+      "kenari",
+      "kilo",
       "llmgateway",
       "llmgateway-providers",
       "meta",
+      "nano-gpt",
       "opencode",
+      "openrouter",
       "requesty",
+      "tokenharbor",
       "vercel"
     ]
   },
@@ -1616,7 +1344,7 @@
     "id": "meta/muse-wonder-full",
     "lab": "meta",
     "name": "Muse Wonder Full",
-    "family": "muse",
+    "family": "muse-wonder",
     "released": "2026-10-12",
     "updated": "2026-10-12",
     "open_weights": false,

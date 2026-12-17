@@ -1,6 +1,6 @@
 {
   "id": "amd",
-  "name": "AMD",
+  "name": "AMD Token Factory (China)",
   "kind": "gateway",
   "type": "community",
   "endpoint": {
@@ -36,7 +36,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 131072
       },
       "reasoning": {
         "efforts": [
@@ -57,7 +57,7 @@
     },
     "alibaba/qwen3.8-flash-next": {
       "name": "Qwen3.8 Flash Next",
-      "family": "qwen",
+      "family": "qwen-flash",
       "released": "2026-08-27",
       "updated": "2026-08-27",
       "open_weights": true,
@@ -88,6 +88,51 @@
       "provider_options": {
         "id": "Qwen3.8-Flash-Next",
         "name": "Qwen3.8 Flash Next"
+      },
+      "price": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0
+      }
+    },
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "Qwen4-35B-A3B",
+        "name": "Qwen4 35B-A3B"
       },
       "price": {
         "input": 0,
@@ -269,6 +314,7 @@
     },
     "openbmb/minicpm-v-4.7-1b": {
       "name": "MiniCPM V 4.7 1B",
+      "family": "minicpm-v",
       "released": "2026-10-06",
       "updated": "2026-10-06",
       "open_weights": true,
@@ -302,6 +348,7 @@
     },
     "openbmb/minicpm-v-4.7-35b-a3b": {
       "name": "MiniCPM V 4.7 35B A3B",
+      "family": "minicpm-v",
       "released": "2026-10-07",
       "updated": "2026-10-07",
       "open_weights": true,
@@ -335,6 +382,7 @@
     },
     "openbmb/minicpm5-2b": {
       "name": "MiniCPM5 2B",
+      "family": "minicpm",
       "released": "2026-09-06",
       "updated": "2026-09-12",
       "open_weights": true,
@@ -364,9 +412,50 @@
         "cache_read": 0
       }
     },
+    "tencent/hy4-flash": {
+      "name": "Hy4 Flash",
+      "family": "hy-flash",
+      "released": "2026-11-16",
+      "updated": "2026-11-16",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048320,
+        "input": 983040,
+        "output": 65536
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "high"
+        ]
+      },
+      "provider_options": {
+        "id": "Hy4-flash",
+        "name": "Hy4 flash"
+      },
+      "price": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0
+      }
+    },
     "xiaomi/mimo-v2.6-flash": {
       "name": "MiMo V2.6 Flash",
-      "family": "mimo",
+      "family": "mimo-flash",
       "released": "2026-09-22",
       "updated": "2026-09-22",
       "open_weights": true,

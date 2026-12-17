@@ -25,8 +25,15 @@
       "context": 16384,
       "output": 14745
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/RekaAI/reka-edge-2603"
+      }
+    ],
     "providers": [
       "aimlapi",
+      "huggingface",
       "kilo",
       "nano-gpt",
       "openrouter"
@@ -88,6 +95,12 @@
       "context": 65536,
       "output": 58982
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/RekaAI/reka-flash-3"
+      }
+    ],
     "providers": [
       "kilo",
       "nano-gpt",

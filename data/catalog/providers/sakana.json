@@ -59,9 +59,62 @@
         }
       }
     },
+    "sakana/fugu-max-v2": {
+      "name": "Fugu Max V2",
+      "family": "fugu-max",
+      "released": "2026-12-15",
+      "updated": "2026-12-15",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 1000000
+      },
+      "reasoning": {
+        "efforts": [
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "fugu-max",
+        "name": "Fugu Max v2",
+        "endpoint": {
+          "format": "openai-responses",
+          "api": "https://api.sakana.ai/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "SAKANA_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 1,
+        "output": 4.5,
+        "cache_read": 0.1
+      },
+      "aliases": [
+        "fugu-max-v2.0"
+      ]
+    },
     "sakana/fugu-ultra": {
       "name": "Fugu Ultra",
-      "family": "fugu",
+      "family": "fugu-ultra",
       "released": "2026-06-15",
       "updated": "2026-06-15",
       "open_weights": false,

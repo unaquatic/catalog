@@ -5,7 +5,7 @@
   "type": "community",
   "endpoint": {
     "format": "openai-chat",
-    "api": "https://api.tbox.cn/api/llm/v1",
+    "api": "https://api.ant-ling.com/v1",
     "auth": {
       "scheme": "bearer"
     },
@@ -13,18 +13,18 @@
       "BAILING_API_TOKEN"
     ]
   },
-  "doc": "https://alipaytbox.yuque.com/sxs0ba/ling/intro",
+  "doc": "https://developer.ant-ling.com/zh-CN/docs",
   "models": {
-    "inclusionai/ling-1t": {
-      "name": "Ling 1T",
-      "family": "ling",
-      "released": "2025-10-09",
-      "updated": "2025-10-09",
-      "knowledge": "2024-06",
+    "inclusionai/ling-3.0-flash": {
+      "name": "Ling 3.0 Flash",
+      "family": "ling-flash",
+      "released": "2026-07-23",
+      "updated": "2026-07-23",
       "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text"
@@ -34,28 +34,69 @@
         ]
       },
       "limit": {
-        "context": 128000,
-        "output": 32000
+        "context": 262144,
+        "output": 32768
+      },
+      "reasoning": {
+        "mandatory": false
       },
       "provider_options": {
-        "id": "Ling-1T",
-        "name": "Ling-1T"
+        "id": "Ling-3.0-flash",
+        "name": "Ling 3.0 Flash"
       },
       "price": {
-        "input": 0.57,
-        "output": 2.29
+        "input": 0.075,
+        "output": 0.224,
+        "cache_read": 0.015
       }
     },
-    "inclusionai/ring-1t": {
-      "name": "Ring 1T",
-      "family": "ring",
-      "released": "2025-10-12",
-      "updated": "2025-10-12",
-      "knowledge": "2024-06",
+    "inclusionai/ling-3.0-flash-vl": {
+      "name": "Ling 3.0 Flash VL",
+      "family": "ling-flash",
+      "released": "2026-09-10",
+      "updated": "2026-09-10",
       "open_weights": true,
       "capabilities": {
-        "tools": false,
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "provider_options": {
+        "id": "Ling-3.0-flash-VL",
+        "name": "Ling 3.0 Flash VL"
+      },
+      "price": {
+        "input": 0.075,
+        "output": 0.224,
+        "cache_read": 0.015
+      }
+    },
+    "inclusionai/ling-3.0-tiny": {
+      "name": "Ling 3.0 Tiny",
+      "family": "ling-tiny",
+      "released": "2026-08-07",
+      "updated": "2026-08-07",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
         "attachments": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text"
@@ -65,17 +106,82 @@
         ]
       },
       "limit": {
-        "context": 128000,
-        "output": 32000
+        "context": 131072,
+        "output": 32768
       },
-      "reasoning": {},
+      "reasoning": {
+        "mandatory": false
+      },
       "provider_options": {
-        "id": "Ring-1T",
-        "name": "Ring-1T"
+        "id": "Ling-3.0-tiny",
+        "name": "Ling 3.0 Tiny"
+      }
+    },
+    "inclusionai/ling-3.1-flash": {
+      "name": "Ling 3.1 Flash",
+      "family": "ling-flash",
+      "released": "2026-09-29",
+      "updated": "2026-09-29",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 32768
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "provider_options": {
+        "id": "Ling-3.1-flash",
+        "name": "Ling 3.1 Flash"
       },
       "price": {
-        "input": 0.57,
-        "output": 2.29
+        "input": 0.3,
+        "output": 0.9,
+        "cache_read": 0.06
+      }
+    },
+    "inclusionai/ling-3.2-flash": {
+      "name": "Ling 3.2 Flash",
+      "family": "ling-flash",
+      "released": "2026-11-05",
+      "updated": "2026-11-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 32768
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "provider_options": {
+        "id": "Ling-3.2-flash",
+        "name": "Ling 3.2 Flash"
       }
     }
   }

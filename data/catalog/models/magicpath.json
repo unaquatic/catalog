@@ -1,0 +1,32 @@
+{
+  "magicpath/juice-1": {
+    "id": "magicpath/juice-1",
+    "lab": "magicpath",
+    "name": "Juice 1",
+    "family": "juice",
+    "released": "2026-12-04",
+    "updated": "2026-12-04",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 32000,
+      "output": 32000
+    },
+    "providers": [
+      "openrouter",
+      "vercel"
+    ]
+  }
+}

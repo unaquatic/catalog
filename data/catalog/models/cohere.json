@@ -3,6 +3,7 @@
     "id": "cohere/c4ai-aya-expanse-32b",
     "lab": "cohere",
     "name": "C4ai Aya Expanse 32B",
+    "family": "aya",
     "released": "2024-10-24",
     "updated": "2024-10-24",
     "open_weights": true,
@@ -38,6 +39,7 @@
     "id": "cohere/c4ai-aya-expanse-8b",
     "lab": "cohere",
     "name": "C4ai Aya Expanse 8B",
+    "family": "aya",
     "released": "2024-10-24",
     "updated": "2024-10-24",
     "open_weights": true,
@@ -70,6 +72,7 @@
     "id": "cohere/c4ai-aya-vision-32b",
     "lab": "cohere",
     "name": "C4ai Aya Vision 32B",
+    "family": "aya-vision",
     "released": "2025-03-04",
     "updated": "2025-05-14",
     "open_weights": true,
@@ -105,6 +108,7 @@
     "id": "cohere/c4ai-aya-vision-8b",
     "lab": "cohere",
     "name": "C4ai Aya Vision 8B",
+    "family": "aya-vision",
     "released": "2025-03-04",
     "updated": "2025-05-14",
     "open_weights": true,
@@ -143,6 +147,7 @@
     "updated": "2025-03-13",
     "knowledge": "2024-08-31",
     "open_weights": true,
+    "license": "CC-BY-NC-4.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -159,10 +164,17 @@
       "context": 256000,
       "output": 8192
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/CohereLabs/c4ai-command-a-03-2025"
+      }
+    ],
     "providers": [
       "aimlapi",
       "azure",
       "azure-cognitive-services",
+      "huggingface",
       "kilo",
       "openrouter",
       "vercel"
@@ -177,6 +189,7 @@
     "updated": "2025-03-13",
     "knowledge": "2024-06-01",
     "open_weights": true,
+    "license": "CC-BY-NC-4.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -208,11 +221,12 @@
     "id": "cohere/command-a-plus-05-2026",
     "lab": "cohere",
     "name": "Command A Plus 05 2026",
-    "family": "command-a",
+    "family": "command-a-plus",
     "released": "2026-05-20",
     "updated": "2026-06-09",
     "knowledge": "2025-04-01",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -230,8 +244,15 @@
       "context": 128000,
       "output": 64000
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/CohereLabs/command-a-plus-05-2026-bf16"
+      }
+    ],
     "providers": [
       "cohere",
+      "huggingface",
       "kilo",
       "openrouter"
     ]
@@ -245,6 +266,7 @@
     "updated": "2025-08-21",
     "knowledge": "2024-06-01",
     "open_weights": true,
+    "license": "CC-BY-NC-4.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -264,7 +286,7 @@
     "weights": [
       {
         "label": "Hugging Face",
-        "url": "https://huggingface.co/CohereLabs/c4ai-command-a-reasoning-08-2025"
+        "url": "https://huggingface.co/CohereLabs/command-a-reasoning-08-2025"
       }
     ],
     "providers": [
@@ -281,6 +303,7 @@
     "updated": "2025-08-28",
     "knowledge": "2024-06-01",
     "open_weights": true,
+    "license": "CC-BY-NC-4.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -300,11 +323,12 @@
     "weights": [
       {
         "label": "Hugging Face",
-        "url": "https://huggingface.co/CohereLabs/c4ai-command-a-translate-08-2025"
+        "url": "https://huggingface.co/CohereLabs/command-a-translate-08-2025"
       }
     ],
     "providers": [
-      "cohere"
+      "cohere",
+      "edenai"
     ]
   },
   "cohere/command-a-vision-07-2025": {
@@ -316,6 +340,7 @@
     "updated": "2025-07-31",
     "knowledge": "2024-06-01",
     "open_weights": true,
+    "license": "CC-BY-NC-4.0",
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -336,11 +361,12 @@
     "weights": [
       {
         "label": "Hugging Face",
-        "url": "https://huggingface.co/CohereLabs/c4ai-command-a-vision-07-2025"
+        "url": "https://huggingface.co/CohereLabs/command-a-vision-07-2025"
       }
     ],
     "providers": [
-      "cohere"
+      "cohere",
+      "edenai"
     ]
   },
   "cohere/command-r-08-2024": {
@@ -352,6 +378,7 @@
     "updated": "2024-08-30",
     "knowledge": "2024-06-01",
     "open_weights": true,
+    "license": "CC-BY-NC-4.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -378,6 +405,7 @@
       "aimlapi",
       "cohere",
       "edenai",
+      "huggingface",
       "kilo",
       "openrouter"
     ]
@@ -386,11 +414,12 @@
     "id": "cohere/command-r-plus-08-2024",
     "lab": "cohere",
     "name": "Command R Plus 08 2024",
-    "family": "command-r",
+    "family": "command-r-plus",
     "released": "2024-08-30",
     "updated": "2024-08-30",
     "knowledge": "2024-06-01",
     "open_weights": true,
+    "license": "CC-BY-NC-4.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -418,6 +447,7 @@
       "anyapi",
       "cohere",
       "edenai",
+      "huggingface",
       "kilo",
       "nano-gpt",
       "openrouter"
@@ -432,6 +462,7 @@
     "updated": "2024-12-13",
     "knowledge": "2024-06-01",
     "open_weights": true,
+    "license": "CC-BY-NC-4.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -458,6 +489,7 @@
       "aimlapi",
       "cohere",
       "edenai",
+      "huggingface",
       "kilo",
       "openrouter"
     ]
@@ -471,6 +503,7 @@
     "updated": "2025-02-27",
     "knowledge": "2024-06-01",
     "open_weights": true,
+    "license": "CC-BY-NC-4.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -593,7 +626,7 @@
     "id": "cohere/embed-v5.0-fast",
     "lab": "cohere",
     "name": "Embed V5.0 Fast",
-    "family": "cohere-embed",
+    "family": "cohere-embed-fast",
     "type": "embedding",
     "released": "2026-09-30",
     "updated": "2026-09-30",
@@ -622,7 +655,7 @@
     "id": "cohere/embed-v5.0-pro",
     "lab": "cohere",
     "name": "Embed V5.0 Pro",
-    "family": "cohere-embed",
+    "family": "cohere-embed-pro",
     "type": "embedding",
     "released": "2026-09-30",
     "updated": "2026-09-30",
@@ -651,11 +684,12 @@
     "id": "cohere/north-mini-code-1-0",
     "lab": "cohere",
     "name": "North Mini Code 1.0",
-    "family": "north",
+    "family": "north-mini",
     "released": "2026-06-09",
     "updated": "2026-06-09",
     "knowledge": "2025-09-23",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -672,18 +706,22 @@
       "context": 256000,
       "output": 64000
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/CohereLabs/North-Mini-Code-1.0"
+      }
+    ],
     "providers": [
       "cohere",
-      "kilo",
-      "opencode",
-      "openrouter"
+      "opencode"
     ]
   },
   "cohere/north-small-translate-1-0": {
     "id": "cohere/north-small-translate-1-0",
     "lab": "cohere",
     "name": "North Small Translate 1.0",
-    "family": "north",
+    "family": "north-small",
     "released": "2026-09-09",
     "updated": "2026-09-09",
     "open_weights": true,
@@ -718,6 +756,7 @@
     "id": "cohere/rerank-v3.5",
     "lab": "cohere",
     "name": "Rerank V3.5",
+    "family": "cohere-rerank",
     "type": "reranking",
     "released": "2024-12-02",
     "updated": "2024-12-02",
@@ -746,6 +785,7 @@
     "id": "cohere/rerank-v4.0-fast",
     "lab": "cohere",
     "name": "Rerank V4.0 Fast",
+    "family": "cohere-rerank-fast",
     "type": "reranking",
     "released": "2025-12-11",
     "updated": "2025-12-11",
@@ -774,6 +814,7 @@
     "id": "cohere/rerank-v4.0-pro",
     "lab": "cohere",
     "name": "Rerank V4.0 Pro",
+    "family": "cohere-rerank-pro",
     "type": "reranking",
     "released": "2025-12-11",
     "updated": "2025-12-11",
@@ -798,10 +839,11 @@
       "vercel"
     ]
   },
-  "cohere/rerank-v5-fast": {
-    "id": "cohere/rerank-v5-fast",
+  "cohere/rerank-v5.0-fast": {
+    "id": "cohere/rerank-v5.0-fast",
     "lab": "cohere",
-    "name": "Rerank V5 Fast",
+    "name": "Rerank V5.0 Fast",
+    "family": "cohere-rerank-fast",
     "type": "reranking",
     "released": "2026-10-21",
     "updated": "2026-10-21",
@@ -826,10 +868,11 @@
       "vercel"
     ]
   },
-  "cohere/rerank-v5-pro": {
-    "id": "cohere/rerank-v5-pro",
+  "cohere/rerank-v5.0-pro": {
+    "id": "cohere/rerank-v5.0-pro",
     "lab": "cohere",
-    "name": "Rerank V5 Pro",
+    "name": "Rerank V5.0 Pro",
+    "family": "cohere-rerank-pro",
     "type": "reranking",
     "released": "2026-10-21",
     "updated": "2026-10-21",
@@ -858,6 +901,7 @@
     "id": "cohere/tiny-aya-earth",
     "lab": "cohere",
     "name": "Tiny Aya Earth",
+    "family": "aya-tiny",
     "released": "2026-02-17",
     "updated": "2026-02-17",
     "open_weights": true,
@@ -892,6 +936,7 @@
     "id": "cohere/tiny-aya-fire",
     "lab": "cohere",
     "name": "Tiny Aya Fire",
+    "family": "aya-tiny",
     "released": "2026-02-17",
     "updated": "2026-02-17",
     "open_weights": true,
@@ -926,6 +971,7 @@
     "id": "cohere/tiny-aya-global",
     "lab": "cohere",
     "name": "Tiny Aya Global",
+    "family": "aya-tiny",
     "released": "2026-02-17",
     "updated": "2026-02-17",
     "open_weights": true,
@@ -960,6 +1006,7 @@
     "id": "cohere/tiny-aya-water",
     "lab": "cohere",
     "name": "Tiny Aya Water",
+    "family": "aya-tiny",
     "released": "2026-02-17",
     "updated": "2026-02-17",
     "open_weights": true,

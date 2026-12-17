@@ -15,6 +15,54 @@
   },
   "doc": "https://melious.ai/docs/reference/models",
   "models": {
+    "amazon/ergo-1.0": {
+      "name": "Ergo 1.0",
+      "family": "ergo",
+      "released": "2026-12-01",
+      "updated": "2026-12-01",
+      "knowledge": "2026-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "amazon-ergo",
+        "name": "Ergo 1.0"
+      },
+      "price": {
+        "input": 1.008902,
+        "output": 3.00524,
+        "cache_read": 0.032199
+      },
+      "status": "beta"
+    },
     "deepseek/deepseek-v4-flash-0731": {
       "name": "DeepSeek V4 Flash 0731",
       "family": "deepseek-flash",
@@ -152,9 +200,55 @@
         "cache_read": 0.03345
       }
     },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.32199,
+        "output": 1.28796,
+        "cache_read": 0.032199
+      }
+    },
     "moonshotai/kimi-k2.6": {
       "name": "Kimi K2.6",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2026-04-20",
       "updated": "2026-04-20",
       "knowledge": "2025-01",
@@ -195,7 +289,7 @@
     },
     "moonshotai/kimi-k2.7-code": {
       "name": "Kimi K2.7 Code",
-      "family": "kimi-k2",
+      "family": "kimi-code",
       "released": "2026-06-12",
       "updated": "2026-06-12",
       "knowledge": "2025-01",
@@ -234,11 +328,11 @@
         "cache_read": 0.16725
       }
     },
-    "moonshotai/kimi-k3": {
-      "name": "Kimi K3",
-      "family": "kimi-k3",
-      "released": "2026-07-16",
-      "updated": "2026-07-16",
+    "moonshotai/kimi-k3.1-pro": {
+      "name": "Kimi K3.1 Pro",
+      "family": "kimi-pro",
+      "released": "2026-10-23",
+      "updated": "2026-10-23",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -247,16 +341,15 @@
         "temperature": false,
         "input": [
           "text",
-          "image",
-          "video"
+          "image"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 1000000,
-        "output": 131072
+        "context": 1048576,
+        "output": 1048576
       },
       "reasoning": {
         "mandatory": false,
@@ -271,14 +364,15 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "kimi-k3",
-        "name": "Kimi K3"
+        "id": "kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro"
       },
       "price": {
-        "input": 3.17775,
-        "output": 15.88875,
-        "cache_read": 0.79165
-      }
+        "input": 1.93194,
+        "output": 9.6597,
+        "cache_read": 0.193194
+      },
+      "status": "beta"
     },
     "zhipuai/glm-5.3": {
       "name": "GLM 5.3",

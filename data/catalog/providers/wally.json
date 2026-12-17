@@ -55,14 +55,14 @@
         "name": "DeepSeek V4 Flash 0731"
       },
       "price": {
-        "input": 0.44,
-        "output": 1.32,
-        "cache_read": 0.014
+        "input": 0.293,
+        "output": 0.88,
+        "cache_read": 0.0093
       }
     },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek V4 Pro",
-      "family": "deepseek-thinking",
+      "family": "deepseek-pro",
       "released": "2026-04-24",
       "updated": "2026-04-24",
       "knowledge": "2025-05",
@@ -99,9 +99,9 @@
         "name": "DeepSeek V4 Pro Fast"
       },
       "price": {
-        "input": 1.91,
-        "output": 3.83,
-        "cache_read": 0.16
+        "input": 1.68,
+        "output": 3.38,
+        "cache_read": 0.14
       }
     },
     "deepseek/deepseek-v4.1-flash": {
@@ -145,7 +145,7 @@
         "name": "DeepSeek V4.1 Flash"
       },
       "price": {
-        "input": 0.3,
+        "input": 0.275,
         "output": 1.2,
         "cache_read": 0.006
       },
@@ -158,16 +158,60 @@
             "name": "DeepSeek V4.1 Flash Fast"
           },
           "price": {
-            "input": 0.6,
-            "output": 2.4,
-            "cache_read": 0.014
+            "input": 0.275,
+            "output": 1.2,
+            "cache_read": 0.006
           }
         }
       }
     },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "family": "deepseek-flash",
+      "released": "2026-10-17",
+      "updated": "2026-10-17",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-v4.1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017"
+      },
+      "price": {
+        "input": 0.195,
+        "output": 1,
+        "cache_read": 0.006
+      }
+    },
     "minimax/minimax-m3": {
       "name": "MiniMax M3",
-      "family": "minimax",
+      "family": "minimax-m",
       "released": "2026-06-01",
       "updated": "2026-06-01",
       "open_weights": true,
@@ -196,14 +240,14 @@
         "name": "MiniMax-M3"
       },
       "price": {
-        "input": 0.33,
-        "output": 1.32,
-        "cache_read": 0.066
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.06
       }
     },
     "moonshotai/kimi-k3": {
       "name": "Kimi K3",
-      "family": "kimi-k3",
+      "family": "kimi",
       "released": "2026-07-16",
       "updated": "2026-07-16",
       "open_weights": true,
@@ -241,7 +285,7 @@
         "name": "Kimi K3"
       },
       "price": {
-        "input": 3,
+        "input": 2.925,
         "output": 15,
         "cache_read": 0.3
       }
@@ -283,9 +327,9 @@
         "name": "GLM-5.3 Fast"
       },
       "price": {
-        "input": 2.1,
-        "output": 6.6,
-        "cache_read": 0.39
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26
       }
     },
     "zhipuai/glm-5.3-flash": {
@@ -325,9 +369,9 @@
         "name": "GLM-5.3-Flash"
       },
       "price": {
-        "input": 0.272,
-        "output": 0.65,
-        "cache_read": 0.076
+        "input": 0.15,
+        "output": 0.5,
+        "cache_read": 0.03
       }
     }
   }

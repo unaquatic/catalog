@@ -1,36 +1,9 @@
 {
-  "microsoft/decision-1": {
-    "id": "microsoft/decision-1",
-    "lab": "microsoft",
-    "name": "Decision 1",
-    "type": "decision",
-    "released": "2026-10-09",
-    "updated": "2026-10-09",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "output": 0
-    },
-    "providers": [
-      "vercel"
-    ]
-  },
   "microsoft/mai-code-1-flash": {
     "id": "microsoft/mai-code-1-flash",
     "lab": "microsoft",
     "name": "MAI Code 1 Flash",
-    "family": "mai",
+    "family": "mai-code-flash",
     "released": "2026-06-02",
     "updated": "2026-06-08",
     "knowledge": "2025-12",
@@ -69,7 +42,7 @@
     "id": "microsoft/mai-code-1.1-flash",
     "lab": "microsoft",
     "name": "MAI Code 1.1 Flash",
-    "family": "mai",
+    "family": "mai-code-flash",
     "released": "2026-08-11",
     "updated": "2026-08-11",
     "open_weights": false,
@@ -101,14 +74,88 @@
       "github-copilot"
     ]
   },
+  "microsoft/mai-code-2": {
+    "id": "microsoft/mai-code-2",
+    "lab": "microsoft",
+    "name": "MAI Code 2",
+    "family": "mai-code",
+    "released": "2026-11-17",
+    "updated": "2026-11-17",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1050000,
+      "input": 922000,
+      "output": 128000
+    },
+    "links": [
+      {
+        "label": "Announcement",
+        "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
+        "type": "announcement"
+      }
+    ],
+    "providers": [
+      "github-copilot"
+    ]
+  },
+  "microsoft/mai-code-2-flash": {
+    "id": "microsoft/mai-code-2-flash",
+    "lab": "microsoft",
+    "name": "MAI Code 2 Flash",
+    "family": "mai-code-flash",
+    "released": "2026-11-17",
+    "updated": "2026-11-17",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1050000,
+      "input": 922000,
+      "output": 128000
+    },
+    "links": [
+      {
+        "label": "Announcement",
+        "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
+        "type": "announcement"
+      }
+    ],
+    "providers": [
+      "github-copilot"
+    ]
+  },
   "microsoft/mai-image-2.6": {
     "id": "microsoft/mai-image-2.6",
     "lab": "microsoft",
     "name": "MAI Image 2.6",
-    "family": "mai",
+    "family": "mai-image",
     "type": "image",
-    "released": "2026-10-13",
-    "updated": "2026-10-13",
+    "released": "2026-08-14",
+    "updated": "2026-08-14",
     "open_weights": false,
     "reasoning": false,
     "capabilities": {
@@ -124,7 +171,7 @@
       ]
     },
     "limit": {
-      "context": 0,
+      "context": 32000,
       "output": 0
     },
     "providers": [
@@ -135,10 +182,10 @@
     "id": "microsoft/mai-image-2.6-flash",
     "lab": "microsoft",
     "name": "MAI Image 2.6 Flash",
-    "family": "mai",
+    "family": "mai-image-flash",
     "type": "image",
-    "released": "2026-10-13",
-    "updated": "2026-10-13",
+    "released": "2026-09-04",
+    "updated": "2026-09-04",
     "open_weights": false,
     "reasoning": false,
     "capabilities": {
@@ -154,18 +201,44 @@
       ]
     },
     "limit": {
-      "context": 0,
+      "context": 32000,
       "output": 0
     },
     "providers": [
       "vercel"
     ]
   },
+  "microsoft/mai-thinking-1": {
+    "id": "microsoft/mai-thinking-1",
+    "lab": "microsoft",
+    "name": "MAI Thinking 1",
+    "family": "mai-thinking",
+    "released": "2026-08-12",
+    "updated": "2026-08-12",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": false,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 256000,
+      "output": 64000
+    },
+    "providers": []
+  },
   "microsoft/mai-transcribe-2": {
     "id": "microsoft/mai-transcribe-2",
     "lab": "microsoft",
     "name": "MAI Transcribe 2",
-    "family": "mai",
+    "family": "mai-transcribe",
     "type": "transcription",
     "released": "2026-09-03",
     "updated": "2026-09-03",
@@ -194,7 +267,7 @@
     "id": "microsoft/mai-transcribe-2-streaming",
     "lab": "microsoft",
     "name": "MAI Transcribe 2 Streaming",
-    "family": "mai",
+    "family": "mai-transcribe",
     "type": "transcription",
     "released": "2026-10-01",
     "updated": "2026-10-01",
@@ -223,7 +296,7 @@
     "id": "microsoft/mai-voice-2",
     "lab": "microsoft",
     "name": "MAI Voice 2",
-    "family": "mai",
+    "family": "mai-voice",
     "type": "speech",
     "released": "2026-06-02",
     "updated": "2026-06-02",
@@ -252,7 +325,7 @@
     "id": "microsoft/mai-voice-2-flash",
     "lab": "microsoft",
     "name": "MAI Voice 2 Flash",
-    "family": "mai",
+    "family": "mai-voice-flash",
     "type": "speech",
     "released": "2026-07-23",
     "updated": "2026-07-23",
@@ -281,7 +354,7 @@
     "id": "microsoft/mai-voice-2.1",
     "lab": "microsoft",
     "name": "MAI Voice 2.1",
-    "family": "mai",
+    "family": "mai-voice",
     "type": "speech",
     "released": "2026-10-01",
     "updated": "2026-10-01",
@@ -310,7 +383,7 @@
     "id": "microsoft/mai-voice-2.1-flash",
     "lab": "microsoft",
     "name": "MAI Voice 2.1 Flash",
-    "family": "mai",
+    "family": "mai-voice-flash",
     "type": "speech",
     "released": "2026-10-01",
     "updated": "2026-10-01",
@@ -335,15 +408,74 @@
       "vercel"
     ]
   },
+  "microsoft/microsoft-decision-1": {
+    "id": "microsoft/microsoft-decision-1",
+    "lab": "microsoft",
+    "name": "Microsoft Decision 1",
+    "family": "microsoft-decision",
+    "type": "decision",
+    "released": "2026-10-09",
+    "updated": "2026-10-09",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": false,
+      "temperature": false,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 32768,
+      "output": 0
+    },
+    "providers": [
+      "vercel"
+    ]
+  },
+  "microsoft/microsoft-decision-1.1": {
+    "id": "microsoft/microsoft-decision-1.1",
+    "lab": "microsoft",
+    "name": "Microsoft Decision 1.1",
+    "family": "microsoft-decision",
+    "type": "decision",
+    "released": "2026-11-17",
+    "updated": "2026-11-17",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": false,
+      "temperature": false,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 0,
+      "output": 0
+    },
+    "providers": [
+      "vercel"
+    ]
+  },
   "microsoft/phi-4": {
     "id": "microsoft/phi-4",
     "lab": "microsoft",
     "name": "Phi 4",
     "family": "phi",
-    "released": "2024-12-11",
-    "updated": "2024-12-11",
-    "knowledge": "2023-10",
+    "released": "2024-12-12",
+    "updated": "2024-12-12",
+    "knowledge": "2024-06",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -357,12 +489,21 @@
       ]
     },
     "limit": {
-      "context": 128000,
-      "output": 4096
+      "context": 16384,
+      "output": 16384
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/microsoft/phi-4"
+      }
+    ],
     "providers": [
       "azure",
       "azure-cognitive-services",
+      "deepinfra",
+      "edenai",
+      "huggingface",
       "kilo",
       "openrouter"
     ]
@@ -371,7 +512,7 @@
     "id": "microsoft/phi-4-mini",
     "lab": "microsoft",
     "name": "Phi 4 Mini",
-    "family": "phi",
+    "family": "phi-mini",
     "released": "2025-02-26",
     "updated": "2025-02-26",
     "knowledge": "2024-06",
@@ -392,6 +533,12 @@
       "context": 128000,
       "output": 4096
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/microsoft/Phi-4-mini-instruct"
+      }
+    ],
     "links": [
       {
         "label": "Weights",
@@ -409,14 +556,15 @@
     "id": "microsoft/phi-4-mini-reasoning",
     "lab": "microsoft",
     "name": "Phi 4 Mini Reasoning",
-    "family": "phi",
-    "released": "2024-12-11",
-    "updated": "2024-12-11",
-    "knowledge": "2023-10",
+    "family": "phi-mini",
+    "released": "2025-04-30",
+    "updated": "2025-04-30",
+    "knowledge": "2025-02",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
-      "tools": true,
+      "tools": false,
       "attachments": false,
       "temperature": true,
       "input": [
@@ -427,41 +575,15 @@
       ]
     },
     "limit": {
-      "context": 128000,
-      "output": 4096
+      "context": 131072,
+      "output": 131072
     },
-    "providers": [
-      "azure",
-      "azure-cognitive-services"
-    ]
-  },
-  "microsoft/phi-4-multimodal": {
-    "id": "microsoft/phi-4-multimodal",
-    "lab": "microsoft",
-    "name": "Phi 4 Multimodal",
-    "family": "phi",
-    "released": "2024-12-11",
-    "updated": "2024-12-11",
-    "knowledge": "2023-10",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "temperature": true,
-      "input": [
-        "text",
-        "image",
-        "audio"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 4096
-    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/microsoft/Phi-4-mini-reasoning"
+      }
+    ],
     "providers": [
       "azure",
       "azure-cognitive-services"
@@ -502,6 +624,8 @@
       }
     ],
     "providers": [
+      "azure",
+      "azure-cognitive-services",
       "nano-gpt"
     ]
   },
@@ -510,10 +634,11 @@
     "lab": "microsoft",
     "name": "Phi 4 Reasoning",
     "family": "phi",
-    "released": "2024-12-11",
-    "updated": "2024-12-11",
-    "knowledge": "2023-10",
+    "released": "2025-04-30",
+    "updated": "2025-04-30",
+    "knowledge": "2025-03",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": false,
@@ -527,39 +652,15 @@
       ]
     },
     "limit": {
-      "context": 32000,
-      "output": 4096
+      "context": 32768,
+      "output": 32768
     },
-    "providers": [
-      "azure",
-      "azure-cognitive-services"
-    ]
-  },
-  "microsoft/phi-4-reasoning-plus": {
-    "id": "microsoft/phi-4-reasoning-plus",
-    "lab": "microsoft",
-    "name": "Phi 4 Reasoning Plus",
-    "family": "phi",
-    "released": "2024-12-11",
-    "updated": "2024-12-11",
-    "knowledge": "2023-10",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32000,
-      "output": 4096
-    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/microsoft/Phi-4-reasoning"
+      }
+    ],
     "providers": [
       "azure",
       "azure-cognitive-services"
@@ -569,6 +670,7 @@
     "id": "microsoft/wizardlm-2-8x22b",
     "lab": "microsoft",
     "name": "WizardLM 2 8x22B",
+    "family": "wizardlm",
     "released": "2024-04-15",
     "updated": "2024-04-15",
     "open_weights": true,

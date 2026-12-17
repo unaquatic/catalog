@@ -1,38 +1,9 @@
 {
-  "abacusai/dracarys-72b-instruct": {
-    "id": "abacusai/dracarys-72b-instruct",
-    "lab": "abacusai",
-    "name": "Dracarys 72B Instruct",
-    "family": "llama",
-    "released": "2025-08-02",
-    "updated": "2025-08-02",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "input": 32768,
-      "output": 8192
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
   "abacusai/dracarys-llama-3.1-70b-instruct": {
     "id": "abacusai/dracarys-llama-3.1-70b-instruct",
     "lab": "abacusai",
     "name": "Dracarys Llama 3.1 70B Instruct",
-    "family": "llama",
+    "family": "dracarys",
     "released": "2024-08-14",
     "updated": "2024-08-14",
     "open_weights": true,

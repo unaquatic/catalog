@@ -1,0 +1,58 @@
+{
+  "zro/dolly1-security": {
+    "id": "zro/dolly1-security",
+    "lab": "zro",
+    "name": "Dolly 1 Security",
+    "released": "2026-09-14",
+    "updated": "2026-09-14",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 64000
+    },
+    "providers": [
+      "zro"
+    ]
+  },
+  "zro/dolly2-security": {
+    "id": "zro/dolly2-security",
+    "lab": "zro",
+    "name": "Dolly 2 Security",
+    "released": "2026-10-20",
+    "updated": "2026-10-20",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131000
+    },
+    "providers": [
+      "zro"
+    ]
+  }
+}

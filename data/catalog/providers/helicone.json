@@ -17,7 +17,7 @@
   "models": {
     "alibaba/qwen2.5-coder-7b-fast": {
       "name": "Qwen2.5 Coder 7B Fast",
-      "family": "qwen",
+      "family": "qwen-coder",
       "released": "2024-09-15",
       "updated": "2024-09-15",
       "knowledge": "2024-09",
@@ -114,7 +114,6 @@
       "family": "qwen",
       "released": "2025-04-28",
       "updated": "2025-04-28",
-      "knowledge": "2025-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -143,7 +142,7 @@
     },
     "alibaba/qwen3-coder-30b-a3b-instruct": {
       "name": "Qwen3 Coder 30B A3B Instruct",
-      "family": "qwen",
+      "family": "qwen-coder",
       "released": "2025-07-31",
       "updated": "2025-07-31",
       "knowledge": "2025-07",
@@ -174,7 +173,7 @@
     },
     "alibaba/qwen3-coder-480b-a35b-instruct": {
       "name": "Qwen3 Coder 480B A35B Instruct",
-      "family": "qwen",
+      "family": "qwen-coder",
       "released": "2025-07-22",
       "updated": "2025-07-22",
       "knowledge": "2025-07",
@@ -236,7 +235,7 @@
     },
     "alibaba/qwen3-vl-235b-a22b-instruct": {
       "name": "Qwen3 VL 235B A22B Instruct",
-      "family": "qwen",
+      "family": "qwen-vl",
       "released": "2025-09-23",
       "updated": "2025-09-23",
       "knowledge": "2025-09",
@@ -820,11 +819,11 @@
     },
     "deepseek/deepseek-r1-distill-llama-70b": {
       "name": "DeepSeek R1 Distill Llama 70B",
-      "family": "deepseek-thinking",
+      "family": "deepseek-r",
       "released": "2025-01-20",
       "updated": "2025-01-20",
       "knowledge": "2025-01",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": false,
@@ -852,7 +851,7 @@
     },
     "deepseek/deepseek-reasoner": {
       "name": "DeepSeek Reasoner",
-      "family": "deepseek-thinking",
+      "family": "deepseek",
       "released": "2025-12-01",
       "updated": "2026-02-28",
       "knowledge": "2025-01",
@@ -883,44 +882,13 @@
         "cache_read": 0.07
       }
     },
-    "deepseek/deepseek-tng-r1t2-chimera": {
-      "name": "DeepSeek TNG R1T2 Chimera",
-      "family": "deepseek-thinking",
-      "released": "2025-07-02",
-      "updated": "2025-07-02",
-      "knowledge": "2025-07",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 130000,
-        "output": 163840
-      },
-      "provider_options": {
-        "id": "deepseek-tng-r1t2-chimera",
-        "name": "DeepSeek TNG R1T2 Chimera"
-      },
-      "price": {
-        "input": 0.3,
-        "output": 1.2
-      }
-    },
     "deepseek/deepseek-v3": {
       "name": "DeepSeek V3",
       "family": "deepseek",
       "released": "2024-12-26",
       "updated": "2024-12-26",
       "knowledge": "2024-12",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": false,
@@ -952,7 +920,7 @@
       "released": "2025-09-22",
       "updated": "2025-09-22",
       "knowledge": "2025-09",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": false,
@@ -1053,8 +1021,8 @@
     "google/gemini-2.5-flash-lite": {
       "name": "Gemini 2.5 Flash Lite",
       "family": "gemini-flash-lite",
-      "released": "2025-06-17",
-      "updated": "2025-06-17",
+      "released": "2025-07-22",
+      "updated": "2025-07-22",
       "knowledge": "2025-07",
       "open_weights": false,
       "capabilities": {
@@ -1370,7 +1338,7 @@
     },
     "meta/llama-guard-4": {
       "name": "Llama Guard 4",
-      "family": "llama",
+      "family": "llama-guard",
       "released": "2025-01-01",
       "updated": "2025-01-01",
       "knowledge": "2025-01",
@@ -1402,7 +1370,7 @@
     },
     "meta/llama-prompt-guard-2-22m": {
       "name": "Llama Prompt Guard 2 22M",
-      "family": "llama",
+      "family": "llama-prompt-guard",
       "released": "2025-04-29",
       "updated": "2025-04-29",
       "knowledge": "2024-10",
@@ -1433,7 +1401,7 @@
     },
     "meta/llama-prompt-guard-2-86m": {
       "name": "Llama Prompt Guard 2 86M",
-      "family": "llama",
+      "family": "llama-prompt-guard",
       "released": "2025-04-29",
       "updated": "2025-04-29",
       "knowledge": "2024-10",
@@ -1558,7 +1526,7 @@
     },
     "moonshotai/kimi-k2": {
       "name": "Kimi K2",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2025-07-11",
       "updated": "2025-07-11",
       "knowledge": "2025-01",
@@ -1589,7 +1557,7 @@
     },
     "moonshotai/kimi-k2-0905": {
       "name": "Kimi K2 0905",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2025-09-05",
       "updated": "2025-09-05",
       "knowledge": "2025-09",
@@ -1621,7 +1589,7 @@
     },
     "moonshotai/kimi-k2-thinking": {
       "name": "Kimi K2 Thinking",
-      "family": "kimi-thinking",
+      "family": "kimi",
       "released": "2025-11-06",
       "updated": "2025-11-06",
       "knowledge": "2025-11",
@@ -1639,7 +1607,7 @@
       },
       "limit": {
         "context": 256000,
-        "output": 262144
+        "output": 256000
       },
       "reasoning": {},
       "provider_options": {
@@ -1779,10 +1747,7 @@
         "input": 0.4,
         "output": 1.6,
         "cache_read": 0.1
-      },
-      "aliases": [
-        "gpt-4.1-mini-2025-04-14"
-      ]
+      }
     },
     "openai/gpt-4.1-nano": {
       "name": "GPT-4.1 Nano",
@@ -1822,7 +1787,7 @@
       "family": "gpt",
       "released": "2024-05-13",
       "updated": "2024-08-06",
-      "knowledge": "2024-05",
+      "knowledge": "2023-10",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -1946,7 +1911,6 @@
       },
       "limit": {
         "context": 128000,
-        "input": 272000,
         "output": 16384
       },
       "provider_options": {
@@ -2004,7 +1968,7 @@
       "family": "gpt-mini",
       "released": "2025-08-07",
       "updated": "2025-08-07",
-      "knowledge": "2025-01",
+      "knowledge": "2024-05-31",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -2046,7 +2010,7 @@
       "family": "gpt-nano",
       "released": "2025-08-07",
       "updated": "2025-08-07",
-      "knowledge": "2025-01",
+      "knowledge": "2024-05-31",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -2103,7 +2067,6 @@
       },
       "limit": {
         "context": 128000,
-        "input": 272000,
         "output": 32768
       },
       "reasoning": {
@@ -2237,7 +2200,7 @@
     },
     "openai/gpt-5.1-codex-mini": {
       "name": "GPT-5.1 Codex Mini",
-      "family": "gpt-codex",
+      "family": "gpt-codex-mini",
       "released": "2025-11-13",
       "updated": "2025-11-13",
       "knowledge": "2025-01",
@@ -2585,7 +2548,7 @@
     "perplexity/sonar": {
       "name": "Sonar",
       "family": "sonar",
-      "released": "2024-01-01",
+      "released": "2025-01-21",
       "updated": "2025-09-01",
       "knowledge": "2025-01",
       "open_weights": false,
@@ -2615,7 +2578,7 @@
     },
     "perplexity/sonar-deep-research": {
       "name": "Sonar Deep Research",
-      "family": "sonar",
+      "family": "sonar-deep-research",
       "released": "2025-02-01",
       "updated": "2025-09-01",
       "knowledge": "2025-01",
@@ -2655,7 +2618,7 @@
     "perplexity/sonar-pro": {
       "name": "Sonar Pro",
       "family": "sonar-pro",
-      "released": "2024-01-01",
+      "released": "2025-01-21",
       "updated": "2025-09-01",
       "knowledge": "2025-01",
       "open_weights": false,
@@ -2717,7 +2680,7 @@
     },
     "perplexity/sonar-reasoning-pro": {
       "name": "Sonar Reasoning Pro",
-      "family": "sonar-reasoning",
+      "family": "sonar-reasoning-pro",
       "released": "2024-01-01",
       "updated": "2025-09-01",
       "knowledge": "2025-01",
@@ -2752,6 +2715,38 @@
       "price": {
         "input": 2,
         "output": 8
+      }
+    },
+    "tngtech/deepseek-tng-r1t2-chimera": {
+      "name": "DeepSeek TNG R1T2 Chimera",
+      "family": "chimera",
+      "released": "2025-07-02",
+      "updated": "2025-07-02",
+      "knowledge": "2025-07",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 130000,
+        "output": 130000
+      },
+      "reasoning": {},
+      "provider_options": {
+        "id": "deepseek-tng-r1t2-chimera",
+        "name": "DeepSeek TNG R1T2 Chimera"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2
       }
     },
     "xai/grok-3": {
@@ -2853,8 +2848,8 @@
     "xai/grok-4-fast-non-reasoning": {
       "name": "Grok 4 Fast Non Reasoning",
       "family": "grok",
-      "released": "2025-12-18",
-      "updated": "2025-12-18",
+      "released": "2025-09-19",
+      "updated": "2025-09-19",
       "knowledge": "2025-09",
       "open_weights": false,
       "capabilities": {
@@ -2872,7 +2867,7 @@
       },
       "limit": {
         "context": 2000000,
-        "output": 2000000
+        "output": 30000
       },
       "provider_options": {
         "id": "grok-4-fast-non-reasoning",
@@ -2887,8 +2882,8 @@
     "xai/grok-4-fast-reasoning": {
       "name": "Grok 4 Fast Reasoning",
       "family": "grok",
-      "released": "2025-12-18",
-      "updated": "2025-12-18",
+      "released": "2025-09-19",
+      "updated": "2025-09-19",
       "knowledge": "2025-09",
       "open_weights": false,
       "capabilities": {
@@ -2905,7 +2900,7 @@
       },
       "limit": {
         "context": 2000000,
-        "output": 2000000
+        "output": 30000
       },
       "reasoning": {},
       "provider_options": {
@@ -2987,9 +2982,9 @@
     },
     "xai/grok-code-fast-1": {
       "name": "Grok Code Fast 1",
-      "family": "grok",
-      "released": "2025-09-02",
-      "updated": "2025-09-02",
+      "family": "grok-code",
+      "released": "2025-08-28",
+      "updated": "2025-08-28",
       "knowledge": "2024-08",
       "open_weights": false,
       "capabilities": {
@@ -3037,7 +3032,7 @@
         ]
       },
       "limit": {
-        "context": 204800,
+        "context": 202752,
         "output": 131072
       },
       "reasoning": {},

@@ -1,9 +1,70 @@
 {
+  "amazon/ergo-1.0": {
+    "id": "amazon/ergo-1.0",
+    "lab": "amazon",
+    "name": "Ergo 1.0",
+    "family": "ergo",
+    "released": "2026-12-01",
+    "updated": "2026-12-01",
+    "knowledge": "2026-05",
+    "open_weights": true,
+    "license": "Amazon Ergo Open-Weights License",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": false,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131072
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/Amazon-FMR/Ergo"
+      }
+    ],
+    "providers": [
+      "aiand",
+      "chutes",
+      "concentrate",
+      "coralbricks",
+      "cortecs",
+      "engy",
+      "huggingface",
+      "hyper",
+      "keln",
+      "kilo",
+      "kimchi",
+      "llmgateway",
+      "llmgateway-providers",
+      "melious",
+      "morph",
+      "nano-gpt",
+      "ollama-cloud",
+      "opencode",
+      "openrouter",
+      "orcarouter",
+      "requesty",
+      "saygm",
+      "synthetic",
+      "umans-ai",
+      "umans-ai-coding-plan",
+      "vercel"
+    ]
+  },
   "amazon/nova-2-lite": {
     "id": "amazon/nova-2-lite",
     "lab": "amazon",
     "name": "Nova 2 Lite",
-    "family": "nova",
+    "family": "nova-lite",
     "released": "2025-12-02",
     "updated": "2025-12-02",
     "knowledge": "2025-10",
@@ -28,6 +89,7 @@
       "output": 65536
     },
     "providers": [
+      "concentrate",
       "cortecs",
       "vercel"
     ]
@@ -36,7 +98,7 @@
     "id": "amazon/nova-2-lite-v1",
     "lab": "amazon",
     "name": "Nova 2 Lite V1",
-    "family": "nova",
+    "family": "nova-lite",
     "released": "2025-12-02",
     "updated": "2025-12-02",
     "knowledge": "2025-10",
@@ -127,7 +189,9 @@
       "output": 10000
     },
     "providers": [
+      "concentrate",
       "edenai",
+      "kilo",
       "vercel"
     ]
   },
@@ -191,7 +255,9 @@
       "output": 10000
     },
     "providers": [
+      "concentrate",
       "edenai",
+      "kilo",
       "vercel"
     ]
   },
@@ -231,7 +297,7 @@
     "id": "amazon/nova-premier",
     "lab": "amazon",
     "name": "Nova Premier",
-    "family": "nova",
+    "family": "nova-premier",
     "released": "2025-04-30",
     "updated": "2025-04-30",
     "knowledge": "2024-10",
@@ -255,10 +321,7 @@
       "context": 1000000,
       "output": 10000
     },
-    "providers": [
-      "kilo",
-      "openrouter"
-    ]
+    "providers": []
   },
   "amazon/nova-pro": {
     "id": "amazon/nova-pro",
@@ -289,7 +352,9 @@
       "output": 10000
     },
     "providers": [
+      "concentrate",
       "edenai",
+      "kilo",
       "vercel"
     ]
   },
@@ -350,7 +415,7 @@
     },
     "limit": {
       "context": 8192,
-      "output": 0
+      "output": 1024
     },
     "providers": [
       "vercel"

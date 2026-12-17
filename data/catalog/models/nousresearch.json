@@ -39,7 +39,7 @@
     "id": "nousresearch/hermes-3-llama-3.1-405b",
     "lab": "nousresearch",
     "name": "Hermes 3 Llama 3.1 405B",
-    "family": "nousresearch",
+    "family": "hermes",
     "released": "2024-08-16",
     "updated": "2024-08-16",
     "knowledge": "2023-12-31",
@@ -60,8 +60,13 @@
       "context": 131072,
       "output": 16384
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-405B"
+      }
+    ],
     "providers": [
-      "aimlapi",
       "edenai"
     ]
   },
@@ -69,7 +74,7 @@
     "id": "nousresearch/hermes-3-llama-3.1-70b",
     "lab": "nousresearch",
     "name": "Hermes 3 Llama 3.1 70B",
-    "family": "nousresearch",
+    "family": "hermes",
     "released": "2024-08-18",
     "updated": "2024-08-18",
     "knowledge": "2023-12-31",
@@ -90,8 +95,13 @@
       "context": 131072,
       "output": 16384
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-70B"
+      }
+    ],
     "providers": [
-      "aimlapi",
       "edenai"
     ]
   },
@@ -120,8 +130,15 @@
       "context": 131072,
       "output": 117964
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/NousResearch/Hermes-4-405B"
+      }
+    ],
     "providers": [
       "cortecs",
+      "huggingface",
       "kilo",
       "nebius",
       "openrouter"

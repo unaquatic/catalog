@@ -5,7 +5,7 @@
   "type": "community",
   "endpoint": {
     "format": "openai-chat",
-    "api": "https://aki.io/v1",
+    "api": "https://aki.io/openai/v1",
     "auth": {
       "scheme": "bearer"
     },
@@ -15,11 +15,12 @@
   },
   "doc": "https://aki.io/docs/",
   "models": {
-    "alibaba/qwen3.6-35b-a3b": {
-      "name": "Qwen3.6 35B A3B",
-      "family": "qwen",
-      "released": "2026-04-17",
-      "updated": "2026-04-17",
+    "aleph-alpha/kolibri-1": {
+      "name": "Kolibri 1",
+      "family": "kolibri",
+      "released": "2026-10-03",
+      "updated": "2026-10-03",
+      "knowledge": "2026-06-18",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -34,25 +35,27 @@
         ]
       },
       "limit": {
-        "context": 256000,
-        "output": 32768
+        "context": 262144,
+        "output": 81920
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
+          "low",
+          "medium",
           "high"
         ]
       },
       "provider_options": {
-        "id": "qwen3.6-35b",
-        "name": "Qwen3.6 35B-A3B"
+        "id": "kolibri-1-tl5",
+        "name": "Kolibri 1"
       },
       "price": {
-        "input": 0.168225,
-        "output": 0.56075
-      },
-      "status": "deprecated"
+        "input": 0.167475,
+        "output": 0.614075,
+        "cache_read": 0.0837375
+      }
     },
     "alibaba/qwen3.8-27b": {
       "name": "Qwen3.8 27B",
@@ -74,7 +77,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -90,9 +93,9 @@
         "name": "Qwen3.8 27B"
       },
       "price": {
-        "input": 0.33645,
-        "output": 2.4673,
-        "cache_read": 0.11215
+        "input": 0.167475,
+        "output": 0.725725,
+        "cache_read": 0.0837375
       }
     },
     "deepseek/deepseek-v4.1-flash": {
@@ -136,6 +139,48 @@
         "input": 0.280375,
         "output": 1.1215,
         "cache_read": 0.11215
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "family": "deepseek-flash",
+      "released": "2026-10-17",
+      "updated": "2026-10-17",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 81920
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-v4.1-flash-1017-tl5",
+        "name": "DeepSeek V4.1 Flash 1017"
+      },
+      "price": {
+        "input": 0.279125,
+        "output": 1.1165,
+        "cache_read": 0.11165
       }
     },
     "google/gemma-4-26b-a4b-it": {
@@ -235,7 +280,7 @@
       },
       "limit": {
         "context": 128000,
-        "output": 32768
+        "output": 128000
       },
       "reasoning": {
         "efforts": [

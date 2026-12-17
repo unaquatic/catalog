@@ -15,51 +15,6 @@
   },
   "doc": "https://docs.aiand.com/",
   "models": {
-    "alibaba/qwen3.6-27b": {
-      "name": "Qwen3.6 27B",
-      "family": "qwen",
-      "released": "2026-04-22",
-      "updated": "2026-04-22",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "high"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "qwen/qwen3.6-27b",
-        "name": "Qwen3.6 27B"
-      },
-      "price": {
-        "input": 0.32,
-        "output": 3.2,
-        "cache_read": 0.2
-      }
-    },
     "alibaba/qwen3.8-27b": {
       "name": "Qwen3.8 27B",
       "family": "qwen",
@@ -83,7 +38,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -107,12 +62,12 @@
         "cache_read": 0.2
       }
     },
-    "deepseek/deepseek-v4-pro": {
-      "name": "DeepSeek V4 Pro",
-      "family": "deepseek-thinking",
-      "released": "2026-04-24",
-      "updated": "2026-04-24",
-      "knowledge": "2025-05",
+    "amazon/ergo-1.0": {
+      "name": "Ergo 1.0",
+      "family": "ergo",
+      "released": "2026-12-01",
+      "updated": "2026-12-01",
+      "knowledge": "2026-05",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -128,7 +83,47 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 384000
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "amazon-fmr/ergo",
+        "name": "Ergo 1.0"
+      },
+      "price": {
+        "input": 1,
+        "output": 3,
+        "cache_read": 0.03
+      }
+    },
+    "deepseek/deepseek-v4-pro-0813": {
+      "name": "DeepSeek V4 Pro 0813",
+      "family": "deepseek-pro",
+      "released": "2026-08-13",
+      "updated": "2026-08-22",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 393216
       },
       "reasoning": {
         "mandatory": false,
@@ -142,8 +137,8 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "deepseek-ai/deepseek-v4-pro",
-        "name": "DeepSeek V4 Pro"
+        "id": "deepseek-ai/deepseek-v4-pro-0813",
+        "name": "DeepSeek V4 Pro 0813"
       },
       "price": {
         "input": 1,
@@ -174,7 +169,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 384000
+        "output": 393216
       },
       "reasoning": {
         "mandatory": false,
@@ -192,6 +187,54 @@
       "provider_options": {
         "id": "deepseek-ai/deepseek-v4.1-flash-1017",
         "name": "DeepSeek V4.1 Flash 1017"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 0.6,
+        "cache_read": 0.02
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-ai/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
       },
       "price": {
         "input": 0.3,
@@ -223,7 +266,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 262144
       },
       "reasoning": {
         "mandatory": false,
@@ -247,7 +290,7 @@
     },
     "meta/muse-spark-open": {
       "name": "Muse Spark Open",
-      "family": "muse",
+      "family": "muse-spark",
       "released": "2026-10-15",
       "updated": "2026-10-15",
       "knowledge": "2026-01-04",
@@ -293,7 +336,7 @@
     },
     "moonshotai/kimi-k3": {
       "name": "Kimi K3",
-      "family": "kimi-k3",
+      "family": "kimi",
       "released": "2026-07-16",
       "updated": "2026-07-16",
       "open_weights": true,
@@ -313,7 +356,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 1048576
       },
       "reasoning": {
         "efforts": [
@@ -337,7 +380,7 @@
     },
     "moonshotai/kimi-k3.1-pro": {
       "name": "Kimi K3.1 Pro",
-      "family": "kimi-k3",
+      "family": "kimi-pro",
       "released": "2026-10-23",
       "updated": "2026-10-23",
       "open_weights": true,
@@ -357,7 +400,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 1048576
       },
       "reasoning": {
         "efforts": [
@@ -442,7 +485,7 @@
       },
       "limit": {
         "context": 131072,
-        "output": 32768
+        "output": 131072
       },
       "reasoning": {
         "efforts": [

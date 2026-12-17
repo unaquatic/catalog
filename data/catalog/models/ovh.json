@@ -1,0 +1,41 @@
+{
+  "ovh/olala-mini-7a1b": {
+    "id": "ovh/olala-mini-7a1b",
+    "lab": "ovh",
+    "name": "Olala Mini 7A1B",
+    "family": "olala-mini",
+    "released": "2026-11-18",
+    "updated": "2026-11-18",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 32000,
+      "output": 32000
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/OVHaiLLM/Olala-v1.0-mini-7A1B"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://corporate.ovhcloud.com/en-ie/newsroom/news/ovh-olala-mini/",
+        "type": "announcement"
+      }
+    ],
+    "providers": []
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "particle-ai/particle-1": {
+    "id": "particle-ai/particle-1",
+    "lab": "particle-ai",
+    "name": "Particle 1",
+    "family": "particle",
+    "released": "2026-10-28",
+    "updated": "2026-10-28",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131072
+    },
+    "links": [
+      {
+        "label": "Announcement",
+        "url": "https://particle.ai/blog/introducing-particle-1",
+        "type": "announcement"
+      }
+    ],
+    "providers": [
+      "kilo",
+      "nano-gpt",
+      "openrouter",
+      "vercel"
+    ]
+  }
+}

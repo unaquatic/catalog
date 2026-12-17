@@ -17,7 +17,7 @@
   "models": {
     "stepfun/step-3.5-flash": {
       "name": "Step 3.5 Flash",
-      "family": "step",
+      "family": "step-flash",
       "released": "2026-01-29",
       "updated": "2026-02-13",
       "knowledge": "2025-01",
@@ -25,6 +25,7 @@
       "capabilities": {
         "tools": true,
         "attachments": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text"
@@ -54,14 +55,15 @@
     },
     "stepfun/step-3.5-flash-2603": {
       "name": "Step 3.5 Flash 2603",
-      "family": "step",
+      "family": "step-flash",
       "released": "2026-04-02",
       "updated": "2026-04-02",
       "knowledge": "2025-01",
-      "open_weights": true,
+      "open_weights": false,
       "capabilities": {
         "tools": true,
         "attachments": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text"
@@ -91,6 +93,7 @@
     },
     "stepfun/step-3.7-flash": {
       "name": "Step 3.7 Flash",
+      "family": "step-flash",
       "released": "2026-05-29",
       "updated": "2026-05-29",
       "knowledge": "2026-03-01",
@@ -98,6 +101,7 @@
       "capabilities": {
         "tools": true,
         "attachments": true,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text",
@@ -128,8 +132,51 @@
         "name": "Step 3.7 Flash"
       }
     },
+    "stepfun/step-5": {
+      "name": "Step 5",
+      "family": "step",
+      "released": "2026-12-01",
+      "updated": "2026-12-01",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "input": 1000000,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "step-5",
+        "name": "Step 5"
+      }
+    },
     "stepfun/step-5-preview": {
       "name": "Step 5 Preview",
+      "family": "step",
       "released": "2026-09-16",
       "updated": "2026-09-20",
       "open_weights": true,

@@ -3,9 +3,10 @@
     "id": "thinkingmachines/inkling",
     "lab": "thinkingmachines",
     "name": "Inkling",
-    "family": "ling",
+    "family": "inkling",
     "released": "2026-07-15",
     "updated": "2026-07-15",
+    "knowledge": "2026-04",
     "open_weights": true,
     "license": "Apache-2.0",
     "reasoning": true,
@@ -30,38 +31,38 @@
       {
         "label": "Hugging Face",
         "url": "https://huggingface.co/thinkingmachines/Inkling"
+      },
+      {
+        "label": "Hugging Face (NVFP4)",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-NVFP4",
+        "quantization": "nvfp4"
       }
     ],
     "providers": [
       "abacus",
       "aimlapi",
       "commandcode",
-      "deepinfra",
       "edenai",
       "huggingface",
-      "hyper",
       "impossibl",
       "kilo",
       "llmtr",
       "modal",
       "nano-gpt",
-      "neon",
       "openrouter",
-      "requesty",
-      "thinkingmachines",
-      "togetherai",
       "vercel"
     ]
   },
-  "thinkingmachines/inkling-2-small": {
-    "id": "thinkingmachines/inkling-2-small",
+  "thinkingmachines/inkling-2-mini": {
+    "id": "thinkingmachines/inkling-2-mini",
     "lab": "thinkingmachines",
-    "name": "Inkling 2 Small",
-    "family": "ling",
-    "released": "2026-11-05",
-    "updated": "2026-11-05",
-    "open_weights": false,
-    "license": "Proprietary",
+    "name": "Inkling 2 Mini",
+    "family": "inkling-mini",
+    "released": "2026-11-20",
+    "updated": "2026-11-20",
+    "knowledge": "2026-09",
+    "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -77,8 +78,123 @@
     },
     "limit": {
       "context": 1048576,
-      "output": 131072
+      "output": 65536
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
+        "type": "announcement"
+      },
+      {
+        "url": "https://thinkingmachines.ai/model-card/inkling-2-mini/",
+        "type": "model_card"
+      }
+    ],
+    "providers": [
+      "chutes",
+      "concentrate",
+      "deepinfra",
+      "edenai",
+      "fireworks-ai",
+      "huggingface",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "nano-gpt",
+      "nvidia",
+      "openrouter",
+      "orcarouter",
+      "thinkingmachines",
+      "vercel"
+    ]
+  },
+  "thinkingmachines/inkling-2-mini-base": {
+    "id": "thinkingmachines/inkling-2-mini-base",
+    "lab": "thinkingmachines",
+    "name": "Inkling 2 Mini Base",
+    "family": "inkling-mini-base",
+    "released": "2026-12-11",
+    "updated": "2026-12-11",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 524288,
+      "output": 65536
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini-Base",
+        "type": "model_card"
+      }
+    ],
+    "providers": [
+      "thinkingmachines"
+    ]
+  },
+  "thinkingmachines/inkling-2-small": {
+    "id": "thinkingmachines/inkling-2-small",
+    "lab": "thinkingmachines",
+    "name": "Inkling 2 Small",
+    "family": "inkling-small",
+    "released": "2026-11-05",
+    "updated": "2026-11-12",
+    "knowledge": "2026-09",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 262144
+    },
+    "weights": [
+      {
+        "label": "Hugging Face (NVFP4)",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+        "quantization": "nvfp4"
+      },
+      {
+        "label": "Hugging Face (MXFP8)",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small-MXFP8",
+        "quantization": "mxfp8"
+      }
+    ],
     "links": [
       {
         "url": "https://thinkingmachines.ai/news/inkling-2-small/",
@@ -90,18 +206,40 @@
       }
     ],
     "providers": [
+      "cerebras",
+      "cloudflare-workers-ai",
+      "concentrate",
+      "cortecs",
+      "deepinfra",
+      "digitalocean",
+      "edenai",
+      "fireworks-ai",
+      "huggingface",
       "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "nano-gpt",
+      "nebius",
+      "nvidia",
+      "ollama-cloud",
       "opencode",
-      "openrouter"
+      "openrouter",
+      "prime",
+      "thinkingmachines",
+      "tinfoil",
+      "togetherai",
+      "tokenharbor",
+      "vercel"
     ]
   },
   "thinkingmachines/inkling-small": {
     "id": "thinkingmachines/inkling-small",
     "lab": "thinkingmachines",
     "name": "Inkling Small",
-    "family": "ling",
+    "family": "inkling-small",
     "released": "2026-07-30",
     "updated": "2026-07-30",
+    "knowledge": "2026-04",
     "open_weights": true,
     "license": "Apache-2.0",
     "reasoning": true,
@@ -126,11 +264,15 @@
       {
         "label": "Hugging Face",
         "url": "https://huggingface.co/thinkingmachines/Inkling-Small"
+      },
+      {
+        "label": "Hugging Face (NVFP4)",
+        "url": "https://huggingface.co/thinkingmachines/Inkling-Small-NVFP4",
+        "quantization": "nvfp4"
       }
     ],
     "providers": [
       "aimlapi",
-      "arcee",
       "commandcode",
       "deepinfra",
       "edenai",

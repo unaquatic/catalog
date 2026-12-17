@@ -52,19 +52,20 @@
         "cache_read": 0.006
       }
     },
-    "meituan/longcat-2.5-preview": {
-      "name": "LongCat 2.5 Preview",
+    "meituan/longcat-2.5": {
+      "name": "LongCat 2.5",
       "family": "longcat",
-      "released": "2026-09-25",
-      "updated": "2026-09-25",
-      "open_weights": false,
+      "released": "2026-11-02",
+      "updated": "2026-11-02",
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,
         "temperature": false,
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -81,8 +82,8 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "LongCat-2.5-Preview",
-        "name": "LongCat-2.5-Preview"
+        "id": "LongCat-2.5",
+        "name": "LongCat-2.5"
       },
       "price": {
         "input": 0.3,

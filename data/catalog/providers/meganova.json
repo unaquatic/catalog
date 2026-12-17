@@ -17,7 +17,7 @@
   "models": {
     "alibaba/qwen2.5-vl-32b-instruct": {
       "name": "Qwen2.5 VL 32B Instruct",
-      "family": "qwen",
+      "family": "qwen-vl",
       "released": "2025-03-24",
       "updated": "2025-03-24",
       "open_weights": true,
@@ -80,10 +80,9 @@
     },
     "alibaba/qwen3.5-plus": {
       "name": "Qwen3.5 Plus",
-      "family": "qwen",
+      "family": "qwen-plus",
       "released": "2026-02-16",
       "updated": "2026-02-16",
-      "knowledge": "2025-04",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -115,7 +114,7 @@
     },
     "deepseek/deepseek-r1-0528": {
       "name": "DeepSeek R1 0528",
-      "family": "deepseek-thinking",
+      "family": "deepseek-r",
       "released": "2025-05-28",
       "updated": "2025-05-28",
       "knowledge": "2024-07",
@@ -308,7 +307,7 @@
     },
     "minimax/minimax-m2.1": {
       "name": "MiniMax M2.1",
-      "family": "minimax",
+      "family": "minimax-m",
       "released": "2025-12-23",
       "updated": "2025-12-23",
       "open_weights": true,
@@ -342,7 +341,7 @@
     },
     "minimax/minimax-m2.5": {
       "name": "MiniMax M2.5",
-      "family": "minimax",
+      "family": "minimax-m",
       "released": "2026-02-12",
       "updated": "2026-02-12",
       "open_weights": true,
@@ -442,7 +441,7 @@
     },
     "moonshotai/kimi-k2-thinking": {
       "name": "Kimi K2 Thinking",
-      "family": "kimi-thinking",
+      "family": "kimi",
       "released": "2025-11-06",
       "updated": "2025-11-06",
       "knowledge": "2024-08",
@@ -477,7 +476,7 @@
     },
     "moonshotai/kimi-k2.5": {
       "name": "Kimi K2.5",
-      "family": "kimi-k2",
+      "family": "kimi",
       "released": "2026-01-27",
       "updated": "2026-01-27",
       "knowledge": "2026-01",
@@ -511,39 +510,6 @@
         "output": 2.25,
         "cache_read": 0.07
       }
-    },
-    "xiaomi/mimo-v2-flash": {
-      "name": "MiMo V2 Flash",
-      "family": "mimo",
-      "released": "2025-12-16",
-      "updated": "2026-02-04",
-      "knowledge": "2024-12-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 32000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "XiaomiMiMo/MiMo-V2-Flash",
-        "name": "MiMo V2 Flash"
-      },
-      "price": {
-        "input": 0.1,
-        "output": 0.3
-      },
-      "status": "deprecated"
     },
     "zhipuai/glm-4.6": {
       "name": "GLM 4.6",

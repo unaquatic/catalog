@@ -3,9 +3,39 @@
     "id": "perplexity/pplx-decider-flash-v1.2",
     "lab": "perplexity",
     "name": "PPLX Decider Flash V1.2",
+    "family": "pplx-decider-flash",
     "type": "decision",
     "released": "2026-10-16",
     "updated": "2026-10-16",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 0
+    },
+    "providers": [
+      "vercel"
+    ]
+  },
+  "perplexity/pplx-decider-flash-v1.3": {
+    "id": "perplexity/pplx-decider-flash-v1.3",
+    "lab": "perplexity",
+    "name": "PPLX Decider Flash V1.3",
+    "family": "pplx-decider-flash",
+    "type": "decision",
+    "released": "2026-11-12",
+    "updated": "2026-11-12",
     "open_weights": false,
     "reasoning": false,
     "capabilities": {
@@ -31,9 +61,39 @@
     "id": "perplexity/pplx-decider-v1.2",
     "lab": "perplexity",
     "name": "PPLX Decider V1.2",
+    "family": "pplx-decider",
     "type": "decision",
     "released": "2026-10-16",
     "updated": "2026-10-16",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 0
+    },
+    "providers": [
+      "vercel"
+    ]
+  },
+  "perplexity/pplx-decider-v1.3": {
+    "id": "perplexity/pplx-decider-v1.3",
+    "lab": "perplexity",
+    "name": "PPLX Decider V1.3",
+    "family": "pplx-decider",
+    "type": "decision",
+    "released": "2026-11-12",
+    "updated": "2026-11-12",
     "open_weights": false,
     "reasoning": false,
     "capabilities": {
@@ -59,7 +119,7 @@
     "id": "perplexity/pplx-embed-v1-0.6b",
     "lab": "perplexity",
     "name": "PPLX Embed V1 0.6B",
-    "family": "v0",
+    "family": "pplx-embed",
     "type": "embedding",
     "released": "2026-02-26",
     "updated": "2026-02-26",
@@ -88,6 +148,7 @@
     "id": "perplexity/pplx-embed-v1-4b",
     "lab": "perplexity",
     "name": "PPLX Embed V1 4B",
+    "family": "pplx-embed",
     "type": "embedding",
     "released": "2026-02-26",
     "updated": "2026-02-26",
@@ -117,7 +178,7 @@
     "lab": "perplexity",
     "name": "Sonar",
     "family": "sonar",
-    "released": "2024-01-01",
+    "released": "2025-01-21",
     "updated": "2025-09-01",
     "knowledge": "2025-09-01",
     "open_weights": false,
@@ -155,7 +216,7 @@
     "id": "perplexity/sonar-deep-research",
     "lab": "perplexity",
     "name": "Sonar Deep Research",
-    "family": "sonar",
+    "family": "sonar-deep-research",
     "released": "2025-02-01",
     "updated": "2025-09-01",
     "knowledge": "2025-01",
@@ -190,7 +251,7 @@
     "lab": "perplexity",
     "name": "Sonar Pro",
     "family": "sonar-pro",
-    "released": "2024-01-01",
+    "released": "2025-01-21",
     "updated": "2025-09-01",
     "knowledge": "2025-09-01",
     "open_weights": false,
@@ -286,7 +347,7 @@
     "id": "perplexity/sonar-reasoning-pro",
     "lab": "perplexity",
     "name": "Sonar Reasoning Pro",
-    "family": "sonar-reasoning",
+    "family": "sonar-reasoning-pro",
     "released": "2024-01-01",
     "updated": "2025-09-01",
     "knowledge": "2025-09-01",

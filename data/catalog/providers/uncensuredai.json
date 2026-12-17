@@ -1,0 +1,143 @@
+{
+  "id": "uncensuredai",
+  "name": "UncensuredAI",
+  "kind": "gateway",
+  "type": "community",
+  "endpoint": {
+    "format": "openai-chat",
+    "api": "https://uncensuredai.com/v1",
+    "auth": {
+      "scheme": "bearer"
+    },
+    "env": [
+      "UNCENSURED_API_KEY"
+    ]
+  },
+  "doc": "https://uncensuredai.com/en/api/reference",
+  "models": {
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "family": "deepseek-flash",
+      "released": "2026-10-17",
+      "updated": "2026-10-17",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-v4.1-flash-abliterated",
+        "name": "DeepSeek V4.1 Flash Abliterated"
+      },
+      "price": {
+        "input": 0.27,
+        "output": 0.95,
+        "cache_read": 0.06,
+        "cache_write": 0.27
+      }
+    },
+    "zhipuai/glm-5.3": {
+      "name": "GLM 5.3",
+      "family": "glm",
+      "released": "2026-08-14",
+      "updated": "2026-08-14",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm-5.3-abliterated",
+        "name": "GLM 5.3 Abliterated"
+      },
+      "price": {
+        "input": 0.39,
+        "output": 1.32,
+        "cache_read": 0.15,
+        "cache_write": 0.39
+      }
+    },
+    "zhipuai/glm-5.3-flash": {
+      "name": "GLM 5.3 Flash",
+      "family": "glm-flash",
+      "released": "2026-08-26",
+      "updated": "2026-08-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "glm-5.3-flash-abliterated",
+        "name": "GLM 5.3 Flash Abliterated"
+      },
+      "price": {
+        "input": 0.22,
+        "output": 0.8,
+        "cache_read": 0.08,
+        "cache_write": 0.22
+      }
+    }
+  }
+}

@@ -3,6 +3,7 @@
     "id": "swiss-ai/apertus-70b",
     "lab": "swiss-ai",
     "name": "Apertus 70B",
+    "family": "apertus",
     "released": "2025-09-02",
     "updated": "2025-09-02",
     "knowledge": "2025-09",
@@ -46,6 +47,7 @@
     "id": "swiss-ai/apertus-8b",
     "lab": "swiss-ai",
     "name": "Apertus 8B",
+    "family": "apertus",
     "released": "2025-09-02",
     "updated": "2025-09-02",
     "knowledge": "2025-09",
@@ -88,10 +90,12 @@
     "id": "swiss-ai/apertus-v1.5-70b",
     "lab": "swiss-ai",
     "name": "Apertus V1.5 70B",
+    "family": "apertus",
     "released": "2026-07-24",
-    "updated": "2026-08-01",
+    "updated": "2026-07-24",
     "open_weights": true,
-    "reasoning": false,
+    "license": "Apache-2.0",
+    "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
@@ -106,12 +110,67 @@
       ]
     },
     "limit": {
-      "context": 100000,
-      "input": 100000,
+      "context": 262144,
       "output": 8192
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/swiss-ai/Apertus-v1.5-70B"
+      }
+    ],
     "providers": [
+      "inference-coop",
       "infomaniak"
+    ]
+  },
+  "swiss-ai/apertus-v1.5-8b": {
+    "id": "swiss-ai/apertus-v1.5-8b",
+    "lab": "swiss-ai",
+    "name": "Apertus V1.5 8B",
+    "family": "apertus",
+    "released": "2026-10-15",
+    "updated": "2026-10-15",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 0
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/swiss-ai/Apertus-v1.5-8B"
+      }
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://arxiv.org/abs/2610.15542",
+        "type": "paper"
+      },
+      {
+        "label": "Release notes",
+        "url": "https://huggingface.co/blog/swiss-ai/apertus-v15-release-notes",
+        "type": "blog"
+      }
+    ],
+    "providers": [
+      "stepping-stone"
     ]
   }
 }
