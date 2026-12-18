@@ -103,7 +103,6 @@
       }
     ],
     "providers": [
-      "nano-gpt",
       "trustedtokens"
     ]
   },
@@ -233,7 +232,6 @@
     },
     "providers": [
       "302ai",
-      "abacus",
       "anyapi",
       "auriko",
       "cortecs",
@@ -557,7 +555,6 @@
     },
     "providers": [
       "302ai",
-      "abacus",
       "anyapi",
       "auriko",
       "cortecs",
@@ -1606,6 +1603,7 @@
     },
     "providers": [
       "302ai",
+      "abacus",
       "aigrow",
       "aimlapi",
       "aixy",
@@ -1720,7 +1718,7 @@
     "released": "2026-09-15",
     "updated": "2026-09-15",
     "open_weights": false,
-    "reasoning": false,
+    "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
@@ -1751,7 +1749,7 @@
     "released": "2026-09-15",
     "updated": "2026-09-15",
     "open_weights": false,
-    "reasoning": false,
+    "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
@@ -1869,12 +1867,14 @@
       "output": 65536
     },
     "providers": [
+      "abacus",
       "aixy",
       "concentrate",
       "cortecs",
       "crossmodel",
       "databricks",
       "edenai",
+      "ezkielyna",
       "github-copilot",
       "google",
       "google-vertex",
@@ -1928,6 +1928,7 @@
       "output": 65536
     },
     "providers": [
+      "abacus",
       "aigrow",
       "aixy",
       "concentrate",
@@ -1935,6 +1936,7 @@
       "crossmodel",
       "databricks",
       "edenai",
+      "ezkielyna",
       "github-copilot",
       "google",
       "google-vertex",
@@ -1989,6 +1991,7 @@
       "output": 65536
     },
     "providers": [
+      "abacus",
       "aigrow",
       "aixy",
       "concentrate",
@@ -2902,96 +2905,6 @@
       "siliconflow"
     ]
   },
-  "google/gemma-4-12b-it-semancer": {
-    "id": "google/gemma-4-12b-it-semancer",
-    "lab": "google",
-    "name": "Gemma 4 12B IT Semancer",
-    "family": "gemma",
-    "released": "2026-09-09",
-    "updated": "2026-09-09",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 131072,
-      "input": 131072,
-      "output": 32768
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
-  "google/gemma-4-12b-it-starry-ocean": {
-    "id": "google/gemma-4-12b-it-starry-ocean",
-    "lab": "google",
-    "name": "Gemma 4 12B IT Starry Ocean",
-    "family": "gemma",
-    "released": "2026-10-15",
-    "updated": "2026-10-15",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 131072,
-      "input": 131072,
-      "output": 131072
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
-  "google/gemma-4-12b-it-station-keeper": {
-    "id": "google/gemma-4-12b-it-station-keeper",
-    "lab": "google",
-    "name": "Gemma 4 12B IT Station Keeper",
-    "family": "gemma",
-    "released": "2026-09-09",
-    "updated": "2026-09-09",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 131072,
-      "input": 131072,
-      "output": 32768
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
   "google/gemma-4-26b-a4b-it": {
     "id": "google/gemma-4-26b-a4b-it",
     "lab": "google",
@@ -3051,6 +2964,7 @@
       "ovhcloud",
       "powerspring",
       "requesty",
+      "saygm",
       "scaleway",
       "siliconflow",
       "trustedtokens",
@@ -4275,35 +4189,6 @@
       "context": 262144,
       "input": 262144,
       "output": 262144
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
-  "google/gemma-4-31b-splituntied": {
-    "id": "google/gemma-4-31b-splituntied",
-    "lab": "google",
-    "name": "Gemma 4 31B Splituntied",
-    "family": "gemma",
-    "released": "2026-09-17",
-    "updated": "2026-09-17",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "input": 32768,
-      "output": 32768
     },
     "providers": [
       "nano-gpt"

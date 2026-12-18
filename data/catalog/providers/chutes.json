@@ -49,9 +49,9 @@
         "name": "Qwen3.5 27B TEE"
       },
       "price": {
-        "input": 0.18,
-        "output": 1.5,
-        "cache_read": 0.045
+        "input": 0.225,
+        "output": 1.88,
+        "cache_read": 0.05625
       }
     },
     "alibaba/qwen3.6-27b": {
@@ -85,9 +85,9 @@
         "name": "Qwen3.6 27B TEE"
       },
       "price": {
-        "input": 0.249,
-        "output": 2.43,
-        "cache_read": 0.09462
+        "input": 0.31,
+        "output": 3.04,
+        "cache_read": 0.1178
       }
     },
     "alibaba/qwen3.8-2.4t-a95b": {
@@ -152,9 +152,9 @@
         "name": "Qwen3.8 27B TEE"
       },
       "price": {
-        "input": 0.06,
-        "output": 1.25,
-        "cache_read": 0.01632
+        "input": 0.075,
+        "output": 1.56,
+        "cache_read": 0.0204
       },
       "aliases": [
         "orcarouter/Qwen3.8-27B-Uncensored-TEE"
@@ -232,9 +232,9 @@
         "name": "Qwen4 35B A3B TEE"
       },
       "price": {
-        "input": 0.029,
-        "output": 0.175,
-        "cache_read": 0.00145
+        "input": 0.036,
+        "output": 0.22,
+        "cache_read": 0.0018
       }
     },
     "alibaba/qwen4-max": {
@@ -388,10 +388,7 @@
         "input": 0.3,
         "output": 1.2,
         "cache_read": 0.03
-      },
-      "aliases": [
-        "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE"
-      ]
+      }
     },
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek V4.1 Flash 1214",
@@ -434,7 +431,10 @@
         "input": 0.35,
         "output": 1.4,
         "cache_read": 0.049
-      }
+      },
+      "aliases": [
+        "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE"
+      ]
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Gemma 4 26B A4B IT",
@@ -467,9 +467,9 @@
         "name": "Gemma 4 26B A4B IT TEE"
       },
       "price": {
-        "input": 0.032,
-        "output": 0.117,
-        "cache_read": 0.00864
+        "input": 0.04,
+        "output": 0.146,
+        "cache_read": 0.0108
       }
     },
     "google/gemma-4-31b-it": {
@@ -624,9 +624,9 @@
         "name": "Inkling 2 Mini TEE"
       },
       "price": {
-        "input": 0.0241,
-        "output": 0.0965,
-        "cache_read": 0.0113993
+        "input": 0.06,
+        "output": 0.24,
+        "cache_read": 0.02838
       }
     },
     "zhipuai/glm-5.1": {

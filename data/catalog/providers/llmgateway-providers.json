@@ -2787,7 +2787,6 @@
         "baidu/deepseek-v4-pro",
         "bytedance/deepseek-v4-pro",
         "deepinfra/deepseek-v4-pro",
-        "runware/deepseek-v4-pro",
         "tencent/deepseek-v4-pro"
       ]
     },
@@ -2882,7 +2881,6 @@
         "morph/deepseek-v4.1-flash",
         "novita/deepseek-v4.1-flash",
         "reka-ai/deepseek-v4.1-flash",
-        "runware/deepseek-v4.1-flash",
         "scx-ai-gp/deepseek-v4.1-flash",
         "tencent/deepseek-v4.1-flash",
         "together-ai/deepseek-v4.1-flash"
@@ -2962,7 +2960,6 @@
         "novita/deepseek-v4.1-flash-1017",
         "reka-ai/deepseek-v4.1-flash-1017",
         "runware/deepseek-v4.1-flash-1017",
-        "sciforium/deepseek-v4.1-flash-1017",
         "scx-ai-gp/deepseek-v4.1-flash-1017",
         "tencent/deepseek-v4.1-flash-1017",
         "together-ai/deepseek-v4.1-flash-1017",
@@ -3018,8 +3015,45 @@
         "deepinfra/deepseek-v4.1-flash-1214",
         "flexai/deepseek-v4.1-flash-1214",
         "inference.net/deepseek-v4.1-flash-1214",
+        "reka-ai/deepseek-v4.1-flash-1214",
+        "runware/deepseek-v4.1-flash-1214",
+        "scx-ai-gp/deepseek-v4.1-flash-1214",
         "together-ai/deepseek-v4.1-flash-1214"
       ]
+    },
+    "deepseek/deepseek-v4.1-flash-1214-abliterated": {
+      "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "family": "deepseek",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "reasoning": {},
+      "provider_options": {
+        "id": "morph/deepseek-v4.1-flash-1214-abliterated",
+        "name": "DeepSeek V4.1 Flash 1214 Abliterated (morph)"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.03
+      }
     },
     "deepseek/deepseek-v4.1-flash-abliterated": {
       "name": "DeepSeek V4.1 Flash Abliterated",
@@ -3144,6 +3178,8 @@
         "deepinfra/deepseek-v4.1-flash-latest",
         "flexai/deepseek-v4.1-flash-latest",
         "inference.net/deepseek-v4.1-flash-latest",
+        "runware/deepseek-v4.1-flash-latest",
+        "scx-ai-gp/deepseek-v4.1-flash-latest",
         "together-ai/deepseek-v4.1-flash-latest"
       ]
     },
@@ -4941,6 +4977,86 @@
         "output": 0.15
       }
     },
+    "mistral/mistral-5-flash": {
+      "name": "Mistral 5 Flash",
+      "family": "mistral-flash",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "mistral/mistral-5-flash",
+        "name": "Mistral 5 Flash (Mistral AI)"
+      },
+      "price": {
+        "input": 0.21,
+        "output": 0.6,
+        "cache_read": 0.025
+      }
+    },
+    "mistral/mistral-5-nano": {
+      "name": "Mistral 5 Nano",
+      "family": "mistral-nano",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "mistral/mistral-5-nano",
+        "name": "Mistral 5 Nano (Mistral AI)"
+      },
+      "price": {
+        "input": 0.105,
+        "output": 0.3,
+        "cache_read": 0.0125
+      }
+    },
     "mistral/mistral-large-2512": {
       "name": "Mistral Large 2512",
       "family": "mistral-large",
@@ -5080,6 +5196,38 @@
       "price": {
         "input": 1.5,
         "output": 7.5
+      }
+    },
+    "mistral/mistral-nemo": {
+      "name": "Mistral Nemo",
+      "family": "mistral-nemo",
+      "released": "2024-07-18",
+      "updated": "2024-07-18",
+      "knowledge": "2024-07",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 131072
+      },
+      "provider_options": {
+        "id": "deepinfra/mistral-nemo",
+        "name": "Mistral Nemo (DeepInfra)"
+      },
+      "price": {
+        "input": 0.029,
+        "output": 0.03
       }
     },
     "mistral/mistral-small-2506": {
@@ -5540,7 +5688,6 @@
         "moonshot/kimi-k3",
         "novita/kimi-k3",
         "runpod/kimi-k3",
-        "runware/kimi-k3",
         "scx-ai-gp/kimi-k3",
         "tencent/kimi-k3",
         "together-ai/kimi-k3"
@@ -7716,6 +7863,51 @@
         "cache_read": 0.04
       }
     },
+    "rekaai/deepseek-v4.1-flash-latest": {
+      "name": "DeepSeek V4.1 Flash Latest",
+      "family": "deepseek",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "reka-ai/deepseek-v4.1-flash-latest",
+        "name": "DeepSeek V4.1 Flash Latest (reka-ai)"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.003
+      }
+    },
     "rekaai/reka-edge-2603": {
       "name": "Reka Edge 2603",
       "family": "reka",
@@ -8614,10 +8806,7 @@
         "input": 2,
         "output": 6,
         "cache_read": 0.3
-      },
-      "aliases": [
-        "atlascloud/grok-4-5"
-      ]
+      }
     },
     "xai/grok-4.6": {
       "name": "Grok 4.6",

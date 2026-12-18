@@ -2759,9 +2759,43 @@
         "name": "DeepSeek V4.1 Flash 1214"
       },
       "price": {
-        "input": 0.15,
-        "output": 0.6,
-        "cache_read": 0.003
+        "input": 0.1,
+        "output": 0.4,
+        "cache_read": 0.0025
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214-abliterated": {
+      "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "family": "deepseek",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {},
+      "provider_options": {
+        "id": "deepseek-v4.1-flash-1214-abliterated",
+        "name": "DeepSeek V4.1 Flash 1214 Abliterated"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.03
       }
     },
     "deepseek/deepseek-v4.1-flash-abliterated": {
@@ -2881,9 +2915,9 @@
         "name": "deepseek-v4.1-flash-latest"
       },
       "price": {
-        "input": 0.15,
-        "output": 0.6,
-        "cache_read": 0.003
+        "input": 0.1,
+        "output": 0.4,
+        "cache_read": 0.0025
       }
     },
     "deepseek/deepseek-v4.1-flash-uncensored": {
@@ -4647,6 +4681,84 @@
         "output": 0.15
       }
     },
+    "mistral/mistral-5-flash": {
+      "name": "Mistral 5 Flash",
+      "family": "mistral-flash",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "mistral-5-flash",
+        "name": "Mistral 5 Flash"
+      },
+      "price": {
+        "input": 0.21,
+        "output": 0.6,
+        "cache_read": 0.025
+      }
+    },
+    "mistral/mistral-5-nano": {
+      "name": "Mistral 5 Nano",
+      "family": "mistral-nano",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "mistral-5-nano",
+        "name": "Mistral 5 Nano"
+      },
+      "price": {
+        "input": 0.105,
+        "output": 0.3,
+        "cache_read": 0.0125
+      }
+    },
     "mistral/mistral-large-2512": {
       "name": "Mistral Large 2512",
       "family": "mistral-large",
@@ -4783,6 +4895,37 @@
       "price": {
         "input": 1.5,
         "output": 7.5
+      }
+    },
+    "mistral/mistral-nemo": {
+      "name": "Mistral Nemo",
+      "family": "mistral-nemo",
+      "released": "2024-07-18",
+      "updated": "2024-07-18",
+      "knowledge": "2024-07",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 128000
+      },
+      "provider_options": {
+        "id": "mistral-nemo",
+        "name": "Mistral Nemo"
+      },
+      "price": {
+        "input": 0.029,
+        "output": 0.03
       }
     },
     "mistral/mistral-small-2506": {

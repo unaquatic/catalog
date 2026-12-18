@@ -15,6 +15,132 @@
   },
   "doc": "https://ezkielyna.store/models",
   "models": {
+    "alibaba/qwen3.7-plus": {
+      "name": "Qwen3.7 Plus",
+      "family": "qwen-plus",
+      "released": "2026-06-02",
+      "updated": "2026-06-02",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "budget": {}
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "qwen3.7-plus",
+        "name": "Qwen3.7 Plus"
+      },
+      "price": {
+        "input": 0.263752,
+        "output": 1.31111,
+        "cache_read": 0.0659379
+      }
+    },
+    "alibaba/qwen4-max": {
+      "name": "Qwen4 Max",
+      "family": "qwen-max",
+      "released": "2026-11-16",
+      "updated": "2026-11-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "qwen4-max",
+        "name": "Qwen4 Max"
+      },
+      "price": {
+        "input": 3.62,
+        "output": 10.86,
+        "cache_read": 0.181
+      }
+    },
+    "cohere/command-a-plus-05-2026": {
+      "name": "Command A Plus 05 2026",
+      "family": "command-a-plus",
+      "released": "2026-05-20",
+      "updated": "2026-06-09",
+      "knowledge": "2025-04-01",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 128000,
+        "output": 64000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "budget": {}
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "command-a-plus",
+        "name": "Command A Plus"
+      },
+      "price": {
+        "input": 0.543,
+        "output": 2.715,
+        "cache_read": 0.2715
+      }
+    },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek V4 Pro",
       "family": "deepseek-pro",
@@ -55,9 +181,9 @@
         "name": "DeepSeek V4 Pro"
       },
       "price": {
-        "input": 0.66,
-        "output": 1.976,
-        "cache_read": 0.02186
+        "input": 2.23429,
+        "output": 6.70286,
+        "cache_read": 0.0744755
       }
     },
     "deepseek/deepseek-v4.1-flash": {
@@ -101,9 +227,140 @@
         "name": "DeepSeek V4.1 Flash"
       },
       "price": {
-        "input": 0.04,
-        "output": 0.16,
-        "cache_read": 0.0054
+        "input": 0.0233945,
+        "output": 0.20888,
+        "cache_read": 0.00315826
+      }
+    },
+    "google/gemini-4-carbon": {
+      "name": "Gemini 4 Carbon",
+      "family": "gemini",
+      "released": "2026-11-10",
+      "updated": "2026-11-10",
+      "knowledge": "2026-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 32768
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "provider_options": {
+        "id": "gemini-4-carbon",
+        "name": "Gemini 4 Carbon"
+      },
+      "price": {
+        "input": 0.6,
+        "output": 3,
+        "cache_read": 0.03
+      }
+    },
+    "google/gemini-4-hydrogen": {
+      "name": "Gemini 4 Hydrogen",
+      "family": "gemini",
+      "released": "2026-11-12",
+      "updated": "2026-11-12",
+      "knowledge": "2026-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "gemini-4-hydrogen",
+        "name": "Gemini 4 Hydrogen"
+      },
+      "price": {
+        "input": 0.45,
+        "output": 2.25,
+        "cache_read": 0.0225
+      }
+    },
+    "nvidia/nemotron-3-ultra-550b-a55b": {
+      "name": "Nemotron 3 Ultra 550B A55B",
+      "family": "nemotron-ultra",
+      "released": "2026-06-04",
+      "updated": "2026-06-04",
+      "knowledge": "2025-09",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "medium",
+          "high"
+        ],
+        "budget": {}
+      },
+      "provider_options": {
+        "id": "nvidia-nemotron-3-ultra-550b-a55b",
+        "name": "Nemotron 3 Ultra 550B A55B"
+      },
+      "price": {
+        "input": 1.13125,
+        "output": 5.65625,
+        "cache_read": 0.339375
       }
     },
     "stepfun/step-5-preview": {
@@ -146,9 +403,55 @@
         "name": "Step 5 Preview"
       },
       "price": {
-        "input": 0.4579,
-        "output": 1.236,
-        "cache_read": 0.04579
+        "input": 0.457857,
+        "output": 1.23621,
+        "cache_read": 0.0457857
+      }
+    },
+    "thinkingmachines/inkling-2-small": {
+      "name": "Inkling 2 Small",
+      "family": "inkling-small",
+      "released": "2026-11-05",
+      "updated": "2026-11-12",
+      "knowledge": "2026-09",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 524288,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "inkling-2-small",
+        "name": "Inkling 2 Small"
+      },
+      "price": {
+        "input": 0.724,
+        "output": 2.41331,
+        "cache_read": 0.0724
       }
     },
     "zhipuai/glm-5.3": {
@@ -188,9 +491,9 @@
         "name": "GLM-5.3"
       },
       "price": {
-        "input": 0.2244,
-        "output": 0.7013,
-        "cache_read": 0.04208
+        "input": 0.376539,
+        "output": 1.31789,
+        "cache_read": 0.0941349
       }
     },
     "zhipuai/glm-5.3-flash": {

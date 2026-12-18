@@ -318,10 +318,7 @@
         "input": 2,
         "output": 6,
         "cache_read": 0.2
-      },
-      "aliases": [
-        "qwen3.8-2.4T-A95B@eu"
-      ]
+      }
     },
     "alibaba/qwen3.8-flash": {
       "name": "Qwen3.8 Flash",
@@ -1563,10 +1560,7 @@
         "input": 1.32,
         "output": 3.96,
         "cache_read": 0.044
-      },
-      "aliases": [
-        "deepseek-v4-pro@eu"
-      ]
+      }
     },
     "deepseek/deepseek-v4-pro-0813": {
       "name": "DeepSeek V4 Pro 0813",
@@ -1608,10 +1602,7 @@
         "input": 1.32,
         "output": 3.96,
         "cache_read": 0.044
-      },
-      "aliases": [
-        "deepseek-v4-pro-0813@eu"
-      ]
+      }
     },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek V4.1 Flash",
@@ -2828,7 +2819,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 1048576
+        "output": 524288
       },
       "reasoning": {
         "mandatory": false,
@@ -2845,13 +2836,11 @@
         "name": "MiniMax-M3.1-Flash"
       },
       "price": {
-        "input": 0.3,
-        "output": 1.2,
-        "cache_read": 0.07
-      },
-      "aliases": [
-        "minimax-m3.1-flash@eu"
-      ]
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.015,
+        "cache_write": 0.15
+      }
     },
     "mistral/devstral-latest": {
       "name": "Devstral Latest",

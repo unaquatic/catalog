@@ -1431,9 +1431,9 @@
         "name": "Qwen3.5 27B"
       },
       "price": {
-        "input": 0.18,
-        "output": 1.5,
-        "cache_read": 0.045
+        "input": 0.225,
+        "output": 1.88,
+        "cache_read": 0.05625
       },
       "variants": {
         "thinking": {
@@ -1444,9 +1444,9 @@
             "name": "Qwen3.5 27B Thinking"
           },
           "price": {
-            "input": 0.18,
-            "output": 1.5,
-            "cache_read": 0.045
+            "input": 0.225,
+            "output": 1.88,
+            "cache_read": 0.05625
           }
         }
       }
@@ -1896,39 +1896,6 @@
         "cache_write": 0.24
       }
     },
-    "alibaba/qwen3.6-max-preview": {
-      "name": "Qwen3.6 Max Preview",
-      "family": "qwen-max",
-      "released": "2026-04-20",
-      "updated": "2026-04-20",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 245760,
-        "input": 245760,
-        "output": 65536
-      },
-      "provider_options": {
-        "id": "qwen/qwen3.6-max-preview",
-        "name": "Qwen3.6 Max Preview"
-      },
-      "price": {
-        "input": 1.04,
-        "output": 6.24,
-        "cache_read": 0.52
-      }
-    },
     "alibaba/qwen3.6-plus": {
       "name": "Qwen3.6 Plus",
       "family": "qwen-plus",
@@ -2262,40 +2229,6 @@
         "cache_read": 0.05
       }
     },
-    "alibaba/qwen3.8-27b-darkidol": {
-      "name": "Qwen3.8 27B DarkIdol",
-      "family": "qwen",
-      "released": "2026-10-05",
-      "updated": "2026-10-05",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 32768
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "qwen/qwen3.8-27b-darkidol",
-        "name": "Qwen 3.8 27B DarkIdol"
-      },
-      "price": {
-        "input": 0.1,
-        "output": 0.6,
-        "cache_read": 0.05
-      }
-    },
     "alibaba/qwen3.8-27b-fable": {
       "name": "Qwen3.8 27B Fable",
       "family": "qwen",
@@ -2425,40 +2358,6 @@
       "provider_options": {
         "id": "qwen/qwen3.8-27b-kiwen",
         "name": "Qwen 3.8 27B Kiwen"
-      },
-      "price": {
-        "input": 0.1,
-        "output": 0.6,
-        "cache_read": 0.05
-      }
-    },
-    "alibaba/qwen3.8-27b-novelist": {
-      "name": "Qwen3.8 27B Novelist",
-      "family": "qwen",
-      "released": "2026-10-05",
-      "updated": "2026-10-05",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 32768
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "qwen/qwen3.8-27b-novelist",
-        "name": "Qwen 3.8 27B Novelist"
       },
       "price": {
         "input": 0.1,
@@ -4364,23 +4263,22 @@
       "updated": "2026-02-14",
       "open_weights": false,
       "capabilities": {
-        "tools": true,
+        "tools": false,
         "attachments": true,
         "structured_output": false,
         "temperature": true,
         "input": [
           "text",
-          "image",
-          "video"
+          "image"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 131072
+        "context": 62000,
+        "input": 62000,
+        "output": 32000
       },
       "reasoning": {
         "mandatory": false,
@@ -5961,6 +5859,7 @@
       "aliases": [
         "dealignai/deepseek-v4.1-flash-1214-uncensored",
         "dealignai/deepseek-v4.1-flash-1214-uncensored:thinking",
+        "heabsy/deepseek-v4.1-flash-1214-uncensored",
         "openuncensored/deepseek-v4.1-flash-1214-uncensored",
         "openuncensored/deepseek-v4.1-flash-1214-uncensored:thinking"
       ]
@@ -6140,47 +6039,6 @@
         "input": 3,
         "output": 15,
         "cache_read": 0.3
-      }
-    },
-    "google/diffusiongemma-26b-a4b-it": {
-      "name": "DiffusionGemma 26B A4B IT",
-      "family": "gemma-diffusion",
-      "released": "2026-06-09",
-      "updated": "2026-07-15",
-      "knowledge": "2025-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 32768
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "xhigh"
-        ]
-      },
-      "provider_options": {
-        "id": "google/diffusiongemma",
-        "name": "DiffusionGemma"
-      },
-      "price": {
-        "input": 0.05,
-        "output": 0.15,
-        "cache_read": 0.025
       }
     },
     "google/gemini-2.5-flash-lite": {
@@ -6909,6 +6767,8 @@
         "input": [
           "text",
           "image",
+          "video",
+          "audio",
           "pdf"
         ],
         "output": [
@@ -6922,10 +6782,10 @@
       },
       "reasoning": {
         "efforts": [
-          "minimal",
           "low",
           "medium",
-          "high"
+          "high",
+          "xhigh"
         ]
       },
       "provider_options": {
@@ -6933,8 +6793,8 @@
         "name": "Gemini Flash Latest"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
+        "input": 1.5,
+        "output": 7.5,
         "cache_read": 0.075,
         "cache_write": 0.041667
       }
@@ -7060,8 +6920,8 @@
         "name": "Gemini Pro Latest"
       },
       "price": {
-        "input": 2,
-        "output": 12,
+        "input": 4,
+        "output": 20,
         "cache_read": 0.2,
         "cache_write": 0.375
       }
@@ -7179,133 +7039,24 @@
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "structured_output": true,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 131072,
-        "input": 131072,
-        "output": 32768
+        "context": 32768,
+        "input": 32768,
+        "output": 29491
       },
       "provider_options": {
         "id": "gemma-4-12b-it",
         "name": "Gemma 4 12B Instruct"
-      },
-      "price": {
-        "input": 0.05,
-        "output": 0.25,
-        "cache_read": 0.025
-      }
-    },
-    "google/gemma-4-12b-it-semancer": {
-      "name": "Gemma 4 12B IT Semancer",
-      "family": "gemma",
-      "released": "2026-09-09",
-      "updated": "2026-09-09",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "input": 131072,
-        "output": 32768
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "gemma-4-12b-it-semancer",
-        "name": "Gemma 4 12B Semancer"
-      },
-      "price": {
-        "input": 0.05,
-        "output": 0.25,
-        "cache_read": 0.025
-      }
-    },
-    "google/gemma-4-12b-it-starry-ocean": {
-      "name": "Gemma 4 12B IT Starry Ocean",
-      "family": "gemma",
-      "released": "2026-10-15",
-      "updated": "2026-10-15",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "input": 131072,
-        "output": 131072
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gemma-4-12b-it-starry-ocean",
-        "name": "Gemma 4 12B Starry Ocean"
-      },
-      "price": {
-        "input": 0.05,
-        "output": 0.25,
-        "cache_read": 0.025
-      }
-    },
-    "google/gemma-4-12b-it-station-keeper": {
-      "name": "Gemma 4 12B IT Station Keeper",
-      "family": "gemma",
-      "released": "2026-09-09",
-      "updated": "2026-09-09",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "input": 131072,
-        "output": 32768
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "gemma-4-12b-it-station-keeper",
-        "name": "Gemma 4 12B StationKeeper"
       },
       "price": {
         "input": 0.05,
@@ -7359,9 +7110,9 @@
             "name": "Gemma 4 26B A4B Thinking"
           },
           "price": {
-            "input": 0.0765,
-            "output": 0.2295,
-            "cache_read": 0.03825
+            "input": 0.07,
+            "output": 0.24,
+            "cache_read": 0.046
           }
         }
       }
@@ -8846,38 +8597,6 @@
         "cache_read": 0.153
       }
     },
-    "google/gemma-4-31b-splituntied": {
-      "name": "Gemma 4 31B Splituntied",
-      "family": "gemma",
-      "released": "2026-09-17",
-      "updated": "2026-09-17",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 32768,
-        "input": 32768,
-        "output": 32768
-      },
-      "provider_options": {
-        "id": "google/gemma4-31b-splituntied",
-        "name": "Gemma 4 31B Split-Untied"
-      },
-      "price": {
-        "input": 0.1,
-        "output": 0.3,
-        "cache_read": 0.05
-      }
-    },
     "google/gemma-4-31b-styletune": {
       "name": "Gemma 4 31B StyleTune",
       "family": "gemma",
@@ -9389,9 +9108,9 @@
         "name": "Ling 3.0 Flash VL"
       },
       "price": {
-        "input": 0.06,
-        "output": 0.18,
-        "cache_read": 0.012
+        "input": 0.08,
+        "output": 0.24,
+        "cache_read": 0.016
       }
     },
     "inclusionai/ling-3.1-flash": {
@@ -10241,6 +9960,7 @@
         "input": [
           "text",
           "image",
+          "audio",
           "pdf"
         ],
         "output": [
@@ -12236,51 +11956,9 @@
         "name": "Kimi K3.1 Pro Uncensored (Astorias)"
       },
       "price": {
-        "input": 2.6,
-        "output": 12.5,
-        "cache_read": 0.6
-      }
-    },
-    "moonshotai/kimi-k3.1-pro-uncensored-non-zdr": {
-      "name": "Kimi K3.1 Pro Uncensored Non ZDR",
-      "family": "kimi-pro",
-      "released": "2026-12-06",
-      "updated": "2026-12-06",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "input": 1048576,
-        "output": 131072
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ]
-      },
-      "provider_options": {
-        "id": "astorias/kimi-k3.1-pro-uncensored:non-zdr",
-        "name": "Kimi K3.1 Pro Uncensored (Astorias, Non-ZDR)"
-      },
-      "price": {
-        "input": 1.8,
-        "output": 12,
-        "cache_read": 0.3
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.4
       }
     },
     "moonshotai/kimi-latest": {
@@ -15089,6 +14767,45 @@
         "cache_read": 0.075
       }
     },
+    "perplexity/hydra-1-flash": {
+      "name": "Hydra 1 Flash",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 32768
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "perplexity/hydra-1-flash",
+        "name": "Hydra 1 Flash"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.5,
+        "cache_read": 0.03,
+        "cache_write": 0
+      }
+    },
     "pokee/pokee-isaac": {
       "name": "Pokee Isaac",
       "released": "2026-08-04",
@@ -15229,9 +14946,9 @@
         "name": "DaisyRose 27B"
       },
       "price": {
-        "input": 0.15,
-        "output": 1.875,
-        "cache_read": 0.0375
+        "input": 0.2,
+        "output": 2.5,
+        "cache_read": 0.05
       }
     },
     "reflection/beam-1.0-501b-a23b": {
@@ -15407,125 +15124,6 @@
         "input": 1,
         "output": 3
       }
-    },
-    "ricursiveai/ripple-65b-preview": {
-      "name": "Ripple 65B Preview",
-      "released": "2026-11-04",
-      "updated": "2026-11-04",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 16384,
-        "input": 16384,
-        "output": 16384
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "ricursiveai/ripple-65b-preview",
-        "name": "Ripple 65B Preview"
-      },
-      "price": {
-        "input": 0.2,
-        "output": 0.6,
-        "cache_read": 0.05
-      }
-    },
-    "sakana/fugu-max": {
-      "name": "Fugu Max",
-      "family": "fugu-max",
-      "released": "2026-09-11",
-      "updated": "2026-09-11",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "input": 1000000,
-        "output": 128000
-      },
-      "reasoning": {
-        "efforts": [
-          "high",
-          "xhigh",
-          "max"
-        ]
-      },
-      "provider_options": {
-        "id": "sakana/fugu-max",
-        "name": "Fugu Max"
-      },
-      "price": {
-        "input": 2,
-        "output": 6,
-        "cache_read": 0.25
-      }
-    },
-    "sakana/fugu-ultra": {
-      "name": "Fugu Ultra",
-      "family": "fugu-ultra",
-      "released": "2026-06-15",
-      "updated": "2026-06-15",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "input": 1000000,
-        "output": 16384
-      },
-      "reasoning": {
-        "efforts": [
-          "high",
-          "xhigh",
-          "max"
-        ]
-      },
-      "provider_options": {
-        "id": "sakana/fugu-ultra",
-        "name": "Fugu Ultra"
-      },
-      "price": {
-        "input": 5,
-        "output": 30,
-        "cache_read": 0.5
-      },
-      "aliases": [
-        "sakana/fugu-ultra-v1.1"
-      ]
     },
     "sao10k/l3.3-euryale-70b": {
       "name": "L3.3 Euryale 70B",

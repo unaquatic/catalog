@@ -405,7 +405,6 @@
     ],
     "providers": [
       "302ai",
-      "abacus",
       "alibaba-token-plan",
       "alibaba-token-plan-cn",
       "azure",
@@ -543,6 +542,7 @@
       "llmgateway",
       "llmgateway-providers",
       "tencent-token-plan",
+      "tencent-token-plan-intl",
       "tencent-tokenhub",
       "volcengine-coding-plan"
     ]
@@ -718,6 +718,7 @@
     ],
     "providers": [
       "302ai",
+      "abacus",
       "abliteratedllm",
       "adzuki",
       "aiand",
@@ -987,36 +988,6 @@
     "family": "kimi-pro",
     "released": "2026-12-05",
     "updated": "2026-12-05",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": true,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 1048576,
-      "input": 1048576,
-      "output": 131072
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
-  "moonshotai/kimi-k3.1-pro-uncensored-non-zdr": {
-    "id": "moonshotai/kimi-k3.1-pro-uncensored-non-zdr",
-    "lab": "moonshotai",
-    "name": "Kimi K3.1 Pro Uncensored Non ZDR",
-    "family": "kimi-pro",
-    "released": "2026-12-06",
-    "updated": "2026-12-06",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {

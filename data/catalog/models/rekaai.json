@@ -1,4 +1,34 @@
 {
+  "rekaai/deepseek-v4.1-flash-latest": {
+    "id": "rekaai/deepseek-v4.1-flash-latest",
+    "lab": "rekaai",
+    "name": "DeepSeek V4.1 Flash Latest",
+    "family": "deepseek",
+    "released": "2026-12-14",
+    "updated": "2026-12-14",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 393216
+    },
+    "providers": [
+      "llmgateway-providers"
+    ]
+  },
   "rekaai/reka-edge": {
     "id": "rekaai/reka-edge",
     "lab": "rekaai",

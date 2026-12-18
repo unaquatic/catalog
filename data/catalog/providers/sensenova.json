@@ -1,7 +1,7 @@
 {
   "id": "sensenova",
   "name": "SenseNova (China)",
-  "kind": "gateway",
+  "kind": "lab",
   "type": "community",
   "endpoint": {
     "format": "openai-chat",
@@ -229,6 +229,48 @@
         "input": 0,
         "output": 0,
         "cache_read": 0
+      }
+    },
+    "sensenova/sensenova-6.9-flash": {
+      "name": "SenseNova 6.9 Flash",
+      "family": "sensenova-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "sensenova-6.9-flash",
+        "name": "SenseNova 6.9 Flash"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.015
       }
     },
     "zhipuai/glm-5.2": {

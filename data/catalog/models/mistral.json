@@ -229,7 +229,6 @@
     "providers": [
       "anyapi",
       "cortecs",
-      "edenai",
       "greenpt",
       "inferx",
       "llmgateway",
@@ -645,7 +644,6 @@
     ],
     "providers": [
       "digitalocean",
-      "edenai",
       "infomaniak",
       "lowrouter",
       "mistral",
@@ -906,6 +904,90 @@
       }
     ],
     "providers": []
+  },
+  "mistral/mistral-5-flash": {
+    "id": "mistral/mistral-5-flash",
+    "lab": "mistral",
+    "name": "Mistral 5 Flash",
+    "family": "mistral-flash",
+    "released": "2026-12-17",
+    "updated": "2026-12-17",
+    "open_weights": true,
+    "license": "Mistral 5 Ecosystem Open-Weight License",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 262144
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+      }
+    ],
+    "providers": [
+      "edenai",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "mistral",
+      "openrouter",
+      "vercel"
+    ]
+  },
+  "mistral/mistral-5-nano": {
+    "id": "mistral/mistral-5-nano",
+    "lab": "mistral",
+    "name": "Mistral 5 Nano",
+    "family": "mistral-nano",
+    "released": "2026-12-17",
+    "updated": "2026-12-17",
+    "open_weights": true,
+    "license": "Mistral 5 Ecosystem Open-Weight License",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 262144
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      }
+    ],
+    "providers": [
+      "edenai",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "mistral",
+      "openrouter",
+      "vercel"
+    ]
   },
   "mistral/mistral-7b-instruct-v0.2": {
     "id": "mistral/mistral-7b-instruct-v0.2",
@@ -1580,10 +1662,13 @@
     "providers": [
       "aimlapi",
       "deepinfra",
+      "edenai",
       "helicone",
       "io-net",
       "kilo",
       "kitani",
+      "llmgateway",
+      "llmgateway-providers",
       "meganova",
       "nano-gpt",
       "openrouter",
