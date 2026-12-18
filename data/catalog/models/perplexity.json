@@ -1,4 +1,32 @@
 {
+  "perplexity/hydra-1-flash": {
+    "id": "perplexity/hydra-1-flash",
+    "lab": "perplexity",
+    "name": "Hydra 1 Flash",
+    "released": "2026-12-17",
+    "updated": "2026-12-17",
+    "open_weights": true,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": false,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "input": 1048576,
+      "output": 32768
+    },
+    "providers": [
+      "nano-gpt"
+    ]
+  },
   "perplexity/pplx-decider-flash-v1.2": {
     "id": "perplexity/pplx-decider-flash-v1.2",
     "lab": "perplexity",

@@ -61,6 +61,52 @@
         "cache_write": 0
       }
     },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.5,
+        "cache_read": 0.003,
+        "cache_write": 0
+      }
+    },
     "moonshotai/kimi-k2.6": {
       "name": "Kimi K2.6",
       "family": "kimi",
@@ -176,9 +222,9 @@
         "name": "GLM 5.3"
       },
       "price": {
-        "input": 0.8,
-        "output": 2.665,
-        "cache_read": 0.0974,
+        "input": 0.6,
+        "output": 3.08,
+        "cache_read": 0.11,
         "cache_write": 0
       }
     },
@@ -219,9 +265,9 @@
         "name": "GLM 5.3 Flash"
       },
       "price": {
-        "input": 0.13,
+        "input": 0.15,
         "output": 0.5,
-        "cache_read": 0.03,
+        "cache_read": 0.04,
         "cache_write": 0
       }
     }

@@ -1017,6 +1017,7 @@
       }
     ],
     "providers": [
+      "abacus",
       "adaption",
       "alibaba",
       "alibaba-cn",
@@ -1310,6 +1311,7 @@
       }
     ],
     "providers": [
+      "abacus",
       "above",
       "aiand",
       "aimlapi",
@@ -1341,6 +1343,7 @@
       "kitani",
       "llmgateway",
       "llmgateway-providers",
+      "modelscope",
       "nan",
       "nano-gpt",
       "nebius",
@@ -1526,6 +1529,7 @@
       "orcarouter",
       "pareto",
       "powerspring",
+      "regolo-ai",
       "requesty",
       "respan",
       "runcrate",
@@ -1625,6 +1629,7 @@
       }
     ],
     "providers": [
+      "abacus",
       "abliteratedllm",
       "aiand",
       "aixy",
@@ -1684,6 +1689,7 @@
       "lyceum",
       "melious",
       "mistral",
+      "modelscope",
       "modular",
       "morph",
       "munito",
@@ -1715,7 +1721,6 @@
       "synthetic",
       "teamorouter",
       "tencent-token-plan",
-      "tencent-token-plan-intl",
       "tencent-tokenhub",
       "tensorx",
       "thinkingmachines",
@@ -1894,6 +1899,7 @@
       "cloudflare-workers-ai",
       "concentrate",
       "cortecs",
+      "crusoe",
       "deepinfra",
       "deepseek",
       "edenai",
@@ -1903,6 +1909,7 @@
       "greenpt",
       "huggingface",
       "hyper",
+      "inceptron",
       "keln",
       "kenari",
       "kilo",
@@ -1915,6 +1922,7 @@
       "minimax-cn",
       "minimax-cn-coding-plan",
       "minimax-coding-plan",
+      "modelscope",
       "morph",
       "nano-gpt",
       "nearai",
@@ -1929,13 +1937,16 @@
       "privatemode-ai",
       "requesty",
       "sarvam",
+      "saygm",
       "tencent-token-plan",
+      "tencent-token-plan-intl",
       "tencent-tokenhub",
       "tensorx",
       "thinkingmachines",
       "tinfoil",
       "togetherai",
       "vercel",
+      "verda",
       "volcengine",
       "volcengine-coding-plan",
       "wandb"
@@ -1946,14 +1957,15 @@
     "lab": "deepseek",
     "name": "DeepSeek V4.1 Flash 1214 Abliterated",
     "family": "deepseek",
-    "released": "2026-12-15",
-    "updated": "2026-12-15",
+    "released": "2026-12-17",
+    "updated": "2026-12-17",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
       "structured_output": true,
+      "temperature": true,
       "input": [
         "text",
         "image"
@@ -1964,10 +1976,11 @@
     },
     "limit": {
       "context": 1048576,
-      "input": 1048576,
-      "output": 262144
+      "output": 1048576
     },
     "providers": [
+      "llmgateway",
+      "llmgateway-providers",
       "nano-gpt"
     ]
   },

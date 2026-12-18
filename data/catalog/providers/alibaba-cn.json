@@ -1861,7 +1861,7 @@
         ]
       },
       "limit": {
-        "context": 1048576,
+        "context": 1000000,
         "output": 393216
       },
       "reasoning": {
@@ -1877,14 +1877,17 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "vanchin/deepseek-v4.1-flash-1214",
-        "name": "vanchin/deepseek-v4.1-flash-1214"
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
       },
       "price": {
-        "input": 0.299373,
-        "output": 1.197492,
-        "cache_read": 0.005987
-      }
+        "input": 0.298429,
+        "output": 1.193717,
+        "cache_read": 0.005969
+      },
+      "aliases": [
+        "vanchin/deepseek-v4.1-flash-1214"
+      ]
     },
     "inclusionai/ling-3.1-flash": {
       "name": "Ling 3.1 Flash",

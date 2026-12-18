@@ -512,7 +512,7 @@
         ]
       },
       "limit": {
-        "context": 128000,
+        "context": 8192,
         "output": 4096
       },
       "provider_options": {
@@ -671,43 +671,6 @@
       "provider_options": {
         "id": "nvidia/nemotron-3.5-bolt-e4b",
         "name": "Nemotron 3.5 Bolt E4B"
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
-    "nvidia/nemotron-3.5-content-safety": {
-      "name": "Nemotron 3.5 Content Safety",
-      "family": "nemotron-safety",
-      "released": "2026-06-02",
-      "updated": "2026-06-02",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 8192
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "nvidia/nemotron-3.5-content-safety",
-        "name": "Nemotron 3.5 Content Safety"
       },
       "price": {
         "input": 0,

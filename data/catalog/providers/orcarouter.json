@@ -1711,20 +1711,6 @@
         "input": 0.22,
         "output": 0.66,
         "cache_read": 0.007
-      },
-      "variants": {
-        "free": {
-          "name": "DeepSeek V4 Flash Free",
-          "tier": "free",
-          "provider_options": {
-            "id": "deepseek/deepseek-v4-flash-free",
-            "name": "DeepSeek V4 Flash (free)"
-          },
-          "price": {
-            "input": 0,
-            "output": 0
-          }
-        }
       }
     },
     "deepseek/deepseek-v4-flash-0731": {
@@ -2040,6 +2026,20 @@
         "input": 0.15,
         "output": 0.6,
         "cache_read": 0.003
+      },
+      "variants": {
+        "free": {
+          "name": "DeepSeek V4.1 Flash 1214 Free",
+          "tier": "free",
+          "provider_options": {
+            "id": "deepseek/deepseek-v4.1-flash-1214-free",
+            "name": "DeepSeek V4.1 Flash 1214 (free)"
+          },
+          "price": {
+            "input": 0,
+            "output": 0
+          }
+        }
       }
     },
     "google/gemini-2.5-flash": {
@@ -5157,20 +5157,6 @@
         "input": 0.18,
         "output": 0.59,
         "cache_read": 0.059
-      },
-      "variants": {
-        "free": {
-          "name": "Hy3 Free",
-          "tier": "free",
-          "provider_options": {
-            "id": "tencent/hy3-free",
-            "name": "Hy3 (free)"
-          },
-          "price": {
-            "input": 0,
-            "output": 0
-          }
-        }
       }
     },
     "tencent/hy4": {

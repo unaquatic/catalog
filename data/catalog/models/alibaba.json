@@ -1362,7 +1362,6 @@
       "jiekou",
       "kilo",
       "meganova",
-      "modelscope",
       "nano-gpt",
       "openrouter",
       "poe",
@@ -1408,7 +1407,6 @@
       "edenai",
       "helicone",
       "jiekou",
-      "modelscope",
       "qiniu-ai",
       "submodel"
     ]
@@ -1499,7 +1497,6 @@
       "huggingface",
       "kilo",
       "lmstudio",
-      "modelscope",
       "nano-gpt",
       "nebius",
       "openrouter",
@@ -1513,14 +1510,14 @@
     "id": "alibaba/qwen3-30b-a3b-thinking-2507",
     "lab": "alibaba",
     "name": "Qwen3 30B A3B Thinking 2507",
-    "family": "qwen",
-    "released": "2025-07-30",
-    "updated": "2025-07-30",
-    "open_weights": true,
+    "released": "2026-02-04",
+    "updated": "2026-02-04",
+    "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": false,
+      "structured_output": true,
       "temperature": true,
       "input": [
         "text"
@@ -1530,11 +1527,10 @@
       ]
     },
     "limit": {
-      "context": 262144,
-      "output": 32768
+      "context": 126000,
+      "output": 32000
     },
     "providers": [
-      "modelscope",
       "qiniu-ai"
     ]
   },
@@ -1692,7 +1688,6 @@
       "huggingface",
       "kilo",
       "lmstudio",
-      "modelscope",
       "nano-gpt",
       "openrouter",
       "pendra",
@@ -2778,6 +2773,7 @@
       "llmgateway",
       "llmgateway-providers",
       "mixlayer",
+      "modelscope",
       "nano-gpt",
       "neon",
       "novita-ai",
@@ -2834,12 +2830,14 @@
       "llmgateway",
       "llmgateway-providers",
       "mixlayer",
+      "modelscope",
       "nano-gpt",
       "novita-ai",
       "openrouter",
       "orcarouter",
       "phala",
       "requesty",
+      "saygm",
       "siliconflow",
       "siliconflow-cn",
       "tokenharbor",
@@ -2929,6 +2927,7 @@
       "llmgateway",
       "llmgateway-providers",
       "mixlayer",
+      "modelscope",
       "nano-gpt",
       "novita-ai",
       "openrouter",
@@ -3025,6 +3024,7 @@
       "llmgateway-providers",
       "llmtr",
       "mixlayer",
+      "modelscope",
       "nano-gpt",
       "novita-ai",
       "openrouter",
@@ -3629,9 +3629,7 @@
       "context": 262144,
       "output": 65536
     },
-    "providers": [
-      "nano-gpt"
-    ]
+    "providers": []
   },
   "alibaba/qwen3.6-plus": {
     "id": "alibaba/qwen3.6-plus",
@@ -3827,6 +3825,7 @@
       "concentrate",
       "crossmodel",
       "empiriolabs",
+      "ezkielyna",
       "impossibl",
       "kenari",
       "kilo",
@@ -3936,6 +3935,7 @@
       }
     ],
     "providers": [
+      "abacus",
       "adaption",
       "aiand",
       "aimlapi",
@@ -3971,6 +3971,7 @@
       "llmgateway",
       "llmgateway-providers",
       "lyceum",
+      "modelscope",
       "modular",
       "munito",
       "munito-eu",
@@ -4101,36 +4102,6 @@
       "nano-gpt"
     ]
   },
-  "alibaba/qwen3.8-27b-darkidol": {
-    "id": "alibaba/qwen3.8-27b-darkidol",
-    "lab": "alibaba",
-    "name": "Qwen3.8 27B DarkIdol",
-    "family": "qwen",
-    "released": "2026-10-05",
-    "updated": "2026-10-05",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 262144,
-      "input": 262144,
-      "output": 32768
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
   "alibaba/qwen3.8-27b-fable": {
     "id": "alibaba/qwen3.8-27b-fable",
     "lab": "alibaba",
@@ -4225,36 +4196,6 @@
     "id": "alibaba/qwen3.8-27b-kiwen",
     "lab": "alibaba",
     "name": "Qwen3.8 27B Kiwen",
-    "family": "qwen",
-    "released": "2026-10-05",
-    "updated": "2026-10-05",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 262144,
-      "input": 262144,
-      "output": 32768
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
-  "alibaba/qwen3.8-27b-novelist": {
-    "id": "alibaba/qwen3.8-27b-novelist",
-    "lab": "alibaba",
-    "name": "Qwen3.8 27B Novelist",
     "family": "qwen",
     "released": "2026-10-05",
     "updated": "2026-10-05",
@@ -4561,10 +4502,12 @@
       }
     ],
     "providers": [
+      "abacus",
       "aipg",
       "amd",
       "augure",
       "huggingface",
+      "modelscope",
       "requesty",
       "tensorx",
       "vultr"
@@ -4899,6 +4842,7 @@
       "edenai",
       "empiriolabs",
       "engy",
+      "hetzner",
       "huggingface",
       "hyper",
       "keln",
@@ -4906,6 +4850,7 @@
       "kilo",
       "llmgateway",
       "llmgateway-providers",
+      "modelscope",
       "morph",
       "nano-gpt",
       "novita-ai",
@@ -5033,6 +4978,7 @@
       "output": 262144
     },
     "providers": [
+      "abacus",
       "aixy",
       "alibaba",
       "alibaba-cn",
@@ -5044,6 +4990,7 @@
       "deepinfra",
       "edenai",
       "empiriolabs",
+      "ezkielyna",
       "fireworks-ai",
       "hyper",
       "kilo",
