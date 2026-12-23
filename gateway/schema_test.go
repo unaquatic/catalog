@@ -17,8 +17,8 @@ import (
 var update = flag.Bool("update", false, "rewrite catalog.schema.json")
 
 // dayPattern is a model's release and update date: YYYY-MM-DD. A refresh
-// that brings one of a month alone fails here, so that it reaches no
-// release; give it its day in data/catalog.
+// gives a date of a month or year alone its first day (modelsdev.Day);
+// give it its exact day in data/catalog once it is known.
 const dayPattern = `^\d{4}-\d{2}-\d{2}$`
 
 // monthPattern is a model's training cutoff: YYYY-MM-DD, or YYYY-MM, as labs

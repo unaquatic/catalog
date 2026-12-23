@@ -144,6 +144,28 @@ func TestReleased(t *testing.T) {
 	}
 }
 
+func TestDay(t *testing.T) {
+	tests := []struct {
+		date string
+		want string
+	}{
+		{date: "2026-09-10", want: "2026-09-10"},
+		{date: "2026-04", want: "2026-04-01"},
+		{date: "2026", want: "2026-01-01"},
+		{date: "", want: ""},
+		{date: "2026-13", want: "2026-13"},
+		{date: "September 2026", want: "September 2026"},
+	}
+
+	for _, tt := range tests {
+		t.Run(tt.date, func(t *testing.T) {
+			if got := Day(tt.date); got != tt.want {
+				t.Errorf("Day(%q) = %q, want %q", tt.date, got, tt.want)
+			}
+		})
+	}
+}
+
 func TestCostAt(t *testing.T) {
 	base := Price{Input: 1}
 	mid := Price{Input: 2}

@@ -13,6 +13,20 @@ import (
 // DateLayout is the date format used by catalog release and update fields.
 const DateLayout = "2006-01-02"
 
+// Day returns date as DateLayout's YYYY-MM-DD, giving a date of a month
+// alone (YYYY-MM) its first day and one of a year alone (YYYY) its first
+// month and day, until a closer one is known. Any other date is returned
+// as it is.
+func Day(date string) string {
+	if _, err := time.Parse("2006-01", date); err == nil {
+		return date + "-01"
+	}
+	if _, err := time.Parse("2006", date); err == nil {
+		return date + "-01-01"
+	}
+	return date
+}
+
 // ProviderID identifies a provider in the catalog.
 type ProviderID string
 
