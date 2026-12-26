@@ -1,0 +1,46 @@
+{
+  "xiaofengalg/mechvl-4b-rl": {
+    "id": "xiaofengalg/mechvl-4b-rl",
+    "lab": "xiaofengalg",
+    "name": "MechVL 4B RL",
+    "family": "mechvl",
+    "released": "2026-06-25",
+    "updated": "2026-06-25",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 0
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/XiaofengAlg/MechVL-4B-RL"
+      }
+    ],
+    "links": [
+      {
+        "label": "Paper",
+        "url": "https://huggingface.co/papers/2605.30794",
+        "type": "paper"
+      }
+    ],
+    "providers": [
+      "munito",
+      "munito-eu"
+    ]
+  }
+}

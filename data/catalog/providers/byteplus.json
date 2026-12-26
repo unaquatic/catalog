@@ -569,6 +569,58 @@
         "deepseek-v4-1-flash-economy-261017"
       ]
     },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-v4-1-flash-261214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.003
+      },
+      "aliases": [
+        "deepseek-v4-1-flash-economy-261214"
+      ]
+    },
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
       "family": "glm",
@@ -656,6 +708,52 @@
         "input": 0.15,
         "output": 0.5,
         "cache_read": 0.03
+      }
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm-5-4-261123",
+        "name": "GLM-5.4"
+      },
+      "price": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26
       }
     }
   }

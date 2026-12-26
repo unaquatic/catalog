@@ -1,32 +1,4 @@
 {
-  "thedrummer/artemis-31b-v1.2": {
-    "id": "thedrummer/artemis-31b-v1.2",
-    "lab": "thedrummer",
-    "name": "Artemis 31B V1.2",
-    "released": "2026-11-06",
-    "updated": "2026-11-06",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 65536,
-      "input": 65536,
-      "output": 8192
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
   "thedrummer/cydonia-24b-v4.1": {
     "id": "thedrummer/cydonia-24b-v4.1",
     "lab": "thedrummer",
@@ -135,7 +107,8 @@
     "providers": [
       "aimlapi",
       "kilo",
-      "openrouter"
+      "openrouter",
+      "trustedrouter"
     ]
   }
 }

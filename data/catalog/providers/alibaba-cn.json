@@ -300,6 +300,7 @@
       "capabilities": {
         "tools": false,
         "attachments": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text"
@@ -318,7 +319,9 @@
       },
       "price": {
         "input": 0.115,
-        "output": 0.287
+        "output": 0.287,
+        "cache_read": 0.023,
+        "cache_write": 0.144
       }
     },
     "alibaba/qwen-vl-ocr": {
@@ -1667,6 +1670,7 @@
       "capabilities": {
         "tools": true,
         "attachments": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text"
@@ -1812,8 +1816,8 @@
         ]
       },
       "limit": {
-        "context": 1000000,
-        "output": 384000
+        "context": 1048576,
+        "output": 393216
       },
       "reasoning": {
         "mandatory": false,
@@ -1828,17 +1832,14 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash"
+        "id": "vanchin/deepseek-v4.1-flash",
+        "name": "vanchin/deepseek-v4.1-flash"
       },
       "price": {
-        "input": 0.29754,
-        "output": 1.19015,
-        "cache_read": 0.005951
-      },
-      "aliases": [
-        "vanchin/deepseek-v4.1-flash"
-      ]
+        "input": 0.299373,
+        "output": 1.197492,
+        "cache_read": 0.005987
+      }
     },
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek V4.1 Flash 1214",
@@ -1861,7 +1862,7 @@
         ]
       },
       "limit": {
-        "context": 1048576,
+        "context": 1000000,
         "output": 393216
       },
       "reasoning": {
@@ -1877,14 +1878,18 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "vanchin/deepseek-v4.1-flash-1214",
-        "name": "vanchin/deepseek-v4.1-flash-1214"
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
       },
       "price": {
-        "input": 0.299373,
-        "output": 1.197492,
-        "cache_read": 0.005987
-      }
+        "input": 0.298429,
+        "output": 1.193717,
+        "cache_read": 0.005969
+      },
+      "aliases": [
+        "deepseek-v4.1-flash",
+        "vanchin/deepseek-v4.1-flash-1214"
+      ]
     },
     "inclusionai/ling-3.1-flash": {
       "name": "Ling 3.1 Flash",
@@ -2101,17 +2106,9 @@
         "name": "MiniMax-M3"
       },
       "price": {
-        "input": 0.314607,
-        "output": 1.258428,
-        "cache_read": 0.062921,
-        "tiers": [
-          {
-            "above": 512000,
-            "input": 0.629214,
-            "output": 2.516857,
-            "cache_read": 0.125843
-          }
-        ]
+        "input": 0.62574,
+        "output": 2.502961,
+        "cache_read": 0.125148
       }
     },
     "minimax/minimax-m3.1-flash": {
@@ -2339,7 +2336,8 @@
       "price": {
         "input": 2.827,
         "output": 14.133,
-        "cache_read": 0.283
+        "cache_read": 0.283,
+        "cache_write": 2.827
       },
       "aliases": [
         "kimi/kimi-k3"
@@ -2388,7 +2386,8 @@
       "price": {
         "input": 1.946312,
         "output": 10.180709,
-        "cache_read": 0.194631
+        "cache_read": 0.194631,
+        "cache_write": 1.946312
       },
       "aliases": [
         "kimi-k3.1-pro-prime",
@@ -2848,7 +2847,7 @@
       "family": "glm",
       "released": "2026-11-23",
       "updated": "2026-11-23",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,
@@ -2856,7 +2855,8 @@
         "temperature": true,
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output": [
           "text"

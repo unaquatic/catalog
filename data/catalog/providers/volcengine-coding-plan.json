@@ -15,6 +15,53 @@
   },
   "doc": "https://www.volcengine.com/docs/82379/1928261",
   "models": {
+    "bytedance-seed/coze-2.2-turbo": {
+      "name": "Coze 2.2 Turbo",
+      "family": "coze-turbo",
+      "released": "2026-12-16",
+      "updated": "2026-12-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "coze-2.2-turbo",
+        "name": "Coze 2.2 Turbo"
+      },
+      "price": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0
+      }
+    },
     "bytedance-seed/seed-2.0-mini": {
       "name": "Seed 2.0 Mini",
       "family": "seed-mini",
@@ -153,6 +200,53 @@
         "cache_read": 0
       }
     },
+    "bytedance-seed/seed-2.2-turbo": {
+      "name": "Seed 2.2 Turbo",
+      "family": "seed-turbo",
+      "released": "2026-12-16",
+      "updated": "2026-12-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "doubao-seed-2.2-turbo",
+        "name": "Seed 2.2 Turbo"
+      },
+      "price": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0
+      }
+    },
     "bytedance-seed/seed-evolving": {
       "name": "Seed Evolving",
       "family": "seed",
@@ -237,7 +331,8 @@
         "input": 0,
         "output": 0,
         "cache_read": 0
-      }
+      },
+      "status": "deprecated"
     },
     "deepseek/deepseek-v4-pro-0813": {
       "name": "DeepSeek V4 Pro 0813",
@@ -271,54 +366,6 @@
       "provider_options": {
         "id": "deepseek-v4-pro",
         "name": "DeepSeek V4 Pro 0813"
-      },
-      "price": {
-        "input": 0,
-        "output": 0,
-        "cache_read": 0
-      }
-    },
-    "deepseek/deepseek-v4.1-flash": {
-      "name": "DeepSeek V4.1 Flash",
-      "family": "deepseek-flash",
-      "released": "2026-09-10",
-      "updated": "2026-09-10",
-      "knowledge": "2025-05",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "input": 1048576,
-        "output": 393216
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "high",
-          "max"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "deepseek-v4.1-flash-economy",
-        "name": "DeepSeek V4.1 Flash"
       },
       "price": {
         "input": 0,
@@ -374,7 +421,8 @@
         "cache_read": 0
       },
       "aliases": [
-        "deepseek-v4.1-flash"
+        "deepseek-v4.1-flash",
+        "deepseek-v4.1-flash-economy"
       ]
     },
     "moonshotai/kimi-k2.8-preview": {
@@ -416,51 +464,6 @@
       "provider_options": {
         "id": "kimi-k2.8-preview",
         "name": "Kimi K2.8 Preview"
-      },
-      "price": {
-        "input": 0,
-        "output": 0,
-        "cache_read": 0
-      },
-      "status": "beta"
-    },
-    "moonshotai/kimi-k3": {
-      "name": "Kimi K3",
-      "family": "kimi",
-      "released": "2026-07-16",
-      "updated": "2026-07-16",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "high",
-          "max"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "kimi-k3",
-        "name": "Kimi K3"
       },
       "price": {
         "input": 0,
@@ -513,6 +516,50 @@
         "cache_read": 0
       }
     },
+    "moonshotai/kimi-k3.2-flash": {
+      "name": "Kimi K3.2 Flash",
+      "family": "kimi-flash",
+      "released": "2026-12-22",
+      "updated": "2026-12-22",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "kimi-k3.2-flash",
+        "name": "Kimi K3.2 Flash"
+      },
+      "price": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0
+      }
+    },
     "zhipuai/glm-5.3": {
       "name": "GLM 5.3",
       "family": "glm",
@@ -553,7 +600,8 @@
         "input": 0,
         "output": 0,
         "cache_read": 0
-      }
+      },
+      "status": "deprecated"
     },
     "zhipuai/glm-5.3-flash": {
       "name": "GLM 5.3 Flash",
@@ -605,7 +653,7 @@
       "family": "glm",
       "released": "2026-11-23",
       "updated": "2026-11-23",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,

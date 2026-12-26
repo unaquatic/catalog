@@ -672,7 +672,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 40960
       },
       "reasoning": {
         "mandatory": false,
@@ -695,7 +695,8 @@
         "cache_read": 0.01455
       },
       "aliases": [
-        "deepinfra/qwen3.5-9b"
+        "deepinfra/qwen3.5-9b",
+        "prime-intellect/qwen3.5-9b"
       ]
     },
     "alibaba/qwen3.6-27b": {
@@ -772,7 +773,11 @@
       "price": {
         "input": 0.375,
         "output": 2.25
-      }
+      },
+      "aliases": [
+        "inference.net/qwen3.6-35b-a3b",
+        "prime-intellect/qwen3.6-35b-a3b"
+      ]
     },
     "alibaba/qwen3.6-flash": {
       "name": "Qwen3.6 Flash",
@@ -1111,7 +1116,8 @@
       },
       "aliases": [
         "consensusprotocol/qwen3.8-27b",
-        "novita/qwen3.8-27b"
+        "novita/qwen3.8-27b",
+        "prime-intellect/qwen3.8-27b"
       ]
     },
     "alibaba/qwen3.8-flash": {
@@ -1306,7 +1312,9 @@
       },
       "aliases": [
         "consensusprotocol/qwen4-35b-a3b",
-        "flexai/qwen4-35b-a3b"
+        "deepinfra/qwen4-35b-a3b",
+        "flexai/qwen4-35b-a3b",
+        "prime-intellect/qwen4-35b-a3b"
       ]
     },
     "alibaba/qwen4-max": {
@@ -2043,6 +2051,56 @@
         "vertex-anthropic/claude-opus-5-5"
       ]
     },
+    "anthropic/claude-opus-5-6": {
+      "name": "Claude Opus 5.6",
+      "family": "claude-opus",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "anthropic/claude-opus-5-6",
+        "name": "Claude Opus 5.6 (Anthropic)"
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
+        "cache_write": 5
+      },
+      "aliases": [
+        "aws-bedrock/claude-opus-5-6",
+        "azure-anthropic/claude-opus-5-6",
+        "vertex-anthropic/claude-opus-5-6"
+      ]
+    },
     "anthropic/claude-sonnet-4-5": {
       "name": "Claude Sonnet 4.5",
       "family": "claude-sonnet",
@@ -2309,6 +2367,56 @@
         "aws-bedrock/claude-sonnet-5-5",
         "azure-anthropic/claude-sonnet-5-5",
         "vertex-anthropic/claude-sonnet-5-5"
+      ]
+    },
+    "anthropic/claude-sonnet-5-6": {
+      "name": "Claude Sonnet 5.6",
+      "family": "claude-sonnet",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "anthropic/claude-sonnet-5-6",
+        "name": "Claude Sonnet 5.6 (Anthropic)"
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write": 2.5
+      },
+      "aliases": [
+        "aws-bedrock/claude-sonnet-5-6",
+        "azure-anthropic/claude-sonnet-5-6",
+        "vertex-anthropic/claude-sonnet-5-6"
       ]
     },
     "baidu/ernie-5.5-flash-preview": {
@@ -2787,7 +2895,6 @@
         "baidu/deepseek-v4-pro",
         "bytedance/deepseek-v4-pro",
         "deepinfra/deepseek-v4-pro",
-        "runware/deepseek-v4-pro",
         "tencent/deepseek-v4-pro"
       ]
     },
@@ -2882,7 +2989,6 @@
         "morph/deepseek-v4.1-flash",
         "novita/deepseek-v4.1-flash",
         "reka-ai/deepseek-v4.1-flash",
-        "runware/deepseek-v4.1-flash",
         "scx-ai-gp/deepseek-v4.1-flash",
         "tencent/deepseek-v4.1-flash",
         "together-ai/deepseek-v4.1-flash"
@@ -2952,6 +3058,7 @@
         "baidu/deepseek-v4.1-flash-1017",
         "canopywave/deepseek-v4.1-flash-1017",
         "cloudflare/deepseek-v4.1-flash-1017",
+        "consensusprotocol/deepseek-v4.1-flash-1017",
         "corvex-ai/deepseek-v4.1-flash-1017",
         "deepinfra/deepseek-v4.1-flash-1017",
         "entrim/deepseek-v4.1-flash-1017",
@@ -2960,11 +3067,11 @@
         "mistral/deepseek-v4.1-flash-1017",
         "morph/deepseek-v4.1-flash-1017",
         "novita/deepseek-v4.1-flash-1017",
+        "prime-intellect/deepseek-v4.1-flash-1017",
         "reka-ai/deepseek-v4.1-flash-1017",
         "runware/deepseek-v4.1-flash-1017",
         "sciforium/deepseek-v4.1-flash-1017",
         "scx-ai-gp/deepseek-v4.1-flash-1017",
-        "tencent/deepseek-v4.1-flash-1017",
         "together-ai/deepseek-v4.1-flash-1017",
         "vertex-openai/deepseek-v4.1-flash-1017"
       ]
@@ -3015,11 +3122,115 @@
         "alibaba/deepseek-v4.1-flash-1214",
         "canopywave/deepseek-v4.1-flash-1214",
         "cloudflare/deepseek-v4.1-flash-1214",
+        "consensusprotocol/deepseek-v4.1-flash-1214",
         "deepinfra/deepseek-v4.1-flash-1214",
+        "entrim/deepseek-v4.1-flash-1214",
+        "entrim/deepseek-v4.1-flash-latest",
         "flexai/deepseek-v4.1-flash-1214",
         "inference.net/deepseek-v4.1-flash-1214",
+        "prime-intellect/deepseek-v4.1-flash-1214",
+        "prime-intellect/deepseek-v4.1-flash-latest",
+        "reka-ai/deepseek-v4.1-flash-1214",
+        "runware/deepseek-v4.1-flash-1214",
+        "scx-ai-gp/deepseek-v4.1-flash-1214",
+        "tencent/deepseek-v4.1-flash-1214",
+        "tencent/deepseek-v4.1-flash-latest",
+        "thaumic-ai/deepseek-v4.1-flash-1214",
+        "thaumic-ai/deepseek-v4.1-flash-latest",
         "together-ai/deepseek-v4.1-flash-1214"
       ]
+    },
+    "deepseek/deepseek-v4.1-flash-1214-abliterated": {
+      "name": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "family": "deepseek",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "morph/deepseek-v4.1-flash-1214-abliterated",
+        "name": "DeepSeek V4.1 Flash 1214 Abliterated (morph)"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.03
+      },
+      "aliases": [
+        "consensusprotocol/deepseek-v4.1-flash-1214-abliterated"
+      ]
+    },
+    "deepseek/deepseek-v4.1-flash-1214-uncensored": {
+      "name": "DeepSeek V4.1 Flash 1214 Uncensored",
+      "family": "deepseek",
+      "released": "2026-12-23",
+      "updated": "2026-12-23",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "consensusprotocol/deepseek-v4.1-flash-1214-uncensored",
+        "name": "DeepSeek V4.1 Flash 1214 Uncensored (HeimdaLLM) (consensusprotocol)"
+      },
+      "price": {
+        "input": 0.25,
+        "output": 0.65,
+        "cache_read": 0.002
+      }
     },
     "deepseek/deepseek-v4.1-flash-abliterated": {
       "name": "DeepSeek V4.1 Flash Abliterated",
@@ -3141,9 +3352,12 @@
       },
       "aliases": [
         "canopywave/deepseek-v4.1-flash-latest",
+        "consensusprotocol/deepseek-v4.1-flash-latest",
         "deepinfra/deepseek-v4.1-flash-latest",
         "flexai/deepseek-v4.1-flash-latest",
         "inference.net/deepseek-v4.1-flash-latest",
+        "runware/deepseek-v4.1-flash-latest",
+        "scx-ai-gp/deepseek-v4.1-flash-latest",
         "together-ai/deepseek-v4.1-flash-latest"
       ]
     },
@@ -3538,6 +3752,7 @@
       "family": "gemini-flash",
       "released": "2026-09-02",
       "updated": "2026-09-02",
+      "knowledge": "2026-03",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3766,6 +3981,55 @@
         "google-ai-studio/gemini-4-neon"
       ]
     },
+    "google/gemini-helium": {
+      "name": "Gemini Helium",
+      "family": "gemini",
+      "released": "2026-12-18",
+      "updated": "2026-12-18",
+      "knowledge": "2026-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "google-vertex/gemini-helium",
+        "name": "Gemini Helium (Google Vertex AI)"
+      },
+      "price": {
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.075
+      },
+      "aliases": [
+        "google-ai-studio/gemini-helium"
+      ]
+    },
     "google/gemini-pro-latest": {
       "name": "Gemini Pro Latest",
       "family": "gemini-pro",
@@ -3812,6 +4076,7 @@
       "family": "gemma",
       "released": "2026-04-02",
       "updated": "2026-04-02",
+      "knowledge": "2025-01",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -3852,7 +4117,9 @@
         "cache_read": 0.013095
       },
       "aliases": [
-        "deepinfra/gemma-4-26b-a4b-it"
+        "deepinfra/gemma-4-26b-a4b-it",
+        "inference.net/gemma-4-26b-a4b-it",
+        "prime-intellect/gemma-4-26b-a4b-it"
       ]
     },
     "google/gemma-4-31b-it": {
@@ -3864,12 +4131,11 @@
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "structured_output": false,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -3883,23 +4149,25 @@
         "mandatory": false,
         "efforts": [
           "none",
+          "minimal",
+          "low",
+          "medium",
           "high",
           "xhigh",
           "max"
         ]
       },
       "provider_options": {
-        "id": "runware/gemma-4-31b-it",
-        "name": "Gemma 4 31B IT (Runware)"
+        "id": "deepinfra/gemma-4-31b-it",
+        "name": "Gemma 4 31B IT (DeepInfra)"
       },
       "price": {
-        "input": 0.102,
-        "output": 0.297,
-        "cache_read": 0.012
+        "input": 0.2,
+        "output": 0.4
       },
       "aliases": [
         "consensusprotocol/gemma-4-31b-it",
-        "deepinfra/gemma-4-31b-it"
+        "prime-intellect/gemma-4-31b-it"
       ]
     },
     "inclusionai/ling-3.0-flash": {
@@ -4068,7 +4336,10 @@
         "input": 0.1,
         "output": 0.5,
         "cache_read": 0.004
-      }
+      },
+      "aliases": [
+        "vertex-openai/muse-ember-1.0"
+      ]
     },
     "meta/muse-ember-1.1": {
       "name": "Muse Ember 1.1",
@@ -4114,7 +4385,58 @@
         "input": 0.07,
         "output": 0.35,
         "cache_read": 0.002
-      }
+      },
+      "aliases": [
+        "vertex-openai/muse-ember-1.1"
+      ]
+    },
+    "meta/muse-glimmer-1.5": {
+      "name": "Muse Glimmer 1.5",
+      "family": "muse-glimmer",
+      "released": "2026-12-18",
+      "updated": "2026-12-18",
+      "knowledge": "2026-02-28",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1000000
+      },
+      "reasoning": {
+        "efforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "flexai/muse-glimmer-1.5",
+        "name": "Muse Glimmer 1.5 (flexai)"
+      },
+      "price": {
+        "input": 0.291,
+        "output": 1.164,
+        "cache_read": 0.0388
+      },
+      "aliases": [
+        "deepinfra/muse-glimmer-1.5"
+      ]
     },
     "meta/muse-glimmer-30b": {
       "name": "Muse Glimmer 30B",
@@ -4297,7 +4619,10 @@
         "input": 1.25,
         "output": 4.25,
         "cache_read": 0.15
-      }
+      },
+      "aliases": [
+        "vertex-openai/muse-spark-1.3"
+      ]
     },
     "meta/muse-spark-open": {
       "name": "Muse Spark Open",
@@ -4391,7 +4716,10 @@
         "input": 4,
         "output": 20,
         "cache_read": 0.2
-      }
+      },
+      "aliases": [
+        "vertex-openai/muse-wonder-1.0"
+      ]
     },
     "minimax/minimax-m2": {
       "name": "MiniMax M2",
@@ -4782,6 +5110,52 @@
         "together-ai/minimax-m3.1-flash"
       ]
     },
+    "minimax/minimax-m4": {
+      "name": "MiniMax M4",
+      "family": "minimax-m",
+      "released": "2026-12-03",
+      "updated": "2026-12-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": false,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "minimax/minimax-m4",
+        "name": "MiniMax M4 (MiniMax)"
+      },
+      "price": {
+        "input": 0.8,
+        "output": 3.1,
+        "cache_read": 0.05
+      },
+      "aliases": [
+        "fireworks/minimax-m4"
+      ]
+    },
     "mistral/codestral-2508": {
       "name": "Codestral 2508",
       "family": "codestral",
@@ -4941,6 +5315,86 @@
         "output": 0.15
       }
     },
+    "mistral/mistral-5-flash": {
+      "name": "Mistral 5 Flash",
+      "family": "mistral-flash",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "mistral/mistral-5-flash",
+        "name": "Mistral 5 Flash (Mistral AI)"
+      },
+      "price": {
+        "input": 0.21,
+        "output": 0.6,
+        "cache_read": 0.025
+      }
+    },
+    "mistral/mistral-5-nano": {
+      "name": "Mistral 5 Nano",
+      "family": "mistral-nano",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "mistral/mistral-5-nano",
+        "name": "Mistral 5 Nano (Mistral AI)"
+      },
+      "price": {
+        "input": 0.105,
+        "output": 0.3,
+        "cache_read": 0.0125
+      }
+    },
     "mistral/mistral-large-2512": {
       "name": "Mistral Large 2512",
       "family": "mistral-large",
@@ -5080,6 +5534,38 @@
       "price": {
         "input": 1.5,
         "output": 7.5
+      }
+    },
+    "mistral/mistral-nemo": {
+      "name": "Mistral Nemo",
+      "family": "mistral-nemo",
+      "released": "2024-07-18",
+      "updated": "2024-07-18",
+      "knowledge": "2024-07",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 131072
+      },
+      "provider_options": {
+        "id": "deepinfra/mistral-nemo",
+        "name": "Mistral Nemo (DeepInfra)"
+      },
+      "price": {
+        "input": 0.029,
+        "output": 0.03
       }
     },
     "mistral/mistral-small-2506": {
@@ -5539,8 +6025,6 @@
         "fireworks/kimi-k3-fast",
         "moonshot/kimi-k3",
         "novita/kimi-k3",
-        "runpod/kimi-k3",
-        "runware/kimi-k3",
         "scx-ai-gp/kimi-k3",
         "tencent/kimi-k3",
         "together-ai/kimi-k3"
@@ -5599,7 +6083,6 @@
         "inference.net/kimi-k3.1-pro",
         "moonshot/kimi-k3.1-pro",
         "reka-ai/kimi-k3.1-pro",
-        "runpod/kimi-k3.1-pro",
         "runware/kimi-k3.1-pro",
         "scx-ai-gp/kimi-k3.1-pro",
         "together-ai/kimi-k3.1-pro"
@@ -5707,28 +6190,23 @@
         "output": 1048576
       },
       "reasoning": {
-        "mandatory": false,
         "efforts": [
-          "none",
-          "minimal",
           "low",
-          "medium",
           "high",
-          "xhigh",
           "max"
         ]
       },
       "provider_options": {
-        "id": "runpod/kimi-k3.1-pro-highspeed",
-        "name": "Kimi K3.1 Pro Highspeed (Runpod)"
+        "id": "moonshot/kimi-k3.1-pro-highspeed",
+        "name": "Kimi K3.1 Pro Highspeed (Moonshot AI)"
       },
       "price": {
         "input": 4,
         "output": 20,
-        "cache_read": 0.2
+        "cache_read": 0.2,
+        "cache_write": 4
       },
       "aliases": [
-        "moonshot/kimi-k3.1-pro-highspeed",
         "scx-ai-gp/kimi-k3.1-pro-highspeed"
       ]
     },
@@ -7478,7 +7956,11 @@
         "output": 40,
         "cache_read": 0.4,
         "cache_write": 10
-      }
+      },
+      "aliases": [
+        "aws-mantle/gpt-6.3-astra",
+        "azure/gpt-6.3-astra"
+      ]
     },
     "openai/gpt-live-transcribe": {
       "name": "GPT Live Transcribe",
@@ -7560,6 +8042,7 @@
         "azure/gpt-oss-120b",
         "cerebras/gpt-oss-120b",
         "flexai/gpt-oss-120b",
+        "prime-intellect/gpt-oss-120b",
         "scx-ai/gpt-oss-120b"
       ]
     },
@@ -7604,7 +8087,8 @@
       },
       "aliases": [
         "aws-mantle/gpt-oss-20b",
-        "consensusprotocol/gpt-oss-20b"
+        "consensusprotocol/gpt-oss-20b",
+        "prime-intellect/gpt-oss-20b"
       ]
     },
     "openai/gpt-transcribe": {
@@ -7676,12 +8160,11 @@
         "cache_write": 0.25
       }
     },
-    "reflection/beam-1.0-501b-a23b": {
-      "name": "Beam 1.0 501B A23B",
-      "family": "beam",
-      "released": "2026-10-05",
-      "updated": "2026-10-16",
-      "knowledge": "2026-06-30",
+    "prime-intellect/intellect-4": {
+      "name": "Intellect 4",
+      "family": "intellect",
+      "released": "2026-12-18",
+      "updated": "2026-12-18",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -7702,18 +8185,151 @@
       "reasoning": {
         "efforts": [
           "low",
-          "medium",
-          "high"
+          "high",
+          "max"
         ]
       },
       "provider_options": {
-        "id": "together-ai/beam-1.0-501b-a23b",
-        "name": "Beam 1.0 501B A23B (Together AI)"
+        "id": "prime-intellect/intellect-4",
+        "name": "INTELLECT-4 (Prime Intellect)"
       },
       "price": {
-        "input": 0.4,
-        "output": 1.2,
-        "cache_read": 0.04
+        "input": 0.1,
+        "output": 0.4,
+        "cache_read": 0.01
+      }
+    },
+    "quiverai/arrow-2": {
+      "name": "Arrow 2",
+      "family": "arrow",
+      "released": "2026-09-16",
+      "updated": "2026-09-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text",
+          "image"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "quiver/arrow-2",
+        "name": "Arrow 2 (QuiverAI)"
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.4,
+        "cache_write": 5
+      }
+    },
+    "quiverai/arrow-2-telos": {
+      "name": "Arrow 2 Telos",
+      "family": "arrow",
+      "released": "2026-09-16",
+      "updated": "2026-09-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text",
+          "image"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "quiver/arrow-2-telos",
+        "name": "Arrow 2 Telos (QuiverAI)"
+      },
+      "price": {
+        "input": 6,
+        "output": 30,
+        "cache_read": 0.6,
+        "cache_write": 7.5
+      }
+    },
+    "rekaai/deepseek-v4.1-flash-latest": {
+      "name": "DeepSeek V4.1 Flash Latest",
+      "family": "deepseek",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "reka-ai/deepseek-v4.1-flash-latest",
+        "name": "DeepSeek V4.1 Flash Latest (reka-ai)"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.003
       }
     },
     "rekaai/reka-edge-2603": {
@@ -8179,8 +8795,9 @@
         ]
       },
       "limit": {
-        "context": 1000000,
-        "output": 65536
+        "context": 1048576,
+        "input": 983040,
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -8195,8 +8812,8 @@
         ]
       },
       "provider_options": {
-        "id": "tencent/hy4-flash",
-        "name": "Hy4 Flash (Tencent Cloud)"
+        "id": "deepinfra/hy4-flash",
+        "name": "Hy4 Flash (DeepInfra)"
       },
       "price": {
         "input": 0.07,
@@ -8204,7 +8821,6 @@
         "cache_read": 0.003
       },
       "aliases": [
-        "deepinfra/hy4-flash",
         "fireworks/hy4-flash"
       ]
     },
@@ -8253,6 +8869,51 @@
         "cache_read": 0.042
       }
     },
+    "tencent/hy4.1-flash": {
+      "name": "Hy4.1 Flash",
+      "family": "hy-flash",
+      "released": "2026-12-24",
+      "updated": "2026-12-24",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 65536
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "tencent/hy4.1-flash",
+        "name": "Hy4.1 Flash (Tencent Cloud)"
+      },
+      "price": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache_read": 0.003
+      }
+    },
     "thinkingmachines/inkling-2-mini": {
       "name": "Inkling 2 Mini",
       "family": "inkling-mini",
@@ -8297,7 +8958,11 @@
         "input": 0.075,
         "output": 0.3,
         "cache_read": 0.015
-      }
+      },
+      "aliases": [
+        "inference.net/inkling-2-mini",
+        "prime-intellect/inkling-2-mini"
+      ]
     },
     "thinkingmachines/inkling-2-small": {
       "name": "Inkling 2 Small",
@@ -8345,9 +9010,11 @@
         "cache_read": 0.03
       },
       "aliases": [
+        "cerebras/inkling-2-small",
         "cloudflare/inkling-2-small",
         "deepinfra/inkling-2-small",
         "fireworks/inkling-2-small",
+        "prime-intellect/inkling-2-small",
         "together-ai/inkling-2-small"
       ]
     },
@@ -8581,6 +9248,7 @@
       "family": "grok",
       "released": "2026-07-08",
       "updated": "2026-07-08",
+      "knowledge": "2026-01",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -8614,10 +9282,7 @@
         "input": 2,
         "output": 6,
         "cache_read": 0.3
-      },
-      "aliases": [
-        "atlascloud/grok-4-5"
-      ]
+      }
     },
     "xai/grok-4.6": {
       "name": "Grok 4.6",
@@ -9134,8 +9799,8 @@
         "cache_read": 0.05
       }
     },
-    "zhipuai/glm-4.6v-flashx": {
-      "name": "GLM 4.6V FlashX",
+    "zhipuai/glm-4.6v-flash": {
+      "name": "GLM 4.6V Flash",
       "family": "glmv-flash",
       "released": "2025-12-08",
       "updated": "2025-12-08",
@@ -9536,7 +10201,6 @@
         "morph/glm-5.3",
         "novita/glm-5.3",
         "reka-ai/glm-5.3",
-        "runpod/glm-5.3",
         "runware/glm-5.3",
         "tencent/glm-5.3",
         "together-ai/glm-5.3",
@@ -9598,12 +10262,45 @@
         "mistral/glm-5.3-flash",
         "morph/glm-5.3-flash",
         "novita/glm-5.3-flash",
+        "perplexity/glm-5.3-flash",
         "reka-ai/glm-5.3-flash",
         "runware/glm-5.3-flash",
         "scx-ai-gp/glm-5.3-flash",
         "tencent/glm-5.3-flash",
         "together-ai/glm-5.3-flash"
       ]
+    },
+    "zhipuai/glm-5.3-flash-cybersecurity": {
+      "name": "GLM 5.3 Flash Cybersecurity",
+      "family": "glm",
+      "released": "2026-12-08",
+      "updated": "2026-12-08",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "provider_options": {
+        "id": "consensusprotocol/glm-5.3-flash-cybersecurity",
+        "name": "GLM 5.3 Flash Cybersecurity (HeimdaLLM) (consensusprotocol)"
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.3,
+        "cache_read": 0.01
+      }
     },
     "zhipuai/glm-5.3-flashx": {
       "name": "GLM 5.3 FlashX",
@@ -9653,7 +10350,7 @@
       "family": "glm",
       "released": "2026-11-23",
       "updated": "2026-11-23",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,
@@ -9690,8 +10387,12 @@
         "cache_read": 0.26
       },
       "aliases": [
+        "alibaba/glm-5.4",
         "baidu/glm-5.4",
+        "flexai/glm-5.4",
+        "inference.net/glm-5.4",
         "mistral/glm-5.4",
+        "prime-intellect/glm-5.4",
         "scx-ai-gp/glm-5.4"
       ]
     },

@@ -15,52 +15,6 @@
   },
   "doc": "https://docs.entrim.ai/model-api/",
   "models": {
-    "alibaba/qwen3.8-27b": {
-      "name": "Qwen3.8 27B",
-      "family": "qwen",
-      "released": "2026-08-14",
-      "updated": "2026-08-14",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "xhigh"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "Qwen/Qwen3.8-27B",
-        "name": "Qwen3.8 27B"
-      },
-      "price": {
-        "input": 0.1,
-        "output": 0.4,
-        "cache_read": 0.04
-      }
-    },
     "deepseek/deepseek-v4.1-flash-1017": {
       "name": "DeepSeek V4.1 Flash 1017",
       "family": "deepseek-flash",
@@ -105,7 +59,61 @@
         "input": 0.2,
         "output": 0.6,
         "cache_read": 0.005
-      }
+      },
+      "status": "deprecated",
+      "aliases": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-Uncensored"
+      ]
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.2,
+        "output": 0.6,
+        "cache_read": 0.005
+      },
+      "status": "beta",
+      "aliases": [
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214-Uncensored"
+      ]
     },
     "zhipuai/glm-5.3": {
       "name": "GLM 5.3",
@@ -148,7 +156,9 @@
         "output": 2,
         "cache_read": 0.15
       },
-      "status": "beta"
+      "aliases": [
+        "zai-org/GLM-5.3-Uncensored"
+      ]
     },
     "zhipuai/glm-5.3-flash": {
       "name": "GLM 5.3 Flash",
@@ -192,7 +202,10 @@
         "input": 0.1,
         "output": 0.35,
         "cache_read": 0.0175
-      }
+      },
+      "aliases": [
+        "zai-org/GLM-5.3-Flash-Uncensored"
+      ]
     }
   }
 }

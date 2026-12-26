@@ -62,5 +62,41 @@
     "providers": [
       "siliconflow-cn"
     ]
+  },
+  "paddlepaddle/paddleocr-vl-1.6": {
+    "id": "paddlepaddle/paddleocr-vl-1.6",
+    "lab": "paddlepaddle",
+    "name": "PaddleOCR VL 1.6",
+    "family": "paddleocr",
+    "released": "2026-05-28",
+    "updated": "2026-05-28",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 131072,
+      "output": 131072
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/PaddlePaddle/PaddleOCR-VL-1.6"
+      }
+    ],
+    "providers": [
+      "phala"
+    ]
   }
 }

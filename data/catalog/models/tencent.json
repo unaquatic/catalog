@@ -320,7 +320,6 @@
     "providers": [
       "commandcode",
       "concentrate",
-      "crossmodel",
       "edenai",
       "jalapeno",
       "kilo",
@@ -334,6 +333,7 @@
       "siliconflow",
       "tencent-token-plan",
       "tencent-tokenhub",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -369,7 +369,8 @@
       }
     ],
     "providers": [
-      "opencode"
+      "opencode",
+      "trustedrouter"
     ]
   },
   "tencent/hy4": {
@@ -419,7 +420,9 @@
       "nan",
       "nano-gpt",
       "novita-ai",
+      "ofox",
       "ollama-cloud",
+      "opencode",
       "opencode-go",
       "openrouter",
       "orcarouter",
@@ -428,6 +431,7 @@
       "tencent-token-plan-intl",
       "tencent-tokenhub",
       "togetherai",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -467,7 +471,7 @@
     "providers": [
       "amd",
       "commandcode",
-      "crossmodel",
+      "cortecs",
       "deepinfra",
       "fireworks-ai",
       "huggingface",
@@ -482,9 +486,8 @@
       "openrouter",
       "orcarouter",
       "requesty",
-      "tencent-token-plan",
-      "tencent-token-plan-intl",
-      "tencent-tokenhub",
+      "trustedrouter",
+      "trustedtokens",
       "vercel",
       "vivgrid"
     ]
@@ -533,6 +536,79 @@
       "vancine",
       "vercel",
       "watt"
+    ]
+  },
+  "tencent/hy4.1-flash": {
+    "id": "tencent/hy4.1-flash",
+    "lab": "tencent",
+    "name": "Hy4.1 Flash",
+    "family": "hy-flash",
+    "released": "2026-12-24",
+    "updated": "2026-12-24",
+    "open_weights": true,
+    "license": "Tencent Hy License, Version 1.0",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "input": 983040,
+      "output": 65536
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/tencent/Hy4.1-flash",
+        "format": "safetensors",
+        "quantization": "bf16"
+      },
+      {
+        "label": "Hugging Face (INT4)",
+        "url": "https://huggingface.co/tencent/Hy4.1-flash-INT4",
+        "format": "safetensors",
+        "quantization": "int4"
+      }
+    ],
+    "links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+        "type": "docs"
+      },
+      {
+        "label": "Model page",
+        "url": "https://hy.tencent.ai/model/hy-model",
+        "type": "announcement"
+      }
+    ],
+    "providers": [
+      "chutes",
+      "cortecs",
+      "crossmodel",
+      "deepinfra",
+      "fireworks-ai",
+      "huggingface",
+      "kenari",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "nano-gpt",
+      "openrouter",
+      "tencent-token-plan",
+      "tencent-token-plan-intl",
+      "tencent-tokenhub",
+      "trustedrouter",
+      "vercel"
     ]
   }
 }

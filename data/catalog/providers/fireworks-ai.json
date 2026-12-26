@@ -140,7 +140,7 @@
         ]
       },
       "limit": {
-        "context": 262144,
+        "context": 1048573,
         "output": 262144
       },
       "reasoning": {
@@ -270,7 +270,7 @@
         ]
       },
       "limit": {
-        "context": 1000000,
+        "context": 1048576,
         "output": 384000
       },
       "reasoning": {
@@ -353,32 +353,32 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "accounts/fireworks/models/deepseek-v4p1-flash-1214",
-        "name": "DeepSeek V4.1 Flash 1214"
+        "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
+        "name": "DeepSeek V4.1 Flash 1214 Spot"
       },
       "price": {
-        "input": 0.15,
-        "output": 0.6,
-        "cache_read": 0.003
+        "input": 0.075,
+        "output": 0.3,
+        "cache_read": 0.0015
       },
       "variants": {
-        "fast": {
-          "name": "DeepSeek V4.1 Flash 1214 Fast",
-          "tier": "fast",
+        "flex": {
+          "name": "DeepSeek V4.1 Flash 1214 Flex",
+          "tier": "flex",
           "provider_options": {
-            "body": {
-              "service_tier": "priority"
-            }
+            "id": "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex-spot",
+            "name": "DeepSeek V4.1 Flash 1214 Flex Spot"
           },
           "price": {
-            "input": 0.1875,
-            "output": 0.75,
-            "cache_read": 0.00375
+            "input": 0.0375,
+            "output": 0.3,
+            "cache_read": 0
           }
         }
       },
       "aliases": [
-        "accounts/fireworks/routers/deepseek-v4p1-flash-1214-spot",
+        "accounts/fireworks/models/deepseek-v4p1-flash-1214",
+        "accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex",
         "accounts/fireworks/routers/deepseek-v4p1-flash-1214-ultrafast"
       ]
     },
@@ -426,6 +426,22 @@
         "input": 3,
         "output": 15,
         "cache_read": 0.3
+      },
+      "variants": {
+        "fast": {
+          "name": "Ember 1 Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 3.75,
+            "output": 18.75,
+            "cache_read": 0.375
+          }
+        }
       },
       "aliases": [
         "accounts/fireworks/routers/ember-1-spot"
@@ -500,11 +516,13 @@
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": false,
+        "attachments": true,
         "structured_output": true,
         "temperature": true,
         "input": [
-          "text"
+          "text",
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -566,7 +584,8 @@
         "temperature": true,
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -612,7 +631,10 @@
             "cache_read": 0.0225
           }
         }
-      }
+      },
+      "aliases": [
+        "accounts/fireworks/routers/minimax-m3p1-flash-spot"
+      ]
     },
     "minimax/minimax-m4": {
       "name": "MiniMax M4",
@@ -657,6 +679,22 @@
         "input": 0.8,
         "output": 3.1,
         "cache_read": 0.05
+      },
+      "variants": {
+        "fast": {
+          "name": "MiniMax M4 Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 1.2,
+            "output": 4.65,
+            "cache_read": 0.075
+          }
+        }
       }
     },
     "moonshotai/kimi-k3": {
@@ -837,6 +875,22 @@
         "cache_read": 0.12
       },
       "status": "beta",
+      "variants": {
+        "fast": {
+          "name": "Nemotron 3 Ultra 550B A55B Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 0.75,
+            "output": 3,
+            "cache_read": 0.15
+          }
+        }
+      },
       "aliases": [
         "accounts/fireworks/routers/nemotron-3-ultra-nvfp4-spot"
       ]
@@ -932,7 +986,7 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "accounts/fireworks/models/ultramarine-1-flash-us",
+        "id": "accounts/fireworks/models/ultramarine-1-flash",
         "name": "Ultramarine 1 Flash"
       },
       "price": {
@@ -955,7 +1009,10 @@
             "cache_read": 0.0375
           }
         }
-      }
+      },
+      "aliases": [
+        "accounts/fireworks/models/ultramarine-1-flash-us"
+      ]
     },
     "tencent/hy4-flash": {
       "name": "Hy4 Flash",
@@ -1019,6 +1076,66 @@
       "aliases": [
         "accounts/fireworks/routers/hy4-flash-spot"
       ]
+    },
+    "tencent/hy4.1-flash": {
+      "name": "Hy4.1 Flash",
+      "family": "hy-flash",
+      "released": "2026-12-24",
+      "updated": "2026-12-24",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 524283,
+        "output": 65536
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "high"
+        ],
+        "budget": {}
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "accounts/fireworks/models/hy4p1-flash",
+        "name": "Hy4.1 flash"
+      },
+      "price": {
+        "input": 0.07,
+        "output": 0.281,
+        "cache_read": 0.003
+      },
+      "variants": {
+        "fast": {
+          "name": "Hy4.1 Flash Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 0.0875,
+            "output": 0.35125,
+            "cache_read": 0.00375
+          }
+        }
+      }
     },
     "thinkingmachines/inkling-2-mini": {
       "name": "Inkling 2 Mini",
@@ -1228,7 +1345,8 @@
         "temperature": true,
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -1275,8 +1393,68 @@
       "aliases": [
         "accounts/fireworks/models/glm-5p3-flash",
         "accounts/fireworks/routers/glm-5p3-flash-flex",
+        "accounts/fireworks/routers/glm-5p3-flash-ultrafast",
         "accounts/fireworks/routers/glm-flash-latest"
       ]
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048573,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "accounts/fireworks/models/glm-5p4",
+        "name": "GLM-5.4"
+      },
+      "price": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26
+      },
+      "variants": {
+        "fast": {
+          "name": "GLM 5.4 Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 1.75,
+            "output": 5.5,
+            "cache_read": 0.325
+          }
+        }
+      }
     }
   }
 }

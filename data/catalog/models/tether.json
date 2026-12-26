@@ -1,0 +1,52 @@
+{
+  "tether/visionpsy2-850m": {
+    "id": "tether/visionpsy2-850m",
+    "lab": "tether",
+    "name": "VisionPsy2 850M",
+    "family": "visionpsy",
+    "released": "2026-12-03",
+    "updated": "2026-12-03",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 131072,
+      "output": 131072
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/qvac/VisionPsy2-850M",
+        "format": "safetensors"
+      },
+      {
+        "label": "Hugging Face (GGUF)",
+        "url": "https://huggingface.co/qvac/VisionPsy2-850M-GGUF",
+        "format": "gguf"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://tether.io/news/tethers-850m-vision-ai-model-outscored-larger-google-and-liquid-ai-models-in-tests/",
+        "type": "announcement"
+      },
+      {
+        "url": "https://qvac.tether.io/blog/on-device-vision-ai-visionpsy2",
+        "type": "blog"
+      }
+    ],
+    "providers": []
+  }
+}

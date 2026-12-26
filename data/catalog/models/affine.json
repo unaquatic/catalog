@@ -1,0 +1,38 @@
+{
+  "affine/affine-i-9b": {
+    "id": "affine/affine-i-9b",
+    "lab": "affine",
+    "name": "Affine I 9B",
+    "family": "affine",
+    "released": "2026-12-18",
+    "updated": "2026-12-18",
+    "open_weights": true,
+    "license": "MIT",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 81920
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/affine-sn120/Affine-I-9B"
+      }
+    ],
+    "providers": [
+      "chutes"
+    ]
+  }
+}

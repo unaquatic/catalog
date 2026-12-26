@@ -1,33 +1,4 @@
 {
-  "mistral/codestral": {
-    "id": "mistral/codestral",
-    "lab": "mistral",
-    "name": "Codestral",
-    "family": "codestral",
-    "released": "2024-05-29",
-    "updated": "2024-05-29",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 4000
-    },
-    "providers": [
-      "kilo"
-    ]
-  },
   "mistral/codestral-22b-v0.1": {
     "id": "mistral/codestral-22b-v0.1",
     "lab": "mistral",
@@ -120,7 +91,6 @@
       "concentrate",
       "cortecs",
       "edenai",
-      "kilo",
       "llmgateway",
       "llmgateway-providers",
       "lowrouter",
@@ -167,6 +137,7 @@
     "updated": "2025-01-04",
     "knowledge": "2024-10",
     "open_weights": true,
+    "license": "Mistral AI Non-Production License",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -204,6 +175,7 @@
     "updated": "2025-12-09",
     "knowledge": "2025-12",
     "open_weights": true,
+    "license": "Modified MIT",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -229,7 +201,6 @@
     "providers": [
       "anyapi",
       "cortecs",
-      "edenai",
       "greenpt",
       "inferx",
       "llmgateway",
@@ -302,6 +273,7 @@
     "updated": "2025-12-02",
     "knowledge": "2025-12",
     "open_weights": true,
+    "license": "Modified MIT",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -401,6 +373,7 @@
     "updated": "2025-07-10",
     "knowledge": "2025-05",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -423,7 +396,9 @@
         "url": "https://huggingface.co/mistralai/Devstral-Small-2507"
       }
     ],
-    "providers": []
+    "providers": [
+      "trustedrouter"
+    ]
   },
   "mistral/magistral-medium-latest": {
     "id": "mistral/magistral-medium-latest",
@@ -494,7 +469,9 @@
         "url": "https://huggingface.co/mistralai/Magistral-Small-2506"
       }
     ],
-    "providers": []
+    "providers": [
+      "trustedrouter"
+    ]
   },
   "mistral/magistral-small-2509": {
     "id": "mistral/magistral-small-2509",
@@ -576,6 +553,7 @@
     "released": "2025-12-02",
     "updated": "2025-12-02",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -608,7 +586,8 @@
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
-      "openrouter"
+      "openrouter",
+      "trustedrouter"
     ]
   },
   "mistral/ministral-3-14b-instruct-2512": {
@@ -645,7 +624,6 @@
     ],
     "providers": [
       "digitalocean",
-      "edenai",
       "infomaniak",
       "lowrouter",
       "mistral",
@@ -766,6 +744,7 @@
     "released": "2025-12-02",
     "updated": "2025-12-02",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -797,7 +776,8 @@
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
-      "openrouter"
+      "openrouter",
+      "trustedrouter"
     ]
   },
   "mistral/ministral-8b": {
@@ -839,6 +819,7 @@
     "released": "2025-12-02",
     "updated": "2025-12-02",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -871,7 +852,8 @@
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
-      "openrouter"
+      "openrouter",
+      "trustedrouter"
     ]
   },
   "mistral/ministral-8b-instruct-2410": {
@@ -906,6 +888,131 @@
       }
     ],
     "providers": []
+  },
+  "mistral/mistral-5-flash": {
+    "id": "mistral/mistral-5-flash",
+    "lab": "mistral",
+    "name": "Mistral 5 Flash",
+    "family": "mistral-flash",
+    "released": "2026-12-17",
+    "updated": "2026-12-17",
+    "open_weights": true,
+    "license": "Mistral 5 Ecosystem Open-Weight License",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 262144
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+      }
+    ],
+    "providers": [
+      "abacus",
+      "concentrate",
+      "edenai",
+      "huggingface",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "mistral",
+      "nano-gpt",
+      "openrouter",
+      "trustedrouter",
+      "vercel"
+    ]
+  },
+  "mistral/mistral-5-nano": {
+    "id": "mistral/mistral-5-nano",
+    "lab": "mistral",
+    "name": "Mistral 5 Nano",
+    "family": "mistral-nano",
+    "released": "2026-12-17",
+    "updated": "2026-12-17",
+    "open_weights": true,
+    "license": "Mistral 5 Ecosystem Open-Weight License",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 262144
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
+      }
+    ],
+    "providers": [
+      "abacus",
+      "concentrate",
+      "edenai",
+      "huggingface",
+      "kenari",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "mistral",
+      "nano-gpt",
+      "openrouter",
+      "trustedrouter",
+      "vercel"
+    ]
+  },
+  "mistral/mistral-5-nano-abliterated": {
+    "id": "mistral/mistral-5-nano-abliterated",
+    "lab": "mistral",
+    "name": "Mistral 5 Nano Abliterated",
+    "family": "mistral",
+    "released": "2026-12-24",
+    "updated": "2026-12-24",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "input": 1048576,
+      "output": 131072
+    },
+    "providers": [
+      "nano-gpt"
+    ]
   },
   "mistral/mistral-7b-instruct-v0.2": {
     "id": "mistral/mistral-7b-instruct-v0.2",
@@ -967,7 +1074,9 @@
         "url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3"
       }
     ],
-    "providers": []
+    "providers": [
+      "trustedrouter"
+    ]
   },
   "mistral/mistral-code-agent-latest": {
     "id": "mistral/mistral-code-agent-latest",
@@ -1123,6 +1232,7 @@
     "updated": "2024-07-24",
     "knowledge": "2024-03-31",
     "open_weights": true,
+    "license": "Mistral Research License",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -1160,6 +1270,7 @@
     "updated": "2024-11-18",
     "knowledge": "2024-11",
     "open_weights": true,
+    "license": "Mistral Research License",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -1195,6 +1306,7 @@
     "updated": "2025-12-02",
     "knowledge": "2023-10",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -1290,6 +1402,7 @@
       "requesty",
       "standardcompute",
       "tokenharbor",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -1555,6 +1668,7 @@
     "updated": "2024-07-18",
     "knowledge": "2024-07",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -1580,10 +1694,13 @@
     "providers": [
       "aimlapi",
       "deepinfra",
+      "edenai",
       "helicone",
       "io-net",
       "kilo",
       "kitani",
+      "llmgateway",
+      "llmgateway-providers",
       "meganova",
       "nano-gpt",
       "openrouter",
@@ -1657,6 +1774,7 @@
     "updated": "2025-01-30",
     "knowledge": "2023-10-31",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -1697,6 +1815,7 @@
     "updated": "2025-06-20",
     "knowledge": "2025-03",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -1738,6 +1857,7 @@
     "updated": "2026-03-16",
     "knowledge": "2025-06",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -1764,9 +1884,11 @@
     "providers": [
       "aimlapi",
       "aki-io",
+      "concentrate",
       "cortecs",
       "edenai",
       "empiriolabs",
+      "inference-coop",
       "infomaniak",
       "kilo",
       "llmgateway",
@@ -1778,7 +1900,8 @@
       "opper",
       "prime",
       "regolo-ai",
-      "requesty"
+      "requesty",
+      "trustedrouter"
     ]
   },
   "mistral/mistral-small-3-1-24b-instruct-2503": {
@@ -1790,6 +1913,7 @@
     "updated": "2025-03-17",
     "knowledge": "2024-06",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -1829,6 +1953,7 @@
     "updated": "2025-03-17",
     "knowledge": "2023-10-31",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -1858,7 +1983,8 @@
       "edenai",
       "kilo",
       "nano-gpt",
-      "openrouter"
+      "openrouter",
+      "trustedrouter"
     ]
   },
   "mistral/mistral-small-3.2-24b-instruct": {
@@ -1870,6 +1996,7 @@
     "updated": "2025-06-20",
     "knowledge": "2023-10-31",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -1914,6 +2041,7 @@
     "updated": "2026-03-16",
     "knowledge": "2025-06",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -1952,6 +2080,7 @@
     "updated": "2024-04-17",
     "knowledge": "2024-01-31",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -2109,6 +2238,7 @@
     "updated": "2024-09-11",
     "knowledge": "2024-09",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -2179,6 +2309,7 @@
     "updated": "2024-11-04",
     "knowledge": "2024-11",
     "open_weights": true,
+    "license": "Mistral Research License",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -2408,6 +2539,7 @@
     "released": "2025-07-15",
     "updated": "2025-07-15",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,

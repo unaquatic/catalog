@@ -81,7 +81,24 @@
       "price": {
         "input": 0.03,
         "output": 0.13,
-        "cache_read": 0.006
+        "cache_read": 0.006,
+        "cache_write": 0.038,
+        "tiers": [
+          {
+            "above": 32000,
+            "input": 0.1,
+            "output": 0.4,
+            "cache_read": 0.02,
+            "cache_write": 0.125
+          },
+          {
+            "above": 256000,
+            "input": 0.2,
+            "output": 0.8,
+            "cache_read": 0.04,
+            "cache_write": 0.25
+          }
+        ]
       }
     },
     "alibaba/qwen3.7-max": {
@@ -113,7 +130,8 @@
       "price": {
         "input": 2.5,
         "output": 7.5,
-        "cache_read": 0.5
+        "cache_read": 0.5,
+        "cache_write": 3.13
       }
     },
     "alibaba/qwen3.7-plus": {
@@ -147,7 +165,17 @@
       "price": {
         "input": 0.4,
         "output": 1.6,
-        "cache_read": 0.08
+        "cache_read": 0.08,
+        "cache_write": 0.5,
+        "tiers": [
+          {
+            "above": 256000,
+            "input": 1.2,
+            "output": 4.8,
+            "cache_read": 0.24,
+            "cache_write": 1.5
+          }
+        ]
       }
     },
     "alibaba/qwen3.8-27b": {
@@ -346,7 +374,8 @@
       "price": {
         "input": 4,
         "output": 12,
-        "cache_read": 0.5
+        "cache_read": 0.5,
+        "cache_write": 5
       }
     },
     "alibaba/qwen3.8-omni-flash": {
@@ -1494,6 +1523,7 @@
       "family": "gemini-flash",
       "released": "2026-09-02",
       "updated": "2026-09-02",
+      "knowledge": "2026-03",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -1777,10 +1807,7 @@
         "input": 1.25,
         "output": 4.25,
         "cache_read": 0.15
-      },
-      "aliases": [
-        "meta/muse-spark-1.2-contributor"
-      ]
+      }
     },
     "meta/muse-spark-1.3": {
       "name": "Muse Spark 1.3",
@@ -1825,10 +1852,7 @@
         "input": 1.25,
         "output": 4.25,
         "cache_read": 0.15
-      },
-      "aliases": [
-        "meta/muse-spark-1.3-contributor"
-      ]
+      }
     },
     "meta/muse-spark-open": {
       "name": "Muse Spark Open",
@@ -3453,6 +3477,7 @@
       "family": "grok",
       "released": "2026-07-08",
       "updated": "2026-07-08",
+      "knowledge": "2026-01",
       "open_weights": false,
       "capabilities": {
         "tools": true,

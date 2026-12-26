@@ -705,6 +705,51 @@
         }
       }
     },
+    "anthropic/claude-opus-5-6": {
+      "name": "Claude Opus 5.6",
+      "family": "claude-opus",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "claude-opus-5-6",
+        "name": "Claude Opus 5.6"
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
+        "cache_write": 5
+      }
+    },
     "anthropic/claude-sonnet-4-6": {
       "name": "Claude Sonnet 4.6",
       "family": "claude-sonnet",
@@ -845,6 +890,51 @@
       "provider_options": {
         "id": "claude-sonnet-5-5",
         "name": "Claude Sonnet 5.5"
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write": 2.5
+      }
+    },
+    "anthropic/claude-sonnet-5-6": {
+      "name": "Claude Sonnet 5.6",
+      "family": "claude-sonnet",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "claude-sonnet-5-6",
+        "name": "Claude Sonnet 5.6"
       },
       "price": {
         "input": 2,

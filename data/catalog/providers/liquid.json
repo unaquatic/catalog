@@ -53,9 +53,51 @@
         "name": "Qwen3.8 27B"
       },
       "price": {
-        "input": 0.08,
-        "output": 0.525,
-        "cache_read": 0.0525
+        "input": 0.133875,
+        "output": 0.39375,
+        "cache_read": 0.0357
+      }
+    },
+    "deepseek/deepseek-v4-flash-0731": {
+      "name": "DeepSeek V4 Flash 0731",
+      "family": "deepseek-flash",
+      "released": "2026-07-31",
+      "updated": "2026-07-31",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-v4-flash-0731",
+        "name": "DeepSeek V4 Flash 0731"
+      },
+      "price": {
+        "input": 0.181125,
+        "output": 0.2772525,
+        "cache_read": 0.0322035
       }
     },
     "deepseek/deepseek-v4.1-flash": {
@@ -96,9 +138,9 @@
         "name": "DeepSeek V4.1 Flash"
       },
       "price": {
-        "input": 0.0868,
-        "output": 0.21,
-        "cache_read": 0.007
+        "input": 0.063,
+        "output": 0.252,
+        "cache_read": 0.00315
       }
     },
     "deepseek/deepseek-v4.1-flash-1017": {
@@ -139,9 +181,9 @@
         "name": "DeepSeek V4.1 Flash 1017"
       },
       "price": {
-        "input": 0.059,
-        "output": 0.206,
-        "cache_read": 0.0026
+        "input": 0.0504,
+        "output": 0.237699,
+        "cache_read": 0.00315
       }
     },
     "liquid/architect.auto": {
@@ -211,9 +253,9 @@
         "name": "Kimi K3"
       },
       "price": {
-        "input": 1.26,
-        "output": 10.2,
-        "cache_read": 0.315
+        "input": 2.3625,
+        "output": 8.3475,
+        "cache_read": 0.24675
       }
     },
     "moonshotai/kimi-k3.1-pro": {
@@ -251,9 +293,123 @@
         "name": "Kimi K3.1 Pro"
       },
       "price": {
-        "input": 2.18,
-        "output": 5.46,
-        "cache_read": 1.23
+        "input": 1.686027,
+        "output": 2.52903945,
+        "cache_read": 0.189
+      }
+    },
+    "openai/gpt-oss-120b": {
+      "name": "GPT OSS 120B",
+      "family": "gpt-oss",
+      "released": "2025-08-05",
+      "updated": "2025-08-05",
+      "knowledge": "2024-06",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-oss-120b",
+        "name": "GPT OSS 120B"
+      },
+      "price": {
+        "input": 0.03885,
+        "output": 0.292425,
+        "cache_read": 0.0407925
+      }
+    },
+    "xiaomi/mimo-v2.6-flash": {
+      "name": "MiMo V2.6 Flash",
+      "family": "mimo-flash",
+      "released": "2026-09-22",
+      "updated": "2026-09-22",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {},
+      "provider_options": {
+        "id": "mimo-v2.6-flash",
+        "name": "MiMo-V2.6-Flash"
+      },
+      "price": {
+        "input": 0.14388465,
+        "output": 0.294,
+        "cache_read": 0.00294
+      }
+    },
+    "zhipuai/glm-5.2": {
+      "name": "GLM 5.2",
+      "family": "glm",
+      "released": "2026-06-16",
+      "updated": "2026-06-16",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "glm-5.2",
+        "name": "GLM-5.2"
+      },
+      "price": {
+        "input": 1.47,
+        "output": 4.62,
+        "cache_read": 0.39375
       }
     },
     "zhipuai/glm-5.3": {
@@ -290,9 +446,9 @@
         "name": "GLM-5.3"
       },
       "price": {
-        "input": 0.84,
-        "output": 3.1,
-        "cache_read": 0.195
+        "input": 0.7875,
+        "output": 3.5175,
+        "cache_read": 0.23625
       }
     },
     "zhipuai/glm-5.3-flash": {
@@ -332,9 +488,9 @@
         "name": "GLM-5.3-Flash"
       },
       "price": {
-        "input": 0.112,
-        "output": 0.315,
-        "cache_read": 0.0278
+        "input": 0.060375,
+        "output": 0.17325,
+        "cache_read": 0.0228375
       }
     }
   }

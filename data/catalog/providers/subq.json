@@ -66,6 +66,58 @@
         "cache_read": 0.01
       },
       "status": "beta"
+    },
+    "subquadratic/subq-savant-1.5": {
+      "name": "SubQ Savant 1.5",
+      "family": "subq-savant",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 4194304,
+        "output": 4194304
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "subq-savant-1.5",
+        "name": "SubQ Savant 1.5",
+        "endpoint": {
+          "format": "openai-responses",
+          "api": "https://api.subq.ai/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "SUBQ_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.01
+      },
+      "status": "beta"
     }
   }
 }

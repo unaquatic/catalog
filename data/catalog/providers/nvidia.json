@@ -118,133 +118,6 @@
         "output": 0
       }
     },
-    "black-forest-labs/flux-1-dev": {
-      "name": "FLUX 1 Dev",
-      "family": "flux-dev",
-      "type": "image",
-      "released": "2024-08-01",
-      "updated": "2024-08-01",
-      "knowledge": "2024-08",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "temperature": false,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "image"
-        ]
-      },
-      "limit": {
-        "context": 0,
-        "output": 0
-      },
-      "provider_options": {
-        "id": "black-forest-labs/flux.1-dev",
-        "name": "FLUX.1-dev",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux.1-dev",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "NVIDIA_API_KEY"
-          ]
-        }
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
-    "black-forest-labs/flux-1-kontext-dev": {
-      "name": "FLUX 1 Kontext Dev",
-      "family": "flux-kontext-dev",
-      "type": "image",
-      "released": "2025-05-29",
-      "updated": "2025-05-29",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "image"
-        ]
-      },
-      "limit": {
-        "context": 0,
-        "output": 0
-      },
-      "provider_options": {
-        "id": "black-forest-labs/flux_1-kontext-dev",
-        "name": "FLUX.1-Kontext-dev",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux.1-kontext-dev",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "NVIDIA_API_KEY"
-          ]
-        }
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
-    "black-forest-labs/flux-1-schnell": {
-      "name": "FLUX 1 Schnell",
-      "family": "flux-schnell",
-      "type": "image",
-      "released": "2024-08-01",
-      "updated": "2024-08-01",
-      "knowledge": "2024-07",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": false,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "image"
-        ]
-      },
-      "limit": {
-        "context": 0,
-        "output": 0
-      },
-      "provider_options": {
-        "id": "black-forest-labs/flux_1-schnell",
-        "name": "FLUX.1-schnell",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://ai.api.nvidia.com/v1/genai/black-forest-labs/flux.1-schnell",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "NVIDIA_API_KEY"
-          ]
-        }
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
     "black-forest-labs/flux-2-klein-4b": {
       "name": "FLUX 2 Klein 4B",
       "family": "flux-klein",
@@ -255,11 +128,10 @@
       "open_weights": true,
       "capabilities": {
         "tools": false,
-        "attachments": true,
+        "attachments": false,
         "temperature": false,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "image"
@@ -282,36 +154,6 @@
             "NVIDIA_API_KEY"
           ]
         }
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
-    "google/paligemma": {
-      "name": "Paligemma",
-      "released": "2024-05-14",
-      "updated": "2024-08-26",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 8192,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "google/google-paligemma",
-        "name": "paligemma"
       },
       "price": {
         "input": 0,
@@ -435,35 +277,6 @@
         "output": 0
       }
     },
-    "nvidia/bevformer": {
-      "name": "Bevformer",
-      "released": "2025-03-18",
-      "updated": "2025-07-20",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "temperature": false,
-        "input": [
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "nvidia/bevformer",
-        "name": "bevformer"
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
     "nvidia/ising-calibration-1.5-31b": {
       "name": "Ising Calibration 1.5 31B",
       "released": "2026-07-20",
@@ -512,7 +325,7 @@
         ]
       },
       "limit": {
-        "context": 128000,
+        "context": 8192,
         "output": 4096
       },
       "provider_options": {
@@ -587,6 +400,9 @@
           "max": 32768
         }
       },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "provider_options": {
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning",
         "name": "Nemotron 3 Nano Omni"
@@ -630,6 +446,9 @@
           "min": -1,
           "max": 32768
         }
+      },
+      "interleaved": {
+        "field": "reasoning_content"
       },
       "provider_options": {
         "id": "nvidia/nemotron-3-ultra-550b-a55b",
@@ -677,43 +496,6 @@
         "output": 0
       }
     },
-    "nvidia/nemotron-3.5-content-safety": {
-      "name": "Nemotron 3.5 Content Safety",
-      "family": "nemotron-safety",
-      "released": "2026-06-02",
-      "updated": "2026-06-02",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 8192
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "nvidia/nemotron-3.5-content-safety",
-        "name": "Nemotron 3.5 Content Safety"
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
     "nvidia/nemotron-3.5-lightning": {
       "name": "Nemotron 3.5 Lightning",
       "family": "nemotron-lightning",
@@ -734,11 +516,18 @@
         ]
       },
       "limit": {
-        "context": 262144,
-        "output": 262144
+        "context": 1048576,
+        "output": 1048576
       },
       "reasoning": {
-        "mandatory": false
+        "mandatory": false,
+        "budget": {
+          "min": -1,
+          "max": 32768
+        }
+      },
+      "interleaved": {
+        "field": "reasoning_content"
       },
       "provider_options": {
         "id": "nvidia/nemotron-3.5-lightning-30b-a3b",
@@ -758,6 +547,7 @@
       "capabilities": {
         "tools": true,
         "attachments": true,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text",
@@ -770,10 +560,15 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 8192
+        "output": 131072
       },
       "reasoning": {
-        "mandatory": false
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high"
+        ]
       },
       "interleaved": {
         "field": "reasoning_content"
@@ -811,64 +606,6 @@
       "provider_options": {
         "id": "nvidia/riva-translate-4b-instruct-v2",
         "name": "Riva Translate 4B Instruct v2"
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
-    "nvidia/sparsedrive": {
-      "name": "Sparsedrive",
-      "released": "2025-03-18",
-      "updated": "2025-07-20",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "temperature": false,
-        "input": [
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "nvidia/sparsedrive",
-        "name": "sparsedrive"
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
-    "nvidia/streampetr": {
-      "name": "Streampetr",
-      "released": "2025-11-13",
-      "updated": "2025-11-13",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "temperature": false,
-        "input": [
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "nvidia/streampetr",
-        "name": "streampetr"
       },
       "price": {
         "input": 0,
@@ -933,38 +670,6 @@
         "output": 0
       }
     },
-    "openai/whisper-large-v3": {
-      "name": "Whisper Large V3",
-      "family": "whisper",
-      "type": "transcription",
-      "released": "2023-11-06",
-      "updated": "2023-11-06",
-      "knowledge": "2023-09",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "audio"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 448,
-        "output": 448
-      },
-      "provider_options": {
-        "id": "openai/whisper-large-v3",
-        "name": "Whisper Large v3"
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
     "poolside/laguna-xs-2.1": {
       "name": "Laguna XS 2.1",
       "family": "laguna-xs",
@@ -974,7 +679,7 @@
       "capabilities": {
         "tools": true,
         "attachments": false,
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text"
@@ -987,7 +692,12 @@
         "context": 262144,
         "output": 16384
       },
-      "reasoning": {},
+      "reasoning": {
+        "mandatory": false
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "provider_options": {
         "id": "poolside/laguna-xs-2.1",
         "name": "Laguna XS 2.1"

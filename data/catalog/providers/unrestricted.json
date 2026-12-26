@@ -19,7 +19,7 @@
       "name": "Qwen3.8 27B Uncensored",
       "family": "qwen",
       "released": "2026-09-15",
-      "updated": "2026-11-05",
+      "updated": "2026-12-20",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -51,12 +51,149 @@
       },
       "provider_options": {
         "id": "qwen3.8-27b-uncensored",
-        "name": "Qwen3.8 27B Uncensored"
+        "name": "Qwen3.8 27B Abliterated"
       },
       "price": {
-        "input": 0.5,
-        "output": 1,
-        "cache_read": 0.05
+        "input": 0.05,
+        "output": 0.16,
+        "cache_read": 0.01
+      },
+      "status": "deprecated"
+    },
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "qwen4-35b-a3b-uncensored",
+        "name": "Qwen4 35B-A3B Abliterated"
+      },
+      "price": {
+        "input": 0.05,
+        "output": 0.16,
+        "cache_read": 0.01
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "family": "deepseek-flash",
+      "released": "2026-10-17",
+      "updated": "2026-10-17",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-v4.1-flash-1017",
+        "name": "DeepSeek V4.1 Flash 1017"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.09
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-v4.1-flash-1214-uncensored",
+        "name": "DeepSeek V4.1 Flash 1214 Abliterated"
+      },
+      "price": {
+        "input": 0.43,
+        "output": 1.485,
+        "cache_read": 0.072
       }
     },
     "deepseek/deepseek-v4.1-flash-uncensored": {
@@ -95,13 +232,14 @@
       },
       "provider_options": {
         "id": "deepseek-v4.1-flash-uncensored",
-        "name": "DeepSeek V4.1 Flash 1017 Uncensored"
+        "name": "DeepSeek V4.1 Flash 1017 Abliterated"
       },
       "price": {
-        "input": 0.15,
-        "output": 0.6,
-        "cache_read": 0.05
-      }
+        "input": 0.43,
+        "output": 1.485,
+        "cache_read": 0.072
+      },
+      "status": "deprecated"
     },
     "zhipuai/glm-5.3-flash-uncensored": {
       "name": "GLM 5.3 Flash Uncensored",
@@ -111,11 +249,12 @@
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": false,
+        "attachments": true,
         "structured_output": true,
         "temperature": true,
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "text"
@@ -137,12 +276,12 @@
       },
       "provider_options": {
         "id": "glm-5.3-flash-uncensored",
-        "name": "GLM-5.3 Flash Uncensored"
+        "name": "GLM-5.3 Flash Abliterated"
       },
       "price": {
-        "input": 0.2,
-        "output": 0.6,
-        "cache_read": 0.19
+        "input": 0.25,
+        "output": 0.65,
+        "cache_read": 0.15
       }
     }
   }

@@ -62,12 +62,11 @@
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "structured_output": true,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -225,9 +224,9 @@
         "name": "DeepSeek V4 Flash 0731"
       },
       "price": {
-        "input": 0.045,
-        "output": 0.09,
-        "cache_read": 0.009
+        "input": 0.09,
+        "output": 0.18,
+        "cache_read": 0.018
       }
     },
     "deepseek/deepseek-v4.1-flash": {
@@ -368,7 +367,7 @@
       "price": {
         "input": 0.06,
         "output": 0.24,
-        "cache_read": 0.006
+        "cache_read": 0.003
       }
     },
     "moonshotai/kimi-k3": {
@@ -579,6 +578,49 @@
         "input": 0.135,
         "output": 0.45,
         "cache_read": 0.027
+      }
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm-5.4",
+        "name": "GLM-5.4"
+      },
+      "price": {
+        "input": 0.7,
+        "output": 2.2,
+        "cache_read": 0.13
       }
     }
   }

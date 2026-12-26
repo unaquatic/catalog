@@ -4,13 +4,13 @@
     "lab": "abliteration-ai",
     "name": "Abliterated Model",
     "released": "2026-01-06",
-    "updated": "2026-07-28",
+    "updated": "2026-12-19",
     "open_weights": true,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
-      "structured_output": false,
+      "structured_output": true,
       "temperature": true,
       "input": [
         "text",
@@ -21,9 +21,9 @@
       ]
     },
     "limit": {
-      "context": 150000,
-      "input": 150000,
-      "output": 8192
+      "context": 262144,
+      "input": 262144,
+      "output": 262134
     },
     "providers": [
       "abliteration-ai",
@@ -34,15 +34,14 @@
     "id": "abliteration-ai/abliterated-model-large",
     "lab": "abliteration-ai",
     "name": "Abliterated Model Large",
-    "released": "2026-07-25",
-    "updated": "2026-07-28",
+    "released": "2026-08-27",
+    "updated": "2026-08-27",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": false,
       "structured_output": true,
-      "temperature": true,
       "input": [
         "text"
       ],
@@ -56,7 +55,6 @@
       "output": 999990
     },
     "providers": [
-      "abliteration-ai",
       "nano-gpt"
     ]
   },
@@ -65,14 +63,13 @@
     "lab": "abliteration-ai",
     "name": "Abliterated Model Large Flash",
     "released": "2026-10-23",
-    "updated": "2026-10-24",
+    "updated": "2026-10-23",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
       "structured_output": true,
-      "temperature": true,
       "input": [
         "text",
         "image"
@@ -87,7 +84,35 @@
       "output": 262144
     },
     "providers": [
-      "abliteration-ai",
+      "nano-gpt"
+    ]
+  },
+  "abliteration-ai/abliterated-model-large-flash-v2": {
+    "id": "abliteration-ai/abliterated-model-large-flash-v2",
+    "lab": "abliteration-ai",
+    "name": "Abliterated Model Large Flash V2",
+    "released": "2026-12-20",
+    "updated": "2026-12-20",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "input": 1048576,
+      "output": 262144
+    },
+    "providers": [
       "nano-gpt"
     ]
   },
@@ -95,7 +120,7 @@
     "id": "abliteration-ai/abliterated-model-large-v2",
     "lab": "abliteration-ai",
     "name": "Abliterated Model Large V2",
-    "released": "2026-08-29",
+    "released": "2026-08-31",
     "updated": "2026-08-31",
     "open_weights": false,
     "reasoning": true,
@@ -103,7 +128,6 @@
       "tools": true,
       "attachments": false,
       "structured_output": true,
-      "temperature": true,
       "input": [
         "text"
       ],
@@ -117,7 +141,6 @@
       "output": 999990
     },
     "providers": [
-      "abliteration-ai",
       "nano-gpt"
     ]
   }

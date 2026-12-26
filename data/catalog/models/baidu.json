@@ -161,14 +161,14 @@
     "lab": "baidu",
     "name": "ERNIE 5.5 Flash Preview",
     "family": "ernie",
-    "released": "2026-11-10",
-    "updated": "2026-11-10",
-    "open_weights": false,
+    "released": "2026-11-11",
+    "updated": "2026-11-11",
+    "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": false,
-      "structured_output": true,
       "temperature": true,
       "input": [
         "text"
@@ -178,15 +178,50 @@
       ]
     },
     "limit": {
-      "context": 1024000,
-      "output": 921600
+      "context": 1048576,
+      "output": 1048576
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/baidu/ERNIE-5.5-Flash-Preview"
+      }
+    ],
     "providers": [
+      "empiriolabs",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
       "openrouter"
+    ]
+  },
+  "baidu/ernie-light-dt-1.0": {
+    "id": "baidu/ernie-light-dt-1.0",
+    "lab": "baidu",
+    "name": "ERNIE Light DT 1.0",
+    "family": "ernie-light-dt",
+    "released": "2026-11-12",
+    "updated": "2026-11-12",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131072
+    },
+    "providers": [
+      "empiriolabs"
     ]
   },
   "baidu/ernie-light-dt-1.0-intl": {
@@ -218,6 +253,41 @@
       "kilo",
       "nano-gpt",
       "openrouter"
+    ]
+  },
+  "baidu/unlimited-svg": {
+    "id": "baidu/unlimited-svg",
+    "lab": "baidu",
+    "name": "Unlimited SVG",
+    "family": "unlimited-svg",
+    "released": "2026-12-01",
+    "updated": "2026-12-01",
+    "open_weights": true,
+    "license": "MIT",
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 32768,
+      "output": 32768
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/baidu/Unlimited-SVG"
+      }
+    ],
+    "providers": [
+      "empiriolabs"
     ]
   }
 }

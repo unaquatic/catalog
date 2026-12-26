@@ -26,33 +26,6 @@
       "nvidia"
     ]
   },
-  "nvidia/bevformer": {
-    "id": "nvidia/bevformer",
-    "lab": "nvidia",
-    "name": "Bevformer",
-    "released": "2025-03-18",
-    "updated": "2025-07-20",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "temperature": false,
-      "input": [
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 8192
-    },
-    "providers": [
-      "nvidia"
-    ]
-  },
   "nvidia/cosmos-reason2-8b": {
     "id": "nvidia/cosmos-reason2-8b",
     "lab": "nvidia",
@@ -60,6 +33,7 @@
     "released": "2025-12-19",
     "updated": "2025-12-19",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -129,6 +103,7 @@
     "released": "2025-04-15",
     "updated": "2025-04-15",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -164,6 +139,7 @@
     "released": "2025-10-28",
     "updated": "2025-10-28",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -177,7 +153,7 @@
       ]
     },
     "limit": {
-      "context": 128000,
+      "context": 8192,
       "output": 4096
     },
     "weights": [
@@ -198,6 +174,7 @@
     "released": "2025-04-07",
     "updated": "2025-04-07",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -230,6 +207,7 @@
     "released": "2025-03-18",
     "updated": "2025-03-18",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -262,6 +240,7 @@
     "released": "2025-07-25",
     "updated": "2025-07-25",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -329,6 +308,7 @@
     "released": "2025-12-18",
     "updated": "2025-12-18",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -363,6 +343,7 @@
     "released": "2025-12-18",
     "updated": "2025-12-18",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -451,6 +432,7 @@
     "released": "2026-03-16",
     "updated": "2026-03-16",
     "open_weights": true,
+    "license": "nvidia-nemotron-open-model-license",
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -484,6 +466,7 @@
     "updated": "2025-12-15",
     "knowledge": "2025-06-25",
     "open_weights": true,
+    "license": "nvidia-nemotron-open-model-license",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -511,13 +494,10 @@
       "cortecs",
       "crusoe",
       "edenai",
-      "huggingface",
       "infomaniak",
-      "kilo",
       "nano-gpt",
       "nebius",
       "ollama-cloud",
-      "openrouter",
       "ovhcloud"
     ]
   },
@@ -529,6 +509,7 @@
     "released": "2026-04-28",
     "updated": "2026-04-28",
     "open_weights": true,
+    "license": "nvidia-open-model-agreement",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -575,6 +556,7 @@
     "updated": "2026-03-11",
     "knowledge": "2025-06",
     "open_weights": true,
+    "license": "nvidia-nemotron-open-model-license",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -614,6 +596,7 @@
       "requesty",
       "stepping-stone",
       "thinkingmachines",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -626,6 +609,7 @@
     "updated": "2026-06-04",
     "knowledge": "2025-09",
     "open_weights": true,
+    "license": "OpenMDW-1.1",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -659,6 +643,7 @@
       "digitalocean",
       "doubleword",
       "edenai",
+      "ezkielyna",
       "fireworks-ai",
       "huggingface",
       "inferall",
@@ -675,9 +660,9 @@
       "openrouter",
       "requesty",
       "routing-run",
+      "trustedrouter",
       "unorouter",
-      "vercel",
-      "wandb"
+      "vercel"
     ]
   },
   "nvidia/nemotron-3-ultra-nvfp4": {
@@ -751,6 +736,7 @@
     "released": "2026-06-02",
     "updated": "2026-06-02",
     "open_weights": true,
+    "license": "OpenMDW-1.1",
     "reasoning": true,
     "capabilities": {
       "tools": false,
@@ -776,7 +762,6 @@
     ],
     "providers": [
       "nano-gpt",
-      "nvidia",
       "vultr"
     ]
   },
@@ -789,6 +774,7 @@
     "updated": "2026-08-11",
     "knowledge": "2025-09",
     "open_weights": true,
+    "license": "OpenMDW-1.1",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -834,6 +820,7 @@
       "requesty",
       "runinfra",
       "thinkingmachines",
+      "trustedrouter",
       "vercel",
       "wandb"
     ]
@@ -846,6 +833,7 @@
     "released": "2026-10-15",
     "updated": "2026-10-15",
     "open_weights": true,
+    "license": "OpenMDW-1.1",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -910,6 +898,7 @@
     "released": "2026-10-15",
     "updated": "2026-10-15",
     "open_weights": true,
+    "license": "OpenMDW-1.1",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -943,7 +932,6 @@
       "crusoe",
       "deepinfra",
       "digitalocean",
-      "fortytwo",
       "huggingface",
       "inferall",
       "kilo",
@@ -952,12 +940,14 @@
       "nano-gpt",
       "nebius",
       "nvidia",
+      "ollama-cloud",
       "opencode",
       "openrouter",
       "pioneer",
       "primalabs",
       "thinkingmachines",
       "togetherai",
+      "trustedrouter",
       "trustedtokens",
       "vercel",
       "wandb"
@@ -971,6 +961,7 @@
     "released": "2026-03-19",
     "updated": "2026-04-09",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -1003,6 +994,7 @@
     "released": "2026-01-22",
     "updated": "2026-01-22",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": true,
     "capabilities": {
       "tools": false,
@@ -1035,6 +1027,7 @@
     "released": "2024-08-21",
     "updated": "2024-08-26",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -1067,6 +1060,7 @@
     "released": "2025-10-28",
     "updated": "2025-10-28",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -1107,6 +1101,7 @@
     "updated": "2025-08-18",
     "knowledge": "2024-09",
     "open_weights": true,
+    "license": "nvidia-open-model-license",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -1142,6 +1137,7 @@
     "released": "2026-03-16",
     "updated": "2026-03-16",
     "open_weights": true,
+    "license": "OpenMDW-1.1",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -1197,60 +1193,6 @@
         "url": "https://huggingface.co/nvidia/Riva-Translate-4B-Instruct-v2"
       }
     ],
-    "providers": [
-      "nvidia"
-    ]
-  },
-  "nvidia/sparsedrive": {
-    "id": "nvidia/sparsedrive",
-    "lab": "nvidia",
-    "name": "Sparsedrive",
-    "released": "2025-03-18",
-    "updated": "2025-07-20",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "temperature": false,
-      "input": [
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 8192
-    },
-    "providers": [
-      "nvidia"
-    ]
-  },
-  "nvidia/streampetr": {
-    "id": "nvidia/streampetr",
-    "lab": "nvidia",
-    "name": "Streampetr",
-    "released": "2025-11-13",
-    "updated": "2025-11-13",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": true,
-      "temperature": false,
-      "input": [
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 128000,
-      "output": 8192
-    },
     "providers": [
       "nvidia"
     ]

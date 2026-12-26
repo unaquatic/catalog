@@ -8,6 +8,7 @@
     "updated": "2026-02-04",
     "knowledge": "2024-12-01",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -106,6 +107,7 @@
     "updated": "2026-04-22",
     "knowledge": "2024-12",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -149,6 +151,7 @@
     "updated": "2026-04-22",
     "knowledge": "2024-12",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -188,6 +191,7 @@
     "updated": "2026-06-09",
     "knowledge": "2024-12",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -220,6 +224,7 @@
     "released": "2026-09-22",
     "updated": "2026-09-22",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -259,6 +264,7 @@
       "infersia",
       "kenari",
       "kilo",
+      "liquid",
       "llmgateway",
       "llmgateway-providers",
       "nan",
@@ -276,6 +282,7 @@
       "tencent-token-plan-intl",
       "tencent-tokenhub",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "vultr",
       "xiaomi",
@@ -391,6 +398,7 @@
     "released": "2026-09-22",
     "updated": "2026-09-22",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -417,6 +425,7 @@
       }
     ],
     "providers": [
+      "abacus",
       "above",
       "boundless",
       "cline-pass",
@@ -433,7 +442,6 @@
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
-      "neuralwatt",
       "novita-ai",
       "ollama-cloud",
       "opencode-go",
@@ -444,6 +452,7 @@
       "standardcompute",
       "tencent-tokenhub",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "vultr",
       "xiaomi",
@@ -451,6 +460,44 @@
       "xiaomi-token-plan-cn",
       "xiaomi-token-plan-sgp",
       "zenmux"
+    ]
+  },
+  "xiaomi/mimo-v2.6-pro-mopd": {
+    "id": "xiaomi/mimo-v2.6-pro-mopd",
+    "lab": "xiaomi",
+    "name": "MiMo V2.6 Pro MOPD",
+    "family": "mimo-pro",
+    "released": "2026-09-27",
+    "updated": "2026-09-27",
+    "open_weights": true,
+    "license": "MIT",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131072
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-MOPD"
+      }
+    ],
+    "providers": [
+      "neuralwatt"
     ]
   },
   "xiaomi/mimo-v2.6-pro-ultraspeed": {
@@ -496,6 +543,7 @@
       "llmgateway-providers",
       "nano-gpt",
       "openrouter",
+      "trustedrouter",
       "vercel",
       "xiaomi",
       "xiaomi-token-plan-ams",
@@ -530,6 +578,42 @@
     },
     "providers": [
       "nano-gpt"
+    ]
+  },
+  "xiaomi/xiaomi-ocr-0": {
+    "id": "xiaomi/xiaomi-ocr-0",
+    "lab": "xiaomi",
+    "name": "Xiaomi OCR 0",
+    "family": "xiaomi-ocr",
+    "released": "2026-09-30",
+    "updated": "2026-09-30",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 262144
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/xiaomi-research/Xiaomi-OCR-0"
+      }
+    ],
+    "providers": [
+      "phala"
     ]
   }
 }

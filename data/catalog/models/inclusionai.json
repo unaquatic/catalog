@@ -67,15 +67,12 @@
     ],
     "providers": [
       "bailing",
-      "deepinfra",
-      "huggingface",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
       "novita-ai",
       "opencode",
-      "openrouter",
       "vercel"
     ]
   },
@@ -143,7 +140,6 @@
     },
     "providers": [
       "kilo",
-      "nano-gpt",
       "novita-ai",
       "vercel"
     ]
@@ -183,8 +179,6 @@
     ],
     "providers": [
       "bailing",
-      "deepinfra",
-      "huggingface",
       "kilo",
       "nano-gpt",
       "novita-ai",
@@ -269,6 +263,7 @@
       "opencode",
       "openrouter",
       "tokenharbor",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -398,7 +393,37 @@
       "llmgateway",
       "llmgateway-providers",
       "nano-gpt",
-      "openrouter"
+      "openrouter",
+      "trustedrouter"
+    ]
+  },
+  "inclusionai/ling-3.3-flash": {
+    "id": "inclusionai/ling-3.3-flash",
+    "lab": "inclusionai",
+    "name": "Ling 3.3 Flash",
+    "released": "2026-12-25",
+    "updated": "2026-12-25",
+    "open_weights": true,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "input": 262144,
+      "output": 262144
+    },
+    "providers": [
+      "nano-gpt"
     ]
   },
   "inclusionai/ling-flash-2.0": {
@@ -468,7 +493,8 @@
       "huggingface",
       "kilo",
       "nano-gpt",
-      "openrouter"
+      "openrouter",
+      "trustedrouter"
     ]
   },
   "inclusionai/ring-2.6-1t": {

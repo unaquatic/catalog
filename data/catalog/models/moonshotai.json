@@ -33,11 +33,9 @@
     ],
     "providers": [
       "helicone",
-      "kilo",
       "llmgateway",
       "llmgateway-providers",
-      "qiniu-ai",
-      "vercel"
+      "qiniu-ai"
     ]
   },
   "moonshotai/kimi-k2-0905": {
@@ -79,7 +77,8 @@
       "nano-gpt",
       "novita-ai",
       "obscurify",
-      "opencode"
+      "opencode",
+      "trustedrouter"
     ]
   },
   "moonshotai/kimi-k2-instruct": {
@@ -116,7 +115,8 @@
     "providers": [
       "edenai",
       "jiekou",
-      "novita-ai"
+      "novita-ai",
+      "trustedrouter"
     ]
   },
   "moonshotai/kimi-k2-thinking": {
@@ -262,6 +262,7 @@
       "scnet-token-plan",
       "siliconflow",
       "tensorx",
+      "trustedrouter",
       "vercel",
       "watt",
       "zenifra"
@@ -314,7 +315,6 @@
       "commandcode",
       "concentrate",
       "cortecs",
-      "crossmodel",
       "crusoe",
       "deepinfra",
       "digitalocean",
@@ -341,7 +341,6 @@
       "moonshotai",
       "moonshotai-cn",
       "nano-gpt",
-      "nearai",
       "novita-ai",
       "ofox",
       "ollama-cloud",
@@ -363,6 +362,7 @@
       "thinkingmachines",
       "tokengo",
       "tokenharbor",
+      "trustedrouter",
       "unorouter",
       "vercel",
       "wandb",
@@ -405,7 +405,6 @@
     ],
     "providers": [
       "302ai",
-      "abacus",
       "alibaba-token-plan",
       "alibaba-token-plan-cn",
       "azure",
@@ -415,7 +414,6 @@
       "commandcode",
       "concentrate",
       "cortecs",
-      "crossmodel",
       "dothoosh",
       "edenai",
       "empiriolabs",
@@ -451,7 +449,7 @@
       "tencent-token-plan",
       "tencent-tokenhub",
       "tensorx",
-      "vercel",
+      "trustedrouter",
       "wandb",
       "watt",
       "zenifra",
@@ -497,7 +495,6 @@
       "edenai",
       "empiriolabs",
       "gmicloud",
-      "kilo",
       "kimi-code-plan-cn",
       "kimi-code-plan-global",
       "llmgateway",
@@ -507,7 +504,7 @@
       "nano-gpt",
       "ofox",
       "tencent-tokenhub",
-      "vercel",
+      "trustedrouter",
       "zenmux"
     ]
   },
@@ -543,7 +540,9 @@
       "llmgateway",
       "llmgateway-providers",
       "tencent-token-plan",
+      "tencent-token-plan-intl",
       "tencent-tokenhub",
+      "trustedrouter",
       "volcengine-coding-plan"
     ]
   },
@@ -611,9 +610,9 @@
       "edenai",
       "empiriolabs",
       "engy",
+      "fastrouter",
       "fireworks-ai",
       "frogbot",
-      "github-copilot",
       "greenpt",
       "hostinger-router",
       "huggingface",
@@ -652,6 +651,7 @@
       "perplexity-agent",
       "phala",
       "prime",
+      "proxystacks",
       "requesty",
       "respan",
       "sandbase",
@@ -670,11 +670,11 @@
       "togetherai",
       "tokengo",
       "tokenharbor",
+      "trustedrouter",
       "uplinkswitch",
       "vancine",
       "vercel",
       "vivgrid",
-      "volcengine-coding-plan",
       "wafer.ai",
       "wallaby",
       "wally",
@@ -718,7 +718,9 @@
     ],
     "providers": [
       "302ai",
+      "abacus",
       "abliteratedllm",
+      "abliteration-ai",
       "adzuki",
       "aiand",
       "aigrow",
@@ -731,6 +733,7 @@
       "azure-cognitive-services",
       "baseten",
       "berget",
+      "chutes",
       "cline-pass",
       "cloudcode",
       "commandcode",
@@ -751,6 +754,7 @@
       "greenpt",
       "huggingface",
       "hyper",
+      "inference-coop",
       "inferris",
       "jzstoken",
       "keln",
@@ -771,6 +775,7 @@
       "morph",
       "nan",
       "nano-gpt",
+      "nearai",
       "nebius",
       "neuralwatt",
       "novita-ai",
@@ -782,6 +787,7 @@
       "opencode-go",
       "openrouter",
       "orcarouter",
+      "phala",
       "primalabs",
       "prime",
       "proxystacks",
@@ -799,6 +805,7 @@
       "tinfoil",
       "togetherai",
       "tokenharbor",
+      "trustedrouter",
       "umans-ai",
       "umans-ai-coding-plan",
       "vercel",
@@ -932,6 +939,7 @@
       }
     ],
     "providers": [
+      "302ai",
       "alibaba-cn",
       "concentrate",
       "edenai",
@@ -946,6 +954,7 @@
       "novita-ai",
       "requesty",
       "tencent-tokenhub",
+      "trustedrouter",
       "vercel",
       "wallaby"
     ]
@@ -985,9 +994,9 @@
     "lab": "moonshotai",
     "name": "Kimi K3.1 Pro Uncensored",
     "family": "kimi-pro",
-    "released": "2026-12-05",
-    "updated": "2026-12-05",
-    "open_weights": false,
+    "released": "2026-12-19",
+    "updated": "2026-12-19",
+    "open_weights": true,
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -1004,28 +1013,29 @@
     "limit": {
       "context": 1048576,
       "input": 1048576,
-      "output": 131072
+      "output": 1048576
     },
     "providers": [
       "nano-gpt"
     ]
   },
-  "moonshotai/kimi-k3.1-pro-uncensored-non-zdr": {
-    "id": "moonshotai/kimi-k3.1-pro-uncensored-non-zdr",
+  "moonshotai/kimi-k3.2-flash": {
+    "id": "moonshotai/kimi-k3.2-flash",
     "lab": "moonshotai",
-    "name": "Kimi K3.1 Pro Uncensored Non ZDR",
-    "family": "kimi-pro",
-    "released": "2026-12-06",
-    "updated": "2026-12-06",
+    "name": "Kimi K3.2 Flash",
+    "family": "kimi-flash",
+    "released": "2026-12-22",
+    "updated": "2026-12-22",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
-      "structured_output": true,
+      "temperature": false,
       "input": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "output": [
         "text"
@@ -1033,11 +1043,24 @@
     },
     "limit": {
       "context": 1048576,
-      "input": 1048576,
-      "output": 131072
+      "output": 1048576
     },
+    "links": [
+      {
+        "label": "Announcement",
+        "url": "https://www.kimi.com/blog/kimi-k3-2-flash",
+        "type": "announcement"
+      }
+    ],
     "providers": [
-      "nano-gpt"
+      "kilo",
+      "kimi-code-plan-cn",
+      "kimi-code-plan-global",
+      "nano-gpt",
+      "opencode-go",
+      "openrouter",
+      "vercel",
+      "volcengine-coding-plan"
     ]
   },
   "moonshotai/kimi-latest": {
@@ -1072,6 +1095,70 @@
       "nano-gpt",
       "openrouter",
       "the-grid-ai"
+    ]
+  },
+  "moonshotai/kimi-latest-tee": {
+    "id": "moonshotai/kimi-latest-tee",
+    "lab": "moonshotai",
+    "name": "Kimi Latest TEE",
+    "family": "kimi",
+    "released": "2026-04-27",
+    "updated": "2026-04-27",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 65535
+    },
+    "providers": [
+      "kilo",
+      "openrouter"
+    ]
+  },
+  "moonshotai/kimi-pro-latest-tee": {
+    "id": "moonshotai/kimi-pro-latest-tee",
+    "lab": "moonshotai",
+    "name": "Kimi Pro Latest TEE",
+    "family": "kimi-pro",
+    "released": "2026-11-30",
+    "updated": "2026-11-30",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 943718
+    },
+    "providers": [
+      "kilo",
+      "openrouter"
     ]
   }
 }

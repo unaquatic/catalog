@@ -1,4 +1,64 @@
 {
+  "llmgateway/arrow-2.5": {
+    "id": "llmgateway/arrow-2.5",
+    "lab": "llmgateway",
+    "name": "Arrow 2.5",
+    "family": "arrow",
+    "released": "2026-12-15",
+    "updated": "2026-12-15",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 131072,
+      "output": 131072
+    },
+    "providers": [
+      "llmgateway"
+    ]
+  },
+  "llmgateway/arrow-2.5-telos": {
+    "id": "llmgateway/arrow-2.5-telos",
+    "lab": "llmgateway",
+    "name": "Arrow 2.5 Telos",
+    "family": "arrow",
+    "released": "2026-12-15",
+    "updated": "2026-12-15",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 131072,
+      "output": 131072
+    },
+    "providers": [
+      "llmgateway"
+    ]
+  },
   "llmgateway/ergo-1.0-abliterated": {
     "id": "llmgateway/ergo-1.0-abliterated",
     "lab": "llmgateway",

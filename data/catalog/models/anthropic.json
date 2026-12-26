@@ -177,6 +177,7 @@
       "hostinger-router",
       "hubris",
       "impossibl",
+      "infer",
       "kenari",
       "kilo",
       "korouter",
@@ -197,11 +198,13 @@
       "outerlabs",
       "perplexity-agent",
       "prime",
+      "proxystacks",
       "requesty",
       "saygm",
       "snowflake-cortex",
       "standardcompute",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "vivgrid",
       "xpersona",
@@ -238,6 +241,7 @@
     },
     "providers": [
       "302ai",
+      "abacus",
       "aigrow",
       "aimlapi",
       "aixy",
@@ -279,6 +283,7 @@
       "outerlabs",
       "perplexity-agent",
       "prime",
+      "proxystacks",
       "requesty",
       "respan",
       "saygm",
@@ -286,6 +291,7 @@
       "standardcompute",
       "steadyrouter",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "vivgrid",
       "xxapi",
@@ -320,7 +326,10 @@
       "output": 128000
     },
     "providers": [
+      "302ai",
+      "abacus",
       "aigrow",
+      "aixy",
       "anthropic",
       "azure",
       "azure-cognitive-services",
@@ -334,6 +343,7 @@
       "google-vertex",
       "google-vertex-anthropic",
       "hubris",
+      "infer",
       "kilo",
       "kunavo",
       "llmgateway",
@@ -351,6 +361,7 @@
       "saygm",
       "steadyrouter",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "vivgrid"
     ]
@@ -392,7 +403,6 @@
       "bumo",
       "concentrate",
       "cortecs",
-      "crossmodel",
       "databricks",
       "digitalocean",
       "frogbot",
@@ -423,6 +433,7 @@
       "snowflake-cortex",
       "teapot-router",
       "therouter",
+      "trustedrouter",
       "vercel",
       "xpersona",
       "xxapi",
@@ -504,6 +515,7 @@
     },
     "providers": [
       "302ai",
+      "abacus",
       "aigrow",
       "aimlapi",
       "aixy",
@@ -543,6 +555,7 @@
       "openrouter",
       "outerlabs",
       "perplexity-agent",
+      "proxystacks",
       "requesty",
       "respan",
       "ruapi",
@@ -552,6 +565,7 @@
       "steadyrouter",
       "synthorai",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "vivgrid"
     ]
@@ -583,9 +597,7 @@
       "context": 1000000,
       "output": 128000
     },
-    "providers": [
-      "kilo"
-    ]
+    "providers": []
   },
   "anthropic/claude-mythos-5-1": {
     "id": "anthropic/claude-mythos-5-1",
@@ -614,23 +626,21 @@
       "context": 1000000,
       "output": 128000
     },
-    "providers": [
-      "kilo"
-    ]
+    "providers": []
   },
-  "anthropic/claude-mythos-5.2": {
-    "id": "anthropic/claude-mythos-5.2",
+  "anthropic/claude-mythos-5-2": {
+    "id": "anthropic/claude-mythos-5-2",
     "lab": "anthropic",
     "name": "Claude Mythos 5.2",
     "family": "claude-mythos",
     "released": "2026-11-09",
     "updated": "2026-11-09",
+    "knowledge": "2026-06",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
-      "structured_output": true,
       "temperature": false,
       "input": [
         "text",
@@ -645,9 +655,7 @@
       "context": 1000000,
       "output": 128000
     },
-    "providers": [
-      "kilo"
-    ]
+    "providers": []
   },
   "anthropic/claude-opus-4-0": {
     "id": "anthropic/claude-opus-4-0",
@@ -749,8 +757,6 @@
     "providers": [
       "302ai",
       "fastrouter",
-      "google-vertex",
-      "google-vertex-anthropic",
       "helicone"
     ]
   },
@@ -781,10 +787,7 @@
       "context": 200000,
       "output": 32000
     },
-    "providers": [
-      "google-vertex",
-      "google-vertex-anthropic"
-    ]
+    "providers": []
   },
   "anthropic/claude-opus-4-5": {
     "id": "anthropic/claude-opus-4-5",
@@ -838,6 +841,7 @@
       "poe",
       "requesty",
       "snowflake-cortex",
+      "trustedrouter",
       "vercel",
       "zenmux"
     ]
@@ -946,6 +950,7 @@
       "prime",
       "requesty",
       "snowflake-cortex",
+      "trustedrouter",
       "vercel",
       "zenmux"
     ]
@@ -989,7 +994,6 @@
       "commandcode",
       "concentrate",
       "cortecs",
-      "crossmodel",
       "databricks",
       "digitalocean",
       "edenai",
@@ -1024,6 +1028,7 @@
       "requesty",
       "saygm",
       "snowflake-cortex",
+      "trustedrouter",
       "vercel",
       "xxapi",
       "zenmux"
@@ -1068,7 +1073,6 @@
       "commandcode",
       "concentrate",
       "cortecs",
-      "crossmodel",
       "daoxe",
       "databricks",
       "digitalocean",
@@ -1107,6 +1111,7 @@
       "saygm",
       "snowflake-cortex",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "xpersona",
       "xxapi",
@@ -1189,6 +1194,7 @@
       "synthorai",
       "teapot-router",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "vivgrid",
       "xxapi"
@@ -1223,6 +1229,7 @@
     },
     "providers": [
       "302ai",
+      "abacus",
       "aigrow",
       "aimlapi",
       "aixy",
@@ -1267,6 +1274,7 @@
       "outerlabs",
       "perplexity-agent",
       "prime",
+      "proxystacks",
       "requesty",
       "respan",
       "ruapi",
@@ -1277,12 +1285,83 @@
       "synthorai",
       "teamorouter",
       "teapot-router",
-      "the-grid-ai",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "vivgrid",
       "xxapi",
       "zenmux"
+    ]
+  },
+  "anthropic/claude-opus-5-6": {
+    "id": "anthropic/claude-opus-5-6",
+    "lab": "anthropic",
+    "name": "Claude Opus 5.6",
+    "family": "claude-opus",
+    "released": "2026-12-21",
+    "updated": "2026-12-21",
+    "knowledge": "2026-10",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1000000,
+      "output": 128000
+    },
+    "links": [
+      {
+        "label": "Overview",
+        "url": "https://platform.claude.com/docs/en/models/opus-5-6/overview",
+        "type": "docs"
+      },
+      {
+        "label": "System card",
+        "url": "https://www.anthropic.com/document/claude-opus-5-6-sonnet-5-6-system-card",
+        "type": "model_card"
+      }
+    ],
+    "providers": [
+      "302ai",
+      "abacus",
+      "anthropic",
+      "azure",
+      "azure-cognitive-services",
+      "concentrate",
+      "crossmodel",
+      "databricks",
+      "digitalocean",
+      "edenai",
+      "fastrouter",
+      "github-copilot",
+      "google-vertex",
+      "google-vertex-anthropic",
+      "infer",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "nano-gpt",
+      "nearai",
+      "opencode",
+      "openrouter",
+      "orcarouter",
+      "requesty",
+      "saygm",
+      "the-grid-ai",
+      "tokenharbor",
+      "trustedrouter",
+      "vercel"
     ]
   },
   "anthropic/claude-sonnet-3.5-june": {
@@ -1375,10 +1454,7 @@
       "context": 200000,
       "output": 64000
     },
-    "providers": [
-      "google-vertex",
-      "google-vertex-anthropic"
-    ]
+    "providers": []
   },
   "anthropic/claude-sonnet-4-5": {
     "id": "anthropic/claude-sonnet-4-5",
@@ -1507,7 +1583,6 @@
       "commandcode",
       "concentrate",
       "cortecs",
-      "crossmodel",
       "daoxe",
       "databricks",
       "digitalocean",
@@ -1545,6 +1620,7 @@
       "saygm",
       "snowflake-cortex",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "xpersona",
       "zenmux"
@@ -1620,6 +1696,7 @@
       "outerlabs",
       "perplexity-agent",
       "prime",
+      "proxystacks",
       "requesty",
       "respan",
       "saygm",
@@ -1627,6 +1704,7 @@
       "standardcompute",
       "teapot-router",
       "tokenharbor",
+      "trustedrouter",
       "unorouter",
       "vercel",
       "vivgrid",
@@ -1663,6 +1741,7 @@
     },
     "providers": [
       "302ai",
+      "abacus",
       "aigrow",
       "aimlapi",
       "aixy",
@@ -1707,6 +1786,7 @@
       "outerlabs",
       "perplexity-agent",
       "prime",
+      "proxystacks",
       "requesty",
       "respan",
       "ruapi",
@@ -1718,9 +1798,68 @@
       "teamorouter",
       "teapot-router",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "vivgrid",
       "xxapi"
+    ]
+  },
+  "anthropic/claude-sonnet-5-6": {
+    "id": "anthropic/claude-sonnet-5-6",
+    "lab": "anthropic",
+    "name": "Claude Sonnet 5.6",
+    "family": "claude-sonnet",
+    "released": "2026-12-21",
+    "updated": "2026-12-21",
+    "knowledge": "2026-10",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image",
+        "pdf"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1000000,
+      "output": 128000
+    },
+    "providers": [
+      "302ai",
+      "abacus",
+      "anthropic",
+      "azure",
+      "azure-cognitive-services",
+      "concentrate",
+      "crossmodel",
+      "databricks",
+      "digitalocean",
+      "edenai",
+      "fastrouter",
+      "github-copilot",
+      "google-vertex",
+      "google-vertex-anthropic",
+      "infer",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "nano-gpt",
+      "nearai",
+      "opencode",
+      "openrouter",
+      "orcarouter",
+      "requesty",
+      "saygm",
+      "tokenharbor",
+      "trustedrouter",
+      "vercel"
     ]
   }
 }

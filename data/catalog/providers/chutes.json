@@ -15,6 +15,42 @@
   },
   "doc": "https://llm.chutes.ai/v1/models",
   "models": {
+    "affine/affine-i-9b": {
+      "name": "Affine I 9B",
+      "family": "affine",
+      "released": "2026-12-18",
+      "updated": "2026-12-18",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "provider_options": {
+        "id": "sn120/SN120-I-9B-TEE",
+        "name": "SN120 I 9B TEE"
+      },
+      "price": {
+        "input": 0.0306,
+        "output": 0.1223,
+        "cache_read": 0.00306
+      }
+    },
     "alibaba/qwen3.5-27b": {
       "name": "Qwen3.5 27B",
       "family": "qwen",
@@ -49,9 +85,9 @@
         "name": "Qwen3.5 27B TEE"
       },
       "price": {
-        "input": 0.18,
-        "output": 1.5,
-        "cache_read": 0.045
+        "input": 0.225,
+        "output": 1.88,
+        "cache_read": 0.05625
       }
     },
     "alibaba/qwen3.6-27b": {
@@ -85,9 +121,9 @@
         "name": "Qwen3.6 27B TEE"
       },
       "price": {
-        "input": 0.249,
-        "output": 2.43,
-        "cache_read": 0.09462
+        "input": 0.31,
+        "output": 3.04,
+        "cache_read": 0.1178
       }
     },
     "alibaba/qwen3.8-2.4t-a95b": {
@@ -152,13 +188,56 @@
         "name": "Qwen3.8 27B TEE"
       },
       "price": {
-        "input": 0.06,
-        "output": 1.25,
-        "cache_read": 0.01632
+        "input": 0.075,
+        "output": 1.56,
+        "cache_read": 0.0204
       },
       "aliases": [
         "orcarouter/Qwen3.8-27B-Uncensored-TEE"
       ]
+    },
+    "alibaba/qwen3.8-flash": {
+      "name": "Qwen3.8 Flash",
+      "family": "qwen-flash",
+      "released": "2026-08-26",
+      "updated": "2026-08-26",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "Qwen/Qwen3.8-Flash",
+        "name": "Qwen3.8 Flash"
+      },
+      "price": {
+        "input": 0.142,
+        "output": 0.446,
+        "cache_read": 0.0152
+      }
     },
     "alibaba/qwen3.8-max-0902": {
       "name": "Qwen3.8 Max 0902",
@@ -232,9 +311,9 @@
         "name": "Qwen4 35B A3B TEE"
       },
       "price": {
-        "input": 0.029,
-        "output": 0.175,
-        "cache_read": 0.00145
+        "input": 0.036,
+        "output": 0.22,
+        "cache_read": 0.0018
       }
     },
     "alibaba/qwen4-max": {
@@ -306,6 +385,88 @@
         "cache_read": 0.028475
       }
     },
+    "deepseek/deepseek-v4-flash-0731": {
+      "name": "DeepSeek V4 Flash 0731",
+      "family": "deepseek-flash",
+      "released": "2026-07-31",
+      "updated": "2026-07-31",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-ai/DeepSeek-V4-Flash-0731",
+        "name": "DeepSeek V4 Flash 0731"
+      },
+      "price": {
+        "input": 0.411,
+        "output": 1.232,
+        "cache_read": 0.041
+      }
+    },
+    "deepseek/deepseek-v4-pro": {
+      "name": "DeepSeek V4 Pro",
+      "family": "deepseek-pro",
+      "released": "2026-04-24",
+      "updated": "2026-04-24",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-ai/DeepSeek-V4-Pro",
+        "name": "DeepSeek V4 Pro"
+      },
+      "price": {
+        "input": 1.6,
+        "output": 3.2,
+        "cache_read": 0.133
+      }
+    },
     "deepseek/deepseek-v4-pro-0813": {
       "name": "DeepSeek V4 Pro 0813",
       "family": "deepseek-pro",
@@ -344,7 +505,50 @@
       "price": {
         "input": 0.85,
         "output": 2.65,
-        "cache_read": 0.15
+        "cache_read": 0.12
+      }
+    },
+    "deepseek/deepseek-v4.1-flash": {
+      "name": "DeepSeek V4.1 Flash",
+      "family": "deepseek-flash",
+      "released": "2026-09-10",
+      "updated": "2026-09-10",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash",
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "price": {
+        "input": 0.2,
+        "output": 0.8,
+        "cache_read": 0.005
       }
     },
     "deepseek/deepseek-v4.1-flash-1017": {
@@ -385,13 +589,10 @@
         "name": "DeepSeek V4.1 Flash 1017"
       },
       "price": {
-        "input": 0.3,
-        "output": 1.2,
-        "cache_read": 0.03
-      },
-      "aliases": [
-        "dealignai/DeepSeek-V4.1-Flash-1017-UNCENSORED-TEE"
-      ]
+        "input": 0.2,
+        "output": 0.8,
+        "cache_read": 0.005
+      }
     },
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek V4.1 Flash 1214",
@@ -414,7 +615,7 @@
         ]
       },
       "limit": {
-        "context": 1048576,
+        "context": 1000000,
         "output": 393216
       },
       "reasoning": {
@@ -427,20 +628,25 @@
         ]
       },
       "provider_options": {
-        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
-        "name": "DeepSeek V4.1 Flash 1214 TEE"
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
       },
       "price": {
-        "input": 0.35,
-        "output": 1.4,
-        "cache_read": 0.049
-      }
+        "input": 0.2,
+        "output": 0.8,
+        "cache_read": 0.005
+      },
+      "aliases": [
+        "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE"
+      ]
     },
     "google/gemma-4-26b-a4b-it": {
       "name": "Gemma 4 26B A4B IT",
       "family": "gemma",
       "released": "2026-04-02",
       "updated": "2026-04-02",
+      "knowledge": "2025-01",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -467,9 +673,9 @@
         "name": "Gemma 4 26B A4B IT TEE"
       },
       "price": {
-        "input": 0.032,
-        "output": 0.117,
-        "cache_read": 0.00864
+        "input": 0.04,
+        "output": 0.146,
+        "cache_read": 0.0108
       }
     },
     "google/gemma-4-31b-it": {
@@ -580,9 +786,92 @@
         "name": "Kimi K3 TEE"
       },
       "price": {
-        "input": 1.85,
-        "output": 9.5,
-        "cache_read": 0.140045
+        "input": 2.3,
+        "output": 12,
+        "cache_read": 0.17411
+      }
+    },
+    "moonshotai/kimi-k3.1-pro": {
+      "name": "Kimi K3.1 Pro",
+      "family": "kimi-pro",
+      "released": "2026-10-23",
+      "updated": "2026-10-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65535
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "moonshotai/Kimi-K3.1-Pro-TEE",
+        "name": "Kimi K3.1 Pro TEE"
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.2
+      }
+    },
+    "tencent/hy4.1-flash": {
+      "name": "Hy4.1 Flash",
+      "family": "hy-flash",
+      "released": "2026-12-24",
+      "updated": "2026-12-24",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 983040,
+        "output": 65536
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "high"
+        ]
+      },
+      "provider_options": {
+        "id": "tencent/Hy4.1-Flash-TEE",
+        "name": "Hy4.1 Flash TEE"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.015
       }
     },
     "thinkingmachines/inkling-2-mini": {
@@ -624,9 +913,9 @@
         "name": "Inkling 2 Mini TEE"
       },
       "price": {
-        "input": 0.0241,
-        "output": 0.0965,
-        "cache_read": 0.0113993
+        "input": 0.06,
+        "output": 0.24,
+        "cache_read": 0.02838
       }
     },
     "zhipuai/glm-5.1": {
@@ -662,9 +951,9 @@
         "name": "GLM 5.1 TEE"
       },
       "price": {
-        "input": 0.94,
-        "output": 2.95,
-        "cache_read": 0.17014
+        "input": 1.25,
+        "output": 4,
+        "cache_read": 0.2
       }
     },
     "zhipuai/glm-5.2": {
@@ -700,9 +989,9 @@
         "name": "GLM 5.2 TEE"
       },
       "price": {
-        "input": 1.25,
-        "output": 3.95,
-        "cache_read": 0.125
+        "input": 1.35,
+        "output": 4.25,
+        "cache_read": 0.135
       },
       "aliases": [
         "zai-org/GLM-5.2-Fast"
@@ -730,7 +1019,16 @@
         "context": 1048576,
         "output": 131072
       },
-      "reasoning": {},
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "provider_options": {
         "id": "zai-org/GLM-5.3",
         "name": "GLM 5.3"
@@ -739,7 +1037,10 @@
         "input": 1.225,
         "output": 3.85,
         "cache_read": 0.245
-      }
+      },
+      "aliases": [
+        "zai-org/GLM-5.3-Prime"
+      ]
     },
     "zhipuai/glm-5.3-flash": {
       "name": "GLM 5.3 Flash",
@@ -778,6 +1079,49 @@
         "input": 0.165,
         "output": 0.55,
         "cache_read": 0.076065
+      }
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "zai-org/GLM-5.4",
+        "name": "GLM-5.4"
+      },
+      "price": {
+        "input": 1.307,
+        "output": 4.107,
+        "cache_read": 0.261
       }
     }
   }

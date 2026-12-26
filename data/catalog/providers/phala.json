@@ -65,8 +65,8 @@
         ]
       },
       "limit": {
-        "context": 128000,
-        "output": 32768
+        "context": 16384,
+        "output": 16384
       },
       "provider_options": {
         "id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -255,7 +255,7 @@
         ]
       },
       "limit": {
-        "context": 1000000,
+        "context": 1048576,
         "output": 262144
       },
       "reasoning": {
@@ -279,6 +279,91 @@
         "input": 0.2,
         "output": 2.5,
         "cache_read": 0.05
+      },
+      "aliases": [
+        "phala/qwen3.8-27b-uncensored"
+      ]
+    },
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "qwen/qwen4-35b-a3b",
+        "name": "Qwen4 35B-A3B"
+      },
+      "price": {
+        "input": 0.06,
+        "output": 0.36,
+        "cache_read": 0.003
+      },
+      "aliases": [
+        "phala/qwen4-35b-a3b-uncensored"
+      ]
+    },
+    "ath-maas/ovisocr3": {
+      "name": "OvisOCR3",
+      "family": "ovis-ocr",
+      "released": "2026-10-21",
+      "updated": "2026-10-21",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 8192,
+        "output": 8192
+      },
+      "provider_options": {
+        "id": "ath-maas/ovisocr3",
+        "name": "OvisOCR3"
+      },
+      "price": {
+        "input": 0.03,
+        "output": 0.03,
+        "cache_read": 0.01
       }
     },
     "deepseek/deepseek-v3.2": {
@@ -404,9 +489,100 @@
         "name": "DeepSeek V4.1 Flash 1017"
       },
       "price": {
-        "input": 0.75,
-        "output": 1.6,
-        "cache_read": 0.15
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006
+      },
+      "aliases": [
+        "phala/deepseek-v4.1-flash-1017-uncensored"
+      ]
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006
+      },
+      "aliases": [
+        "phala/deepseek-v4.1-flash-1214-uncensored"
+      ]
+    },
+    "google/gemma-4-26b-a4b-it": {
+      "name": "Gemma 4 26B A4B IT",
+      "family": "gemma",
+      "released": "2026-04-02",
+      "updated": "2026-04-02",
+      "knowledge": "2025-01",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 32768
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "phala/gemma-4-26b-a4b-uncensored",
+        "name": "Gemma 4 26B A4B Uncensored (Heretic)"
+      },
+      "price": {
+        "input": 0.15,
+        "output": 0.7,
+        "cache_read": 0.05
       }
     },
     "google/gemma-4-31b-it": {
@@ -567,6 +743,53 @@
         "cache_read": 0.3
       }
     },
+    "moonshotai/kimi-k3.1-pro": {
+      "name": "Kimi K3.1 Pro",
+      "family": "kimi-pro",
+      "released": "2026-10-23",
+      "updated": "2026-10-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro"
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.2
+      },
+      "aliases": [
+        "phala/kimi-k3.1-pro-uncensored"
+      ]
+    },
     "openai/gpt-oss-120b": {
       "name": "GPT OSS 120B",
       "family": "gpt-oss",
@@ -604,6 +827,71 @@
       "price": {
         "input": 0.15,
         "output": 0.6
+      }
+    },
+    "paddlepaddle/paddleocr-vl-1.6": {
+      "name": "PaddleOCR VL 1.6",
+      "family": "paddleocr",
+      "released": "2026-05-28",
+      "updated": "2026-05-28",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 8192,
+        "output": 8192
+      },
+      "provider_options": {
+        "id": "paddlepaddle/paddleocr-vl-1.6",
+        "name": "PaddleOCR VL 1.6"
+      },
+      "price": {
+        "input": 0.02,
+        "output": 0.02,
+        "cache_read": 0.01
+      }
+    },
+    "xiaomi/xiaomi-ocr-0": {
+      "name": "Xiaomi OCR 0",
+      "family": "xiaomi-ocr",
+      "released": "2026-09-30",
+      "updated": "2026-09-30",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 8192,
+        "output": 8192
+      },
+      "provider_options": {
+        "id": "xiaomi/xiaomi-ocr-0",
+        "name": "Xiaomi-OCR-0"
+      },
+      "price": {
+        "input": 0.03,
+        "output": 0.03,
+        "cache_read": 0.01
       }
     },
     "zhipuai/glm-5.1": {
@@ -723,7 +1011,10 @@
         "input": 1.4,
         "output": 4.4,
         "cache_read": 0.26
-      }
+      },
+      "aliases": [
+        "phala/glm-5.3-uncensored"
+      ]
     },
     "zhipuai/glm-5.3-flash": {
       "name": "GLM 5.3 Flash",
@@ -767,6 +1058,39 @@
         "input": 0.15,
         "output": 0.5,
         "cache_read": 0.03
+      }
+    },
+    "zhipuai/glm-ocr": {
+      "name": "GLM OCR",
+      "family": "glm-ocr",
+      "released": "2026-02-03",
+      "updated": "2026-02-03",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 8192,
+        "output": 8192
+      },
+      "provider_options": {
+        "id": "z-ai/glm-ocr",
+        "name": "GLM-OCR"
+      },
+      "price": {
+        "input": 0.03,
+        "output": 0.03,
+        "cache_read": 0.01
       }
     }
   }

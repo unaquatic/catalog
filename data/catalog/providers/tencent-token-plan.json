@@ -379,8 +379,7 @@
         "input": 0.97585055,
         "output": 4.05353306,
         "cache_read": 0.19517011
-      },
-      "status": "deprecated"
+      }
     },
     "moonshotai/kimi-k2.8-preview": {
       "name": "Kimi K2.8 Preview",
@@ -604,7 +603,6 @@
         "id": "hy3",
         "name": "Hy3"
       },
-      "status": "deprecated",
       "aliases": [
         "hy3-202608"
       ]
@@ -622,7 +620,8 @@
         "temperature": true,
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -653,11 +652,11 @@
         "cache_read": 0.044915
       }
     },
-    "tencent/hy4-flash": {
-      "name": "Hy4 Flash",
+    "tencent/hy4.1-flash": {
+      "name": "Hy4.1 Flash",
       "family": "hy-flash",
-      "released": "2026-11-16",
-      "updated": "2026-11-16",
+      "released": "2026-12-24",
+      "updated": "2026-12-24",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -666,7 +665,8 @@
         "temperature": true,
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -689,7 +689,7 @@
       },
       "provider_options": {
         "id": "hy4-flash",
-        "name": "Hy4 flash"
+        "name": "Hy4.1 flash"
       },
       "price": {
         "input": 0.074858,
@@ -872,7 +872,7 @@
       "family": "glm",
       "released": "2026-11-23",
       "updated": "2026-11-23",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,

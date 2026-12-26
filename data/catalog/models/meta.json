@@ -124,6 +124,7 @@
     "updated": "2024-07-23",
     "knowledge": "2023-12",
     "open_weights": true,
+    "license": "Llama 3.1 Community License",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -163,6 +164,7 @@
     "updated": "2024-07-23",
     "knowledge": "2023-12",
     "open_weights": true,
+    "license": "Llama 3.1 Community License",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -190,7 +192,6 @@
       "databricks",
       "deepinfra",
       "edenai",
-      "groq",
       "helicone",
       "huggingface",
       "kilo",
@@ -200,6 +201,7 @@
       "novita-ai",
       "openrouter",
       "poe",
+      "trustedrouter",
       "vercel",
       "wandb",
       "zerogpu"
@@ -243,6 +245,7 @@
     "updated": "2024-09-25",
     "knowledge": "2023-12",
     "open_weights": true,
+    "license": "Llama 3.2 Community License",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -373,7 +376,9 @@
         "url": "https://huggingface.co/meta-llama/Llama-3.2-3B"
       }
     ],
-    "providers": []
+    "providers": [
+      "trustedrouter"
+    ]
   },
   "meta/llama-3.2-3b-instruct": {
     "id": "meta/llama-3.2-3b-instruct",
@@ -461,6 +466,7 @@
     "updated": "2024-12-06",
     "knowledge": "2023-12",
     "open_weights": true,
+    "license": "Llama 3.3 Community License",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -496,7 +502,6 @@
       "edenai",
       "evroc",
       "greenpt",
-      "groq",
       "helicone",
       "huggingface",
       "inferenceapis",
@@ -518,6 +523,7 @@
       "snowflake-cortex",
       "stackit",
       "tinfoil",
+      "trustedrouter",
       "vercel",
       "wandb"
     ]
@@ -591,6 +597,7 @@
     "updated": "2025-04-05",
     "knowledge": "2024-08",
     "open_weights": true,
+    "license": "Llama 4 Community License",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -626,6 +633,7 @@
       "neon",
       "oci",
       "openrouter",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -638,6 +646,7 @@
     "updated": "2025-04-05",
     "knowledge": "2024-08",
     "open_weights": true,
+    "license": "Llama 4 Community License",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -686,6 +695,7 @@
     "updated": "2024-07-23",
     "knowledge": "2023-12",
     "open_weights": true,
+    "license": "Llama 3.1 Community License",
     "reasoning": false,
     "capabilities": {
       "tools": false,
@@ -894,7 +904,9 @@
       }
     ],
     "providers": [
+      "abacus",
       "concentrate",
+      "fastrouter",
       "kenari",
       "kilo",
       "llmgateway",
@@ -904,6 +916,7 @@
       "opencode",
       "openrouter",
       "tokenharbor",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -936,6 +949,8 @@
       "output": 524288
     },
     "providers": [
+      "azure",
+      "azure-cognitive-services",
       "commandcode",
       "concentrate",
       "empiriolabs",
@@ -948,8 +963,89 @@
       "opencode",
       "opencode-go",
       "openrouter",
+      "trustedrouter",
       "vercel",
       "vivgrid"
+    ]
+  },
+  "meta/muse-glimmer-1.5": {
+    "id": "meta/muse-glimmer-1.5",
+    "lab": "meta",
+    "name": "Muse Glimmer 1.5",
+    "family": "muse-glimmer",
+    "released": "2026-12-18",
+    "updated": "2026-12-18",
+    "knowledge": "2026-02-28",
+    "open_weights": true,
+    "license": "Apache 2.0",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 1048576
+    },
+    "weights": [
+      {
+        "label": "Hugging Face (BF16)",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+      },
+      {
+        "label": "Hugging Face (NVFP4)",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-NVFP4"
+      },
+      {
+        "label": "Hugging Face (GGUF)",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF"
+      },
+      {
+        "label": "Hugging Face (INT4)",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-INT4"
+      },
+      {
+        "label": "Hugging Face (ExecuTorch)",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-ExecuTorch"
+      }
+    ],
+    "links": [
+      {
+        "label": "Announcement",
+        "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+        "type": "announcement"
+      },
+      {
+        "label": "Model card",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+        "type": "model_card"
+      },
+      {
+        "label": "Developer docs",
+        "url": "https://dev.meta.ai/docs/muse-glimmer",
+        "type": "docs"
+      }
+    ],
+    "providers": [
+      "concentrate",
+      "deepinfra",
+      "empiriolabs",
+      "huggingface",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "nano-gpt",
+      "openrouter",
+      "vercel"
     ]
   },
   "meta/muse-glimmer-30b": {
@@ -981,8 +1077,16 @@
     },
     "weights": [
       {
-        "label": "Hugging Face",
+        "label": "Hugging Face (BF16)",
         "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B"
+      },
+      {
+        "label": "Hugging Face (GGUF)",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B-GGUF"
+      },
+      {
+        "label": "Hugging Face (ExecuTorch)",
+        "url": "https://huggingface.co/meta-models/Muse-Glimmer-30B-ExecuTorch-PTE"
       }
     ],
     "links": [
@@ -998,7 +1102,7 @@
       },
       {
         "label": "Developer docs",
-        "url": "https://developer.meta.com/ai/models/muse-glimmer/",
+        "url": "https://dev.meta.ai/docs/muse-glimmer",
         "type": "docs"
       }
     ],
@@ -1092,6 +1196,7 @@
       "openrouter",
       "orcarouter",
       "tokenharbor",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -1130,6 +1235,7 @@
       "concentrate",
       "edenai",
       "empiriolabs",
+      "fastrouter",
       "kenari",
       "kilo",
       "llmgateway",
@@ -1143,6 +1249,7 @@
       "opper",
       "orcarouter",
       "tokenharbor",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -1175,7 +1282,10 @@
       "output": 131072
     },
     "providers": [
+      "abacus",
       "aimlapi",
+      "azure",
+      "azure-cognitive-services",
       "bothub",
       "cline-pass",
       "commandcode",
@@ -1193,6 +1303,7 @@
       "opper",
       "requesty",
       "tokenharbor",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -1324,6 +1435,9 @@
       }
     ],
     "providers": [
+      "abacus",
+      "azure",
+      "azure-cognitive-services",
       "commandcode",
       "concentrate",
       "edenai",
@@ -1337,6 +1451,7 @@
       "openrouter",
       "requesty",
       "tokenharbor",
+      "trustedrouter",
       "vercel"
     ]
   },

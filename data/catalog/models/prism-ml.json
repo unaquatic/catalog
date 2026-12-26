@@ -61,6 +61,46 @@
       "openrouter"
     ]
   },
+  "prism-ml/ternary-bonsai-2.5-27b": {
+    "id": "prism-ml/ternary-bonsai-2.5-27b",
+    "lab": "prism-ml",
+    "name": "Ternary Bonsai 2.5 27B",
+    "released": "2026-11-24",
+    "updated": "2026-11-24",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 131072
+    },
+    "weights": [
+      {
+        "label": "Hugging Face (GGUF)",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+      }
+    ],
+    "links": [
+      {
+        "label": "Model card",
+        "url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "type": "model_card"
+      }
+    ],
+    "providers": []
+  },
   "prism-ml/ternary-bonsai-27b": {
     "id": "prism-ml/ternary-bonsai-27b",
     "lab": "prism-ml",

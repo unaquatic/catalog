@@ -58,6 +58,48 @@
         "cache_read": 0
       }
     },
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "Qwen4-35B-A3B",
+        "name": "Qwen4 35B-A3B"
+      },
+      "price": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0
+      }
+    },
     "deepseek/deepseek-v4-flash-0731": {
       "name": "DeepSeek V4 Flash 0731",
       "family": "deepseek-flash",
@@ -205,9 +247,11 @@
       },
       "limit": {
         "context": 200000,
-        "output": 200000
+        "output": 32768
       },
-      "reasoning": {},
+      "reasoning": {
+        "mandatory": false
+      },
       "provider_options": {
         "id": "MiniCPM-V-4.7-1B",
         "name": "MiniCPM-V 4.7 1B"
@@ -239,9 +283,11 @@
       },
       "limit": {
         "context": 262144,
-        "output": 262144
+        "output": 32768
       },
-      "reasoning": {},
+      "reasoning": {
+        "mandatory": false
+      },
       "provider_options": {
         "id": "MiniCPM-V-4.7-35B-A3B",
         "name": "MiniCPM-V 4.7 35B-A3B"
@@ -274,7 +320,9 @@
         "context": 131072,
         "output": 131072
       },
-      "reasoning": {},
+      "reasoning": {
+        "mandatory": false
+      },
       "provider_options": {
         "id": "MiniCPM5-2B",
         "name": "MiniCPM5-2B"

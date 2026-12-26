@@ -2,7 +2,7 @@
   "$schema": "https://aquatic.dev/catalog/schema.json",
   "version": 8,
   "source": "https://models.dev",
-  "generated": "2026-12-17T07:18:42Z",
+  "generated": "2026-12-26T05:56:19Z",
   "spellings": {
     "128e": "128E",
     "128k": "128K",
@@ -71,7 +71,9 @@
     "hd": "HD",
     "heygen": "HeyGen",
     "hungerg": "HungerG",
+    "ic": "IC",
     "it": "IT",
+    "kat": "KAT",
     "kb": "KB",
     "lfm2": "LFM2",
     "lfm2.5": "LFM2.5",
@@ -85,6 +87,7 @@
     "lucidnova": "LucidNova",
     "lucidquery": "LucidQuery",
     "mai": "MAI",
+    "mechvl": "MechVL",
     "meromero": "MeroMero",
     "mimo": "MiMo",
     "mineru2.5": "MinerU2.5",
@@ -93,6 +96,7 @@
     "minicpm5": "MiniCPM5",
     "minilm": "MiniLM",
     "minimax": "MiniMax",
+    "molmo3": "Molmo 3",
     "moondream3.1": "Moondream 3.1",
     "mopd": "MOPD",
     "ms3.2": "MS3.2",
@@ -106,6 +110,7 @@
     "openpangu": "openPangu",
     "orcacyber": "OrcaCyber",
     "oss": "OSS",
+    "ovisocr3": "OvisOCR3",
     "paddleocr": "PaddleOCR",
     "phonellm": "PhoneLLM",
     "pii": "PII",
@@ -120,6 +125,7 @@
     "r7b": "R7B",
     "remm": "ReMM",
     "rf1": "RF1",
+    "rl": "RL",
     "rp": "RP",
     "s2.1": "S 2.1",
     "scaledown": "ScaleDown",
@@ -133,6 +139,7 @@
     "stt": "STT",
     "styletune": "StyleTune",
     "subq": "SubQ",
+    "svg": "SVG",
     "t2v": "T2V",
     "tars": "TARS",
     "tee": "TEE",
@@ -142,6 +149,7 @@
     "ui": "UI",
     "ultraspeed": "UltraSpeed",
     "unslopnemo": "UnslopNemo",
+    "visionpsy2": "VisionPsy2",
     "vl": "VL",
     "voicechat": "VoiceChat",
     "voicedesign": "VoiceDesign",
@@ -149,8 +157,7 @@
     "wizardlm": "WizardLM",
     "xs": "XS",
     "xs.2": "XS.2",
-    "zdev": "ZDev",
-    "zdr": "ZDR"
+    "zdev": "ZDev"
   },
   "labs": {
     "abacusai": {
@@ -160,6 +167,10 @@
     "abliteration-ai": {
       "id": "abliteration-ai",
       "name": "Abliteration"
+    },
+    "affine": {
+      "id": "affine",
+      "name": "Affine"
     },
     "agnes": {
       "id": "agnes",
@@ -208,6 +219,10 @@
     "arcee-ai": {
       "id": "arcee-ai",
       "name": "Arcee AI"
+    },
+    "ath-maas": {
+      "id": "ath-maas",
+      "name": "Ath Maas"
     },
     "augure": {
       "id": "augure",
@@ -313,6 +328,10 @@
       "id": "fish-audio",
       "name": "Fish Audio"
     },
+    "fortytwo": {
+      "id": "fortytwo",
+      "name": "Fortytwo"
+    },
     "gnani": {
       "id": "gnani",
       "name": "Gnani AI"
@@ -385,9 +404,21 @@
       "id": "klokintegration",
       "name": "Klok Integration"
     },
+    "krea": {
+      "id": "krea",
+      "name": "Krea"
+    },
     "kuaishou": {
       "id": "kuaishou",
       "name": "Kuaishou"
+    },
+    "kwaipilot": {
+      "id": "kwaipilot",
+      "name": "Kwaipilot"
+    },
+    "langchain": {
+      "id": "langchain",
+      "name": "Langchain"
     },
     "leonardo": {
       "id": "leonardo",
@@ -404,6 +435,10 @@
     "liquid": {
       "id": "liquid",
       "name": "Liquid AI"
+    },
+    "literal-labs": {
+      "id": "literal-labs",
+      "name": "Literal Labs"
     },
     "llmgateway": {
       "id": "llmgateway",
@@ -423,7 +458,7 @@
     },
     "magicpath": {
       "id": "magicpath",
-      "name": "Magicpath"
+      "name": "MagicPath"
     },
     "mancer": {
       "id": "mancer",
@@ -573,6 +608,10 @@
       "id": "poolside",
       "name": "Poolside"
     },
+    "prime-intellect": {
+      "id": "prime-intellect",
+      "name": "Prime Intellect"
+    },
     "prism-ml": {
       "id": "prism-ml",
       "name": "Prism ML"
@@ -677,6 +716,10 @@
       "id": "tencent",
       "name": "Tencent"
     },
+    "tether": {
+      "id": "tether",
+      "name": "Tether"
+    },
     "thedrummer": {
       "id": "thedrummer",
       "name": "TheDrummer"
@@ -737,6 +780,10 @@
       "id": "xai",
       "name": "SpaceXSI"
     },
+    "xiaofengalg": {
+      "id": "xiaofengalg",
+      "name": "Xiaofengalg"
+    },
     "xiaomi": {
       "id": "xiaomi",
       "name": "Xiaomi"
@@ -759,6 +806,10 @@
     }
   },
   "families": {
+    "affine": {
+      "id": "affine",
+      "name": "Affine"
+    },
     "agi": {
       "id": "agi",
       "name": "AGI"
@@ -927,6 +978,10 @@
       "id": "command-r-plus",
       "name": "Command R Plus"
     },
+    "coze-turbo": {
+      "id": "coze-turbo",
+      "name": "Coze Turbo"
+    },
     "cydonia": {
       "id": "cydonia",
       "name": "Cydonia"
@@ -1015,13 +1070,13 @@
       "id": "ernie",
       "name": "ERNIE"
     },
+    "ernie-light-dt": {
+      "id": "ernie-light-dt",
+      "name": "ERNIE Light DT"
+    },
     "euryale": {
       "id": "euryale",
       "name": "Euryale"
-    },
-    "eva": {
-      "id": "eva",
-      "name": "EVA"
     },
     "evon": {
       "id": "evon",
@@ -1186,6 +1241,10 @@
     "glm-image": {
       "id": "glm-image",
       "name": "GLM Image"
+    },
+    "glm-ocr": {
+      "id": "glm-ocr",
+      "name": "GLM OCR"
     },
     "glm-turbo": {
       "id": "glm-turbo",
@@ -1391,6 +1450,10 @@
       "id": "inkling-small",
       "name": "Inkling Small"
     },
+    "intellect": {
+      "id": "intellect",
+      "name": "Intellect"
+    },
     "jamba-large": {
       "id": "jamba-large",
       "name": "Jamba Large"
@@ -1419,6 +1482,10 @@
       "id": "kimi-code",
       "name": "Kimi Code"
     },
+    "kimi-flash": {
+      "id": "kimi-flash",
+      "name": "Kimi Flash"
+    },
     "kimi-pro": {
       "id": "kimi-pro",
       "name": "Kimi Pro"
@@ -1435,6 +1502,10 @@
       "id": "kolibri",
       "name": "Kolibri"
     },
+    "krea": {
+      "id": "krea",
+      "name": "Krea"
+    },
     "laguna-m": {
       "id": "laguna-m",
       "name": "Laguna M"
@@ -1446,6 +1517,10 @@
     "laguna-xs": {
       "id": "laguna-xs",
       "name": "Laguna XS"
+    },
+    "laser-blue": {
+      "id": "laser-blue",
+      "name": "Laser Blue"
     },
     "levanto-sage": {
       "id": "levanto-sage",
@@ -1498,6 +1573,10 @@
     "longcat": {
       "id": "longcat",
       "name": "LongCat"
+    },
+    "longcat-flash": {
+      "id": "longcat-flash",
+      "name": "LongCat Flash"
     },
     "lucid": {
       "id": "lucid",
@@ -1574,6 +1653,10 @@
     "mammoth": {
       "id": "mammoth",
       "name": "Mammoth"
+    },
+    "mechvl": {
+      "id": "mechvl",
+      "name": "MechVL"
     },
     "mercury": {
       "id": "mercury",
@@ -1659,6 +1742,10 @@
       "id": "mistral-embed",
       "name": "Mistral Embed"
     },
+    "mistral-flash": {
+      "id": "mistral-flash",
+      "name": "Mistral Flash"
+    },
     "mistral-large": {
       "id": "mistral-large",
       "name": "Mistral Large"
@@ -1666,6 +1753,10 @@
     "mistral-medium": {
       "id": "mistral-medium",
       "name": "Mistral Medium"
+    },
+    "mistral-nano": {
+      "id": "mistral-nano",
+      "name": "Mistral Nano"
     },
     "mistral-nemo": {
       "id": "mistral-nemo",
@@ -1678,6 +1769,10 @@
     "mixtral": {
       "id": "mixtral",
       "name": "Mixtral"
+    },
+    "molmo": {
+      "id": "molmo",
+      "name": "Molmo"
     },
     "moondream": {
       "id": "moondream",
@@ -1859,6 +1954,10 @@
       "id": "orpheus",
       "name": "Orpheus"
     },
+    "ovis-ocr": {
+      "id": "ovis-ocr",
+      "name": "Ovis OCR"
+    },
     "paddleocr": {
       "id": "paddleocr",
       "name": "PaddleOCR"
@@ -1934,6 +2033,10 @@
     "qwen-asr-flash": {
       "id": "qwen-asr-flash",
       "name": "Qwen ASR Flash"
+    },
+    "qwen-audio": {
+      "id": "qwen-audio",
+      "name": "Qwen Audio"
     },
     "qwen-coder": {
       "id": "qwen-coder",
@@ -2014,6 +2117,10 @@
     "qwq": {
       "id": "qwq",
       "name": "QwQ"
+    },
+    "raven": {
+      "id": "raven",
+      "name": "Raven"
     },
     "ray": {
       "id": "ray",
@@ -2147,9 +2254,17 @@
       "id": "seedream-pro",
       "name": "Seedream Pro"
     },
+    "sensenova-flash": {
+      "id": "sensenova-flash",
+      "name": "SenseNova Flash"
+    },
     "skyfall": {
       "id": "skyfall",
       "name": "Skyfall"
+    },
+    "smaug-flash": {
+      "id": "smaug-flash",
+      "name": "Smaug Flash"
     },
     "solar": {
       "id": "solar",
@@ -2267,6 +2382,10 @@
       "id": "ultramarine",
       "name": "Ultramarine"
     },
+    "unlimited-svg": {
+      "id": "unlimited-svg",
+      "name": "Unlimited SVG"
+    },
     "unslopnemo": {
       "id": "unslopnemo",
       "name": "UnslopNemo"
@@ -2278,6 +2397,10 @@
     "veo-lite": {
       "id": "veo-lite",
       "name": "Veo Lite"
+    },
+    "visionpsy": {
+      "id": "visionpsy",
+      "name": "Visionpsy"
     },
     "vispark-vision-large": {
       "id": "vispark-vision-large",
@@ -2347,9 +2470,17 @@
       "id": "whisper",
       "name": "Whisper"
     },
+    "whittle": {
+      "id": "whittle",
+      "name": "Whittle"
+    },
     "wizardlm": {
       "id": "wizardlm",
       "name": "WizardLM"
+    },
+    "xiaomi-ocr": {
+      "id": "xiaomi-ocr",
+      "name": "Xiaomi OCR"
     }
   },
   "efforts": {

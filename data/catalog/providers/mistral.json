@@ -282,6 +282,90 @@
         "ministral-8b-latest"
       ]
     },
+    "mistral/mistral-5-flash": {
+      "name": "Mistral 5 Flash",
+      "family": "mistral-flash",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 256000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "mistral-5-flash",
+        "name": "Mistral 5 Flash"
+      },
+      "price": {
+        "input": 0.21,
+        "output": 0.6,
+        "cache_read": 0.025
+      },
+      "status": "beta"
+    },
+    "mistral/mistral-5-nano": {
+      "name": "Mistral 5 Nano",
+      "family": "mistral-nano",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 256000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "mistral-5-nano",
+        "name": "Mistral 5 Nano"
+      },
+      "price": {
+        "input": 0.105,
+        "output": 0.3,
+        "cache_read": 0.0125
+      },
+      "status": "beta"
+    },
     "mistral/mistral-embed": {
       "name": "Mistral Embed",
       "family": "mistral-embed",
@@ -771,7 +855,7 @@
       "family": "glm",
       "released": "2026-11-23",
       "updated": "2026-11-23",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,
@@ -803,7 +887,7 @@
       "price": {
         "input": 1.4,
         "output": 4.4,
-        "cache_read": 0.14
+        "cache_read": 0.18
       }
     }
   }
