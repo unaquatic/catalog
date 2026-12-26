@@ -401,28 +401,44 @@
     "id": "inclusionai/ling-3.3-flash",
     "lab": "inclusionai",
     "name": "Ling 3.3 Flash",
-    "released": "2026-12-25",
-    "updated": "2026-12-25",
+    "family": "ling-flash",
+    "released": "2026-12-26",
+    "updated": "2026-12-26",
     "open_weights": true,
+    "license": "MIT",
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
-      "structured_output": true,
+      "temperature": true,
       "input": [
         "text",
-        "image"
+        "image",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "limit": {
-      "context": 262144,
-      "input": 262144,
-      "output": 262144
+      "context": 1048576,
+      "output": 1048576
     },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash"
+      }
+    ],
+    "links": [
+      {
+        "label": "Model card",
+        "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+        "type": "model_card"
+      }
+    ],
     "providers": [
+      "deepinfra",
       "nano-gpt"
     ]
   },

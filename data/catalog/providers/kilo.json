@@ -503,7 +503,10 @@
       "price": {
         "input": 0.09,
         "output": 0.3
-      }
+      },
+      "aliases": [
+        "qwen/qwen3-30b-a3b-instruct-2507:tee"
+      ]
     },
     "alibaba/qwen3-32b": {
       "name": "Qwen3 32B",
@@ -669,7 +672,10 @@
         "input": 0.5,
         "output": 1.2,
         "cache_read": 0.07
-      }
+      },
+      "aliases": [
+        "qwen/qwen3-coder-next:tee"
+      ]
     },
     "alibaba/qwen3-next-80b-a3b-instruct": {
       "name": "Qwen3 Next 80B A3B Instruct",
@@ -756,7 +762,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 65536
       },
       "provider_options": {
         "id": "qwen/qwen3-vl-30b-a3b-instruct",
@@ -765,7 +771,10 @@
       "price": {
         "input": 0.15,
         "output": 0.6
-      }
+      },
+      "aliases": [
+        "qwen/qwen3-vl-30b-a3b-instruct:tee"
+      ]
     },
     "alibaba/qwen3-vl-8b-instruct": {
       "name": "Qwen3 VL 8B Instruct",
@@ -1910,7 +1919,7 @@
       "family": "ergo",
       "released": "2026-12-01",
       "updated": "2026-12-01",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -6161,7 +6170,7 @@
       "price": {
         "input": 0.14,
         "output": 0.4,
-        "cache_read": 0.044
+        "cache_read": 0.034
       },
       "aliases": [
         "google/gemma-4-31b-it:tee"
@@ -8287,7 +8296,10 @@
       "price": {
         "input": 0.029,
         "output": 0.03
-      }
+      },
+      "aliases": [
+        "mistralai/mistral-nemo:tee"
+      ]
     },
     "mistral/mistral-small": {
       "name": "Mistral Small",
@@ -8972,7 +8984,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -9000,9 +9012,9 @@
         "name": "MoonshotAI: Kimi Pro Latest (TEE)"
       },
       "price": {
-        "input": 4,
-        "output": 20,
-        "cache_read": 0.4
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.2
       }
     },
     "morph/morph-v3-fast": {
@@ -12657,7 +12669,7 @@
       },
       "provider_options": {
         "id": "prime-intellect/intellect-4",
-        "name": "Prime Intellect: INTELLECT-4 (new)"
+        "name": "Prime Intellect: INTELLECT-4"
       },
       "price": {
         "input": 0.1,
@@ -14195,7 +14207,10 @@
         "input": 0.07,
         "output": 0.281,
         "cache_read": 0.003
-      }
+      },
+      "aliases": [
+        "tencent/hy4.1-flash:tee"
+      ]
     },
     "thedrummer/cydonia-24b-v4.1": {
       "name": "Cydonia 24B V4.1",
@@ -15673,7 +15688,7 @@
         ]
       },
       "limit": {
-        "context": 202752,
+        "context": 202800,
         "output": 131072
       },
       "reasoning": {
@@ -15753,7 +15768,7 @@
         ]
       },
       "limit": {
-        "context": 202752,
+        "context": 204800,
         "output": 131072
       },
       "reasoning": {

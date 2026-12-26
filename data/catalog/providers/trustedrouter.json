@@ -962,7 +962,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 81920
+        "output": 65536
       },
       "reasoning": {
         "mandatory": false
@@ -7550,6 +7550,88 @@
         "cache_read": 0.1055
       },
       "status": "beta"
+    },
+    "subquadratic/subq-savant-1.4": {
+      "name": "SubQ Savant 1.4",
+      "family": "subq-savant",
+      "released": "2026-12-02",
+      "updated": "2026-12-02",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 4000000,
+        "output": 4000000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "subquadratic/subq-savant-1.4",
+        "name": "SubQ Savant 1.4"
+      },
+      "price": {
+        "input": 0.05275,
+        "output": 0.26375,
+        "cache_read": 0.01
+      },
+      "status": "beta"
+    },
+    "subquadratic/subq-savant-1.5": {
+      "name": "SubQ Savant 1.5",
+      "family": "subq-savant",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 4000000,
+        "output": 4000000
+      },
+      "reasoning": {
+        "efforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "subquadratic/subq-savant-1.5",
+        "name": "SubQ Savant 1.5"
+      },
+      "price": {
+        "input": 0.05275,
+        "output": 0.26375,
+        "cache_read": 0.01
+      }
     },
     "tencent/hy3": {
       "name": "Hy3",

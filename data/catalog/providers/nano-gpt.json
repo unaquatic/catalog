@@ -1187,14 +1187,17 @@
         "output": 65536
       },
       "provider_options": {
-        "id": "qwen/qwen3-coder-next",
-        "name": "Qwen3 Coder Next"
+        "id": "TEE/qwen3-coder-next",
+        "name": "Qwen3 Coder Next TEE"
       },
       "price": {
-        "input": 0.12,
+        "input": 0.11,
         "output": 0.8,
-        "cache_read": 0.07
-      }
+        "cache_read": 0.0495
+      },
+      "aliases": [
+        "qwen/qwen3-coder-next"
+      ]
     },
     "alibaba/qwen3-next-80b-a3b-instruct": {
       "name": "Qwen3 Next 80B A3B Instruct",
@@ -1265,6 +1268,40 @@
       "aliases": [
         "qwen3-vl-235b-a22b-instruct-original"
       ]
+    },
+    "alibaba/qwen3-vl-30b-a3b-instruct": {
+      "name": "Qwen3 VL 30B A3B Instruct",
+      "family": "qwen-vl",
+      "released": "2025-10-04",
+      "updated": "2025-10-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "input": 262144,
+        "output": 65536
+      },
+      "provider_options": {
+        "id": "TEE/qwen3-vl-30b-a3b-instruct",
+        "name": "Qwen3 VL 30B A3B Instruct TEE"
+      },
+      "price": {
+        "input": 0.17,
+        "output": 0.65,
+        "cache_read": 0.085
+      }
     },
     "alibaba/qwen3-vl-8b-instruct": {
       "name": "Qwen3 VL 8B Instruct",
@@ -2496,9 +2533,9 @@
         "name": "Qwen3.8 27B Uncensored FP8 TEE"
       },
       "price": {
-        "input": 0.06,
-        "output": 1.5,
-        "cache_read": 0.03
+        "input": 0.1,
+        "output": 2,
+        "cache_read": 0.05
       }
     },
     "alibaba/qwen3.8-flash": {
@@ -2995,7 +3032,7 @@
       "family": "ergo",
       "released": "2026-12-01",
       "updated": "2026-12-01",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -7077,40 +7114,6 @@
         "cache_read": 0.1003
       }
     },
-    "google/gemma-4-12b-it": {
-      "name": "Gemma 4 12B IT",
-      "family": "gemma",
-      "released": "2026-06-09",
-      "updated": "2026-06-09",
-      "knowledge": "2025-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 32768,
-        "input": 32768,
-        "output": 29491
-      },
-      "provider_options": {
-        "id": "gemma-4-12b-it",
-        "name": "Gemma 4 12B Instruct"
-      },
-      "price": {
-        "input": 0.05,
-        "output": 0.25,
-        "cache_read": 0.025
-      }
-    },
     "google/gemma-4-26b-a4b-it": {
       "name": "Gemma 4 26B A4B IT",
       "family": "gemma",
@@ -9218,13 +9221,15 @@
     },
     "inclusionai/ling-3.3-flash": {
       "name": "Ling 3.3 Flash",
-      "released": "2026-12-25",
-      "updated": "2026-12-25",
+      "family": "ling-flash",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
       "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,
         "structured_output": true,
+        "temperature": true,
         "input": [
           "text",
           "image"
@@ -10446,6 +10451,50 @@
         "cache_read": 0.2465
       }
     },
+    "mindlab/macaron-v1.1-venti": {
+      "name": "Macaron V1.1 Venti",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "mindlab/macaron-v1.1-venti-max",
+        "name": "Macaron V1.1 Venti Max"
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2
+      },
+      "aliases": [
+        "mindlab/macaron-v1.1-venti-ultra"
+      ]
+    },
     "minimax/minimax-m2.1": {
       "name": "MiniMax M2.1",
       "family": "minimax-m",
@@ -11319,6 +11368,38 @@
         "input": 0.1003,
         "output": 0.1207,
         "cache_read": 0.05015
+      }
+    },
+    "mistral/mistral-nemo-instruct-2407": {
+      "name": "Mistral Nemo Instruct 2407",
+      "family": "mistral-nemo",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "input": 131072,
+        "output": 131072
+      },
+      "provider_options": {
+        "id": "TEE/mistral-nemo-instruct-2407",
+        "name": "Mistral Nemo Instruct 2407 TEE"
+      },
+      "price": {
+        "input": 0.03,
+        "output": 0.03,
+        "cache_read": 0.015
       }
     },
     "mistral/mistral-small-24b-instruct-2501": {
@@ -12590,8 +12671,8 @@
         ]
       },
       "limit": {
-        "context": 512288,
-        "input": 512288,
+        "context": 1000000,
+        "input": 1000000,
         "output": 65536
       },
       "reasoning": {},
@@ -15591,9 +15672,9 @@
         "name": "Tencent Hy3"
       },
       "price": {
-        "input": 0.066,
-        "output": 0.26,
-        "cache_read": 0.029
+        "input": 0.14,
+        "output": 0.58,
+        "cache_read": 0.035
       }
     },
     "tencent/hy4": {
@@ -15716,7 +15797,10 @@
         "input": 0.035,
         "output": 0.1405,
         "cache_read": 0.0015
-      }
+      },
+      "aliases": [
+        "TEE/hy4.1-flash"
+      ]
     },
     "thinkingmachines/inkling": {
       "name": "Inkling",
@@ -17593,6 +17677,88 @@
         "input": 1,
         "output": 2,
         "cache_read": 0.156
+      }
+    },
+    "zhipuai/glm-5.4-obliterated": {
+      "name": "GLM 5.4 Obliterated",
+      "family": "glm",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "input": 262144,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "obliteratus/glm-5.4-obliterated",
+        "name": "Obliteratus GLM 5.4 Obliterated"
+      },
+      "price": {
+        "input": 1.2,
+        "output": 2.2,
+        "cache_read": 0.16
+      }
+    },
+    "zhipuai/glm-5.4-uncensored-free": {
+      "name": "GLM 5.4 Uncensored Free",
+      "family": "glm",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "z-ai/glm-5.4-uncensored:free",
+        "name": "GLM 5.4 Uncensored (Free)"
+      },
+      "price": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0
       }
     },
     "zhipuai/glm-5v-turbo": {

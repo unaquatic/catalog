@@ -15,166 +15,6 @@
   },
   "doc": "https://modelscope.cn/docs/model-service/API-Inference/intro",
   "models": {
-    "alibaba/qwen3.5-122b-a10b": {
-      "name": "Qwen3.5 122B A10B",
-      "family": "qwen",
-      "released": "2026-02-23",
-      "updated": "2026-02-23",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false,
-        "budget": {}
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "Qwen/Qwen3.5-122B-A10B",
-        "name": "Qwen3.5 122B-A10B"
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
-    "alibaba/qwen3.5-27b": {
-      "name": "Qwen3.5 27B",
-      "family": "qwen",
-      "released": "2026-02-23",
-      "updated": "2026-02-23",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false,
-        "budget": {}
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "Qwen/Qwen3.5-27B",
-        "name": "Qwen3.5 27B"
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
-    "alibaba/qwen3.5-35b-a3b": {
-      "name": "Qwen3.5 35B A3B",
-      "family": "qwen",
-      "released": "2026-02-23",
-      "updated": "2026-02-23",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false,
-        "budget": {}
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "Qwen/Qwen3.5-35B-A3B",
-        "name": "Qwen3.5 35B-A3B"
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
-    "alibaba/qwen3.5-397b-a17b": {
-      "name": "Qwen3.5 397B A17B",
-      "family": "qwen",
-      "released": "2026-02-15",
-      "updated": "2026-02-15",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false,
-        "budget": {}
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "Qwen/Qwen3.5-397B-A17B",
-        "name": "Qwen3.5 397B-A17B"
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
     "alibaba/qwen3.8-27b": {
       "name": "Qwen3.8 27B",
       "family": "qwen",
@@ -196,7 +36,8 @@
         ]
       },
       "limit": {
-        "context": 262144,
+        "context": 1000000,
+        "input": 991808,
         "output": 131072
       },
       "reasoning": {
@@ -244,7 +85,8 @@
         ]
       },
       "limit": {
-        "context": 262144,
+        "context": 1000000,
+        "input": 991808,
         "output": 131072
       },
       "reasoning": {
@@ -292,7 +134,8 @@
         ]
       },
       "limit": {
-        "context": 1048576,
+        "context": 1000000,
+        "input": 991808,
         "output": 262144
       },
       "reasoning": {
@@ -313,49 +156,6 @@
       "provider_options": {
         "id": "Qwen/Qwen4-35B-A3B",
         "name": "Qwen4 35B-A3B"
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
-    "deepseek/deepseek-v4-pro-0813": {
-      "name": "DeepSeek V4 Pro 0813",
-      "family": "deepseek-pro",
-      "released": "2026-08-13",
-      "updated": "2026-08-22",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 384000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "high",
-          "max"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "deepseek-ai/DeepSeek-V4-Pro-0813",
-        "name": "DeepSeek V4 Pro 0813"
       },
       "price": {
         "input": 0,
@@ -383,8 +183,8 @@
         ]
       },
       "limit": {
-        "context": 1000000,
-        "output": 384000
+        "context": 1048576,
+        "output": 393216
       },
       "reasoning": {
         "mandatory": false,
@@ -428,8 +228,8 @@
         ]
       },
       "limit": {
-        "context": 1000000,
-        "output": 384000
+        "context": 1048576,
+        "output": 393216
       },
       "reasoning": {
         "mandatory": false,
@@ -446,48 +246,6 @@
       "provider_options": {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
         "name": "DeepSeek V4.1 Flash 1214"
-      },
-      "price": {
-        "input": 0,
-        "output": 0
-      }
-    },
-    "zhipuai/glm-5.2": {
-      "name": "GLM 5.2",
-      "family": "glm",
-      "released": "2026-06-16",
-      "updated": "2026-06-16",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 131072
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "high",
-          "max"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "ZhipuAI/GLM-5.2",
-        "name": "GLM-5.2"
       },
       "price": {
         "input": 0,
