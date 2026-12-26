@@ -1707,6 +1707,35 @@
       "vercel"
     ]
   },
+  "mistral/mistral-nemo-instruct-2407": {
+    "id": "mistral/mistral-nemo-instruct-2407",
+    "lab": "mistral",
+    "name": "Mistral Nemo Instruct 2407",
+    "family": "mistral-nemo",
+    "released": "2026-12-26",
+    "updated": "2026-12-26",
+    "open_weights": true,
+    "reasoning": false,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 131072,
+      "input": 131072,
+      "output": 131072
+    },
+    "providers": [
+      "nano-gpt"
+    ]
+  },
   "mistral/mistral-saba": {
     "id": "mistral/mistral-saba",
     "lab": "mistral",

@@ -20,7 +20,7 @@
       "family": "ergo",
       "released": "2026-12-01",
       "updated": "2026-12-01",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -99,11 +99,11 @@
       },
       "status": "deprecated"
     },
-    "deepseek/deepseek-v4.1-flash-1017": {
-      "name": "DeepSeek V4.1 Flash 1017",
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
       "family": "deepseek-flash",
-      "released": "2026-10-17",
-      "updated": "2026-10-17",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
       "knowledge": "2025-05",
       "open_weights": true,
       "capabilities": {
@@ -136,8 +136,8 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "umans-deepseek-v4.1-flash-1017",
-        "name": "DeepSeek V4.1 Flash 1017"
+        "id": "umans-coder",
+        "name": "Umans Coder"
       },
       "price": {
         "input": 0.15,
@@ -145,8 +145,8 @@
         "cache_read": 0.028
       },
       "aliases": [
-        "umans-coder",
         "umans-deepseek-v4.1-flash",
+        "umans-deepseek-v4.1-flash-1017",
         "umans-flash"
       ]
     },
@@ -238,7 +238,8 @@
         "input": 1.4,
         "output": 4.4,
         "cache_read": 0.26
-      }
+      },
+      "status": "deprecated"
     },
     "zhipuai/glm-5.3-flash": {
       "name": "GLM 5.3 Flash",
@@ -284,6 +285,49 @@
         "cache_read": 0.03
       },
       "status": "deprecated"
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131071
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "umans-glm-5.4",
+        "name": "GLM 5.4"
+      },
+      "price": {
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26
+      }
     }
   }
 }

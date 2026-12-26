@@ -936,7 +936,6 @@
       "llmgateway",
       "llmgateway-providers",
       "model-oracle-ai",
-      "modelscope",
       "moneo",
       "morph",
       "nano-gpt",
@@ -1769,6 +1768,7 @@
       "kilo",
       "llmgateway",
       "llmgateway-providers",
+      "lyceum",
       "mistral",
       "morph",
       "nano-gpt",
@@ -1788,6 +1788,8 @@
       "tencent-token-plan-intl",
       "tencent-tokenhub",
       "trustedrouter",
+      "umans-ai",
+      "umans-ai-coding-plan",
       "vercel",
       "verda",
       "vivgrid",
@@ -1855,6 +1857,66 @@
     },
     "providers": [
       "hyper"
+    ]
+  },
+  "zhipuai/glm-5.4-obliterated": {
+    "id": "zhipuai/glm-5.4-obliterated",
+    "lab": "zhipuai",
+    "name": "GLM 5.4 Obliterated",
+    "family": "glm",
+    "released": "2026-12-26",
+    "updated": "2026-12-26",
+    "open_weights": true,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "input": 262144,
+      "output": 131072
+    },
+    "providers": [
+      "nano-gpt"
+    ]
+  },
+  "zhipuai/glm-5.4-uncensored-free": {
+    "id": "zhipuai/glm-5.4-uncensored-free",
+    "lab": "zhipuai",
+    "name": "GLM 5.4 Uncensored Free",
+    "family": "glm",
+    "released": "2026-12-26",
+    "updated": "2026-12-26",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "input": 1048576,
+      "output": 131072
+    },
+    "providers": [
+      "nano-gpt"
     ]
   },
   "zhipuai/glm-5v-turbo": {
