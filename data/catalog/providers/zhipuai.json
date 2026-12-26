@@ -52,7 +52,8 @@
         "output": 2.2,
         "cache_read": 0.11,
         "cache_write": 0
-      }
+      },
+      "status": "deprecated"
     },
     "zhipuai/glm-4.5-air": {
       "name": "GLM 4.5 Air",
@@ -139,7 +140,8 @@
         "output": 0,
         "cache_read": 0,
         "cache_write": 0
-      }
+      },
+      "status": "deprecated"
     },
     "zhipuai/glm-4.5v": {
       "name": "GLM 4.5V",
@@ -162,7 +164,7 @@
         ]
       },
       "limit": {
-        "context": 64000,
+        "context": 65536,
         "output": 16384
       },
       "reasoning": {
@@ -771,7 +773,7 @@
       "family": "glm",
       "released": "2026-11-23",
       "updated": "2026-11-23",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,

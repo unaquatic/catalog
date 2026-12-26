@@ -15,102 +15,12 @@
   },
   "doc": "https://kitani.ai/docs",
   "models": {
-    "deepseek/deepseek-v4-pro-0813": {
-      "name": "DeepSeek V4 Pro 0813",
-      "family": "deepseek-pro",
-      "released": "2026-08-13",
-      "updated": "2026-08-22",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 384000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "high",
-          "max"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "deepseek/deepseek-v4-pro-0813",
-        "name": "DeepSeek V4 Pro 0813"
-      },
-      "price": {
-        "input": 1.2,
-        "output": 3.8,
-        "cache_read": 0.044
-      }
-    },
-    "deepseek/deepseek-v4.1-flash-1017": {
-      "name": "DeepSeek V4.1 Flash 1017",
-      "family": "deepseek-flash",
-      "released": "2026-10-17",
-      "updated": "2026-10-17",
-      "knowledge": "2025-05",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 384000
-      },
-      "provider_options": {
-        "id": "deepseek/deepseek-v4.1-flash-1017",
-        "name": "DeepSeek V4.1 Flash 1017"
-      },
-      "price": {
-        "input": 0.25,
-        "output": 1.1,
-        "cache_read": 0.006
-      },
-      "variants": {
-        "thinking": {
-          "name": "DeepSeek V4.1 Flash 1017 Thinking",
-          "mode": "thinking",
-          "provider_options": {
-            "id": "deepseek/deepseek-v4.1-flash-1017-thinking",
-            "name": "DeepSeek V4.1 Flash 1017"
-          },
-          "price": {
-            "input": 0.25,
-            "output": 1.1,
-            "cache_read": 0.006
-          }
-        }
-      }
-    },
     "google/gemma-4-12b-it": {
       "name": "Gemma 4 12B IT",
       "family": "gemma",
       "released": "2026-06-09",
       "updated": "2026-06-09",
+      "knowledge": "2025-01",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -230,91 +140,6 @@
         "input": 0.09027,
         "output": 0.10863,
         "cache_read": 0.045135
-      }
-    },
-    "zhipuai/glm-5.3": {
-      "name": "GLM 5.3",
-      "family": "glm",
-      "released": "2026-08-14",
-      "updated": "2026-08-14",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 131072
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "high",
-          "max"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "z-ai/glm-5.3",
-        "name": "GLM-5.3"
-      },
-      "price": {
-        "input": 1.3,
-        "output": 4.25,
-        "cache_read": 0.26
-      }
-    },
-    "zhipuai/glm-5.3-flash": {
-      "name": "GLM 5.3 Flash",
-      "family": "glm-flash",
-      "released": "2026-08-26",
-      "updated": "2026-08-26",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 131072
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "high",
-          "max"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "z-ai/glm-5.3-flash",
-        "name": "GLM-5.3-Flash"
-      },
-      "price": {
-        "input": 0.15,
-        "output": 0.5,
-        "cache_read": 0.03
       }
     }
   }

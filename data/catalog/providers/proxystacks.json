@@ -15,6 +15,363 @@
   },
   "doc": "https://proxystacks.com/en/docs/opencode",
   "models": {
+    "alibaba/qwen4-max": {
+      "name": "Qwen4 Max",
+      "family": "qwen-max",
+      "released": "2026-11-16",
+      "updated": "2026-11-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ],
+        "budget": {
+          "min": 1,
+          "max": 262144
+        }
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "qwen4-max",
+        "name": "Qwen4 Max"
+      },
+      "price": {
+        "input": 1.2,
+        "output": 3.6,
+        "cache_read": 0.06,
+        "cache_write": 1.5,
+        "reasoning": 3.6
+      }
+    },
+    "anthropic/claude-fable-5": {
+      "name": "Claude Fable 5",
+      "family": "claude-fable",
+      "released": "2026-06-09",
+      "updated": "2026-06-09",
+      "knowledge": "2026-01-31",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_effort": "high"
+      },
+      "provider_options": {
+        "id": "claude-fable-5",
+        "name": "Claude Fable 5"
+      },
+      "price": {
+        "input": 5,
+        "output": 25,
+        "cache_read": 0.5,
+        "cache_write": 6.25,
+        "reasoning": 25
+      }
+    },
+    "anthropic/claude-fable-5-1": {
+      "name": "Claude Fable 5.1",
+      "family": "claude-fable",
+      "released": "2026-09-01",
+      "updated": "2026-09-01",
+      "knowledge": "2026-06",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_effort": "high"
+      },
+      "provider_options": {
+        "id": "claude-fable-5-1",
+        "name": "Claude Fable 5.1"
+      },
+      "price": {
+        "input": 5,
+        "output": 25,
+        "cache_read": 0.125,
+        "cache_write": 6.25,
+        "reasoning": 25
+      }
+    },
+    "anthropic/claude-haiku-5-5": {
+      "name": "Claude Haiku 5.5",
+      "family": "claude-haiku",
+      "released": "2026-10-07",
+      "updated": "2026-10-07",
+      "knowledge": "2026-06",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5"
+      },
+      "price": {
+        "input": 0.05,
+        "output": 0.25,
+        "cache_read": 0.005,
+        "cache_write": 0.0625,
+        "reasoning": 0.25,
+        "tiers": [
+          {
+            "above": 100000,
+            "input": 0.25,
+            "output": 1.25,
+            "cache_read": 0.025,
+            "cache_write": 0.3125,
+            "reasoning": 1.25
+          }
+        ]
+      }
+    },
+    "anthropic/claude-opus-5-5": {
+      "name": "Claude Opus 5.5",
+      "family": "claude-opus",
+      "released": "2026-09-22",
+      "updated": "2026-09-22",
+      "knowledge": "2026-06",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "claude-opus-5-5",
+        "name": "Claude Opus 5.5"
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write": 2.5,
+        "reasoning": 10
+      }
+    },
+    "anthropic/claude-sonnet-5": {
+      "name": "Claude Sonnet 5",
+      "family": "claude-sonnet",
+      "released": "2026-06-30",
+      "updated": "2026-06-30",
+      "knowledge": "2026-01-31",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_effort": "high"
+      },
+      "provider_options": {
+        "id": "claude-sonnet-5",
+        "name": "Claude Sonnet 5"
+      },
+      "price": {
+        "input": 1,
+        "output": 5,
+        "cache_read": 0.1,
+        "cache_write": 1.25,
+        "reasoning": 5
+      }
+    },
+    "anthropic/claude-sonnet-5-5": {
+      "name": "Claude Sonnet 5.5",
+      "family": "claude-sonnet",
+      "released": "2026-09-28",
+      "updated": "2026-09-28",
+      "knowledge": "2026-06",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_effort": "high"
+      },
+      "provider_options": {
+        "id": "claude-sonnet-5-5",
+        "name": "Claude Sonnet 5.5"
+      },
+      "price": {
+        "input": 1,
+        "output": 5,
+        "cache_read": 0.05,
+        "cache_write": 1.25,
+        "reasoning": 5
+      }
+    },
     "deepseek/deepseek-v4.1-flash-1017": {
       "name": "DeepSeek V4.1 Flash 1017",
       "family": "deepseek-flash",
@@ -57,9 +414,55 @@
       },
       "price": {
         "input": 0.18,
-        "output": 0.74,
-        "cache_read": 0.0039,
-        "reasoning": 0.74
+        "output": 0.72,
+        "cache_read": 0.0036,
+        "reasoning": 0.72
+      }
+    },
+    "moonshotai/kimi-k3": {
+      "name": "Kimi K3",
+      "family": "kimi",
+      "released": "2026-07-16",
+      "updated": "2026-07-16",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "kimi-k3",
+        "name": "Kimi K3"
+      },
+      "price": {
+        "input": 2.1,
+        "output": 10.5,
+        "cache_read": 0.21,
+        "cache_write": 2.1,
+        "reasoning": 10.5
       }
     },
     "moonshotai/kimi-k3.1-pro": {
@@ -101,11 +504,532 @@
         "name": "Kimi K3.1 Pro"
       },
       "price": {
-        "input": 1.6,
-        "output": 8,
-        "cache_read": 0.16,
-        "cache_write": 1.6,
-        "reasoning": 8
+        "input": 1.4,
+        "output": 7,
+        "cache_read": 0.14,
+        "cache_write": 1.4,
+        "reasoning": 7
+      }
+    },
+    "openai/gpt-5.4": {
+      "name": "GPT-5.4",
+      "family": "gpt",
+      "released": "2026-03-05",
+      "updated": "2026-03-05",
+      "knowledge": "2025-08-31",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-5.4",
+        "name": "GPT-5.4"
+      },
+      "price": {
+        "input": 1.75,
+        "output": 10.5,
+        "cache_read": 0.175,
+        "reasoning": 10.5,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 3.5,
+            "output": 15.75,
+            "cache_read": 0.35,
+            "reasoning": 15.75
+          }
+        ]
+      }
+    },
+    "openai/gpt-5.5": {
+      "name": "GPT-5.5",
+      "family": "gpt",
+      "released": "2026-04-23",
+      "updated": "2026-04-23",
+      "knowledge": "2025-12-01",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-5.5",
+        "name": "GPT-5.5"
+      },
+      "price": {
+        "input": 3.5,
+        "output": 21,
+        "cache_read": 0.35,
+        "reasoning": 21,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 7,
+            "output": 31.5,
+            "cache_read": 0.7,
+            "reasoning": 31.5
+          }
+        ]
+      }
+    },
+    "openai/gpt-5.6-luna": {
+      "name": "GPT-5.6 Luna",
+      "family": "gpt-luna",
+      "released": "2026-07-09",
+      "updated": "2026-07-09",
+      "knowledge": "2026-02-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-5.6-luna",
+        "name": "GPT-5.6 Luna"
+      },
+      "price": {
+        "input": 0.14,
+        "output": 0.84,
+        "cache_read": 0.014,
+        "cache_write": 0.175,
+        "reasoning": 0.84,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 0.28,
+            "output": 1.26,
+            "cache_read": 0.028,
+            "cache_write": 0.35,
+            "reasoning": 1.26
+          }
+        ]
+      }
+    },
+    "openai/gpt-5.6-sol": {
+      "name": "GPT-5.6 Sol",
+      "family": "gpt-sol",
+      "released": "2026-07-09",
+      "updated": "2026-07-09",
+      "knowledge": "2026-02-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-5.6-sol",
+        "name": "GPT-5.6 Sol"
+      },
+      "price": {
+        "input": 2.8,
+        "output": 14,
+        "cache_read": 0.28,
+        "cache_write": 3.5,
+        "reasoning": 14,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 5.6,
+            "output": 21,
+            "cache_read": 0.56,
+            "cache_write": 7,
+            "reasoning": 21
+          }
+        ]
+      }
+    },
+    "openai/gpt-5.6-terra": {
+      "name": "GPT-5.6 Terra",
+      "family": "gpt-terra",
+      "released": "2026-07-09",
+      "updated": "2026-07-09",
+      "knowledge": "2026-02-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-5.6-terra",
+        "name": "GPT-5.6 Terra"
+      },
+      "price": {
+        "input": 1.4,
+        "output": 8.4,
+        "cache_read": 0.14,
+        "cache_write": 1.75,
+        "reasoning": 8.4,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 2.8,
+            "output": 12.6,
+            "cache_read": 0.28,
+            "cache_write": 3.5,
+            "reasoning": 12.6
+          }
+        ]
+      }
+    },
+    "openai/gpt-6-astra": {
+      "name": "GPT-6 Astra",
+      "family": "gpt-astra",
+      "released": "2026-09-04",
+      "updated": "2026-09-04",
+      "knowledge": "2026-04-30",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6-astra",
+        "name": "GPT-6 Astra"
+      },
+      "price": {
+        "input": 7,
+        "output": 35,
+        "cache_read": 0.7,
+        "cache_write": 8.75,
+        "reasoning": 35,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 14,
+            "output": 52.5,
+            "cache_read": 1.4,
+            "cache_write": 17.5,
+            "reasoning": 52.5
+          }
+        ]
+      }
+    },
+    "openai/gpt-6-luna": {
+      "name": "GPT-6 Luna",
+      "family": "gpt-luna",
+      "released": "2026-09-22",
+      "updated": "2026-09-22",
+      "knowledge": "2026-05-18",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6-luna",
+        "name": "GPT-6 Luna"
+      },
+      "price": {
+        "input": 0.07,
+        "output": 0.35,
+        "cache_read": 0.007,
+        "cache_write": 0.0875,
+        "reasoning": 0.35,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 0.14,
+            "output": 0.525,
+            "cache_read": 0.014,
+            "cache_write": 0.175,
+            "reasoning": 0.525
+          }
+        ]
+      }
+    },
+    "openai/gpt-6-sol": {
+      "name": "GPT-6 Sol",
+      "family": "gpt-sol",
+      "released": "2026-09-22",
+      "updated": "2026-09-22",
+      "knowledge": "2026-04-20",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6-sol",
+        "name": "GPT-6 Sol"
+      },
+      "price": {
+        "input": 1.4,
+        "output": 7,
+        "cache_read": 0.14,
+        "cache_write": 1.75,
+        "reasoning": 7,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 2.8,
+            "output": 10.5,
+            "cache_read": 0.28,
+            "cache_write": 3.5,
+            "reasoning": 10.5
+          }
+        ]
+      }
+    },
+    "openai/gpt-6.1-sol": {
+      "name": "GPT-6.1 Sol",
+      "family": "gpt-sol",
+      "released": "2026-09-29",
+      "updated": "2026-09-29",
+      "knowledge": "2026-04-30",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.1-sol",
+        "name": "GPT-6.1 Sol"
+      },
+      "price": {
+        "input": 1.4,
+        "output": 7,
+        "cache_read": 0.07,
+        "cache_write": 1.75,
+        "reasoning": 7,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 2.8,
+            "output": 10.5,
+            "cache_read": 0.14,
+            "cache_write": 3.5,
+            "reasoning": 10.5
+          }
+        ]
       }
     },
     "zhipuai/glm-5.3": {
@@ -145,10 +1069,10 @@
         "name": "GLM-5.3"
       },
       "price": {
-        "input": 0.78,
-        "output": 2.86,
-        "cache_read": 0.17,
-        "reasoning": 2.86
+        "input": 0.98,
+        "output": 3.08,
+        "cache_read": 0.182,
+        "reasoning": 3.08
       }
     },
     "zhipuai/glm-5.3-flash": {
@@ -191,10 +1115,11 @@
         "name": "GLM-5.3-Flash"
       },
       "price": {
-        "input": 0.0975,
-        "output": 0.33,
-        "cache_read": 0.0195,
-        "reasoning": 0.33
+        "input": 0.105,
+        "output": 0.35,
+        "cache_read": 0.021,
+        "cache_write": 0.105,
+        "reasoning": 0.35
       }
     }
   }

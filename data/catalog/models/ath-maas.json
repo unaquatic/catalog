@@ -1,0 +1,38 @@
+{
+  "ath-maas/ovisocr3": {
+    "id": "ath-maas/ovisocr3",
+    "lab": "ath-maas",
+    "name": "OvisOCR3",
+    "family": "ovis-ocr",
+    "released": "2026-10-21",
+    "updated": "2026-10-21",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 262144
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/ATH-MaaS/OvisOCR3"
+      }
+    ],
+    "providers": [
+      "phala"
+    ]
+  }
+}

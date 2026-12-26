@@ -1653,7 +1653,9 @@
       },
       "aliases": [
         "mindlab/macaron-v1.1-coding-venti",
-        "mindlab/macaron-v1.1-venti-pro"
+        "mindlab/macaron-v1.1-venti-max",
+        "mindlab/macaron-v1.1-venti-pro",
+        "mindlab/macaron-v1.1-venti-ultra"
       ]
     },
     "moonshotai/kimi-k3": {
@@ -1698,7 +1700,8 @@
       "price": {
         "input": 3,
         "output": 15,
-        "cache_read": 0.3
+        "cache_read": 0.3,
+        "cache_write": 3
       },
       "aliases": [
         "kimi/kimi-k3"
@@ -1747,7 +1750,8 @@
       "price": {
         "input": 1.837,
         "output": 9.611,
-        "cache_read": 0.184
+        "cache_read": 0.184,
+        "cache_write": 1.837
       },
       "aliases": [
         "kimi-k3.1-pro-prime"
@@ -1851,7 +1855,7 @@
       "family": "glm",
       "released": "2026-11-23",
       "updated": "2026-11-23",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,
@@ -1859,7 +1863,8 @@
         "temperature": true,
         "input": [
           "text",
-          "image"
+          "image",
+          "video"
         ],
         "output": [
           "text"

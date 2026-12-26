@@ -58,7 +58,8 @@
         "input": 0.13,
         "output": 0.51,
         "cache_read": 0.078
-      }
+      },
+      "status": "deprecated"
     },
     "alibaba/qwen3.8-27b": {
       "name": "Qwen3.8 27B",
@@ -104,7 +105,86 @@
         "input": 0.18,
         "output": 2.4,
         "cache_read": 0.05
-      }
+      },
+      "status": "deprecated"
+    },
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "qwen/qwen4-35b-a3b",
+        "name": "Qwen4 35B-A3B"
+      },
+      "price": {
+        "input": 0.06,
+        "output": 0.36,
+        "cache_read": 0.003
+      },
+      "status": "beta"
+    },
+    "allenai/molmo3-4b": {
+      "name": "Molmo 3 4B",
+      "family": "molmo",
+      "released": "2026-11-24",
+      "updated": "2026-11-24",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 12800,
+        "output": 11520
+      },
+      "provider_options": {
+        "id": "allenai/molmo3-4b",
+        "name": "Molmo 3 4B"
+      },
+      "price": {
+        "input": 0.25,
+        "output": 0.75,
+        "cache_read": 0.25
+      },
+      "status": "beta"
     },
     "deepseek/deepseek-v4-flash-0731": {
       "name": "DeepSeek V4 Flash 0731",
@@ -149,7 +229,8 @@
         "input": 0.099,
         "output": 0.25,
         "cache_read": 0.019
-      }
+      },
+      "status": "deprecated"
     },
     "deepseek/deepseek-v4.1-flash-1017": {
       "name": "DeepSeek V4.1 Flash 1017",
@@ -196,6 +277,177 @@
         "output": 1,
         "cache_read": 0.0054
       },
+      "status": "deprecated",
+      "aliases": [
+        "munito/deepseek-v4.1-flash-1017-abliterated"
+      ]
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-ai/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.23,
+        "output": 0.9,
+        "cache_read": 0.0045
+      }
+    },
+    "google/gemma-4-12b-it": {
+      "name": "Gemma 4 12B IT",
+      "family": "gemma",
+      "released": "2026-06-09",
+      "updated": "2026-06-09",
+      "knowledge": "2025-01",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 32768,
+        "output": 29491
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "google/gemma-4-12b",
+        "name": "Gemma 4 12B IT"
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.3,
+        "cache_read": 0.1
+      },
+      "status": "deprecated"
+    },
+    "thinkingmachines/inkling-2-mini": {
+      "name": "Inkling 2 Mini",
+      "family": "inkling-mini",
+      "released": "2026-11-20",
+      "updated": "2026-11-20",
+      "knowledge": "2026-09",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 943718
+      },
+      "reasoning": {
+        "efforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "thinkingmachines/inkling-2-mini",
+        "name": "Inkling 2 Mini"
+      },
+      "price": {
+        "input": 0.1,
+        "output": 0.4,
+        "cache_read": 0.02
+      },
+      "status": "deprecated"
+    },
+    "xiaofengalg/mechvl-4b-rl": {
+      "name": "MechVL 4B RL",
+      "family": "mechvl",
+      "released": "2026-06-25",
+      "updated": "2026-06-25",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 16384,
+        "output": 14745
+      },
+      "provider_options": {
+        "id": "xiaofengalg/mechvl-4b-rl",
+        "name": "MechVL 4B RL"
+      },
+      "price": {
+        "input": 0.25,
+        "output": 0.75,
+        "cache_read": 0.25
+      },
       "status": "beta"
     },
     "zhipuai/glm-5.3-flash": {
@@ -240,7 +492,8 @@
         "input": 0.13,
         "output": 0.45,
         "cache_read": 0.027
-      }
+      },
+      "status": "deprecated"
     }
   }
 }

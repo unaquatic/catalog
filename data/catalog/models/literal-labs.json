@@ -1,0 +1,52 @@
+{
+  "literal-labs/whittle-9b": {
+    "id": "literal-labs/whittle-9b",
+    "lab": "literal-labs",
+    "name": "Whittle 9B",
+    "family": "whittle",
+    "released": "2026-12-01",
+    "updated": "2026-12-01",
+    "open_weights": true,
+    "license": "Literal Labs Non-Production Licence 1.0",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 81920
+    },
+    "weights": [
+      {
+        "label": "Hugging Face (native)",
+        "url": "https://huggingface.co/literal-labs/whittle-9b",
+        "format": "whittlebin"
+      },
+      {
+        "label": "Hugging Face (GGUF)",
+        "url": "https://huggingface.co/literal-labs/whittle-9b-gguf",
+        "format": "gguf"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://www.literal-labs.ai/docs/whittle/",
+        "type": "docs"
+      },
+      {
+        "url": "https://www.literal-labs.ai/benchmarks/whittle-9b-ternary-llm.html",
+        "type": "announcement"
+      }
+    ],
+    "providers": []
+  }
+}

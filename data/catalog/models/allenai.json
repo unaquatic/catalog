@@ -1,4 +1,42 @@
 {
+  "allenai/molmo3-4b": {
+    "id": "allenai/molmo3-4b",
+    "lab": "allenai",
+    "name": "Molmo 3 4B",
+    "family": "molmo",
+    "released": "2026-11-24",
+    "updated": "2026-11-24",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 16384,
+      "output": 0
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/allenai/Molmo3-4B"
+      }
+    ],
+    "providers": [
+      "munito",
+      "munito-eu"
+    ]
+  },
   "allenai/olmocr-2-7b": {
     "id": "allenai/olmocr-2-7b",
     "lab": "allenai",

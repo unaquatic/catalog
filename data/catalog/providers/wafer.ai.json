@@ -36,7 +36,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 131072
+        "output": 120000
       },
       "reasoning": {
         "mandatory": false,
@@ -56,8 +56,89 @@
       },
       "price": {
         "input": 0.06,
-        "output": 2.3,
+        "output": 1.96,
         "cache_read": 0.05
+      }
+    },
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "Qwen4-35B-A3B",
+        "name": "Qwen4 35B-A3B"
+      },
+      "price": {
+        "input": 0.03,
+        "output": 0.18,
+        "cache_read": 0.003
+      }
+    },
+    "amazon/ergo-1.0": {
+      "name": "Ergo 1.0",
+      "family": "ergo",
+      "released": "2026-12-01",
+      "updated": "2026-12-01",
+      "knowledge": "2026-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {},
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "Ergo",
+        "name": "Ergo 1.0"
+      },
+      "price": {
+        "input": 1,
+        "output": 3,
+        "cache_read": 0.03
       }
     },
     "deepseek/deepseek-v4-flash-0423": {
@@ -100,9 +181,9 @@
         "name": "DeepSeek V4 Flash 0423"
       },
       "price": {
-        "input": 0.14,
-        "output": 0.28,
-        "cache_read": 0.028
+        "input": 0.12,
+        "output": 0.17,
+        "cache_read": 0.024
       }
     },
     "deepseek/deepseek-v4-flash-0731": {
@@ -281,9 +362,55 @@
         "name": "DeepSeek V4.1 Flash 1017"
       },
       "price": {
-        "input": 0.13,
+        "input": 0.066,
         "output": 0.5,
-        "cache_read": 0.008
+        "cache_read": 0.0065
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.066,
+        "output": 0.5,
+        "cache_read": 0.0065
       }
     },
     "moonshotai/kimi-k3": {
@@ -307,7 +434,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 1048576
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -325,9 +452,9 @@
         "name": "Kimi K3"
       },
       "price": {
-        "input": 0.6,
+        "input": 0.192,
         "output": 15,
-        "cache_read": 0.2
+        "cache_read": 0.182
       }
     },
     "moonshotai/kimi-k3.1-pro": {
@@ -351,7 +478,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 1048576
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -369,10 +496,13 @@
         "name": "Kimi K3.1 Pro"
       },
       "price": {
-        "input": 2,
-        "output": 10,
-        "cache_read": 0.2
-      }
+        "input": 1.8,
+        "output": 9,
+        "cache_read": 0.18
+      },
+      "aliases": [
+        "Kimi-K3.1-Pro-US"
+      ]
     },
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
@@ -455,9 +585,9 @@
         "name": "GLM-5.3"
       },
       "price": {
-        "input": 0.2,
-        "output": 1.8,
-        "cache_read": 0.18
+        "input": 0.179,
+        "output": 1.4,
+        "cache_read": 0.178
       }
     },
     "zhipuai/glm-5.3-flash": {
@@ -501,6 +631,48 @@
         "input": 0.05,
         "output": 0.2,
         "cache_read": 0.03
+      }
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "GLM-5.4",
+        "name": "GLM-5.4"
+      },
+      "price": {
+        "input": 1.2,
+        "output": 4,
+        "cache_read": 0.22
       }
     }
   }

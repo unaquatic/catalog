@@ -15,11 +15,11 @@
   },
   "doc": "https://docs.fortytwo.network/docs/models",
   "models": {
-    "alibaba/qwen3.8-27b": {
-      "name": "Qwen3.8 27B",
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
       "family": "qwen",
-      "released": "2026-08-14",
-      "updated": "2026-08-14",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -35,8 +35,54 @@
         ]
       },
       "limit": {
-        "context": 262144,
-        "output": 235929
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "qwen/qwen4-35b-a3b",
+        "name": "Qwen4 35B-A3B"
+      },
+      "price": {
+        "input": 0.06,
+        "output": 0.36,
+        "cache_read": 0.003
+      },
+      "aliases": [
+        "qwen/qwen3.8-27b"
+      ]
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 393216
       },
       "reasoning": {
         "mandatory": false,
@@ -44,25 +90,26 @@
           "none",
           "low",
           "medium",
+          "high",
           "xhigh"
         ]
       },
       "provider_options": {
-        "id": "qwen/qwen3.8-27b",
-        "name": "Qwen3.8 27B"
+        "id": "deepseek/deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
       },
       "price": {
-        "input": 0.425,
-        "output": 2.55,
-        "cache_read": 0.085
+        "input": 0.15,
+        "output": 0.6,
+        "cache_read": 0.003
       }
     },
-    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
-      "name": "Nemotron 3.5 Super VL 120B A12B",
-      "family": "nemotron-super",
-      "released": "2026-10-15",
-      "updated": "2026-10-15",
-      "open_weights": true,
+    "fortytwo/laser-blue": {
+      "name": "Laser Blue",
+      "family": "laser-blue",
+      "released": "2026-12-24",
+      "updated": "2026-12-24",
+      "open_weights": false,
       "capabilities": {
         "tools": true,
         "attachments": true,
@@ -77,25 +124,27 @@
         ]
       },
       "limit": {
-        "context": 262144,
-        "output": 235929
+        "context": 1048576,
+        "output": 393216
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
           "low",
+          "medium",
+          "high",
           "xhigh"
         ]
       },
       "provider_options": {
-        "id": "nvidia/nemotron-3.5-super-vl",
-        "name": "Nemotron 3.5 Super VL 120B A12B"
+        "id": "fortytwo/laser-blue",
+        "name": "Laser Blue"
       },
       "price": {
-        "input": 0.15,
-        "output": 0.45,
-        "cache_read": 0.015
+        "input": 0.225,
+        "output": 0.9,
+        "cache_read": 0.004
       }
     }
   }

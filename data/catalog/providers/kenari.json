@@ -15,6 +15,33 @@
   },
   "doc": "https://kenari.id/docs",
   "models": {
+    "alibaba/qwen-image": {
+      "name": "Qwen Image",
+      "family": "qwen-image",
+      "type": "image",
+      "released": "2025-08-19",
+      "updated": "2025-08-19",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": false,
+        "temperature": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "limit": {
+        "context": 8192,
+        "output": 0
+      },
+      "provider_options": {
+        "id": "qwen-image",
+        "name": "Qwen-Image"
+      }
+    },
     "alibaba/qwen3.7-plus": {
       "name": "Qwen3.7 Plus",
       "family": "qwen-plus",
@@ -177,9 +204,42 @@
         "name": "Qwen4 35B A3B Uncensored"
       },
       "price": {
-        "input": 0.1833,
-        "output": 0.9444,
-        "cache_read": 0.0372
+        "input": 0.1806,
+        "output": 0.3333,
+        "cache_read": 0.0181
+      }
+    },
+    "amazon/ergo-1.0": {
+      "name": "Ergo 1.0",
+      "family": "ergo",
+      "released": "2026-12-01",
+      "updated": "2026-12-01",
+      "knowledge": "2026-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {},
+      "provider_options": {
+        "id": "ergo-1-0",
+        "name": "Ergo 1.0"
+      },
+      "price": {
+        "input": 0.8333,
+        "output": 2.5,
+        "cache_read": 0.0278
       }
     },
     "anthropic/claude-fable-5": {
@@ -791,80 +851,6 @@
         }
       }
     },
-    "google/gemini-3-pro-image": {
-      "name": "Gemini 3 Pro Image",
-      "family": "nano-banana-pro",
-      "type": "image",
-      "released": "2026-05-28",
-      "updated": "2026-05-28",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text",
-          "image"
-        ]
-      },
-      "limit": {
-        "context": 65536,
-        "output": 32768
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "nano-banana-pro",
-        "name": "Nano Banana Pro"
-      }
-    },
-    "google/gemini-3.1-flash-image": {
-      "name": "Gemini 3.1 Flash Image",
-      "family": "nano-banana",
-      "type": "image",
-      "released": "2026-05-28",
-      "updated": "2026-05-28",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video",
-          "pdf"
-        ],
-        "output": [
-          "text",
-          "image"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 32768
-      },
-      "reasoning": {
-        "efforts": [
-          "minimal",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "nano-banana-2",
-        "name": "Nano Banana 2"
-      }
-    },
     "google/gemini-3.1-flash-lite-image": {
       "name": "Gemini 3.1 Flash Lite Image",
       "family": "nano-banana-lite",
@@ -874,7 +860,7 @@
       "knowledge": "2025-01",
       "open_weights": false,
       "capabilities": {
-        "tools": true,
+        "tools": false,
         "attachments": true,
         "structured_output": false,
         "temperature": true,
@@ -904,54 +890,13 @@
         "name": "Nano Banana 2 Lite"
       }
     },
-    "google/gemini-3.8-flash": {
-      "name": "Gemini 3.8 Flash",
-      "family": "gemini-flash",
-      "released": "2026-09-02",
-      "updated": "2026-09-02",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "temperature": true,
-        "input": [
-          "image",
-          "pdf",
-          "text",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 65536
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "gemini-3-8-flash",
-        "name": "Gemini 3.8 Flash"
-      },
-      "price": {
-        "input": 0.3333,
-        "output": 1.67,
-        "cache_read": 0.0333,
-        "cache_write": 0.0167
-      }
-    },
     "google/gemini-3.8-flash-lite-tts": {
       "name": "Gemini 3.8 Flash Lite TTS",
       "family": "gemini-tts-flash-lite",
       "type": "speech",
       "released": "2026-09-22",
       "updated": "2026-09-22",
+      "knowledge": "2025-01",
       "open_weights": false,
       "capabilities": {
         "tools": false,
@@ -1104,6 +1049,51 @@
         "cache_read": 0.1833
       }
     },
+    "google/gemini-helium": {
+      "name": "Gemini Helium",
+      "family": "gemini",
+      "released": "2026-12-18",
+      "updated": "2026-12-18",
+      "knowledge": "2026-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "gemini-helium",
+        "name": "Gemini Helium"
+      },
+      "price": {
+        "input": 1.83,
+        "output": 9.44,
+        "cache_read": 0.0944
+      }
+    },
     "google/lyria-3.5": {
       "name": "Lyria 3.5",
       "family": "lyria",
@@ -1130,6 +1120,34 @@
       "provider_options": {
         "id": "lyria-3-5",
         "name": "Lyria 3.5"
+      }
+    },
+    "krea/krea-3": {
+      "name": "Krea 3",
+      "family": "krea",
+      "type": "image",
+      "released": "2026-10-15",
+      "updated": "2026-10-15",
+      "open_weights": false,
+      "capabilities": {
+        "tools": false,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "image"
+        ]
+      },
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "provider_options": {
+        "id": "krea-3",
+        "name": "Krea 3"
       }
     },
     "meta/muse-ember-1.0": {
@@ -1372,7 +1390,7 @@
         ]
       },
       "limit": {
-        "context": 204800,
+        "context": 196608,
         "output": 131072
       },
       "reasoning": {},
@@ -1381,9 +1399,9 @@
         "name": "MiniMax-M2.7"
       },
       "price": {
-        "input": 0.36,
-        "output": 1.42857143,
-        "cache_read": 0.06857143
+        "input": 0.35,
+        "output": 1.39,
+        "cache_read": 0.0667
       }
     },
     "minimax/minimax-m2.7-highspeed": {
@@ -1413,9 +1431,9 @@
         "name": "MiniMax-M2.7-highspeed"
       },
       "price": {
-        "input": 0.59428571,
-        "output": 2.4,
-        "cache_read": 0.11428571
+        "input": 0.5778,
+        "output": 2.33,
+        "cache_read": 0.1111
       }
     },
     "minimax/minimax-m3": {
@@ -1543,6 +1561,47 @@
         "cache_read": 0.0556
       }
     },
+    "mistral/mistral-5-nano": {
+      "name": "Mistral 5 Nano",
+      "family": "mistral-nano",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "mistral-5-nano",
+        "name": "Mistral 5 Nano"
+      },
+      "price": {
+        "input": 0.1111,
+        "output": 0.3333,
+        "cache_read": 0.0111
+      },
+      "status": "beta"
+    },
     "moonshotai/kimi-k2.6": {
       "name": "Kimi K2.6",
       "family": "kimi",
@@ -1599,9 +1658,8 @@
         "structured_output": true,
         "temperature": false,
         "input": [
-          "text",
           "image",
-          "video"
+          "text"
         ],
         "output": [
           "text"
@@ -1617,9 +1675,9 @@
         "name": "Kimi K2.7 Code"
       },
       "price": {
-        "input": 0.57142857,
-        "output": 2.85714286,
-        "cache_read": 0.11428571
+        "input": 0.5556,
+        "output": 2.78,
+        "cache_read": 0.1111
       }
     },
     "moonshotai/kimi-k3": {
@@ -1826,20 +1884,6 @@
         "input": 0.6667,
         "output": 4.17,
         "cache_read": 0.0667
-      },
-      "variants": {
-        "free": {
-          "name": "Nemotron 3 Ultra 550B A55B Free",
-          "tier": "free",
-          "provider_options": {
-            "id": "nemotron-3-ultra-550b-a55b:free",
-            "name": "Nemotron 3 Ultra 550B A55B"
-          },
-          "price": {
-            "input": 0,
-            "output": 0
-          }
-        }
       }
     },
     "nvidia/nemotron-3.5-lightning": {
@@ -2683,6 +2727,44 @@
         "cache_read": 0.0042
       }
     },
+    "tencent/hy4.1-flash": {
+      "name": "Hy4.1 Flash",
+      "family": "hy-flash",
+      "released": "2026-12-24",
+      "updated": "2026-12-24",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 983040,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "high"
+        ]
+      },
+      "provider_options": {
+        "id": "hy4-1-flash",
+        "name": "Hy4.1 flash"
+      },
+      "price": {
+        "input": 0.0694,
+        "output": 0.2778,
+        "cache_read": 0.0042
+      }
+    },
     "upstage/solar-mini-4-5": {
       "name": "Solar Mini 4.5",
       "family": "solar-mini",
@@ -2731,6 +2813,7 @@
       "family": "grok",
       "released": "2026-07-08",
       "updated": "2026-07-08",
+      "knowledge": "2026-01",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -3180,7 +3263,7 @@
       "family": "glm",
       "released": "2026-11-23",
       "updated": "2026-11-23",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,

@@ -31,5 +31,40 @@
       }
     ],
     "providers": []
+  },
+  "abacusai/smaug-flash": {
+    "id": "abacusai/smaug-flash",
+    "lab": "abacusai",
+    "name": "Smaug Flash",
+    "family": "smaug-flash",
+    "released": "2026-09-10",
+    "updated": "2026-09-10",
+    "open_weights": true,
+    "license": "MIT",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 384000
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/abacusai/Smaug-Flash"
+      }
+    ],
+    "providers": [
+      "abacus"
+    ]
   }
 }

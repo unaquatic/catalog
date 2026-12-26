@@ -1,0 +1,65 @@
+{
+  "prime-intellect/intellect-4": {
+    "id": "prime-intellect/intellect-4",
+    "lab": "prime-intellect",
+    "name": "Intellect 4",
+    "family": "intellect",
+    "released": "2026-12-18",
+    "updated": "2026-12-18",
+    "open_weights": true,
+    "license": "MIT",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131072
+    },
+    "weights": [
+      {
+        "label": "Hugging Face (MXFP8)",
+        "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+        "quantization": "mxfp8"
+      },
+      {
+        "label": "Hugging Face (BF16)",
+        "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4-BF16",
+        "quantization": "bf16"
+      }
+    ],
+    "links": [
+      {
+        "label": "Blog",
+        "url": "https://www.primeintellect.ai/blog/intellect-4",
+        "type": "blog"
+      },
+      {
+        "label": "Technical Report",
+        "url": "https://www.primeintellect.ai/papers/intellect-4.pdf",
+        "type": "paper"
+      },
+      {
+        "label": "Model Card",
+        "url": "https://huggingface.co/PrimeIntellect/INTELLECT-4",
+        "type": "model_card"
+      }
+    ],
+    "providers": [
+      "huggingface",
+      "kilo",
+      "llmgateway",
+      "llmgateway-providers",
+      "nano-gpt",
+      "openrouter"
+    ]
+  }
+}

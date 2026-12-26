@@ -369,6 +369,61 @@
         "cache_write": 5
       }
     },
+    "anthropic/claude-opus-5-6": {
+      "name": "Claude Opus 5.6",
+      "family": "claude-opus",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "claude-opus-5.6",
+        "name": "Claude Opus 5.6",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://api.githubcopilot.com/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "COPILOT_GITHUB_TOKEN"
+          ]
+        }
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
+        "cache_write": 5
+      }
+    },
     "anthropic/claude-sonnet-4-6": {
       "name": "Claude Sonnet 4.6",
       "family": "claude-sonnet",
@@ -548,6 +603,61 @@
         "cache_write": 2.5
       }
     },
+    "anthropic/claude-sonnet-5-6": {
+      "name": "Claude Sonnet 5.6",
+      "family": "claude-sonnet",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "claude-sonnet-5.6",
+        "name": "Claude Sonnet 5.6",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://api.githubcopilot.com/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "COPILOT_GITHUB_TOKEN"
+          ]
+        }
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write": 2.5
+      }
+    },
     "google/gemini-4-carbon": {
       "name": "Gemini 4 Carbon",
       "family": "gemini",
@@ -676,11 +786,12 @@
         "cache_read": 0.15
       }
     },
-    "microsoft/mai-code-1.1-flash": {
-      "name": "MAI Code 1.1 Flash",
-      "family": "mai-code-flash",
-      "released": "2026-08-11",
-      "updated": "2026-08-11",
+    "google/gemini-helium": {
+      "name": "Gemini Helium",
+      "family": "gemini",
+      "released": "2026-12-18",
+      "updated": "2026-12-18",
+      "knowledge": "2026-03",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -697,35 +808,26 @@
         ]
       },
       "limit": {
-        "context": 256000,
-        "input": 128000,
-        "output": 128000
+        "context": 1048576,
+        "output": 65536
       },
       "reasoning": {
         "efforts": [
+          "minimal",
           "low",
           "medium",
-          "high"
+          "high",
+          "xhigh"
         ]
       },
       "provider_options": {
-        "id": "mai-code-1.1-flash",
-        "name": "MAI-Code-1.1-Flash",
-        "endpoint": {
-          "format": "openai-responses",
-          "api": "https://api.githubcopilot.com",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "COPILOT_GITHUB_TOKEN"
-          ]
-        }
+        "id": "gemini-helium",
+        "name": "Gemini Helium"
       },
       "price": {
-        "input": 0.2,
-        "output": 1.2,
-        "cache_read": 0.02
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.075
       }
     },
     "microsoft/mai-code-2": {
@@ -776,9 +878,9 @@
         }
       },
       "price": {
-        "input": 0.5,
-        "output": 2.5,
-        "cache_read": 0.025
+        "input": 1,
+        "output": 5,
+        "cache_read": 0.05
       }
     },
     "microsoft/mai-code-2-flash": {
@@ -829,51 +931,10 @@
         }
       },
       "price": {
-        "input": 0.05,
-        "output": 0.25,
-        "cache_read": 0.005
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.01
       }
-    },
-    "moonshotai/kimi-k3": {
-      "name": "Kimi K3",
-      "family": "kimi",
-      "released": "2026-07-16",
-      "updated": "2026-07-16",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 1048576
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "high",
-          "max"
-        ]
-      },
-      "provider_options": {
-        "id": "kimi-k3",
-        "name": "Kimi K3"
-      },
-      "price": {
-        "input": 3,
-        "output": 15,
-        "cache_read": 0.3
-      },
-      "status": "deprecated"
     },
     "moonshotai/kimi-k3.1-pro": {
       "name": "Kimi K3.1 Pro",
@@ -1689,6 +1750,7 @@
       "family": "grok",
       "released": "2026-07-08",
       "updated": "2026-07-08",
+      "knowledge": "2026-01",
       "open_weights": false,
       "capabilities": {
         "tools": true,

@@ -18,12 +18,12 @@
     "abliteration-ai/abliterated-model": {
       "name": "Abliterated Model",
       "released": "2026-01-06",
-      "updated": "2026-07-28",
+      "updated": "2026-12-19",
       "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text",
@@ -34,9 +34,9 @@
         ]
       },
       "limit": {
-        "context": 150000,
-        "input": 150000,
-        "output": 8192
+        "context": 262144,
+        "input": 262144,
+        "output": 262134
       },
       "reasoning": {
         "mandatory": false,
@@ -55,55 +55,17 @@
         "name": "Abliterated Model"
       },
       "price": {
-        "input": 3,
+        "input": 1,
         "output": 3,
-        "cache_read": 0.3
+        "cache_read": 0.1
       }
     },
-    "abliteration-ai/abliterated-model-large": {
-      "name": "Abliterated Model Large",
-      "released": "2026-07-25",
-      "updated": "2026-07-28",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "input": 1000000,
-        "output": 999990
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "high",
-          "max"
-        ]
-      },
-      "provider_options": {
-        "id": "abliterated-model-large",
-        "name": "Abliterated Model Large"
-      },
-      "price": {
-        "input": 5,
-        "output": 5,
-        "cache_read": 0.5
-      }
-    },
-    "abliteration-ai/abliterated-model-large-flash": {
-      "name": "Abliterated Model Large Flash",
+    "deepseek/deepseek-v4.1-flash-1017": {
+      "name": "DeepSeek V4.1 Flash 1017",
+      "family": "deepseek-flash",
       "released": "2026-10-23",
       "updated": "2026-10-24",
+      "knowledge": "2025-05",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -142,10 +104,139 @@
         "cache_read": 0.1
       }
     },
-    "abliteration-ai/abliterated-model-large-v2": {
-      "name": "Abliterated Model Large V2",
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-15",
+      "updated": "2026-12-15",
+      "knowledge": "2025-05",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "abliterated-model-large-flash-v2",
+        "name": "Abliterated Model Large Flash V2"
+      },
+      "price": {
+        "input": 1,
+        "output": 2,
+        "cache_read": 0.1
+      }
+    },
+    "moonshotai/kimi-k3.1-pro": {
+      "name": "Kimi K3.1 Pro",
+      "family": "kimi-pro",
+      "released": "2026-12-23",
+      "updated": "2026-12-23",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "arlen-1",
+        "name": "arlen-1"
+      },
+      "price": {
+        "input": 3,
+        "output": 10,
+        "cache_read": 0.3
+      }
+    },
+    "zhipuai/glm-5.2": {
+      "name": "GLM 5.2",
+      "family": "glm",
+      "released": "2026-07-25",
+      "updated": "2026-12-19",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "input": 1000000,
+        "output": 999990
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "abliterated-model-large",
+        "name": "Abliterated Model Large"
+      },
+      "price": {
+        "input": 3,
+        "output": 5,
+        "cache_read": 0.3
+      },
+      "status": "deprecated"
+    },
+    "zhipuai/glm-5.3": {
+      "name": "GLM 5.3",
+      "family": "glm",
       "released": "2026-08-29",
-      "updated": "2026-08-31",
+      "updated": "2026-12-19",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -176,9 +267,9 @@
         "name": "Abliterated Model Large V2"
       },
       "price": {
-        "input": 5,
+        "input": 3,
         "output": 5,
-        "cache_read": 0.5
+        "cache_read": 0.3
       }
     }
   }

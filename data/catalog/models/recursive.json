@@ -52,6 +52,35 @@
       "opencode"
     ]
   },
+  "recursive/flint-latest-free": {
+    "id": "recursive/flint-latest-free",
+    "lab": "recursive",
+    "name": "Flint Latest Free",
+    "family": "flint",
+    "released": "2026-12-02",
+    "updated": "2026-12-02",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 235929
+    },
+    "providers": [
+      "kilo"
+    ]
+  },
   "recursive/flint-v1.1": {
     "id": "recursive/flint-v1.1",
     "lab": "recursive",

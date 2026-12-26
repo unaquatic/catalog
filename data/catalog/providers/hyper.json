@@ -465,11 +465,49 @@
         "cache_read": 0.01
       }
     },
+    "deepseek/deepseek-v4.1-flash-1214-economy": {
+      "name": "DeepSeek V4.1 Flash 1214 Economy",
+      "released": "1970-01-01",
+      "updated": "2026-12-23",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "deepseek-v4.1-flash-1214-economy",
+        "name": "DeepSeek V4.1 Flash 1214 (Economy)"
+      },
+      "price": {
+        "input": 0.2,
+        "output": 0.75,
+        "cache_read": 0.004
+      }
+    },
     "google/gemma-4-26b-a4b-it": {
       "name": "Gemma 4 26B A4B IT",
       "family": "gemma",
       "released": "2026-04-02",
       "updated": "2026-04-02",
+      "knowledge": "2025-01",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -956,7 +994,7 @@
       "family": "glm",
       "released": "2026-11-23",
       "updated": "2026-11-23",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,
@@ -988,7 +1026,44 @@
       "price": {
         "input": 1.7,
         "output": 5,
-        "cache_read": 0.16
+        "cache_read": 0.28
+      }
+    },
+    "zhipuai/glm-5.4-economy": {
+      "name": "GLM 5.4 Economy",
+      "released": "1970-01-01",
+      "updated": "2026-12-23",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "glm-5.4-economy",
+        "name": "GLM-5.4 (Economy)"
+      },
+      "price": {
+        "input": 1.1,
+        "output": 3.6,
+        "cache_read": 0.24
       }
     }
   }

@@ -23,18 +23,19 @@
       "open_weights": false,
       "capabilities": {
         "tools": true,
-        "attachments": false,
+        "attachments": true,
         "structured_output": false,
         "temperature": true,
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 65536,
+        "context": 524288,
         "output": 24576
       },
       "reasoning": {
@@ -66,18 +67,19 @@
       "open_weights": false,
       "capabilities": {
         "tools": true,
-        "attachments": false,
+        "attachments": true,
         "structured_output": false,
         "temperature": true,
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 65536,
+        "context": 524288,
         "output": 32768
       },
       "reasoning": {
@@ -91,29 +93,61 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "oathbreaker-deepseek-v4.1-flash",
-        "name": "Oathbreaker DeepSeek V4.1 Flash Abliterated"
+        "id": "oathbreaker-deepseek-v4.1-flash-fast",
+        "name": "Oathbreaker DeepSeek V4.1 Flash Abliterated Fast"
+      },
+      "price": {
+        "input": 0.5,
+        "output": 1.5,
+        "cache_read": 0.05
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": false,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 524288,
+        "output": 32768
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "oathbreaker-deepseek-v4.1-flash-1214",
+        "name": "Oathbreaker DeepSeek V4.1 Flash 1214 Abliterated"
       },
       "price": {
         "input": 0.4,
         "output": 1.2,
         "cache_read": 0.05
       },
-      "variants": {
-        "fast": {
-          "name": "DeepSeek V4.1 Flash 1017 Fast",
-          "tier": "fast",
-          "provider_options": {
-            "id": "oathbreaker-deepseek-v4.1-flash-fast",
-            "name": "Oathbreaker DeepSeek V4.1 Flash Abliterated Fast"
-          },
-          "price": {
-            "input": 0.5,
-            "output": 1.5,
-            "cache_read": 0.05
-          }
-        }
-      }
+      "aliases": [
+        "oathbreaker-deepseek-v4.1-flash"
+      ]
     },
     "moonshotai/kimi-k3.1-pro": {
       "name": "Kimi K3.1 Pro",
@@ -123,11 +157,12 @@
       "open_weights": false,
       "capabilities": {
         "tools": true,
-        "attachments": false,
+        "attachments": true,
         "structured_output": false,
         "temperature": false,
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "text"
@@ -176,7 +211,7 @@
         ]
       },
       "limit": {
-        "context": 131072,
+        "context": 1048576,
         "output": 32768
       },
       "reasoning": {
@@ -207,18 +242,19 @@
       "open_weights": false,
       "capabilities": {
         "tools": true,
-        "attachments": false,
+        "attachments": true,
         "structured_output": false,
         "temperature": true,
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 131072,
+        "context": 1048576,
         "output": 32768
       },
       "reasoning": {
@@ -239,6 +275,49 @@
         "input": 0.4,
         "output": 1.2,
         "cache_read": 0.05
+      }
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-12-23",
+      "updated": "2026-12-23",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": false,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 32768
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "oathbreaker-glm-5.4",
+        "name": "Oathbreaker GLM-5.4 Abliterated"
+      },
+      "price": {
+        "input": 3,
+        "output": 4,
+        "cache_read": 0.3
       }
     }
   }

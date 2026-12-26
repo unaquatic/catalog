@@ -28,6 +28,38 @@
       "the-grid-ai"
     ]
   },
+  "bytedance-seed/coze-2.2-turbo": {
+    "id": "bytedance-seed/coze-2.2-turbo",
+    "lab": "bytedance-seed",
+    "name": "Coze 2.2 Turbo",
+    "family": "coze-turbo",
+    "released": "2026-12-16",
+    "updated": "2026-12-16",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": false,
+      "input": [
+        "text",
+        "image",
+        "audio",
+        "video"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 262144
+    },
+    "providers": [
+      "volcengine",
+      "volcengine-coding-plan"
+    ]
+  },
   "bytedance-seed/doubao-1.5-pro-32k": {
     "id": "bytedance-seed/doubao-1.5-pro-32k",
     "lab": "bytedance-seed",
@@ -652,14 +684,14 @@
     "lab": "bytedance-seed",
     "name": "Seed 2.2 Turbo",
     "family": "seed-turbo",
-    "released": "2026-12-15",
-    "updated": "2026-12-15",
+    "released": "2026-12-16",
+    "updated": "2026-12-16",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": true,
-      "temperature": true,
+      "temperature": false,
       "input": [
         "text",
         "image",
@@ -675,7 +707,8 @@
       "output": 262144
     },
     "providers": [
-      "volcengine"
+      "volcengine",
+      "volcengine-coding-plan"
     ]
   },
   "bytedance-seed/seed-character": {
@@ -708,6 +741,35 @@
     "providers": [
       "nano-gpt",
       "ofox",
+      "volcengine"
+    ]
+  },
+  "bytedance-seed/seed-character-251128": {
+    "id": "bytedance-seed/seed-character-251128",
+    "lab": "bytedance-seed",
+    "name": "Seed Character 251128",
+    "family": "seed",
+    "released": "2026-04-01",
+    "updated": "2026-04-01",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 131072,
+      "input": 98304,
+      "output": 32768
+    },
+    "providers": [
       "volcengine"
     ]
   },

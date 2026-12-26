@@ -15,8 +15,8 @@
   },
   "doc": "https://thegrid.ai/docs",
   "models": {
-    "anthropic/claude-opus-5-5": {
-      "name": "Claude Opus 5.5",
+    "anthropic/claude-opus-5-6": {
+      "name": "Claude Opus 5.6",
       "released": "2026-07-06",
       "updated": "2026-07-30",
       "open_weights": false,
@@ -39,9 +39,9 @@
         "output": 128000
       },
       "reasoning": {
-        "mandatory": true,
-        "default_enabled": true,
+        "mandatory": false,
         "efforts": [
+          "none",
           "low",
           "medium",
           "high",

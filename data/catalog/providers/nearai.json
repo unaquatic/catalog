@@ -632,6 +632,48 @@
         "cache_read": 0.2
       }
     },
+    "anthropic/claude-opus-5-6": {
+      "name": "Claude Opus 5.6",
+      "family": "claude-opus",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "anthropic/claude-opus-5-6",
+        "name": "Claude Opus 5.6"
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2
+      }
+    },
     "anthropic/claude-sonnet-4-6": {
       "name": "Claude Sonnet 4.6",
       "family": "claude-sonnet",
@@ -757,6 +799,48 @@
         "cache_read": 0.1
       }
     },
+    "anthropic/claude-sonnet-5-6": {
+      "name": "Claude Sonnet 5.6",
+      "family": "claude-sonnet",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "anthropic/claude-sonnet-5-6",
+        "name": "Claude Sonnet 5.6"
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1
+      }
+    },
     "black-forest-labs/flux-2-klein-4b": {
       "name": "FLUX 2 Klein 4B",
       "family": "flux-klein",
@@ -783,45 +867,6 @@
       "provider_options": {
         "id": "black-forest-labs/FLUX.2-klein-4B",
         "name": "FLUX.2 Klein 4B"
-      }
-    },
-    "deepseek/deepseek-v3.2": {
-      "name": "DeepSeek V3.2",
-      "family": "deepseek",
-      "released": "2025-12-01",
-      "updated": "2025-12-01",
-      "knowledge": "2024-07",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 64000
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "deepseek/deepseek-v3.2",
-        "name": "DeepSeek V3.2"
-      },
-      "price": {
-        "input": 1.1,
-        "output": 1.1,
-        "cache_read": 0.55
       }
     },
     "deepseek/deepseek-v4.1-flash-1017": {
@@ -952,9 +997,9 @@
         "name": "DeepSeek V4.1 Flash 1214"
       },
       "price": {
-        "input": 0.12,
-        "output": 0.48,
-        "cache_read": 0.002
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006
       },
       "aliases": [
         "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated"
@@ -1078,6 +1123,7 @@
       "family": "gemini-flash",
       "released": "2026-09-02",
       "updated": "2026-09-02",
+      "knowledge": "2026-03",
       "open_weights": false,
       "capabilities": {
         "tools": true,
@@ -1212,43 +1258,39 @@
         "cache_read": 0.15
       }
     },
-    "moonshotai/kimi-k2.6": {
-      "name": "Kimi K2.6",
-      "family": "kimi",
-      "released": "2026-04-20",
-      "updated": "2026-04-20",
-      "knowledge": "2025-01",
-      "open_weights": true,
+    "google/gemini-helium": {
+      "name": "Gemini Helium",
+      "family": "gemini",
+      "released": "2026-12-18",
+      "updated": "2026-12-18",
+      "knowledge": "2026-03",
+      "open_weights": false,
       "capabilities": {
         "tools": true,
-        "attachments": false,
+        "attachments": true,
         "structured_output": true,
-        "temperature": true,
+        "temperature": false,
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 262144,
-        "output": 262144
+        "context": 1048576,
+        "output": 65536
       },
-      "reasoning": {
-        "mandatory": false
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
+      "reasoning": {},
       "provider_options": {
-        "id": "moonshotai/kimi-k2.6",
-        "name": "Kimi K2.6"
+        "id": "google/gemini-helium",
+        "name": "Gemini Helium"
       },
       "price": {
-        "input": 0.81,
-        "output": 3.85,
-        "cache_read": 0.41
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.075
       }
     },
     "moonshotai/kimi-k3": {
@@ -1294,6 +1336,51 @@
         "output": 16.5,
         "cache_read": 0.33
       }
+    },
+    "moonshotai/kimi-k3.1-pro": {
+      "name": "Kimi K3.1 Pro",
+      "family": "kimi-pro",
+      "released": "2026-10-23",
+      "updated": "2026-10-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 327680,
+        "output": 327680
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "moonshotai/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro"
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.2
+      },
+      "aliases": [
+        "moonshotai/kimi-k3.1-pro-abliterated"
+      ]
     },
     "openai/gpt-4.1": {
       "name": "GPT-4.1",

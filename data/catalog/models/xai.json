@@ -681,6 +681,7 @@
       "perplexity-agent",
       "requesty",
       "standardcompute",
+      "trustedrouter",
       "vercel",
       "xai",
       "zenmux"
@@ -693,6 +694,7 @@
     "family": "grok",
     "released": "2026-07-08",
     "updated": "2026-07-08",
+    "knowledge": "2026-01",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
@@ -719,9 +721,11 @@
       "crossmodel",
       "daoxe",
       "edenai",
+      "fastrouter",
       "frogbot",
       "github-copilot",
       "impossibl",
+      "infer",
       "kenari",
       "kilo",
       "llmgateway",
@@ -735,6 +739,7 @@
       "perplexity-agent",
       "requesty",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "xai",
       "zenmux"
@@ -779,6 +784,7 @@
       "edenai",
       "fastrouter",
       "google-vertex",
+      "infer",
       "kenari",
       "kilo",
       "llmgateway",
@@ -796,6 +802,7 @@
       "prime",
       "requesty",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "xai",
       "zenmux"
@@ -829,6 +836,7 @@
     },
     "providers": [
       "302ai",
+      "abacus",
       "aigrow",
       "azure",
       "azure-cognitive-services",
@@ -863,6 +871,7 @@
       "requesty",
       "steadyrouter",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "xai"
     ]
@@ -894,7 +903,6 @@
       "output": 256000
     },
     "providers": [
-      "crossmodel",
       "fastrouter",
       "opencode",
       "opper"
@@ -1172,8 +1180,8 @@
       ]
     },
     "limit": {
-      "context": 15000,
-      "output": 15000
+      "context": 60000,
+      "output": 0
     },
     "providers": [
       "vercel",

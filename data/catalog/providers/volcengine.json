@@ -15,6 +15,55 @@
   },
   "doc": "https://www.volcengine.com/docs/82379/1330310",
   "models": {
+    "bytedance-seed/coze-2.2-turbo": {
+      "name": "Coze 2.2 Turbo",
+      "family": "coze-turbo",
+      "released": "2026-12-16",
+      "updated": "2026-12-16",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "audio",
+          "video",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "coze-2-2-turbo-261215",
+        "name": "Coze 2.2 Turbo"
+      },
+      "price": {
+        "input": 0.44689,
+        "output": 2.23446,
+        "cache_read": 0.02234,
+        "input_audio": 6.70339
+      }
+    },
     "bytedance-seed/seed-2.0-lite": {
       "name": "Seed 2.0 Lite",
       "family": "seed-lite",
@@ -357,14 +406,14 @@
     "bytedance-seed/seed-2.2-turbo": {
       "name": "Seed 2.2 Turbo",
       "family": "seed-turbo",
-      "released": "2026-12-15",
-      "updated": "2026-12-15",
+      "released": "2026-12-16",
+      "updated": "2026-12-16",
       "open_weights": false,
       "capabilities": {
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": true,
+        "temperature": false,
         "input": [
           "text",
           "image",
@@ -455,6 +504,46 @@
             "input": 0.17812,
             "output": 0.8906,
             "cache_read": 0.02375
+          }
+        ]
+      }
+    },
+    "bytedance-seed/seed-character-251128": {
+      "name": "Seed Character 251128",
+      "family": "seed",
+      "released": "2026-04-01",
+      "updated": "2026-04-01",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "input": 98304,
+        "output": 32768
+      },
+      "provider_options": {
+        "id": "doubao-seed-character-251128",
+        "name": "Seed Character 251128"
+      },
+      "price": {
+        "input": 0.11917,
+        "output": 0.29793,
+        "cache_read": 0.02383,
+        "tiers": [
+          {
+            "above": 32768,
+            "input": 0.17876,
+            "output": 0.89378,
+            "cache_read": 0.02383
           }
         ]
       }
@@ -934,7 +1023,7 @@
       "family": "glm",
       "released": "2026-11-23",
       "updated": "2026-11-23",
-      "open_weights": false,
+      "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,

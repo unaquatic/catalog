@@ -29,35 +29,6 @@
       "llmgateway-providers"
     ]
   },
-  "alibaba/eva-qwen2.5-32b-v0.2": {
-    "id": "alibaba/eva-qwen2.5-32b-v0.2",
-    "lab": "alibaba",
-    "name": "EVA Qwen2.5 32B V0.2",
-    "family": "eva",
-    "released": "2025-07-26",
-    "updated": "2025-07-26",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 16384,
-      "input": 16384,
-      "output": 8192
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
   "alibaba/eva-qwen2.5-72b-v0.2": {
     "id": "alibaba/eva-qwen2.5-72b-v0.2",
     "lab": "alibaba",
@@ -178,7 +149,7 @@
     "id": "alibaba/qwen-audio-3.1-understanding",
     "lab": "alibaba",
     "name": "Qwen Audio 3.1 Understanding",
-    "family": "qwen",
+    "family": "qwen-audio",
     "released": "2026-12-08",
     "updated": "2026-12-08",
     "open_weights": false,
@@ -186,7 +157,7 @@
     "capabilities": {
       "tools": false,
       "attachments": true,
-      "structured_output": false,
+      "temperature": false,
       "input": [
         "text",
         "audio"
@@ -196,11 +167,11 @@
       ]
     },
     "limit": {
-      "context": 64000,
-      "input": 64000,
-      "output": 64000
+      "context": 65536,
+      "output": 65536
     },
     "providers": [
+      "empiriolabs",
       "nano-gpt"
     ]
   },
@@ -295,7 +266,8 @@
       "llmgateway-providers",
       "llmtr",
       "nano-gpt",
-      "ofox"
+      "ofox",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen-flash-character": {
@@ -332,14 +304,13 @@
     "name": "Qwen Image",
     "family": "qwen-image",
     "type": "image",
-    "released": "2025-08-07",
-    "updated": "2025-08-07",
-    "open_weights": false,
+    "released": "2025-08-19",
+    "updated": "2025-08-19",
+    "open_weights": true,
     "reasoning": false,
     "capabilities": {
       "tools": false,
       "attachments": false,
-      "structured_output": false,
       "temperature": false,
       "input": [
         "text"
@@ -349,10 +320,11 @@
       ]
     },
     "limit": {
-      "context": 0,
+      "context": 8192,
       "output": 0
     },
     "providers": [
+      "kenari",
       "nvidia",
       "regolo-ai"
     ]
@@ -715,7 +687,8 @@
       "llmtr",
       "nano-gpt",
       "ofox",
-      "openrouter"
+      "openrouter",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen-plus-character": {
@@ -964,6 +937,7 @@
     "updated": "2025-01-26",
     "knowledge": "2024-04",
     "open_weights": true,
+    "license": "Qwen",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -995,35 +969,6 @@
       "openrouter",
       "ovhcloud",
       "qiniu-ai"
-    ]
-  },
-  "alibaba/qwen2.5-32b-instruct-abliterated": {
-    "id": "alibaba/qwen2.5-32b-instruct-abliterated",
-    "lab": "alibaba",
-    "name": "Qwen2.5 32B Instruct Abliterated",
-    "family": "qwen",
-    "released": "2025-01-06",
-    "updated": "2025-01-06",
-    "open_weights": true,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "input": 32768,
-      "output": 8192
-    },
-    "providers": [
-      "nano-gpt"
     ]
   },
   "alibaba/qwen2.5-72b-instruct": {
@@ -1065,7 +1010,8 @@
       "nano-gpt",
       "openrouter",
       "siliconflow",
-      "siliconflow-cn"
+      "siliconflow-cn",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen2.5-7b-instruct": {
@@ -1103,7 +1049,8 @@
       "edenai",
       "phala",
       "siliconflow",
-      "siliconflow-cn"
+      "siliconflow-cn",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen2.5-coder-0.5b": {
@@ -1137,7 +1084,9 @@
         "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B"
       }
     ],
-    "providers": []
+    "providers": [
+      "trustedrouter"
+    ]
   },
   "alibaba/qwen2.5-coder-32b-instruct": {
     "id": "alibaba/qwen2.5-coder-32b-instruct",
@@ -1147,6 +1096,7 @@
     "released": "2024-11-12",
     "updated": "2024-11-12",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -1175,7 +1125,8 @@
       "huggingface",
       "kilo",
       "nano-gpt",
-      "openrouter"
+      "openrouter",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen2.5-coder-7b-fast": {
@@ -1279,6 +1230,7 @@
       "openrouter",
       "siliconflow",
       "siliconflow-cn",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -1290,6 +1242,7 @@
     "released": "2025-04-28",
     "updated": "2025-04-28",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -1362,7 +1315,6 @@
       "jiekou",
       "kilo",
       "meganova",
-      "modelscope",
       "nano-gpt",
       "openrouter",
       "poe",
@@ -1370,7 +1322,8 @@
       "runcrate",
       "scaleway",
       "submodel",
-      "tensorx"
+      "tensorx",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen3-235b-a22b-thinking-2507": {
@@ -1408,7 +1361,6 @@
       "edenai",
       "helicone",
       "jiekou",
-      "modelscope",
       "qiniu-ai",
       "submodel"
     ]
@@ -1421,6 +1373,7 @@
     "released": "2025-04-28",
     "updated": "2025-04-28",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -1456,6 +1409,7 @@
       "nano-gpt",
       "openrouter",
       "qiniu-ai",
+      "trustedrouter",
       "vercel",
       "zerogpu"
     ]
@@ -1499,28 +1453,28 @@
       "huggingface",
       "kilo",
       "lmstudio",
-      "modelscope",
       "nano-gpt",
       "nebius",
       "openrouter",
       "prime",
       "qiniu-ai",
       "siliconflow",
-      "siliconflow-cn"
+      "siliconflow-cn",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen3-30b-a3b-thinking-2507": {
     "id": "alibaba/qwen3-30b-a3b-thinking-2507",
     "lab": "alibaba",
     "name": "Qwen3 30B A3B Thinking 2507",
-    "family": "qwen",
-    "released": "2025-07-30",
-    "updated": "2025-07-30",
-    "open_weights": true,
+    "released": "2026-02-04",
+    "updated": "2026-02-04",
+    "open_weights": false,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": false,
+      "structured_output": true,
       "temperature": true,
       "input": [
         "text"
@@ -1530,11 +1484,10 @@
       ]
     },
     "limit": {
-      "context": 262144,
-      "output": 32768
+      "context": 126000,
+      "output": 32000
     },
     "providers": [
-      "modelscope",
       "qiniu-ai"
     ]
   },
@@ -1546,6 +1499,7 @@
     "released": "2025-04-28",
     "updated": "2025-04-28",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -1583,6 +1537,7 @@
       "qiniu-ai",
       "siliconflow",
       "siliconflow-cn",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -1620,7 +1575,8 @@
     "providers": [
       "nano-gpt",
       "siliconflow",
-      "siliconflow-cn"
+      "siliconflow-cn",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen3-asr-flash": {
@@ -1662,6 +1618,7 @@
     "released": "2025-07-31",
     "updated": "2025-07-31",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -1692,11 +1649,11 @@
       "huggingface",
       "kilo",
       "lmstudio",
-      "modelscope",
       "nano-gpt",
       "openrouter",
       "pendra",
       "siliconflow",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -1708,6 +1665,7 @@
     "released": "2025-07-22",
     "updated": "2025-07-22",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -1749,7 +1707,8 @@
       "qiniu-ai",
       "runcrate",
       "siliconflow",
-      "submodel"
+      "submodel",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen3-coder-flash": {
@@ -1786,7 +1745,8 @@
       "llmgateway-providers",
       "llmtr",
       "nano-gpt",
-      "openrouter"
+      "openrouter",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen3-coder-next": {
@@ -1797,6 +1757,7 @@
     "released": "2026-02-03",
     "updated": "2026-02-03",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -1830,6 +1791,7 @@
       "nano-gpt",
       "openrouter",
       "stepping-stone",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -2034,6 +1996,7 @@
     "released": "2025-09-12",
     "updated": "2025-09-12",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -2073,6 +2036,7 @@
       "neon",
       "openrouter",
       "qiniu-ai",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -2084,6 +2048,7 @@
     "released": "2025-09-12",
     "updated": "2025-09-12",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -2311,6 +2276,7 @@
     "released": "2025-09-23",
     "updated": "2025-09-23",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": false,
     "capabilities": {
       "tools": true,
@@ -2349,7 +2315,8 @@
       "nano-gpt",
       "openrouter",
       "orcarouter",
-      "stackit"
+      "stackit",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen3-vl-235b-a22b-thinking": {
@@ -2360,6 +2327,7 @@
     "released": "2025-09-23",
     "updated": "2025-09-23",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -2436,7 +2404,8 @@
       "ovhcloud",
       "phala",
       "siliconflow",
-      "siliconflow-cn"
+      "siliconflow-cn",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen3-vl-30b-a3b-thinking": {
@@ -2572,7 +2541,8 @@
       "openrouter",
       "orcarouter",
       "siliconflow",
-      "siliconflow-cn"
+      "siliconflow-cn",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen3-vl-embedding-8b": {
@@ -2695,7 +2665,8 @@
       "llmgateway",
       "llmgateway-providers",
       "llmtr",
-      "novita-ai"
+      "novita-ai",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen3.5-0.8b": {
@@ -2741,6 +2712,7 @@
     "released": "2026-02-23",
     "updated": "2026-02-23",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -2778,6 +2750,7 @@
       "llmgateway",
       "llmgateway-providers",
       "mixlayer",
+      "modelscope",
       "nano-gpt",
       "neon",
       "novita-ai",
@@ -2786,6 +2759,7 @@
       "regolo-ai",
       "siliconflow",
       "tensorx",
+      "trustedrouter",
       "watt"
     ]
   },
@@ -2797,6 +2771,7 @@
     "released": "2026-02-23",
     "updated": "2026-02-23",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -2834,15 +2809,18 @@
       "llmgateway",
       "llmgateway-providers",
       "mixlayer",
+      "modelscope",
       "nano-gpt",
       "novita-ai",
       "openrouter",
       "orcarouter",
       "phala",
       "requesty",
+      "saygm",
       "siliconflow",
       "siliconflow-cn",
       "tokenharbor",
+      "trustedrouter",
       "watt"
     ]
   },
@@ -2880,7 +2858,8 @@
       }
     ],
     "providers": [
-      "requesty"
+      "requesty",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen3.5-35b-a3b": {
@@ -2891,6 +2870,7 @@
     "released": "2026-02-23",
     "updated": "2026-02-23",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -2929,6 +2909,7 @@
       "llmgateway",
       "llmgateway-providers",
       "mixlayer",
+      "modelscope",
       "nano-gpt",
       "novita-ai",
       "openrouter",
@@ -2937,6 +2918,7 @@
       "siliconflow",
       "siliconflow-cn",
       "stepping-stone",
+      "trustedrouter",
       "watt"
     ]
   },
@@ -2983,6 +2965,7 @@
     "released": "2026-02-15",
     "updated": "2026-02-15",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -3025,6 +3008,7 @@
       "llmgateway-providers",
       "llmtr",
       "mixlayer",
+      "modelscope",
       "nano-gpt",
       "novita-ai",
       "openrouter",
@@ -3037,6 +3021,7 @@
       "sokkan",
       "thinkingmachines",
       "tokengo",
+      "trustedrouter",
       "watt"
     ]
   },
@@ -3076,7 +3061,8 @@
     "providers": [
       "empiriolabs",
       "siliconflow-cn",
-      "thinkingmachines"
+      "thinkingmachines",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen3.5-9b": {
@@ -3087,6 +3073,7 @@
     "released": "2026-02-23",
     "updated": "2026-02-23",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -3131,7 +3118,8 @@
       "siliconflow-cn",
       "tensorx",
       "thinkingmachines",
-      "togetherai"
+      "togetherai",
+      "trustedrouter"
     ]
   },
   "alibaba/qwen3.5-9b-base": {
@@ -3204,6 +3192,7 @@
       "nano-gpt",
       "ofox",
       "orcarouter",
+      "trustedrouter",
       "vercel",
       "zenmux"
     ]
@@ -3352,6 +3341,7 @@
       "nano-gpt",
       "opencode",
       "orcarouter",
+      "trustedrouter",
       "vercel",
       "zenmux"
     ]
@@ -3428,6 +3418,7 @@
     "released": "2026-04-22",
     "updated": "2026-04-22",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -3476,6 +3467,7 @@
       "siliconflow-cn",
       "stackit",
       "tokenharbor",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -3487,6 +3479,7 @@
     "released": "2026-04-17",
     "updated": "2026-04-17",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -3549,6 +3542,7 @@
       "siliconflow-cn",
       "sokkan",
       "thinkingmachines",
+      "trustedrouter",
       "trustedtokens",
       "umans-ai-coding-plan",
       "vercel",
@@ -3589,7 +3583,6 @@
       "alibaba-token-plan",
       "alibaba-token-plan-cn",
       "concentrate",
-      "crossmodel",
       "empiriolabs",
       "impossibl",
       "kilo",
@@ -3602,6 +3595,7 @@
       "openrouter",
       "orcarouter",
       "tokenharbor",
+      "trustedrouter",
       "zenifra"
     ]
   },
@@ -3629,9 +3623,7 @@
       "context": 262144,
       "output": 65536
     },
-    "providers": [
-      "nano-gpt"
-    ]
+    "providers": []
   },
   "alibaba/qwen3.6-plus": {
     "id": "alibaba/qwen3.6-plus",
@@ -3670,7 +3662,6 @@
       "auriko",
       "commandcode",
       "concentrate",
-      "crossmodel",
       "empiriolabs",
       "kilo",
       "llmgateway",
@@ -3681,6 +3672,7 @@
       "openrouter",
       "orcarouter",
       "requesty",
+      "trustedrouter",
       "vercel",
       "zenifra",
       "zenmux"
@@ -3729,6 +3721,7 @@
       "sparrowcodes",
       "standardcompute",
       "tokenharbor",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -3783,6 +3776,7 @@
       "sandbase",
       "standardcompute",
       "tokenharbor",
+      "trustedrouter",
       "vercel",
       "zenifra",
       "zenmux"
@@ -3827,6 +3821,7 @@
       "concentrate",
       "crossmodel",
       "empiriolabs",
+      "ezkielyna",
       "impossibl",
       "kenari",
       "kilo",
@@ -3843,6 +3838,7 @@
       "sandbase",
       "sparrowcodes",
       "standardcompute",
+      "trustedrouter",
       "vercel",
       "zenifra",
       "zenmux"
@@ -3884,7 +3880,6 @@
       "aimlapi",
       "chutes",
       "concentrate",
-      "cortecs",
       "edenai",
       "fireworks-ai",
       "huggingface",
@@ -3900,6 +3895,7 @@
       "requesty",
       "siliconflow",
       "tensorx",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -3911,6 +3907,7 @@
     "released": "2026-08-14",
     "updated": "2026-08-14",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -3936,6 +3933,7 @@
       }
     ],
     "providers": [
+      "abacus",
       "adaption",
       "aiand",
       "aimlapi",
@@ -3957,9 +3955,7 @@
       "edenai",
       "empiriolabs",
       "engy",
-      "entrim",
       "evroc",
-      "fortytwo",
       "graphn",
       "groq",
       "huggingface",
@@ -3971,6 +3967,7 @@
       "llmgateway",
       "llmgateway-providers",
       "lyceum",
+      "modelscope",
       "modular",
       "munito",
       "munito-eu",
@@ -4004,6 +4001,7 @@
       "thinkingmachines",
       "tokenharbor",
       "tokenwatt",
+      "trustedrouter",
       "trustedtokens",
       "vercel",
       "vultr",
@@ -4078,36 +4076,6 @@
     "family": "qwen",
     "released": "2026-09-19",
     "updated": "2026-09-19",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 262144,
-      "input": 262144,
-      "output": 32768
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
-  "alibaba/qwen3.8-27b-darkidol": {
-    "id": "alibaba/qwen3.8-27b-darkidol",
-    "lab": "alibaba",
-    "name": "Qwen3.8 27B DarkIdol",
-    "family": "qwen",
-    "released": "2026-10-05",
-    "updated": "2026-10-05",
     "open_weights": true,
     "reasoning": true,
     "capabilities": {
@@ -4251,36 +4219,6 @@
       "nano-gpt"
     ]
   },
-  "alibaba/qwen3.8-27b-novelist": {
-    "id": "alibaba/qwen3.8-27b-novelist",
-    "lab": "alibaba",
-    "name": "Qwen3.8 27B Novelist",
-    "family": "qwen",
-    "released": "2026-10-05",
-    "updated": "2026-10-05",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 262144,
-      "input": 262144,
-      "output": 32768
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
   "alibaba/qwen3.8-27b-queen": {
     "id": "alibaba/qwen3.8-27b-queen",
     "lab": "alibaba",
@@ -4305,36 +4243,6 @@
     "limit": {
       "context": 1048576,
       "input": 1048576,
-      "output": 32768
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
-  "alibaba/qwen3.8-27b-swift": {
-    "id": "alibaba/qwen3.8-27b-swift",
-    "lab": "alibaba",
-    "name": "Qwen3.8 27B Swift",
-    "family": "qwen",
-    "released": "2026-10-05",
-    "updated": "2026-10-05",
-    "open_weights": true,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": false,
-      "input": [
-        "text",
-        "image"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 65536,
-      "input": 65536,
       "output": 32768
     },
     "providers": [
@@ -4494,12 +4402,14 @@
       "alibaba-token-plan",
       "alibaba-token-plan-cn",
       "boundless",
+      "chutes",
       "commandcode",
       "concentrate",
       "crossmodel",
       "deepinfra",
       "edenai",
       "empiriolabs",
+      "ezkielyna",
       "gmicloud",
       "hyper",
       "inferenceapis",
@@ -4522,6 +4432,7 @@
       "standardcompute",
       "steadyrouter",
       "tokenharbor",
+      "trustedrouter",
       "vancine",
       "vercel",
       "zenifra"
@@ -4561,12 +4472,14 @@
       }
     ],
     "providers": [
+      "abacus",
       "aipg",
       "amd",
       "augure",
-      "huggingface",
+      "modelscope",
       "requesty",
       "tensorx",
+      "trustedrouter",
       "vultr"
     ]
   },
@@ -4641,6 +4554,7 @@
       "steadyrouter",
       "teamorouter",
       "tokenharbor",
+      "trustedrouter",
       "vancine",
       "zenifra"
     ]
@@ -4781,6 +4695,7 @@
       "output": 131072
     },
     "providers": [
+      "302ai",
       "alibaba",
       "alibaba-cn",
       "commandcode",
@@ -4863,6 +4778,7 @@
     "released": "2026-12-04",
     "updated": "2026-12-04",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -4891,7 +4807,10 @@
       "aixy",
       "alibaba",
       "alibaba-cn",
+      "alibaba-token-plan",
+      "alibaba-token-plan-cn",
       "amd",
+      "amd-tokenlab",
       "chutes",
       "concentrate",
       "cortecs",
@@ -4899,6 +4818,9 @@
       "edenai",
       "empiriolabs",
       "engy",
+      "fastrouter",
+      "fortytwo",
+      "hetzner",
       "huggingface",
       "hyper",
       "keln",
@@ -4906,17 +4828,26 @@
       "kilo",
       "llmgateway",
       "llmgateway-providers",
+      "modelscope",
       "morph",
+      "munito",
+      "munito-eu",
       "nano-gpt",
       "novita-ai",
       "nvidia",
       "oathbreaker",
       "openrouter",
+      "phala",
       "powerspring",
       "prime",
       "tensorx",
       "thinkingmachines",
-      "vercel"
+      "trustedrouter",
+      "trustedtokens",
+      "unrestricted",
+      "vercel",
+      "wafer.ai",
+      "wandb"
     ]
   },
   "alibaba/qwen4-35b-a3b-abliterated": {
@@ -5033,6 +4964,8 @@
       "output": 262144
     },
     "providers": [
+      "302ai",
+      "abacus",
       "aixy",
       "alibaba",
       "alibaba-cn",
@@ -5044,6 +4977,7 @@
       "deepinfra",
       "edenai",
       "empiriolabs",
+      "ezkielyna",
       "fireworks-ai",
       "hyper",
       "kilo",
@@ -5056,9 +4990,11 @@
       "opencode-go",
       "openrouter",
       "orcarouter",
+      "proxystacks",
       "requesty",
       "steadyrouter",
       "tokenharbor",
+      "trustedrouter",
       "vercel"
     ]
   },
@@ -5099,6 +5035,7 @@
     "updated": "2025-03-05",
     "knowledge": "2024-04",
     "open_weights": true,
+    "license": "Apache-2.0",
     "reasoning": true,
     "capabilities": {
       "tools": true,
@@ -5121,7 +5058,9 @@
         "url": "https://huggingface.co/Qwen/QwQ-32B"
       }
     ],
-    "providers": []
+    "providers": [
+      "trustedrouter"
+    ]
   },
   "alibaba/qwq-plus": {
     "id": "alibaba/qwq-plus",

@@ -93,6 +93,47 @@
         "name": "Qwen3.8 27B"
       }
     },
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "Qwen/Qwen4-35B-A3B-FP8",
+        "name": "Qwen4 35B-A3B"
+      },
+      "status": "beta"
+    },
     "deepseek/deepseek-v4.1-flash-1017": {
       "name": "DeepSeek V4.1 Flash 1017",
       "family": "deepseek-flash",
@@ -132,20 +173,21 @@
       "provider_options": {
         "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
         "name": "DeepSeek V4.1 Flash 1017"
-      }
+      },
+      "status": "deprecated"
     },
-    "google/diffusiongemma-26b-a4b-it": {
-      "name": "DiffusionGemma 26B A4B IT",
-      "family": "gemma-diffusion",
-      "released": "2026-06-09",
-      "updated": "2026-07-15",
-      "knowledge": "2025-01",
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
       "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,
-        "structured_output": false,
-        "temperature": false,
+        "structured_output": true,
+        "temperature": true,
         "input": [
           "text",
           "image"
@@ -155,22 +197,24 @@
         ]
       },
       "limit": {
-        "context": 262144,
-        "output": 32768
+        "context": 1000000,
+        "output": 384000
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
-          "medium"
+          "low",
+          "high",
+          "max"
         ]
       },
       "interleaved": {
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "google/diffusiongemma-26B-A4B-it",
-        "name": "DiffusionGemma 26B A4B IT"
+        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
       }
     },
     "google/gemma-4-26b-a4b-it": {
@@ -178,6 +222,7 @@
       "family": "gemma",
       "released": "2026-04-02",
       "updated": "2026-04-02",
+      "knowledge": "2025-01",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -287,11 +332,88 @@
         "name": "GPT OSS 120B"
       }
     },
-    "zhipuai/glm-5.2": {
-      "name": "GLM 5.2",
-      "family": "glm",
-      "released": "2026-06-16",
-      "updated": "2026-06-16",
+    "tencent/hy4-flash": {
+      "name": "Hy4 Flash",
+      "family": "hy-flash",
+      "released": "2026-11-16",
+      "updated": "2026-11-16",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 983040,
+        "output": 65536
+      },
+      "reasoning": {},
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "tencent/Hy4-flash-FP8",
+        "name": "Hy4 flash"
+      },
+      "status": "beta"
+    },
+    "thinkingmachines/inkling-2-mini": {
+      "name": "Inkling 2 Mini",
+      "family": "inkling-mini",
+      "released": "2026-11-20",
+      "updated": "2026-11-20",
+      "knowledge": "2026-09",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "thinkingmachines/Inkling-2-Mini",
+        "name": "Inkling 2 Mini"
+      },
+      "status": "beta"
+    },
+    "tngtech/deepseek-tng-r1t2-chimera": {
+      "name": "DeepSeek TNG R1T2 Chimera",
+      "family": "chimera",
+      "released": "2025-07-02",
+      "updated": "2025-07-02",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -306,23 +428,16 @@
         ]
       },
       "limit": {
-        "context": 1000000,
-        "output": 131072
+        "context": 65536,
+        "output": 65536
       },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "high",
-          "max"
-        ]
-      },
+      "reasoning": {},
       "interleaved": {
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "zai-org/GLM-5.2",
-        "name": "GLM-5.2"
+        "id": "tngtech/DeepSeek-TNG-R1T2-Chimera",
+        "name": "DeepSeek R1T2 Chimera"
       }
     },
     "zhipuai/glm-5.3": {

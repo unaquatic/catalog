@@ -90,6 +90,41 @@
         "output": 1.2,
         "cache_read": 0.006
       }
+    },
+    "meituan/longcat-2.6-flash-preview": {
+      "name": "LongCat 2.6 Flash Preview",
+      "family": "longcat-flash",
+      "released": "2026-12-18",
+      "updated": "2026-12-18",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "LongCat-2.6-Flash-Preview",
+        "name": "LongCat-2.6-Flash-Preview"
+      },
+      "status": "beta"
     }
   }
 }

@@ -15,6 +15,53 @@
   },
   "doc": "https://platform.stepfun.com/docs/zh/overview/concept",
   "models": {
+    "deepseek/deepseek-v4.1-flash": {
+      "name": "DeepSeek V4.1 Flash",
+      "family": "deepseek-flash",
+      "released": "2026-09-10",
+      "updated": "2026-09-10",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "price": {
+        "input": 0.14898,
+        "output": 0.59591,
+        "cache_read": 0.0029796
+      }
+    },
     "stepfun/step-1o-turbo-vision": {
       "name": "Step 1o Turbo Vision",
       "family": "step-vision",
@@ -414,6 +461,38 @@
             "STEPFUN_API_KEY"
           ]
         }
+      }
+    },
+    "stepfun/stepaudio-3-chat": {
+      "name": "StepAudio 3 Chat",
+      "family": "step-audio",
+      "released": "2026-12-18",
+      "updated": "2026-12-18",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "provider_options": {
+        "id": "stepaudio-3-chat",
+        "name": "StepAudio 3 Chat"
+      },
+      "price": {
+        "input": 0.4022,
+        "output": 3.2772,
+        "cache_read": 0.10427
       }
     }
   }

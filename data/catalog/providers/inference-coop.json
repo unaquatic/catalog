@@ -70,8 +70,168 @@
         ]
       },
       "limit": {
-        "context": 1000000,
+        "context": 1048576,
         "output": 384000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "tinfoil/deepseek-v4-1-flash",
+        "name": "DeepSeek V4.1 Flash"
+      },
+      "price": {
+        "input": 0.65,
+        "output": 1.45,
+        "cache_read": 0.13
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "greenpt/deepseek-v4.1-flash",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.364,
+        "output": 1.434,
+        "cache_read": 0.075
+      }
+    },
+    "google/gemma-4-31b-it": {
+      "name": "Gemma 4 31B IT",
+      "family": "gemma",
+      "released": "2026-04-02",
+      "updated": "2026-04-02",
+      "knowledge": "2025-01",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 100000
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "provider_options": {
+        "id": "regolo/gemma4-31b",
+        "name": "Gemma 4 31B IT"
+      },
+      "price": {
+        "input": 0.428,
+        "output": 0.642
+      }
+    },
+    "mistral/mistral-small-2603": {
+      "name": "Mistral Small 2603",
+      "family": "mistral-small",
+      "released": "2026-03-16",
+      "updated": "2026-03-16",
+      "knowledge": "2025-06",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 16384
+      },
+      "reasoning": {},
+      "provider_options": {
+        "id": "regolo/mistral-small-4-119b",
+        "name": "Mistral Small 4"
+      },
+      "price": {
+        "input": 0.214,
+        "output": 0.749
+      }
+    },
+    "moonshotai/kimi-k3.1-pro": {
+      "name": "Kimi K3.1 Pro",
+      "family": "kimi-pro",
+      "released": "2026-10-23",
+      "updated": "2026-10-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
       },
       "reasoning": {
         "mandatory": false,
@@ -84,17 +244,14 @@
         ]
       },
       "provider_options": {
-        "id": "greenpt/deepseek-v4.1-flash",
-        "name": "DeepSeek V4.1 Flash"
+        "id": "greenpt/kimi-k3.1-pro",
+        "name": "Kimi K3.1 Pro"
       },
       "price": {
-        "input": 0.22,
-        "output": 1.1,
-        "cache_read": 0.011
-      },
-      "aliases": [
-        "tinfoil/deepseek-v4-1-flash"
-      ]
+        "input": 2.312,
+        "output": 11.56,
+        "cache_read": 0.257
+      }
     },
     "openai/gpt-oss-120b": {
       "name": "GPT OSS 120B",
@@ -167,6 +324,52 @@
         "output": 3.94
       }
     },
+    "thinkingmachines/inkling-2-small": {
+      "name": "Inkling 2 Small",
+      "family": "inkling-small",
+      "released": "2026-11-05",
+      "updated": "2026-11-12",
+      "knowledge": "2026-09",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 524288,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "tinfoil/inkling-2-small",
+        "name": "Inkling 2 Small"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1,
+        "cache_read": 0.03
+      }
+    },
     "zhipuai/glm-5.3": {
       "name": "GLM 5.3",
       "family": "glm",
@@ -204,9 +407,9 @@
         "name": "GLM-5.3"
       },
       "price": {
-        "input": 1.1,
-        "output": 4.4,
-        "cache_read": 0.275
+        "input": 1.177,
+        "output": 4.71,
+        "cache_read": 0.294
       },
       "aliases": [
         "tinfoil/glm-5.3"
@@ -249,9 +452,9 @@
         "name": "GLM-5.3-Flash"
       },
       "price": {
-        "input": 0.11,
-        "output": 0.44,
-        "cache_read": 0.022
+        "input": 0.118,
+        "output": 0.471,
+        "cache_read": 0.024
       }
     }
   }

@@ -1,4 +1,35 @@
 {
+  "nex-agi/nex-ic": {
+    "id": "nex-agi/nex-ic",
+    "lab": "nex-agi",
+    "name": "Nex IC",
+    "family": "agi",
+    "released": "2026-12-17",
+    "updated": "2026-12-17",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "output": 235929
+    },
+    "providers": [
+      "kilo",
+      "openrouter"
+    ]
+  },
   "nex-agi/nex-n2-pro": {
     "id": "nex-agi/nex-n2-pro",
     "lab": "nex-agi",

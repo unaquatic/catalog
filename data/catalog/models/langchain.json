@@ -1,0 +1,31 @@
+{
+  "langchain/raven-1": {
+    "id": "langchain/raven-1",
+    "lab": "langchain",
+    "name": "Raven 1",
+    "family": "raven",
+    "type": "decision",
+    "released": "2026-12-16",
+    "updated": "2026-12-16",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": false,
+      "temperature": false,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 5000000,
+      "output": 0
+    },
+    "providers": [
+      "vercel"
+    ]
+  }
+}
