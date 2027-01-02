@@ -15,6 +15,48 @@
   },
   "doc": "https://api.cortecs.ai/v1/models",
   "models": {
+    "aleph-alpha/bienenelfe-1.1": {
+      "name": "Bienenelfe 1.1",
+      "family": "kolibri",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "knowledge": "2026-06-18",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 81920
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "provider_options": {
+        "id": "bienenelfe-1.1",
+        "name": "Bienenelfe 1.1"
+      },
+      "price": {
+        "input": 0.161,
+        "output": 0.589,
+        "cache_read": 0.08
+      }
+    },
     "aleph-alpha/kolibri-1": {
       "name": "Kolibri 1",
       "family": "kolibri",
@@ -150,9 +192,9 @@
         "name": "qwen3-30b-a3b-instruct-2507"
       },
       "price": {
-        "input": 0.102,
-        "output": 0.306,
-        "cache_read": 0.102
+        "input": 0.103,
+        "output": 0.309,
+        "cache_read": 0.103
       }
     },
     "alibaba/qwen3-32b": {
@@ -449,9 +491,9 @@
         "name": "Qwen3.8 27B"
       },
       "price": {
-        "input": 0.102,
-        "output": 0.408,
-        "cache_read": 0.041
+        "input": 0.161,
+        "output": 0.696,
+        "cache_read": 0.08
       }
     },
     "alibaba/qwen3guard-gen-0.6b": {
@@ -551,8 +593,8 @@
         "name": "Qwen4 35B-A3B"
       },
       "price": {
-        "input": 0.055,
-        "output": 0.333,
+        "input": 0.056,
+        "output": 0.336,
         "cache_read": 0.003
       }
     },
@@ -561,7 +603,7 @@
       "family": "ergo",
       "released": "2026-12-01",
       "updated": "2026-12-01",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -593,8 +635,8 @@
         "name": "Ergo 1.0"
       },
       "price": {
-        "input": 1.02,
-        "output": 3.06,
+        "input": 1.032,
+        "output": 3.095,
         "cache_read": 0.031
       }
     },
@@ -1344,8 +1386,8 @@
         "name": "DeepSeek V4 Flash 0731"
       },
       "price": {
-        "input": 0.255,
-        "output": 0.306,
+        "input": 0.258,
+        "output": 0.309,
         "cache_read": 0.064
       }
     },
@@ -1386,9 +1428,9 @@
         "name": "DeepSeek V4 Pro"
       },
       "price": {
-        "input": 1.734,
-        "output": 3.468,
-        "cache_read": 0.153
+        "input": 1.753,
+        "output": 3.507,
+        "cache_read": 0.155
       }
     },
     "deepseek/deepseek-v4.1-flash": {
@@ -1427,9 +1469,9 @@
         "name": "DeepSeek V4.1 Flash"
       },
       "price": {
-        "input": 0.306,
-        "output": 1.223,
-        "cache_read": 0.076
+        "input": 0.309,
+        "output": 1.237,
+        "cache_read": 0.077
       }
     },
     "deepseek/deepseek-v4.1-flash-1017": {
@@ -1468,8 +1510,8 @@
         "name": "DeepSeek V4.1 Flash 1017"
       },
       "price": {
-        "input": 0.306,
-        "output": 0.459,
+        "input": 0.207,
+        "output": 0.465,
         "cache_read": 0.003
       }
     },
@@ -1509,8 +1551,8 @@
         "name": "DeepSeek V4.1 Flash 1214"
       },
       "price": {
-        "input": 0.122,
-        "output": 0.511,
+        "input": 0.103,
+        "output": 0.516,
         "cache_read": 0.003
       }
     },
@@ -2099,8 +2141,8 @@
         ]
       },
       "limit": {
-        "context": 262000,
-        "output": 262000
+        "context": 262144,
+        "output": 131072
       },
       "reasoning": {},
       "provider_options": {
@@ -2279,9 +2321,9 @@
         "name": "MiniMax-M3"
       },
       "price": {
-        "input": 0.306,
-        "output": 1.223,
-        "cache_read": 0.061
+        "input": 0.309,
+        "output": 1.237,
+        "cache_read": 0.062
       }
     },
     "minimax/minimax-m3.1-flash": {
@@ -2321,8 +2363,8 @@
         "name": "MiniMax-M3.1-Flash"
       },
       "price": {
-        "input": 0.153,
-        "output": 0.612,
+        "input": 0.155,
+        "output": 0.619,
         "cache_read": 0.015
       }
     },
@@ -2716,8 +2758,8 @@
         ]
       },
       "limit": {
-        "context": 131000,
-        "output": 131000
+        "context": 128000,
+        "output": 128000
       },
       "provider_options": {
         "id": "mistral-small-3.2-24b-instruct-2506",
@@ -2864,9 +2906,9 @@
         "name": "Kimi K2.6"
       },
       "price": {
-        "input": 0.582,
-        "output": 3.481,
-        "cache_read": 0.153
+        "input": 0.588,
+        "output": 3.517,
+        "cache_read": 0.145
       }
     },
     "moonshotai/kimi-k2.7-code": {
@@ -2903,9 +2945,9 @@
         "name": "Kimi K2.7 Code"
       },
       "price": {
-        "input": 0.643,
-        "output": 3.573,
-        "cache_read": 0.153
+        "input": 0.65,
+        "output": 3.61,
+        "cache_read": 0.155
       }
     },
     "moonshotai/kimi-k3": {
@@ -2946,9 +2988,9 @@
         "name": "Kimi K3"
       },
       "price": {
-        "input": 3.06,
-        "output": 15.3,
-        "cache_read": 0.306
+        "input": 3.095,
+        "output": 15.472,
+        "cache_read": 0.309
       }
     },
     "moonshotai/kimi-k3.1-pro": {
@@ -2972,7 +3014,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 328000
+        "output": 131072
       },
       "reasoning": {},
       "provider_options": {
@@ -2980,9 +3022,54 @@
         "name": "Kimi K3.1 Pro"
       },
       "price": {
-        "input": 2.04,
-        "output": 10.2,
-        "cache_read": 0.204
+        "input": 2.063,
+        "output": 10.314,
+        "cache_read": 0.207
+      }
+    },
+    "moonshotai/kimi-k3.2-flash": {
+      "name": "Kimi K3.2 Flash",
+      "family": "kimi-flash",
+      "released": "2026-12-22",
+      "updated": "2026-12-22",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "kimi-k3.2-flash",
+        "name": "Kimi K3.2 Flash"
+      },
+      "price": {
+        "input": 0.309,
+        "output": 1.237,
+        "cache_read": 0.006
       }
     },
     "nvidia/nemotron-3-nano-30b-a3b": {
@@ -3053,8 +3140,8 @@
         "name": "Nemotron 3.5 Lightning 30B A3B"
       },
       "price": {
-        "input": 0.061,
-        "output": 0.245,
+        "input": 0.062,
+        "output": 0.247,
         "cache_read": 0.031
       }
     },
@@ -4155,8 +4242,8 @@
         "name": "Orion Plus 27.1"
       },
       "price": {
-        "input": 0.055,
-        "output": 0.333,
+        "input": 0.056,
+        "output": 0.336,
         "cache_read": 0.003
       }
     },
@@ -4197,9 +4284,9 @@
         "name": "Orion Pro"
       },
       "price": {
-        "input": 0.147,
-        "output": 1.532,
-        "cache_read": 0.036
+        "input": 0.149,
+        "output": 1.547,
+        "cache_read": 0.037
       }
     },
     "tencent/hy4-flash": {
@@ -4327,9 +4414,9 @@
         "name": "Inkling 2 Small"
       },
       "price": {
-        "input": 0.306,
-        "output": 1.02,
-        "cache_read": 0.061
+        "input": 0.309,
+        "output": 1.032,
+        "cache_read": 0.062
       }
     },
     "tngtech/deepseek-tng-r1t2-chimera": {
@@ -4438,9 +4525,9 @@
         "name": "GLM-5.3"
       },
       "price": {
-        "input": 0.511,
-        "output": 2.041,
-        "cache_read": 0.153
+        "input": 0.516,
+        "output": 2.063,
+        "cache_read": 0.155
       }
     },
     "zhipuai/glm-5.3-flash": {
@@ -4478,8 +4565,8 @@
         "name": "GLM-5.3-Flash"
       },
       "price": {
-        "input": 0.102,
-        "output": 0.358,
+        "input": 0.103,
+        "output": 0.361,
         "cache_read": 0.018
       }
     },
@@ -4518,9 +4605,9 @@
         "name": "GLM-5.4"
       },
       "price": {
-        "input": 1.225,
-        "output": 4.288,
-        "cache_read": 0.265
+        "input": 1.237,
+        "output": 4.332,
+        "cache_read": 0.269
       }
     }
   }

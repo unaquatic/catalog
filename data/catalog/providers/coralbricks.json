@@ -15,20 +15,21 @@
   },
   "doc": "https://www.coralbricks.ai/docs",
   "models": {
-    "amazon/ergo-1.0": {
-      "name": "Ergo 1.0",
-      "family": "ergo",
-      "released": "2026-12-01",
-      "updated": "2026-12-01",
-      "knowledge": "2026-05",
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": false,
+        "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
-          "text"
+          "text",
+          "image",
+          "video"
         ],
         "output": [
           "text"
@@ -42,19 +43,46 @@
         "mandatory": false,
         "efforts": [
           "none",
-          "high"
+          "low",
+          "high",
+          "max"
         ]
       },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "provider_options": {
-        "id": "amazon-ergo-1.0-value",
-        "name": "Ergo 1.0"
+        "id": "qwen4-35b-a3b",
+        "name": "Qwen4 35B-A3B"
       },
       "price": {
-        "input": 0.6,
-        "output": 1.8,
-        "cache_read": 0.018,
-        "cache_write": 0.6
-      }
+        "input": 0.054,
+        "output": 0.324,
+        "cache_read": 0.0027,
+        "cache_write": 0.054
+      },
+      "variants": {
+        "fast": {
+          "name": "Qwen4 35B A3B Fast",
+          "tier": "fast",
+          "provider_options": {
+            "id": "qwen4-35b-a3b-fast",
+            "name": "Qwen4 35B-A3B Fast"
+          },
+          "price": {
+            "input": 0.105,
+            "output": 0.63,
+            "cache_read": 0.005,
+            "cache_write": 0.105
+          }
+        }
+      },
+      "aliases": [
+        "qwen4-35b-a3b-abliterated",
+        "qwen4-35b-a3b-abliterated-fast",
+        "qwen4-35b-a3b-abliterated-value",
+        "qwen4-35b-a3b-value"
+      ]
     },
     "deepseek/deepseek-v4.1-flash": {
       "name": "DeepSeek V4.1 Flash",
@@ -95,10 +123,10 @@
         "name": "DeepSeek V4.1 Flash"
       },
       "price": {
-        "input": 0.19,
-        "output": 0.6,
-        "cache_read": 0.008,
-        "cache_write": 0.19
+        "input": 0.1,
+        "output": 0.4,
+        "cache_read": 0.002,
+        "cache_write": 0.1
       },
       "variants": {
         "fast": {
@@ -109,15 +137,65 @@
             "name": "DeepSeek V4.1 Flash"
           },
           "price": {
-            "input": 0.45,
-            "output": 1.8,
-            "cache_read": 0.009,
-            "cache_write": 0.45
+            "input": 0.22,
+            "output": 0.9,
+            "cache_read": 0.0045,
+            "cache_write": 0.22
           }
         }
       },
       "aliases": [
+        "deepseek-v4.1-flash-abliterated",
+        "deepseek-v4.1-flash-abliterated-fast",
+        "deepseek-v4.1-flash-abliterated-value",
         "deepseek-v4.1-flash-value"
+      ]
+    },
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "glm-5.4-value",
+        "name": "GLM-5.4 Value"
+      },
+      "price": {
+        "input": 0.28,
+        "output": 0.88,
+        "cache_read": 0.052,
+        "cache_write": 0.28
+      },
+      "aliases": [
+        "glm-5.4-abliterated-value"
       ]
     }
   }

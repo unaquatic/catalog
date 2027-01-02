@@ -843,7 +843,8 @@
         "temperature": false,
         "input": [
           "text",
-          "image"
+          "image",
+          "pdf"
         ],
         "output": [
           "text"
@@ -896,7 +897,8 @@
         "temperature": false,
         "input": [
           "text",
-          "image"
+          "image",
+          "pdf"
         ],
         "output": [
           "text"
@@ -1044,7 +1046,8 @@
         "temperature": true,
         "input": [
           "text",
-          "image"
+          "image",
+          "pdf"
         ],
         "output": [
           "text"
@@ -1741,66 +1744,6 @@
             "output": 60,
             "cache_read": 0.8,
             "cache_write": 20
-          }
-        ]
-      }
-    },
-    "xai/grok-4.5": {
-      "name": "Grok 4.5",
-      "family": "grok",
-      "released": "2026-07-08",
-      "updated": "2026-07-08",
-      "knowledge": "2026-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 500000,
-        "input": 372000,
-        "output": 128000
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "grok-4.5",
-        "name": "Grok 4.5",
-        "endpoint": {
-          "format": "openai-responses",
-          "api": "https://api.githubcopilot.com",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "COPILOT_GITHUB_TOKEN"
-          ]
-        }
-      },
-      "price": {
-        "input": 2,
-        "output": 6,
-        "cache_read": 0.5,
-        "tiers": [
-          {
-            "above": 200000,
-            "input": 4,
-            "output": 12,
-            "cache_read": 1
           }
         ]
       }

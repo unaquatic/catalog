@@ -15,128 +15,6 @@
   },
   "doc": "https://platform.kimi.ai/docs/api/chat",
   "models": {
-    "moonshotai/kimi-k2.6": {
-      "name": "Kimi K2.6",
-      "family": "kimi",
-      "released": "2026-04-20",
-      "updated": "2026-04-20",
-      "knowledge": "2025-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 262144
-      },
-      "reasoning": {
-        "mandatory": false
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "kimi-k2.6",
-        "name": "Kimi K2.6"
-      },
-      "price": {
-        "input": 0.95,
-        "output": 4,
-        "cache_read": 0.16
-      },
-      "status": "deprecated"
-    },
-    "moonshotai/kimi-k2.7-code": {
-      "name": "Kimi K2.7 Code",
-      "family": "kimi-code",
-      "released": "2026-06-12",
-      "updated": "2026-06-12",
-      "knowledge": "2025-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 262144
-      },
-      "reasoning": {},
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "kimi-k2.7-code",
-        "name": "Kimi K2.7 Code"
-      },
-      "price": {
-        "input": 0.95,
-        "output": 4,
-        "cache_read": 0.19
-      },
-      "status": "deprecated"
-    },
-    "moonshotai/kimi-k2.7-code-highspeed": {
-      "name": "Kimi K2.7 Code Highspeed",
-      "family": "kimi-code",
-      "released": "2026-06-12",
-      "updated": "2026-06-12",
-      "knowledge": "2025-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 262144
-      },
-      "reasoning": {},
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "kimi-k2.7-code-highspeed",
-        "name": "Kimi K2.7 Code HighSpeed"
-      },
-      "price": {
-        "input": 1.9,
-        "output": 8,
-        "cache_read": 0.38
-      },
-      "status": "deprecated"
-    },
     "moonshotai/kimi-k3": {
       "name": "Kimi K3",
       "family": "kimi",
@@ -270,6 +148,53 @@
         "output": 20,
         "cache_read": 0.2,
         "cache_write": 4
+      }
+    },
+    "moonshotai/kimi-k3.2-flash": {
+      "name": "Kimi K3.2 Flash",
+      "family": "kimi-flash",
+      "released": "2026-12-22",
+      "updated": "2026-12-22",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "kimi-k3.2-flash",
+        "name": "Kimi K3.2 Flash"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006,
+        "cache_write": 0.3
       }
     }
   }

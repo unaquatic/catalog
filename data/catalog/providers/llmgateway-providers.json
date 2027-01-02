@@ -238,67 +238,6 @@
         "cache_write": 0.5
       }
     },
-    "alibaba/qwen3-14b": {
-      "name": "Qwen3 14B",
-      "released": "2025-04-28",
-      "updated": "2025-04-28",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 16384,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "greenference/qwen3-14b",
-        "name": "Qwen3 14B (greenference)"
-      },
-      "price": {
-        "input": 0.0608,
-        "output": 0.1824
-      }
-    },
-    "alibaba/qwen3-30b-a3b": {
-      "name": "Qwen3 30B A3B",
-      "family": "qwen",
-      "released": "2025-04-28",
-      "updated": "2025-04-28",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 8192,
-        "output": 4096
-      },
-      "provider_options": {
-        "id": "greenference/qwen3-30b-a3b",
-        "name": "Qwen3 30B A3B (greenference)"
-      },
-      "price": {
-        "input": 0.076,
-        "output": 0.228
-      }
-    },
     "alibaba/qwen3-32b": {
       "name": "Qwen3 32B",
       "family": "qwen",
@@ -707,27 +646,41 @@
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": false,
-        "structured_output": true,
+        "attachments": true,
+        "structured_output": false,
         "temperature": true,
         "input": [
-          "text"
+          "text",
+          "image",
+          "video"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 16384,
-        "output": 8192
+        "context": 229376,
+        "output": 65536
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
       },
       "provider_options": {
-        "id": "greenference/qwen3.6-27b",
-        "name": "Qwen3.6 27B (greenference)"
+        "id": "alibaba/qwen3.6-27b",
+        "name": "Qwen3.6 27B (Alibaba Cloud)"
       },
       "price": {
-        "input": 0.12,
-        "output": 1.08
+        "input": 0.6,
+        "output": 3.6
       }
     },
     "alibaba/qwen3.6-35b-a3b": {
@@ -1370,7 +1323,7 @@
       "family": "ergo",
       "released": "2026-12-01",
       "updated": "2026-12-01",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -3061,7 +3014,6 @@
         "consensusprotocol/deepseek-v4.1-flash-1017",
         "corvex-ai/deepseek-v4.1-flash-1017",
         "deepinfra/deepseek-v4.1-flash-1017",
-        "entrim/deepseek-v4.1-flash-1017",
         "flexai/deepseek-v4.1-flash-1017",
         "inference.net/deepseek-v4.1-flash-1017",
         "mistral/deepseek-v4.1-flash-1017",
@@ -3120,6 +3072,8 @@
       },
       "aliases": [
         "alibaba/deepseek-v4.1-flash-1214",
+        "baidu/deepseek-v4.1-flash-1214",
+        "baidu/deepseek-v4.1-flash-latest",
         "canopywave/deepseek-v4.1-flash-1214",
         "cloudflare/deepseek-v4.1-flash-1214",
         "consensusprotocol/deepseek-v4.1-flash-1214",
@@ -3187,6 +3141,49 @@
       "aliases": [
         "consensusprotocol/deepseek-v4.1-flash-1214-abliterated"
       ]
+    },
+    "deepseek/deepseek-v4.1-flash-1214-cyber": {
+      "name": "DeepSeek V4.1 Flash 1214 Cyber",
+      "family": "deepseek",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1040000,
+        "output": 943718
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "inference.net/deepseek-v4.1-flash-1214-cyber",
+        "name": "DeepSeek V4.1 Flash 1214 Cyber (Inference.net)"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1,
+        "cache_read": 0.007
+      }
     },
     "deepseek/deepseek-v4.1-flash-1214-uncensored": {
       "name": "DeepSeek V4.1 Flash 1214 Uncensored",
@@ -3266,6 +3263,54 @@
         "cache_read": 0.03
       }
     },
+    "deepseek/deepseek-v4.1-flash-abliterated-latest": {
+      "name": "DeepSeek V4.1 Flash Abliterated Latest",
+      "family": "deepseek",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "morph/deepseek-v4.1-flash-abliterated-latest",
+        "name": "DeepSeek V4.1 Flash Abliterated Latest (morph)"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.03
+      },
+      "aliases": [
+        "consensusprotocol/deepseek-v4.1-flash-abliterated-latest"
+      ]
+    },
     "deepseek/deepseek-v4.1-flash-cyber": {
       "name": "DeepSeek V4.1 Flash Cyber",
       "family": "deepseek",
@@ -3302,6 +3347,49 @@
       "provider_options": {
         "id": "inference.net/deepseek-v4.1-flash-cyber",
         "name": "DeepSeek V4.1 Flash Cyber (Inference.net)"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1,
+        "cache_read": 0.007
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-cyber-latest": {
+      "name": "DeepSeek V4.1 Flash Cyber Latest",
+      "family": "deepseek",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1040000,
+        "output": 943718
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "inference.net/deepseek-v4.1-flash-cyber-latest",
+        "name": "DeepSeek V4.1 Flash Cyber Latest (Inference.net)"
       },
       "price": {
         "input": 0.3,
@@ -3693,10 +3781,10 @@
         "name": "Gemini 3.6 Flash (Google Vertex AI)"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075,
-        "cache_write": 0.083335
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15,
+        "cache_write": 0.16667
       },
       "aliases": [
         "google-ai-studio/gemini-3.6-flash"
@@ -3741,10 +3829,10 @@
         "name": "Gemini 3.7 Flash (Google Vertex AI)"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075,
-        "cache_write": 0.083335
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15,
+        "cache_write": 0.16667
       }
     },
     "google/gemini-3.8-flash": {
@@ -3786,10 +3874,10 @@
         "name": "Gemini 3.8 Flash (Google Vertex AI)"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075,
-        "cache_write": 0.083335
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15,
+        "cache_write": 0.16667
       },
       "aliases": [
         "google-ai-studio/gemini-3.8-flash"
@@ -4292,6 +4380,49 @@
         "cache_read": 0.06
       }
     },
+    "inclusionai/ling-3.3-flash": {
+      "name": "Ling 3.3 Flash",
+      "family": "ling-flash",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "provider_options": {
+        "id": "deepinfra/ling-3.3-flash",
+        "name": "Ling 3.3 Flash (DeepInfra)"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 0.9,
+        "cache_read": 0.06
+      }
+    },
     "meta/muse-ember-1.0": {
       "name": "Muse Ember 1.0",
       "family": "muse-ember",
@@ -4435,7 +4566,8 @@
         "cache_read": 0.0388
       },
       "aliases": [
-        "deepinfra/muse-glimmer-1.5"
+        "deepinfra/muse-glimmer-1.5",
+        "prime-intellect/muse-glimmer-1.5"
       ]
     },
     "meta/muse-glimmer-30b": {
@@ -6210,6 +6342,53 @@
         "scx-ai-gp/kimi-k3.1-pro-highspeed"
       ]
     },
+    "moonshotai/kimi-k3.2-flash": {
+      "name": "Kimi K3.2 Flash",
+      "family": "kimi-flash",
+      "released": "2026-12-22",
+      "updated": "2026-12-22",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "moonshot/kimi-k3.2-flash",
+        "name": "Kimi K3.2 Flash (Moonshot AI)"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006,
+        "cache_write": 0.3
+      },
+      "aliases": [
+        "fireworks/kimi-k3.2-flash"
+      ]
+    },
     "morph/ergo-1.0-abliterated": {
       "name": "Ergo 1.0 Abliterated",
       "family": "ergo",
@@ -6363,7 +6542,10 @@
         "input": 0.15,
         "output": 0.5,
         "cache_read": 0.02
-      }
+      },
+      "aliases": [
+        "fireworks/nemotron-3.5-super-vl"
+      ]
     },
     "openai/gpt-4.1": {
       "name": "GPT-4.1",
@@ -8700,31 +8882,26 @@
       },
       "limit": {
         "context": 262144,
-        "output": 131072
+        "input": 192000,
+        "output": 262144
       },
       "reasoning": {
         "mandatory": false,
         "efforts": [
           "none",
-          "minimal",
           "low",
-          "medium",
-          "high",
-          "xhigh"
+          "high"
         ]
       },
       "provider_options": {
-        "id": "tencent/hy3",
-        "name": "Hy3 (Tencent Cloud)"
+        "id": "novita/hy3",
+        "name": "Hy3 (NovitaAI)"
       },
       "price": {
-        "input": 0.132,
-        "output": 0.528,
-        "cache_read": 0.033
-      },
-      "aliases": [
-        "novita/hy3"
-      ]
+        "input": 0.14,
+        "output": 0.58,
+        "cache_read": 0.035
+      }
     },
     "tencent/hy4": {
       "name": "Hy4",
@@ -8912,7 +9089,10 @@
         "input": 0.07,
         "output": 0.281,
         "cache_read": 0.003
-      }
+      },
+      "aliases": [
+        "deepinfra/hy4.1-flash"
+      ]
     },
     "thinkingmachines/inkling-2-mini": {
       "name": "Inkling 2 Mini",
@@ -8936,12 +9116,10 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 1048576
+        "output": 65536
       },
       "reasoning": {
-        "mandatory": false,
         "efforts": [
-          "none",
           "minimal",
           "low",
           "medium",
@@ -8951,15 +9129,16 @@
         ]
       },
       "provider_options": {
-        "id": "deepinfra/inkling-2-mini",
-        "name": "Inkling 2 Mini (DeepInfra)"
+        "id": "flexai/inkling-2-mini",
+        "name": "Inkling 2 Mini (flexai)"
       },
       "price": {
-        "input": 0.075,
-        "output": 0.3,
-        "cache_read": 0.015
+        "input": 0.07275,
+        "output": 0.291,
+        "cache_read": 0.010864
       },
       "aliases": [
+        "deepinfra/inkling-2-mini",
         "inference.net/inkling-2-mini",
         "prime-intellect/inkling-2-mini"
       ]
@@ -10055,7 +10234,6 @@
       },
       "aliases": [
         "alibaba/glm-5.1",
-        "baidu/glm-5.1",
         "novita/glm-5.1",
         "tencent/glm-5.1"
       ]
@@ -10123,10 +10301,8 @@
       },
       "aliases": [
         "alibaba/glm-5.2",
-        "baidu/glm-5.2",
         "bytedance/glm-5.2",
         "canopywave/glm-5.2",
-        "flexai/glm-5.2",
         "morph/glm-5.2",
         "novita/glm-5.2",
         "runware/glm-5.2",
@@ -10256,7 +10432,6 @@
         "entrim/glm-5.3-flash",
         "fireworks/glm-5.3-flash",
         "flexai/glm-5.3-flash",
-        "greenference/glm-5.3-flash",
         "hetzner/glm-5.3-flash",
         "inference.net/glm-5.3-flash",
         "mistral/glm-5.3-flash",
@@ -10389,10 +10564,12 @@
       "aliases": [
         "alibaba/glm-5.4",
         "baidu/glm-5.4",
+        "deepinfra/glm-5.4",
         "flexai/glm-5.4",
         "inference.net/glm-5.4",
         "mistral/glm-5.4",
         "prime-intellect/glm-5.4",
+        "runware/glm-5.4",
         "scx-ai-gp/glm-5.4"
       ]
     },

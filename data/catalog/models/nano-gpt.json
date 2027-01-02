@@ -54,5 +54,34 @@
     "providers": [
       "nano-gpt"
     ]
+  },
+  "nano-gpt/synth-2.6-flash-r": {
+    "id": "nano-gpt/synth-2.6-flash-r",
+    "lab": "nano-gpt",
+    "name": "Synth 2.6 Flash R",
+    "released": "2027-01-01",
+    "updated": "2027-01-01",
+    "open_weights": false,
+    "reasoning": false,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 128000,
+      "input": 128000,
+      "output": 128000
+    },
+    "providers": [
+      "nano-gpt"
+    ]
   }
 }

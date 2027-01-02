@@ -1,0 +1,51 @@
+{
+  "salesforce/sov-omni-1-mini": {
+    "id": "salesforce/sov-omni-1-mini",
+    "lab": "salesforce",
+    "name": "SOV Omni 1 Mini",
+    "family": "sov-omni-mini",
+    "released": "2026-12-03",
+    "updated": "2026-12-03",
+    "open_weights": true,
+    "license": "Apache-2.0",
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "audio"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 32768,
+      "output": 32768
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini"
+      }
+    ],
+    "links": [
+      {
+        "label": "Model card",
+        "url": "https://huggingface.co/salesforce-sovereign-intelligence/SOV-Omni-1-Mini",
+        "type": "model_card"
+      },
+      {
+        "label": "Launch blog",
+        "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+        "type": "blog"
+      }
+    ],
+    "providers": [
+      "deepinfra",
+      "nano-gpt"
+    ]
+  }
+}

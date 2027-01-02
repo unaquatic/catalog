@@ -15,6 +15,106 @@
   },
   "doc": "https://apiko.app/docs/introduction",
   "models": {
+    "anthropic/claude-fable-5-2": {
+      "name": "Claude Fable 5.2",
+      "family": "claude-fable",
+      "released": "2026-11-09",
+      "updated": "2026-11-09",
+      "knowledge": "2026-06",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 32000
+      },
+      "reasoning": {
+        "mandatory": true,
+        "default_enabled": true,
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ],
+        "default_effort": "high"
+      },
+      "provider_options": {
+        "id": "claude-fable-5-2",
+        "name": "Claude Fable 5.2"
+      },
+      "price": {
+        "input": 3.2,
+        "output": 16,
+        "cache_read": 0.08
+      }
+    },
+    "anthropic/claude-haiku-5-5": {
+      "name": "Claude Haiku 5.5",
+      "family": "claude-haiku",
+      "released": "2026-10-07",
+      "updated": "2026-10-07",
+      "knowledge": "2026-06",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 32000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "default_enabled": true,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "claude-haiku-5-5",
+        "name": "Claude Haiku 5.5"
+      },
+      "price": {
+        "input": 0.022,
+        "output": 0.1102,
+        "cache_read": 0.0022,
+        "tiers": [
+          {
+            "above": 100000,
+            "input": 0.1102,
+            "output": 0.5512,
+            "cache_read": 0.011
+          }
+        ]
+      }
+    },
     "anthropic/claude-opus-5-5": {
       "name": "Claude Opus 5.5",
       "family": "claude-opus",
@@ -58,6 +158,49 @@
         "input": 0.8999,
         "output": 4.4996,
         "cache_read": 0.045
+      }
+    },
+    "anthropic/claude-opus-5-6": {
+      "name": "Claude Opus 5.6",
+      "family": "claude-opus",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 32000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "claude-opus-5-6",
+        "name": "Claude Opus 5.6"
+      },
+      "price": {
+        "input": 1.6,
+        "output": 8,
+        "cache_read": 0.08
       }
     },
     "anthropic/claude-sonnet-5-5": {
@@ -106,6 +249,49 @@
         "cache_read": 0.0854
       }
     },
+    "anthropic/claude-sonnet-5-6": {
+      "name": "Claude Sonnet 5.6",
+      "family": "claude-sonnet",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 32000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "claude-sonnet-5-6",
+        "name": "Claude Sonnet 5.6"
+      },
+      "price": {
+        "input": 0.86,
+        "output": 4.3,
+        "cache_read": 0.043
+      }
+    },
     "deepseek/deepseek-v4-pro": {
       "name": "DeepSeek V4 Pro",
       "family": "deepseek-pro",
@@ -148,6 +334,296 @@
         "input": 0.405,
         "output": 1.2149,
         "cache_read": 0.0135
+      }
+    },
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek-flash",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
+      "knowledge": "2025-05",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 32000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "deepseek-v4.1-flash-1214",
+        "name": "DeepSeek V4.1 Flash 1214"
+      },
+      "price": {
+        "input": 0.135,
+        "output": 0.5399,
+        "cache_read": 0.0027
+      }
+    },
+    "google/gemini-4-neon": {
+      "name": "Gemini 4 Neon",
+      "family": "gemini",
+      "released": "2026-11-18",
+      "updated": "2026-11-18",
+      "knowledge": "2026-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 32000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "gemini-4-neon",
+        "name": "Gemini 4 Neon"
+      },
+      "price": {
+        "input": 2.23,
+        "output": 11.15,
+        "cache_read": 0.1115
+      }
+    },
+    "google/gemini-helium": {
+      "name": "Gemini Helium",
+      "family": "gemini",
+      "released": "2026-12-18",
+      "updated": "2026-12-18",
+      "knowledge": "2026-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 32000
+      },
+      "reasoning": {
+        "efforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "gemini-4-helium",
+        "name": "Gemini Helium"
+      },
+      "price": {
+        "input": 0.98,
+        "output": 4.9,
+        "cache_read": 0.049
+      }
+    },
+    "openai/gpt-6.2-sol": {
+      "name": "GPT-6.2 Sol",
+      "family": "gpt-sol",
+      "released": "2026-11-17",
+      "updated": "2026-11-17",
+      "knowledge": "2026-06-01",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 32000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.2-sol",
+        "name": "GPT-6.2 Sol"
+      },
+      "price": {
+        "input": 0.1125,
+        "output": 0.5625,
+        "cache_read": 0.005625,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 0.198,
+            "output": 0.7425,
+            "cache_read": 0.0099
+          }
+        ]
+      }
+    },
+    "openai/gpt-6.3-astra": {
+      "name": "GPT-6.3 Astra",
+      "family": "gpt-astra",
+      "released": "2026-12-11",
+      "updated": "2026-12-11",
+      "knowledge": "2026-05-18",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 32000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6.3-astra",
+        "name": "GPT-6.3 Astra"
+      },
+      "price": {
+        "input": 0.8,
+        "output": 4,
+        "cache_read": 0.04,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 1.6,
+            "output": 6,
+            "cache_read": 0.08
+          }
+        ]
+      }
+    },
+    "xai/grok-4.7": {
+      "name": "Grok 4.7",
+      "family": "grok",
+      "released": "2026-09-21",
+      "updated": "2026-09-21",
+      "knowledge": "2026-05",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 500000,
+        "output": 32000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "grok-4.7",
+        "name": "Grok 4.7"
+      },
+      "price": {
+        "input": 0.2,
+        "output": 0.6,
+        "cache_read": 0.05,
+        "tiers": [
+          {
+            "above": 200000,
+            "input": 0.4,
+            "output": 1.2,
+            "cache_read": 0.1
+          }
+        ]
       }
     }
   }

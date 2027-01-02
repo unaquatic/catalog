@@ -1,0 +1,59 @@
+{
+  "river/river-1-base": {
+    "id": "river/river-1-base",
+    "lab": "river",
+    "name": "River 1 Base",
+    "family": "river-base",
+    "released": "2026-12-31",
+    "updated": "2026-12-31",
+    "open_weights": true,
+    "license": "River Open Model License",
+    "reasoning": false,
+    "capabilities": {
+      "tools": false,
+      "attachments": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 131072
+    },
+    "weights": [
+      {
+        "label": "Hugging Face",
+        "url": "https://huggingface.co/riverai-org/River-1-Base",
+        "format": "safetensors",
+        "quantization": "bf16"
+      }
+    ],
+    "links": [
+      {
+        "label": "Announcement",
+        "url": "https://river.ai/river-1-base",
+        "type": "announcement"
+      },
+      {
+        "label": "Documentation",
+        "url": "https://docs.river.ai/guides/models/",
+        "type": "docs"
+      },
+      {
+        "label": "Model Card",
+        "url": "https://huggingface.co/riverai-org/River-1-Base",
+        "type": "model_card"
+      }
+    ],
+    "providers": [
+      "kilo",
+      "nano-gpt",
+      "openrouter",
+      "vercel"
+    ]
+  }
+}

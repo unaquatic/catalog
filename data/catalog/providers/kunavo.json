@@ -494,6 +494,49 @@
         "cache_write": 3.5
       }
     },
+    "anthropic/claude-opus-5-6": {
+      "name": "Claude Opus 5.6",
+      "family": "claude-opus",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "claude-opus-5-6",
+        "name": "Claude Opus 5.6"
+      },
+      "price": {
+        "input": 2.8,
+        "output": 14,
+        "cache_read": 0.14,
+        "cache_write": 3.5
+      }
+    },
     "anthropic/claude-sonnet-4-6": {
       "name": "Claude Sonnet 4.6",
       "family": "claude-sonnet",
@@ -631,6 +674,49 @@
       "provider_options": {
         "id": "claude-sonnet-5-5",
         "name": "Claude Sonnet 5.5"
+      },
+      "price": {
+        "input": 1.4,
+        "output": 7,
+        "cache_read": 0.07,
+        "cache_write": 1.75
+      }
+    },
+    "anthropic/claude-sonnet-5-6": {
+      "name": "Claude Sonnet 5.6",
+      "family": "claude-sonnet",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "claude-sonnet-5-6",
+        "name": "Claude Sonnet 5.6"
       },
       "price": {
         "input": 1.4,
@@ -904,7 +990,8 @@
             "cache_write": 0.1
           }
         ]
-      }
+      },
+      "status": "deprecated"
     },
     "openai/gpt-6-sol": {
       "name": "GPT-6 Sol",
@@ -1166,6 +1253,58 @@
             "output": 6,
             "cache_read": 0.08,
             "cache_write": 2
+          }
+        ]
+      }
+    },
+    "openai/gpt-6.3-astra": {
+      "name": "GPT-6.3 Astra",
+      "family": "gpt-astra",
+      "released": "2026-12-11",
+      "updated": "2026-12-11",
+      "knowledge": "2026-05-18",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "temperature": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1050000,
+        "input": 922000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "gpt-6-3-astra",
+        "name": "GPT-6.3 Astra"
+      },
+      "price": {
+        "input": 3.2,
+        "output": 16,
+        "cache_read": 0.16,
+        "cache_write": 4,
+        "tiers": [
+          {
+            "above": 272000,
+            "input": 6.4,
+            "output": 24,
+            "cache_read": 0.32,
+            "cache_write": 8
           }
         ]
       }

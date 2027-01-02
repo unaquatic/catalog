@@ -725,9 +725,9 @@
         "name": "Qwen4 35B-A3B"
       },
       "price": {
-        "input": 0.06,
-        "output": 0.36,
-        "cache_read": 0.003
+        "input": 0.048,
+        "output": 0.288,
+        "cache_read": 0.0024
       }
     },
     "alibaba/qwen4-max": {
@@ -1580,7 +1580,6 @@
         "output": 0.4
       },
       "aliases": [
-        "google/gemma-4-31B-it-Ultra",
         "google/gemma-4-31B-it-turbo"
       ]
     },
@@ -1614,6 +1613,46 @@
       "provider_options": {
         "id": "inclusionAI/Ling-3.2-flash",
         "name": "Ling 3.2 Flash"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 0.9,
+        "cache_read": 0.06
+      }
+    },
+    "inclusionai/ling-3.3-flash": {
+      "name": "Ling 3.3 Flash",
+      "family": "ling-flash",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "inclusionAI/Ling-3.3-flash",
+        "name": "Ling 3.3 Flash"
       },
       "price": {
         "input": 0.3,
@@ -1868,38 +1907,6 @@
         "input": 0.3,
         "output": 1.2,
         "cache_read": 0.04
-      }
-    },
-    "microsoft/phi-4": {
-      "name": "Phi 4",
-      "family": "phi",
-      "released": "2024-12-12",
-      "updated": "2024-12-12",
-      "knowledge": "2024-06",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 16384,
-        "output": 16384
-      },
-      "provider_options": {
-        "id": "microsoft/phi-4",
-        "name": "Phi-4"
-      },
-      "price": {
-        "input": 0.07,
-        "output": 0.14
       }
     },
     "minimax/minimax-m3": {
@@ -2358,10 +2365,7 @@
         "input": 0.037,
         "output": 0.17,
         "cache_read": 0.0185
-      },
-      "aliases": [
-        "openai/gpt-oss-120b-Ultra"
-      ]
+      }
     },
     "openai/gpt-oss-20b": {
       "name": "GPT OSS 20B",
@@ -2443,6 +2447,41 @@
         "input": 0.2,
         "output": 2.5,
         "cache_read": 0.05
+      }
+    },
+    "salesforce/sov-omni-1-mini": {
+      "name": "SOV Omni 1 Mini",
+      "family": "sov-omni-mini",
+      "released": "2026-12-03",
+      "updated": "2026-12-03",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 32768,
+        "output": 32768
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "provider_options": {
+        "id": "salesforce-sovereign-intelligence/SOV-Omni-1-Mini",
+        "name": "SOV-Omni-1-Mini"
+      },
+      "price": {
+        "input": 0.2,
+        "output": 0.4
       }
     },
     "tencent/hy4": {

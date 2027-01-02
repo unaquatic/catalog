@@ -1006,6 +1006,62 @@
         "cache_write": 5
       }
     },
+    "anthropic/claude-opus-5-6": {
+      "name": "Claude Opus 5.6",
+      "family": "claude-opus",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "anthropic/claude-opus-5.6",
+        "name": "Claude Opus 5.6",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://api.ofox.ai/anthropic/v1",
+          "auth": {
+            "scheme": "header",
+            "header": "x-api-key"
+          },
+          "env": [
+            "OFOX_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2,
+        "cache_write": 5
+      }
+    },
     "anthropic/claude-sonnet-4-6": {
       "name": "Claude Sonnet 4.6",
       "family": "claude-sonnet",
@@ -1179,6 +1235,62 @@
         "input": 2,
         "output": 10,
         "cache_read": 0.2,
+        "cache_write": 2.5
+      }
+    },
+    "anthropic/claude-sonnet-5-6": {
+      "name": "Claude Sonnet 5.6",
+      "family": "claude-sonnet",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "knowledge": "2026-10",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "anthropic/claude-sonnet-5.6",
+        "name": "Claude Sonnet 5.6",
+        "endpoint": {
+          "format": "anthropic-messages",
+          "api": "https://api.ofox.ai/anthropic/v1",
+          "auth": {
+            "scheme": "header",
+            "header": "x-api-key"
+          },
+          "env": [
+            "OFOX_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
         "cache_write": 2.5
       }
     },
@@ -2173,11 +2285,11 @@
         }
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075,
-        "cache_write": 0.0415,
-        "input_audio": 0.75
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15,
+        "cache_write": 0.083,
+        "input_audio": 1.5
       }
     },
     "google/gemini-3.8-flash": {
@@ -2229,11 +2341,11 @@
         }
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075,
-        "cache_write": 0.0415,
-        "input_audio": 0.75
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15,
+        "cache_write": 0.083,
+        "input_audio": 1.5
       }
     },
     "google/gemini-4-argon": {
@@ -2293,6 +2405,63 @@
         "input_audio": 3.4
       }
     },
+    "google/gemini-4-carbon": {
+      "name": "Gemini 4 Carbon",
+      "family": "gemini",
+      "released": "2026-11-10",
+      "updated": "2026-11-10",
+      "knowledge": "2026-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high"
+        ]
+      },
+      "provider_options": {
+        "id": "google/gemini-4-carbon",
+        "name": "Gemini 4 Carbon",
+        "endpoint": {
+          "format": "gemini",
+          "api": "https://api.ofox.ai/gemini/v1beta",
+          "auth": {
+            "scheme": "header",
+            "header": "x-goog-api-key"
+          },
+          "env": [
+            "OFOX_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 4.2,
+        "output": 21,
+        "cache_read": 0.21,
+        "cache_write": 5.25,
+        "input_audio": 4.2
+      }
+    },
     "google/gemini-4-hydrogen": {
       "name": "Gemini 4 Hydrogen",
       "family": "gemini",
@@ -2344,11 +2513,69 @@
         }
       },
       "price": {
-        "input": 1.275,
-        "output": 6.375,
-        "cache_read": 0.0637,
-        "cache_write": 1.5937,
-        "input_audio": 1.275
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.075,
+        "cache_write": 1.875,
+        "input_audio": 1.5
+      }
+    },
+    "google/gemini-4-neon": {
+      "name": "Gemini 4 Neon",
+      "family": "gemini",
+      "released": "2026-11-18",
+      "updated": "2026-11-18",
+      "knowledge": "2026-03",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video",
+          "audio",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 65536
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "google/gemini-4-neon",
+        "name": "Gemini 4 Neon",
+        "endpoint": {
+          "format": "gemini",
+          "api": "https://api.ofox.ai/gemini/v1beta",
+          "auth": {
+            "scheme": "header",
+            "header": "x-goog-api-key"
+          },
+          "env": [
+            "OFOX_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 3.15,
+        "output": 15.75,
+        "cache_read": 0.1575,
+        "cache_write": 3.9375,
+        "input_audio": 3.15
       }
     },
     "google/gemini-helium": {
@@ -2558,9 +2785,9 @@
         "name": "MiniMax-M4"
       },
       "price": {
-        "input": 0.8,
-        "output": 3.1,
-        "cache_read": 0.05
+        "input": 0.84,
+        "output": 3.255,
+        "cache_read": 0.0525
       }
     },
     "moonshotai/kimi-k2.6": {
@@ -2750,6 +2977,50 @@
         "cache_read": 0.2
       }
     },
+    "moonshotai/kimi-k3.2-flash": {
+      "name": "Kimi K3.2 Flash",
+      "family": "kimi-flash",
+      "released": "2026-12-22",
+      "updated": "2026-12-22",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "moonshotai/kimi-k3.2-flash",
+        "name": "Kimi K3.2 Flash"
+      },
+      "price": {
+        "input": 0.315,
+        "output": 1.26,
+        "cache_read": 0.0063,
+        "cache_write": 0.315
+      }
+    },
     "openai/gpt-4o": {
       "name": "GPT-4o",
       "family": "gpt",
@@ -2790,9 +3061,9 @@
         }
       },
       "price": {
-        "input": 2.125,
-        "output": 8.5,
-        "cache_read": 1.0625
+        "input": 2.5,
+        "output": 10,
+        "cache_read": 1.25
       }
     },
     "openai/gpt-5": {
@@ -2843,9 +3114,9 @@
         }
       },
       "price": {
-        "input": 1.0625,
-        "output": 8.5,
-        "cache_read": 0.1105
+        "input": 1.25,
+        "output": 10,
+        "cache_read": 0.13
       }
     },
     "openai/gpt-5-mini": {
@@ -2895,9 +3166,9 @@
         }
       },
       "price": {
-        "input": 0.2125,
-        "output": 1.7,
-        "cache_read": 0.0255
+        "input": 0.25,
+        "output": 2,
+        "cache_read": 0.03
       }
     },
     "openai/gpt-5-nano": {
@@ -2940,9 +3211,9 @@
         }
       },
       "price": {
-        "input": 0.0425,
-        "output": 0.34,
-        "cache_read": 0.0085
+        "input": 0.05,
+        "output": 0.4,
+        "cache_read": 0.01
       }
     },
     "openai/gpt-5.1": {
@@ -2994,9 +3265,9 @@
         }
       },
       "price": {
-        "input": 1.0625,
-        "output": 8.5,
-        "cache_read": 0.1105
+        "input": 1.25,
+        "output": 10,
+        "cache_read": 0.13
       }
     },
     "openai/gpt-5.2": {
@@ -3049,9 +3320,9 @@
         }
       },
       "price": {
-        "input": 1.4875,
-        "output": 11.9,
-        "cache_read": 0.153
+        "input": 1.75,
+        "output": 14,
+        "cache_read": 0.18
       }
     },
     "openai/gpt-5.3-codex": {
@@ -3105,9 +3376,9 @@
         }
       },
       "price": {
-        "input": 1.4875,
-        "output": 11.9,
-        "cache_read": 0.153
+        "input": 1.75,
+        "output": 14,
+        "cache_read": 0.18
       }
     },
     "openai/gpt-5.4": {
@@ -3161,15 +3432,15 @@
         }
       },
       "price": {
-        "input": 2.125,
-        "output": 12.75,
-        "cache_read": 0.2125,
+        "input": 2.5,
+        "output": 15,
+        "cache_read": 0.25,
         "tiers": [
           {
             "above": 272000,
-            "input": 4.25,
-            "output": 19.125,
-            "cache_read": 0.425
+            "input": 5,
+            "output": 22.5,
+            "cache_read": 0.5
           }
         ]
       }
@@ -3224,9 +3495,9 @@
         }
       },
       "price": {
-        "input": 0.6375,
-        "output": 3.825,
-        "cache_read": 0.0637
+        "input": 0.75,
+        "output": 4.5,
+        "cache_read": 0.075
       }
     },
     "openai/gpt-5.4-nano": {
@@ -3279,9 +3550,9 @@
         }
       },
       "price": {
-        "input": 0.17,
-        "output": 1.0625,
-        "cache_read": 0.017
+        "input": 0.2,
+        "output": 1.25,
+        "cache_read": 0.02
       }
     },
     "openai/gpt-5.4-pro": {
@@ -3331,13 +3602,13 @@
         }
       },
       "price": {
-        "input": 25.5,
-        "output": 153,
+        "input": 30,
+        "output": 180,
         "tiers": [
           {
             "above": 272000,
-            "input": 51,
-            "output": 229.5
+            "input": 60,
+            "output": 270
           }
         ]
       }
@@ -3393,15 +3664,15 @@
         }
       },
       "price": {
-        "input": 4.25,
-        "output": 25.5,
-        "cache_read": 0.425,
+        "input": 5,
+        "output": 30,
+        "cache_read": 0.5,
         "tiers": [
           {
             "above": 272000,
-            "input": 8.5,
-            "output": 38.25,
-            "cache_read": 0.85
+            "input": 10,
+            "output": 45,
+            "cache_read": 1
           }
         ]
       }
@@ -3458,17 +3729,17 @@
         }
       },
       "price": {
-        "input": 0.17,
-        "output": 1.02,
-        "cache_read": 0.017,
-        "cache_write": 0.2125,
+        "input": 0.2,
+        "output": 1.2,
+        "cache_read": 0.02,
+        "cache_write": 0.25,
         "tiers": [
           {
             "above": 272000,
-            "input": 0.34,
-            "output": 1.53,
-            "cache_read": 0.034,
-            "cache_write": 0.425
+            "input": 0.4,
+            "output": 1.8,
+            "cache_read": 0.04,
+            "cache_write": 0.5
           }
         ]
       }
@@ -3525,17 +3796,17 @@
         }
       },
       "price": {
-        "input": 4.25,
-        "output": 25.5,
-        "cache_read": 0.425,
-        "cache_write": 5.3125,
+        "input": 5,
+        "output": 30,
+        "cache_read": 0.5,
+        "cache_write": 6.25,
         "tiers": [
           {
             "above": 272000,
-            "input": 8.5,
-            "output": 38.25,
-            "cache_read": 0.85,
-            "cache_write": 10.625
+            "input": 10,
+            "output": 45,
+            "cache_read": 1,
+            "cache_write": 12.5
           }
         ]
       }
@@ -3592,17 +3863,17 @@
         }
       },
       "price": {
-        "input": 1.7,
-        "output": 10.2,
-        "cache_read": 0.17,
-        "cache_write": 2.125,
+        "input": 2,
+        "output": 12,
+        "cache_read": 0.2,
+        "cache_write": 2.5,
         "tiers": [
           {
             "above": 272000,
-            "input": 3.4,
-            "output": 15.3,
-            "cache_read": 0.34,
-            "cache_write": 4.25
+            "input": 4,
+            "output": 18,
+            "cache_read": 0.4,
+            "cache_write": 5
           }
         ]
       }
@@ -3657,17 +3928,17 @@
         }
       },
       "price": {
-        "input": 8.5,
-        "output": 42.5,
-        "cache_read": 0.85,
-        "cache_write": 10.625,
+        "input": 10,
+        "output": 50,
+        "cache_read": 1,
+        "cache_write": 12.5,
         "tiers": [
           {
             "above": 272000,
-            "input": 17,
-            "output": 63.75,
-            "cache_read": 1.7,
-            "cache_write": 21.25
+            "input": 20,
+            "output": 75,
+            "cache_read": 2,
+            "cache_write": 25
           }
         ]
       }
@@ -3724,17 +3995,17 @@
         }
       },
       "price": {
-        "input": 0.085,
-        "output": 0.425,
-        "cache_read": 0.0085,
-        "cache_write": 0.1063,
+        "input": 0.1,
+        "output": 0.5,
+        "cache_read": 0.01,
+        "cache_write": 0.125,
         "tiers": [
           {
             "above": 272000,
-            "input": 0.17,
-            "output": 0.6375,
-            "cache_read": 0.017,
-            "cache_write": 0.2125
+            "input": 0.2,
+            "output": 0.75,
+            "cache_read": 0.02,
+            "cache_write": 0.25
           }
         ]
       }
@@ -3791,17 +4062,17 @@
         }
       },
       "price": {
-        "input": 1.7,
-        "output": 8.5,
-        "cache_read": 0.17,
-        "cache_write": 2.125,
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.2,
+        "cache_write": 2.5,
         "tiers": [
           {
             "above": 272000,
-            "input": 3.4,
-            "output": 12.75,
-            "cache_read": 0.34,
-            "cache_write": 4.25
+            "input": 4,
+            "output": 15,
+            "cache_read": 0.4,
+            "cache_write": 5
           }
         ]
       }
@@ -3856,17 +4127,17 @@
         }
       },
       "price": {
-        "input": 1.7,
-        "output": 8.5,
-        "cache_read": 0.085,
-        "cache_write": 2.125,
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write": 2.5,
         "tiers": [
           {
             "above": 272000,
-            "input": 3.4,
-            "output": 12.75,
-            "cache_read": 0.17,
-            "cache_write": 4.25
+            "input": 4,
+            "output": 15,
+            "cache_read": 0.2,
+            "cache_write": 5
           }
         ]
       }
@@ -3923,17 +4194,17 @@
         }
       },
       "price": {
-        "input": 0.85,
-        "output": 4.25,
-        "cache_read": 0.0425,
-        "cache_write": 1.0625,
+        "input": 1,
+        "output": 5,
+        "cache_read": 0.05,
+        "cache_write": 1.25,
         "tiers": [
           {
             "above": 272000,
-            "input": 1.7,
-            "output": 6.375,
-            "cache_read": 0.085,
-            "cache_write": 2.125
+            "input": 2,
+            "output": 7.5,
+            "cache_read": 0.1,
+            "cache_write": 2.5
           }
         ]
       }
@@ -3988,17 +4259,17 @@
         }
       },
       "price": {
-        "input": 6.8,
-        "output": 34,
-        "cache_read": 0.34,
-        "cache_write": 8.5,
+        "input": 8,
+        "output": 40,
+        "cache_read": 0.4,
+        "cache_write": 10,
         "tiers": [
           {
             "above": 272000,
-            "input": 13.6,
-            "output": 51,
-            "cache_read": 0.68,
-            "cache_write": 17
+            "input": 16,
+            "output": 60,
+            "cache_read": 0.8,
+            "cache_write": 20
           }
         ]
       }
@@ -4053,17 +4324,17 @@
         }
       },
       "price": {
-        "input": 1.7,
-        "output": 8.5,
-        "cache_read": 0.085,
-        "cache_write": 2.125,
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.1,
+        "cache_write": 2.5,
         "tiers": [
           {
             "above": 272000,
-            "input": 3.4,
-            "output": 12.75,
-            "cache_read": 0.17,
-            "cache_write": 4.25
+            "input": 4,
+            "output": 15,
+            "cache_read": 0.2,
+            "cache_write": 5
           }
         ]
       }

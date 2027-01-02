@@ -272,7 +272,7 @@
       },
       "provider_options": {
         "id": "qwen/qwen2.5-coder-0.5b",
-        "name": "Qwen2.5-Coder-0.5B"
+        "name": "Qwen2.5 Coder 0.5B"
       },
       "price": {
         "input": 0.0422,
@@ -303,7 +303,7 @@
       },
       "provider_options": {
         "id": "qwen/qwen2.5-coder-32b-instruct",
-        "name": "Qwen2.5-Coder-32B-Instruct"
+        "name": "Qwen2.5 Coder 32B Instruct"
       },
       "price": {
         "input": 0.6963,
@@ -368,7 +368,7 @@
       },
       "provider_options": {
         "id": "qwen/qwen3-235b-a22b-instruct-2507",
-        "name": "Qwen3 235B-A22B Instruct 2507"
+        "name": "Qwen3 235B A22B Instruct 2507"
       },
       "price": {
         "input": 0.09495,
@@ -430,7 +430,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 16384
+        "output": 65536
       },
       "provider_options": {
         "id": "qwen/qwen3-30b-a3b-instruct-2507",
@@ -565,7 +565,7 @@
       },
       "provider_options": {
         "id": "qwen/qwen3-coder-480b-a35b-instruct",
-        "name": "Qwen3-Coder 480B-A35B Instruct"
+        "name": "Qwen3 Coder 480B A35B Instruct"
       },
       "price": {
         "input": 0.4009,
@@ -631,9 +631,9 @@
         "name": "Qwen3 Coder Next"
       },
       "price": {
-        "input": 0.1266,
+        "input": 0.11605,
         "output": 0.844,
-        "cache_read": 0.07385
+        "cache_read": 0.052223
       }
     },
     "alibaba/qwen3-next-80b-a3b-instruct": {
@@ -856,7 +856,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 81920
+        "output": 65536
       },
       "reasoning": {
         "mandatory": false
@@ -962,7 +962,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 81920
+        "output": 65536
       },
       "reasoning": {
         "mandatory": false
@@ -1139,7 +1139,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 32768
+        "output": 81920
       },
       "reasoning": {
         "mandatory": false
@@ -1177,15 +1177,17 @@
         "context": 262144,
         "output": 65536
       },
-      "reasoning": {},
+      "reasoning": {
+        "mandatory": false
+      },
       "provider_options": {
         "id": "qwen/qwen3.6-35b-a3b",
         "name": "Qwen3.6 35B A3B"
       },
       "price": {
-        "input": 0.047475,
-        "output": 0.3165,
-        "cache_read": 0.015825
+        "input": 0.1055,
+        "output": 0.93895,
+        "cache_read": 0.1055
       }
     },
     "alibaba/qwen3.6-flash": {
@@ -1456,9 +1458,9 @@
         "name": "Qwen3.8 27B"
       },
       "price": {
-        "input": 0.047475,
-        "output": 0.3376,
-        "cache_read": 0.015825
+        "input": 0.0633,
+        "output": 1.31875,
+        "cache_read": 0.05275
       }
     },
     "alibaba/qwen3.8-flash": {
@@ -2503,7 +2505,7 @@
       "reasoning": {},
       "provider_options": {
         "id": "deepseek/deepseek-r1-distill-llama-70b",
-        "name": "DeepSeek-R1-Distill-Llama-70B"
+        "name": "DeepSeek R1 Distill Llama 70B"
       },
       "price": {
         "input": 2.743,
@@ -2535,7 +2537,7 @@
       "reasoning": {},
       "provider_options": {
         "id": "deepseek/deepseek-r1-distill-qwen-32b",
-        "name": "DeepSeek-R1-Distill-Qwen-32B"
+        "name": "DeepSeek R1 Distill Qwen 32B"
       },
       "price": {
         "input": 2.8696,
@@ -2566,7 +2568,7 @@
       },
       "provider_options": {
         "id": "deepseek/deepseek-v3",
-        "name": "DeepSeek-V3"
+        "name": "DeepSeek V3"
       },
       "price": {
         "input": 0.26375,
@@ -2632,7 +2634,7 @@
       },
       "provider_options": {
         "id": "deepseek/deepseek-v3.1",
-        "name": "DeepSeek-V3.1"
+        "name": "DeepSeek V3.1"
       },
       "price": {
         "input": 0.26375,
@@ -2823,7 +2825,7 @@
       },
       "price": {
         "input": 0.0633,
-        "output": 0.15825,
+        "output": 0.1899,
         "cache_read": 0.015825
       },
       "variants": {
@@ -3040,8 +3042,8 @@
         "name": "DeepSeek V4.1 Flash"
       },
       "price": {
-        "input": 0.01055,
-        "output": 0.2532,
+        "input": 0.05275,
+        "output": 0.3165,
         "cache_read": 0.01
       }
     },
@@ -3141,7 +3143,7 @@
       },
       "price": {
         "input": 0.05275,
-        "output": 0.2532,
+        "output": 0.11605,
         "cache_read": 0.01
       },
       "variants": {
@@ -3150,7 +3152,7 @@
           "tier": "fast",
           "provider_options": {
             "id": "deepseek/deepseek-v4.1-flash-1214-fast",
-            "name": "DeepSeek V4.1 Flash 1214 Fast"
+            "name": "DeepSeek V4.1 Flash 1214 fast"
           },
           "price": {
             "input": 0.26375,
@@ -3638,9 +3640,9 @@
         "name": "Gemini 3.6 Flash"
       },
       "price": {
-        "input": 0.79125,
-        "output": 3.95625,
-        "cache_read": 0.079125
+        "input": 1.5825,
+        "output": 7.9125,
+        "cache_read": 0.15825
       }
     },
     "google/gemini-3.7-flash": {
@@ -3679,9 +3681,9 @@
         "name": "Gemini 3.7 Flash"
       },
       "price": {
-        "input": 0.79125,
-        "output": 3.95625,
-        "cache_read": 0.079125
+        "input": 1.5825,
+        "output": 7.9125,
+        "cache_read": 0.15825
       }
     },
     "google/gemini-3.8-flash": {
@@ -3720,9 +3722,9 @@
         "name": "Gemini 3.8 Flash"
       },
       "price": {
-        "input": 0.79125,
-        "output": 3.95625,
-        "cache_read": 0.079125
+        "input": 1.5825,
+        "output": 7.9125,
+        "cache_read": 0.15825
       }
     },
     "google/gemini-4-argon": {
@@ -3989,7 +3991,7 @@
       },
       "limit": {
         "context": 131072,
-        "output": 16384
+        "output": 131072
       },
       "provider_options": {
         "id": "google/gemma-3-27b-it",
@@ -4022,7 +4024,7 @@
       },
       "limit": {
         "context": 131072,
-        "output": 16384
+        "output": 131072
       },
       "provider_options": {
         "id": "google/gemma-3-4b-it",
@@ -4219,47 +4221,6 @@
         "cache_read": 0.015825
       }
     },
-    "inception/mercury-3": {
-      "name": "Mercury 3",
-      "family": "mercury",
-      "released": "2026-10-16",
-      "updated": "2026-10-20",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 131072
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "inception/mercury-3",
-        "name": "Mercury 3"
-      },
-      "price": {
-        "input": 0.1055,
-        "output": 0.36925,
-        "cache_read": 0.01055
-      }
-    },
     "inclusionai/ling-3.1-flash": {
       "name": "Ling 3.1 Flash",
       "family": "ling-flash",
@@ -4287,7 +4248,7 @@
       },
       "provider_options": {
         "id": "inclusionai/ling-3.1-flash",
-        "name": "Ling 3.1 Flash 1019"
+        "name": "Ling 3.1 Flash"
       },
       "price": {
         "input": 0.3165,
@@ -4295,17 +4256,17 @@
         "cache_read": 0.0633
       }
     },
-    "inclusionai/ling-3.2-flash": {
-      "name": "Ling 3.2 Flash",
+    "inclusionai/ling-3.3-flash": {
+      "name": "Ling 3.3 Flash",
       "family": "ling-flash",
-      "released": "2026-11-05",
-      "updated": "2026-11-05",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
       "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": true,
+        "temperature": false,
         "input": [
           "text",
           "image"
@@ -4315,15 +4276,15 @@
         ]
       },
       "limit": {
-        "context": 262144,
-        "output": 32768
+        "context": 1000000,
+        "output": 262144
       },
       "reasoning": {
         "mandatory": false
       },
       "provider_options": {
-        "id": "inclusionai/ling-3.2-flash",
-        "name": "Ling 3.2 Flash"
+        "id": "inclusionai/ling-3.3-flash",
+        "name": "Ling 3.3 Flash"
       },
       "price": {
         "input": 0.3165,
@@ -4388,7 +4349,7 @@
       },
       "limit": {
         "context": 131072,
-        "output": 16384
+        "output": 4096
       },
       "provider_options": {
         "id": "meta-llama/llama-3.1-8b-instruct",
@@ -4753,38 +4714,6 @@
         "cache_read": 0.211
       }
     },
-    "minimax/minimax-m2": {
-      "name": "MiniMax M2",
-      "family": "minimax-m",
-      "released": "2025-10-27",
-      "updated": "2025-10-27",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": false,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 32768
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "minimax/minimax-m2",
-        "name": "MiniMax-M2"
-      },
-      "price": {
-        "input": 0.292763,
-        "output": 1.17105
-      }
-    },
     "minimax/minimax-m2.5": {
       "name": "MiniMax M2.5",
       "family": "minimax-m",
@@ -4810,7 +4739,7 @@
       "reasoning": {},
       "provider_options": {
         "id": "minimax/minimax-m2.5",
-        "name": "MiniMax-M2.5"
+        "name": "MiniMax M2.5"
       },
       "price": {
         "input": 0.311225,
@@ -4842,7 +4771,7 @@
       "reasoning": {},
       "provider_options": {
         "id": "minimax/minimax-m2.7",
-        "name": "MiniMax-M2.7"
+        "name": "MiniMax M2.7"
       },
       "price": {
         "input": 0.3165,
@@ -4995,7 +4924,7 @@
       },
       "provider_options": {
         "id": "mistralai/devstral-small-2507",
-        "name": "Devstral Small"
+        "name": "Devstral Small 2507"
       },
       "price": {
         "input": 0.7385,
@@ -5028,7 +4957,7 @@
       "reasoning": {},
       "provider_options": {
         "id": "mistralai/magistral-small-2506",
-        "name": "Magistral Small"
+        "name": "Magistral Small 2506"
       },
       "price": {
         "input": 0.7385,
@@ -5348,73 +5277,11 @@
       },
       "provider_options": {
         "id": "mistralai/mistral-small-3.1-24b-instruct",
-        "name": "Mistral Small 3.1 24B"
+        "name": "Mistral Small 3.1 24B Instruct"
       },
       "price": {
         "input": 0.370305,
         "output": 0.585525
-      }
-    },
-    "moonshotai/kimi-k2-0905": {
-      "name": "Kimi K2 0905",
-      "family": "kimi",
-      "released": "2025-09-05",
-      "updated": "2025-09-05",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 98304
-      },
-      "provider_options": {
-        "id": "moonshotai/kimi-k2-0905",
-        "name": "Kimi K2 Instruct 0905"
-      },
-      "price": {
-        "input": 0.633,
-        "output": 2.6375
-      }
-    },
-    "moonshotai/kimi-k2-instruct": {
-      "name": "Kimi K2 Instruct",
-      "family": "kimi",
-      "released": "2025-07-11",
-      "updated": "2025-07-11",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": false,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 131072,
-        "output": 98304
-      },
-      "provider_options": {
-        "id": "moonshotai/kimi-k2-instruct",
-        "name": "Kimi K2 Instruct"
-      },
-      "price": {
-        "input": 0.60135,
-        "output": 2.4265
       }
     },
     "moonshotai/kimi-k2.5": {
@@ -5486,9 +5353,9 @@
         "name": "Kimi K2.6"
       },
       "price": {
-        "input": 0.68575,
-        "output": 3.587,
-        "cache_read": 0.15825
+        "input": 0.60135,
+        "output": 3.52792,
+        "cache_read": 0.1477
       }
     },
     "moonshotai/kimi-k2.7-code": {
@@ -5638,7 +5505,7 @@
       },
       "price": {
         "input": 0.20045,
-        "output": 8.70375,
+        "output": 10.55,
         "cache_read": 0.19201
       },
       "variants": {
@@ -5694,9 +5561,9 @@
         "name": "Kimi K3.1 Pro"
       },
       "price": {
-        "input": 0.199395,
+        "input": 0.83134,
         "output": 4.1567,
-        "cache_read": 0.1899
+        "cache_read": 0.098115
       }
     },
     "moonshotai/kimi-k3.1-pro-highspeed": {
@@ -5737,6 +5604,48 @@
         "input": 4.22,
         "output": 21.1,
         "cache_read": 0.211
+      }
+    },
+    "moonshotai/kimi-k3.2-flash": {
+      "name": "Kimi K3.2 Flash",
+      "family": "kimi-flash",
+      "released": "2026-12-22",
+      "updated": "2026-12-22",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "moonshotai/kimi-k3.2-flash",
+        "name": "Kimi K3.2 Flash"
+      },
+      "price": {
+        "input": 0.3165,
+        "output": 1.266,
+        "cache_read": 0.01
       }
     },
     "nousresearch/hermes-2-pro-llama-3-8b": {
@@ -5796,7 +5705,7 @@
       },
       "provider_options": {
         "id": "nousresearch/hermes-3-llama-3.1-70b",
-        "name": "Hermes 3 70B Instruct"
+        "name": "Hermes 3 Llama 3.1 70B"
       },
       "price": {
         "input": 3.0384,
@@ -7291,7 +7200,7 @@
       },
       "price": {
         "input": 0.2743,
-        "output": 1.0128,
+        "output": 1.00225,
         "cache_read": 0.0422
       }
     },
@@ -7426,47 +7335,6 @@
         "cache_read": 0.0211
       }
     },
-    "stepfun/step-3.7-flash": {
-      "name": "Step 3.7 Flash",
-      "family": "step-flash",
-      "released": "2026-05-29",
-      "updated": "2026-05-29",
-      "knowledge": "2026-03-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 256000
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "stepfun/step-3.7-flash",
-        "name": "Step 3.7 Flash"
-      },
-      "price": {
-        "input": 0.211,
-        "output": 1.21325,
-        "cache_read": 0.0422
-      }
-    },
     "stepfun/step-5": {
       "name": "Step 5",
       "family": "step",
@@ -7488,7 +7356,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 64000
+        "output": 65536
       },
       "reasoning": {
         "efforts": [
@@ -7509,47 +7377,87 @@
         "cache_read": 0.1055
       }
     },
-    "stepfun/step-5-preview": {
-      "name": "Step 5 Preview",
-      "family": "step",
-      "released": "2026-09-16",
-      "updated": "2026-09-20",
-      "open_weights": true,
+    "subquadratic/subq-savant-1.4": {
+      "name": "SubQ Savant 1.4",
+      "family": "subq-savant",
+      "released": "2026-12-02",
+      "updated": "2026-12-02",
+      "open_weights": false,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "structured_output": true,
         "temperature": false,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 1000000,
-        "input": 1000000,
-        "output": 65536
+        "context": 4000000,
+        "output": 4000000
       },
       "reasoning": {
         "efforts": [
           "low",
-          "medium",
-          "high"
+          "high",
+          "max"
         ]
       },
       "provider_options": {
-        "id": "stepfun/step-5-preview",
-        "name": "Step 5 Preview"
+        "id": "subquadratic/subq-savant-1.4",
+        "name": "SubQ Savant 1.4"
       },
       "price": {
-        "input": 1.055,
-        "output": 2.8485,
-        "cache_read": 0.1055
+        "input": 0.05275,
+        "output": 0.26375,
+        "cache_read": 0.01
       },
       "status": "beta"
+    },
+    "subquadratic/subq-savant-1.5": {
+      "name": "SubQ Savant 1.5",
+      "family": "subq-savant",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 4000000,
+        "output": 4000000
+      },
+      "reasoning": {
+        "efforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "subquadratic/subq-savant-1.5",
+        "name": "SubQ Savant 1.5"
+      },
+      "price": {
+        "input": 0.05275,
+        "output": 0.26375,
+        "cache_read": 0.01
+      }
     },
     "tencent/hy3": {
       "name": "Hy3",
@@ -7586,9 +7494,9 @@
         "name": "Hy3"
       },
       "price": {
-        "input": 0.13926,
-        "output": 0.55704,
-        "cache_read": 0.034815
+        "input": 0.1477,
+        "output": 0.6119,
+        "cache_read": 0.036925
       }
     },
     "tencent/hy3-preview": {
@@ -7616,7 +7524,7 @@
       "reasoning": {},
       "provider_options": {
         "id": "tencent/hy3-preview",
-        "name": "Hy3 preview"
+        "name": "Hy3 Preview"
       },
       "price": {
         "input": 0.1899,
@@ -7662,9 +7570,9 @@
         "name": "Hy4"
       },
       "price": {
-        "input": 0.439935,
-        "output": 1.319278,
-        "cache_read": 0.022155
+        "input": 0.87987,
+        "output": 2.638555,
+        "cache_read": 0.04431
       }
     },
     "tencent/hy4-flash": {
@@ -7687,9 +7595,8 @@
         ]
       },
       "limit": {
-        "context": 1048576,
-        "input": 983040,
-        "output": 471859
+        "context": 524288,
+        "output": 65536
       },
       "reasoning": {
         "mandatory": false
@@ -7740,8 +7647,8 @@
         "name": "Hy4.1 flash"
       },
       "price": {
-        "input": 0.05908,
-        "output": 0.237375,
+        "input": 0.07385,
+        "output": 0.296455,
         "cache_read": 0.01
       }
     },
@@ -7844,7 +7751,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 262144
+        "output": 40960
       },
       "reasoning": {
         "efforts": [
@@ -7890,7 +7797,7 @@
       "reasoning": {},
       "provider_options": {
         "id": "tngtech/deepseek-r1t2-chimera",
-        "name": "DeepSeek R1T2 Chimera"
+        "name": "DeepSeek TNG R1T2 Chimera"
       },
       "price": {
         "input": 1.055,
@@ -8205,10 +8112,7 @@
       "price": {
         "input": 0.1477,
         "output": 0.9073
-      },
-      "aliases": [
-        "zai-org/glm-4.5-air"
-      ]
+      }
     },
     "zhipuai/glm-4.6": {
       "name": "GLM 4.6",
@@ -8244,10 +8148,7 @@
         "input": 0.45365,
         "output": 1.84625,
         "cache_read": 0.0844
-      },
-      "aliases": [
-        "zai-org/glm-4.6"
-      ]
+      }
     },
     "zhipuai/glm-4.7": {
       "name": "GLM 4.7",
@@ -8316,7 +8217,7 @@
       },
       "provider_options": {
         "id": "z-ai/glm-4.7-flash",
-        "name": "GLM-4.7-Flash"
+        "name": "GLM 4.7 Flash"
       },
       "price": {
         "input": 0.063828,
@@ -8381,7 +8282,7 @@
       },
       "limit": {
         "context": 204800,
-        "output": 128000
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false
@@ -8391,9 +8292,9 @@
         "name": "GLM 5.1"
       },
       "price": {
-        "input": 1.167358,
-        "output": 3.667708,
-        "cache_read": 0.583679
+        "input": 1.25545,
+        "output": 3.9457,
+        "cache_read": 0.633
       }
     },
     "zhipuai/glm-5.2": {
@@ -8431,9 +8332,9 @@
         "name": "GLM 5.2"
       },
       "price": {
-        "input": 0.593438,
-        "output": 1.5825,
-        "cache_read": 0.110775
+        "input": 0.20045,
+        "output": 1.899,
+        "cache_read": 0.1899
       }
     },
     "zhipuai/glm-5.3": {
@@ -8645,9 +8546,9 @@
         "name": "GLM 5.4"
       },
       "price": {
-        "input": 0.7385,
-        "output": 2.321,
-        "cache_read": 0.13715
+        "input": 1.1394,
+        "output": 3.587,
+        "cache_read": 0.1899
       }
     },
     "zhipuai/glm-5v-turbo": {

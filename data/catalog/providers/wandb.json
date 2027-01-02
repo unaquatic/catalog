@@ -806,6 +806,50 @@
         "cache_read": 0.04
       }
     },
+    "thinkingmachines/inkling-2-small": {
+      "name": "Inkling 2 Small",
+      "family": "inkling-small",
+      "released": "2026-11-05",
+      "updated": "2026-11-12",
+      "knowledge": "2026-09",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "thinkingmachines/Inkling-2-Small",
+        "name": "Inkling 2 Small"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1,
+        "cache_read": 0.029
+      }
+    },
     "zhipuai/glm-5.2": {
       "name": "GLM 5.2",
       "family": "glm",

@@ -24,7 +24,7 @@
       "capabilities": {
         "tools": false,
         "attachments": true,
-        "structured_output": true,
+        "structured_output": false,
         "temperature": false,
         "input": [
           "text",
@@ -69,7 +69,7 @@
       },
       "limit": {
         "context": 258048,
-        "output": 64000
+        "output": 65536
       },
       "reasoning": {
         "mandatory": false,
@@ -124,7 +124,7 @@
       },
       "limit": {
         "context": 258048,
-        "output": 64000
+        "output": 65536
       },
       "reasoning": {
         "mandatory": false,
@@ -179,7 +179,7 @@
       },
       "limit": {
         "context": 258048,
-        "output": 64000
+        "output": 65536
       },
       "reasoning": {
         "mandatory": false,
@@ -234,7 +234,7 @@
       },
       "limit": {
         "context": 258048,
-        "output": 64000
+        "output": 65536
       },
       "reasoning": {
         "mandatory": false,
@@ -385,7 +385,7 @@
       },
       "limit": {
         "context": 995904,
-        "output": 32768
+        "output": 65536
       },
       "reasoning": {
         "mandatory": false,
@@ -544,7 +544,7 @@
       },
       "limit": {
         "context": 229376,
-        "output": 64000
+        "output": 65536
       },
       "reasoning": {
         "mandatory": false,
@@ -741,7 +741,7 @@
       },
       "limit": {
         "context": 983616,
-        "output": 65536
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -801,7 +801,7 @@
       },
       "limit": {
         "context": 983616,
-        "output": 65536
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -849,7 +849,7 @@
       },
       "limit": {
         "context": 983616,
-        "output": 65536
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -940,7 +940,8 @@
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
@@ -988,7 +989,8 @@
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
@@ -1036,7 +1038,8 @@
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
@@ -1181,7 +1184,8 @@
         "input": [
           "text",
           "image",
-          "video"
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
@@ -1501,7 +1505,7 @@
       },
       "limit": {
         "context": 229096,
-        "output": 128000
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -1554,7 +1558,7 @@
       },
       "limit": {
         "context": 229096,
-        "output": 128000
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -1607,7 +1611,7 @@
       },
       "limit": {
         "context": 229156,
-        "output": 128000
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -1659,7 +1663,7 @@
       },
       "limit": {
         "context": 229096,
-        "output": 128000
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -1711,7 +1715,7 @@
       },
       "limit": {
         "context": 229093,
-        "output": 65536
+        "output": 229093
       },
       "reasoning": {
         "mandatory": false,
@@ -2364,7 +2368,7 @@
       "capabilities": {
         "tools": true,
         "attachments": true,
-        "structured_output": false,
+        "structured_output": true,
         "temperature": false,
         "input": [
           "text",
@@ -2454,7 +2458,8 @@
         "temperature": true,
         "input": [
           "text",
-          "image"
+          "image",
+          "pdf"
         ],
         "output": [
           "text"
@@ -2496,7 +2501,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 16000
+        "output": 262144
       },
       "reasoning": {
         "mandatory": false,
@@ -2545,7 +2550,7 @@
       },
       "limit": {
         "context": 262144,
-        "output": 131072
+        "output": 262144
       },
       "reasoning": {},
       "provider_options": {
@@ -2557,43 +2562,6 @@
         "output": 4,
         "cache_read": 0.19
       }
-    },
-    "moonshotai/kimi-k2.7-code-highspeed": {
-      "name": "Kimi K2.7 Code Highspeed",
-      "family": "kimi-code",
-      "released": "2026-06-12",
-      "updated": "2026-06-12",
-      "knowledge": "2025-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 131072
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "kimi-k2-7-code-highspeed",
-        "name": "Kimi K2.7 Code Highspeed"
-      },
-      "price": {
-        "input": 1.9,
-        "output": 8,
-        "cache_read": 0.44
-      },
-      "status": "deprecated"
     },
     "moonshotai/kimi-k3": {
       "name": "Kimi K3",
@@ -2616,7 +2584,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 1048576
       },
       "reasoning": {
         "efforts": [
@@ -2648,7 +2616,9 @@
         "temperature": false,
         "input": [
           "text",
-          "image"
+          "image",
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
@@ -2656,7 +2626,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 131072
+        "output": 1048576
       },
       "reasoning": {
         "mandatory": false,
@@ -3366,7 +3336,7 @@
       },
       "limit": {
         "context": 202745,
-        "output": 128000
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,

@@ -359,6 +359,7 @@
       "openrouter",
       "siliconflow",
       "siliconflow-cn",
+      "sparrowcodes",
       "submodel",
       "tensorx",
       "tokenharbor",
@@ -567,6 +568,36 @@
       "orcarouter"
     ]
   },
+  "deepseek/deepseek-rsi": {
+    "id": "deepseek/deepseek-rsi",
+    "lab": "deepseek",
+    "name": "DeepSeek RSI",
+    "family": "deepseek",
+    "released": "2026-12-30",
+    "updated": "2026-12-30",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "input": 1048576,
+      "output": 131072
+    },
+    "providers": [
+      "nano-gpt"
+    ]
+  },
   "deepseek/deepseek-v3": {
     "id": "deepseek/deepseek-v3",
     "lab": "deepseek",
@@ -644,7 +675,6 @@
     "providers": [
       "alibaba-cn",
       "crusoe",
-      "edenai",
       "huggingface",
       "meganova",
       "nano-gpt",
@@ -777,6 +807,7 @@
       "alibaba-cn",
       "azure",
       "azure-cognitive-services",
+      "chutes",
       "deepinfra",
       "digitalocean",
       "helicone",
@@ -794,6 +825,7 @@
       "saygm",
       "siliconflow",
       "siliconflow-cn",
+      "sparrowcodes",
       "tensorx",
       "tokengo",
       "tokenharbor",
@@ -948,6 +980,7 @@
       "sensenova",
       "siliconflow",
       "siliconflow-cn",
+      "sparrowcodes",
       "standardcompute",
       "steadyrouter",
       "tokengo",
@@ -1093,8 +1126,6 @@
       "tensorx",
       "tokenify",
       "trustedrouter",
-      "umans-ai",
-      "umans-ai-coding-plan",
       "vercel",
       "vivgrid",
       "volcengine",
@@ -1171,7 +1202,6 @@
     ],
     "providers": [
       "aimlapi",
-      "amd",
       "commandcode",
       "concentrate",
       "deepinfra",
@@ -1185,6 +1215,7 @@
       "openrouter",
       "orcarouter",
       "siliconflow",
+      "sparrowcodes",
       "trustedrouter",
       "vercel"
     ]
@@ -1256,7 +1287,6 @@
       "inferenceapis",
       "jalapeno",
       "jzstoken",
-      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
@@ -1280,6 +1310,7 @@
       "scx-ai",
       "siliconflow",
       "siliconflow-cn",
+      "sparrowcodes",
       "standardcompute",
       "tencent-tokenhub",
       "tensorx",
@@ -1390,10 +1421,10 @@
       "hyper",
       "iteracompute",
       "keln",
+      "kenari",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
-      "modelscope",
       "nan",
       "nano-gpt",
       "nebius",
@@ -1524,6 +1555,7 @@
       "abliteratedllm",
       "above",
       "adzuki",
+      "aigrow",
       "aimlapi",
       "aki-io",
       "alibaba-cn",
@@ -1571,7 +1603,6 @@
       "modal",
       "morph",
       "nano-gpt",
-      "neon",
       "novita-ai",
       "ofox",
       "ollama-cloud",
@@ -1579,6 +1610,7 @@
       "orcarouter",
       "pareto",
       "powerspring",
+      "prime",
       "regolo-ai",
       "requesty",
       "respan",
@@ -1588,7 +1620,6 @@
       "scx-ai",
       "sensenova",
       "siliconflow-cn",
-      "sparrowcodes",
       "standardcompute",
       "steadyrouter",
       "stepfun",
@@ -1715,7 +1746,6 @@
       "edenai",
       "empiriolabs",
       "engy",
-      "entrim",
       "ezkielyna",
       "fiftyx",
       "fireworks-ai",
@@ -1771,6 +1801,7 @@
       "sarvam",
       "saygm",
       "scx-ai",
+      "sparrowcodes",
       "teamorouter",
       "tencent-token-plan",
       "tencent-tokenhub",
@@ -1780,8 +1811,6 @@
       "tokenharbor",
       "trustedrouter",
       "trustedtokens",
-      "umans-ai",
-      "umans-ai-coding-plan",
       "uncensuredai",
       "unrestricted",
       "vercel",
@@ -1953,6 +1982,7 @@
       "alibaba-cn",
       "alibaba-token-plan",
       "alibaba-token-plan-cn",
+      "apiko",
       "baseten",
       "byteplus",
       "cheapllm",
@@ -1980,6 +2010,7 @@
       "kenari",
       "kilo",
       "kimchi",
+      "liquid",
       "llmgateway",
       "llmgateway-providers",
       "lyceum",
@@ -1989,11 +2020,13 @@
       "minimax-cn-coding-plan",
       "minimax-coding-plan",
       "modelscope",
+      "modular",
       "morph",
       "munito",
       "munito-eu",
       "nano-gpt",
       "nearai",
+      "nebius",
       "neuralwatt",
       "nodecode",
       "novita-ai",
@@ -2008,6 +2041,7 @@
       "prime",
       "privatemode-ai",
       "requesty",
+      "sandbase",
       "sarvam",
       "saygm",
       "scaleway",
@@ -2022,6 +2056,8 @@
       "tokenharbor",
       "trustedrouter",
       "trustedtokens",
+      "umans-ai",
+      "umans-ai-coding-plan",
       "unrestricted",
       "vercel",
       "verda",
@@ -2042,6 +2078,36 @@
     "reasoning": true,
     "capabilities": {
       "tools": true,
+      "attachments": false,
+      "structured_output": false,
+      "temperature": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 1048576
+    },
+    "providers": [
+      "llmgateway-providers",
+      "nano-gpt"
+    ]
+  },
+  "deepseek/deepseek-v4.1-flash-1214-cyber": {
+    "id": "deepseek/deepseek-v4.1-flash-1214-cyber",
+    "lab": "deepseek",
+    "name": "DeepSeek V4.1 Flash 1214 Cyber",
+    "family": "deepseek",
+    "released": "2026-12-14",
+    "updated": "2026-12-14",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
       "attachments": true,
       "structured_output": true,
       "temperature": true,
@@ -2054,13 +2120,12 @@
       ]
     },
     "limit": {
-      "context": 1048576,
-      "output": 1048576
+      "context": 1040000,
+      "output": 1040000
     },
     "providers": [
       "llmgateway",
-      "llmgateway-providers",
-      "nano-gpt"
+      "llmgateway-providers"
     ]
   },
   "deepseek/deepseek-v4.1-flash-1214-economy": {
@@ -2116,7 +2181,6 @@
       "output": 1048576
     },
     "providers": [
-      "llmgateway",
       "llmgateway-providers",
       "nano-gpt"
     ]
@@ -2153,6 +2217,67 @@
       "nano-gpt"
     ]
   },
+  "deepseek/deepseek-v4.1-flash-abliterated-fast": {
+    "id": "deepseek/deepseek-v4.1-flash-abliterated-fast",
+    "lab": "deepseek",
+    "name": "DeepSeek V4.1 Flash Abliterated Fast",
+    "family": "deepseek",
+    "released": "2026-12-27",
+    "updated": "2026-12-27",
+    "open_weights": true,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "input": 262144,
+      "output": 128000
+    },
+    "providers": [
+      "nano-gpt"
+    ]
+  },
+  "deepseek/deepseek-v4.1-flash-abliterated-latest": {
+    "id": "deepseek/deepseek-v4.1-flash-abliterated-latest",
+    "lab": "deepseek",
+    "name": "DeepSeek V4.1 Flash Abliterated Latest",
+    "family": "deepseek",
+    "released": "2026-12-17",
+    "updated": "2026-12-17",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "output": 1048576
+    },
+    "providers": [
+      "llmgateway",
+      "llmgateway-providers"
+    ]
+  },
   "deepseek/deepseek-v4.1-flash-cyber": {
     "id": "deepseek/deepseek-v4.1-flash-cyber",
     "lab": "deepseek",
@@ -2160,6 +2285,37 @@
     "family": "deepseek",
     "released": "2026-10-29",
     "updated": "2026-10-29",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "temperature": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1040000,
+      "output": 1040000
+    },
+    "providers": [
+      "llmgateway",
+      "llmgateway-providers"
+    ]
+  },
+  "deepseek/deepseek-v4.1-flash-cyber-latest": {
+    "id": "deepseek/deepseek-v4.1-flash-cyber-latest",
+    "lab": "deepseek",
+    "name": "DeepSeek V4.1 Flash Cyber Latest",
+    "family": "deepseek",
+    "released": "2026-12-14",
+    "updated": "2026-12-14",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {

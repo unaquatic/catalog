@@ -55,50 +55,6 @@
         "output": 0.4
       }
     },
-    "zhipuai/glm-5.2": {
-      "name": "GLM 5.2",
-      "family": "glm",
-      "released": "2026-06-16",
-      "updated": "2026-06-16",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 131072
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "high",
-          "max"
-        ],
-        "budget": {}
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "zai-org/GLM-5.2",
-        "name": "GLM-5.2"
-      },
-      "price": {
-        "input": 1.4,
-        "output": 4.4,
-        "cache_read": 0.26
-      }
-    },
     "zhipuai/glm-5.3": {
       "name": "GLM 5.3",
       "family": "glm",
@@ -137,9 +93,9 @@
         "name": "GLM-5.3"
       },
       "price": {
-        "input": 1.26,
-        "output": 3.96,
-        "cache_read": 0.234
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.26
       }
     },
     "zhipuai/glm-5.3-flash": {
@@ -227,9 +183,9 @@
         "name": "GLM-5.4"
       },
       "price": {
-        "input": 1.4,
-        "output": 4.4,
-        "cache_read": 0.26
+        "input": 1.19,
+        "output": 3.74,
+        "cache_read": 0.221
       }
     }
   }

@@ -251,6 +251,16 @@
         "input": 131072,
         "output": 32768
       },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
+      },
       "provider_options": {
         "id": "aion-labs/aion-2.0",
         "name": "AionLabs: Aion-2.0"
@@ -284,7 +294,16 @@
         "input": 131072,
         "output": 32768
       },
-      "reasoning": {},
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
+      },
       "provider_options": {
         "id": "aion-labs/aion-3.0",
         "name": "AionLabs: Aion 3.0"
@@ -318,7 +337,16 @@
         "input": 131072,
         "output": 32768
       },
-      "reasoning": {},
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
+      },
       "provider_options": {
         "id": "aion-labs/aion-3.0-mini",
         "name": "AionLabs: Aion 3.0 Mini"
@@ -351,7 +379,13 @@
         "input": 262144,
         "output": 32768
       },
-      "reasoning": {},
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
       "provider_options": {
         "id": "aion-labs/aion-3.5",
         "name": "AionLabs: Aion 3.5"
@@ -384,7 +418,13 @@
         "input": 262144,
         "output": 32768
       },
-      "reasoning": {},
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
       "provider_options": {
         "id": "aion-labs/aion-3.5-mini",
         "name": "AionLabs: Aion 3.5 Mini"
@@ -971,9 +1011,9 @@
       "updated": "2025-07-28",
       "open_weights": true,
       "capabilities": {
-        "tools": false,
+        "tools": true,
         "attachments": false,
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text"
@@ -983,19 +1023,22 @@
         ]
       },
       "limit": {
-        "context": 256000,
-        "input": 256000,
-        "output": 32768
+        "context": 262144,
+        "input": 262144,
+        "output": 65536
       },
       "provider_options": {
-        "id": "qwen/qwen3-30b-a3b-instruct-2507",
-        "name": "Qwen3 30B A3B Instruct 2507"
+        "id": "TEE/qwen3-30b-a3b-instruct-2507",
+        "name": "Qwen3 30B A3B Instruct 2507 TEE"
       },
       "price": {
-        "input": 0.2,
-        "output": 0.5,
-        "cache_read": 0.1
-      }
+        "input": 0.1,
+        "output": 0.32,
+        "cache_read": 0.05
+      },
+      "aliases": [
+        "qwen/qwen3-30b-a3b-instruct-2507"
+      ]
     },
     "alibaba/qwen3-32b": {
       "name": "Qwen3 32B",
@@ -1187,14 +1230,17 @@
         "output": 65536
       },
       "provider_options": {
-        "id": "qwen/qwen3-coder-next",
-        "name": "Qwen3 Coder Next"
+        "id": "TEE/qwen3-coder-next",
+        "name": "Qwen3 Coder Next TEE"
       },
       "price": {
-        "input": 0.12,
+        "input": 0.11,
         "output": 0.8,
-        "cache_read": 0.07
-      }
+        "cache_read": 0.0495
+      },
+      "aliases": [
+        "qwen/qwen3-coder-next"
+      ]
     },
     "alibaba/qwen3-next-80b-a3b-instruct": {
       "name": "Qwen3 Next 80B A3B Instruct",
@@ -1265,6 +1311,40 @@
       "aliases": [
         "qwen3-vl-235b-a22b-instruct-original"
       ]
+    },
+    "alibaba/qwen3-vl-30b-a3b-instruct": {
+      "name": "Qwen3 VL 30B A3B Instruct",
+      "family": "qwen-vl",
+      "released": "2025-10-04",
+      "updated": "2025-10-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "input": 262144,
+        "output": 65536
+      },
+      "provider_options": {
+        "id": "TEE/qwen3-vl-30b-a3b-instruct",
+        "name": "Qwen3 VL 30B A3B Instruct TEE"
+      },
+      "price": {
+        "input": 0.17,
+        "output": 0.65,
+        "cache_read": 0.085
+      }
     },
     "alibaba/qwen3-vl-8b-instruct": {
       "name": "Qwen3 VL 8B Instruct",
@@ -1809,6 +1889,47 @@
         "TEE/qwen3.6-35b-a3b"
       ]
     },
+    "alibaba/qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive": {
+      "name": "Qwen3.6 35B A3B Uncensored Hauhaucs Aggressive",
+      "released": "2026-12-30",
+      "updated": "2026-12-30",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 32768,
+        "input": 32768,
+        "output": 32768
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "hauhaucs/qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive",
+        "name": "Qwen3.6 35B A3B Uncensored (Aggressive)"
+      },
+      "price": {
+        "input": 0.18,
+        "output": 1.2
+      }
+    },
     "alibaba/qwen3.6-flash": {
       "name": "Qwen3.6 Flash",
       "family": "qwen-flash",
@@ -2209,7 +2330,7 @@
       "price": {
         "input": 0.25,
         "output": 1.5,
-        "cache_read": 0.18
+        "cache_read": 0.125
       }
     },
     "alibaba/qwen3.8-27b-fimi": {
@@ -2345,7 +2466,7 @@
       "price": {
         "input": 0.25,
         "output": 1.5,
-        "cache_read": 0.18
+        "cache_read": 0.125
       }
     },
     "alibaba/qwen3.8-27b-synthia": {
@@ -2496,9 +2617,9 @@
         "name": "Qwen3.8 27B Uncensored FP8 TEE"
       },
       "price": {
-        "input": 0.06,
-        "output": 1.5,
-        "cache_read": 0.03
+        "input": 0.1,
+        "output": 2,
+        "cache_read": 0.05
       }
     },
     "alibaba/qwen3.8-flash": {
@@ -2814,10 +2935,50 @@
         "input": 0.2,
         "output": 1.2,
         "cache_read": 0.02
+      }
+    },
+    "alibaba/qwen4-35b-a3b-fp8-abliterated": {
+      "name": "Qwen4 35B A3B FP8 Abliterated",
+      "family": "qwen",
+      "released": "2026-12-31",
+      "updated": "2026-12-31",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
       },
-      "aliases": [
-        "dealignai/qwen4-35b-a3b-abliterated"
-      ]
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 32768
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "qwen/qwen4-35b-a3b-fp8-abliterated",
+        "name": "Qwen4 35B A3B FP8 Abliterated"
+      },
+      "price": {
+        "input": 0.147,
+        "output": 0.8925,
+        "cache_read": 0.0105
+      }
     },
     "alibaba/qwen4-35b-a3b-uncensored": {
       "name": "Qwen4 35B A3B Uncensored",
@@ -2995,7 +3156,7 @@
       "family": "ergo",
       "released": "2026-12-01",
       "updated": "2026-12-01",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -3010,8 +3171,8 @@
         ]
       },
       "limit": {
-        "context": 1000000,
-        "input": 1000000,
+        "context": 1048576,
+        "input": 1048576,
         "output": 131072
       },
       "reasoning": {
@@ -4413,6 +4574,53 @@
         "cache_read": 0.391
       }
     },
+    "bytedance-seed/seed-2.1-pro": {
+      "name": "Seed 2.1 Pro",
+      "family": "seed",
+      "released": "2026-12-31",
+      "updated": "2026-12-31",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": false,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 256000,
+        "input": 256000,
+        "output": 256000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "bytedance/doubao-seed-2.1-pro",
+        "name": "Doubao Seed 2.1 Pro"
+      },
+      "price": {
+        "input": 1.2,
+        "output": 6,
+        "cache_read": 0.24,
+        "cache_write": 0.0035
+      }
+    },
     "bytedance-seed/seed-2.1-turbo": {
       "name": "Seed 2.1 Turbo",
       "family": "seed-turbo",
@@ -4521,40 +4729,6 @@
         "input": 0.4,
         "output": 1.8,
         "cache_read": 0.4
-      }
-    },
-    "cohere/command-a-reasoning-08-2025": {
-      "name": "Command A Reasoning 08 2025",
-      "family": "command-a",
-      "released": "2025-08-21",
-      "updated": "2025-08-21",
-      "knowledge": "2024-06-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 256000,
-        "input": 256000,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "command-a-reasoning-08-2025",
-        "name": "Cohere Command A (08/2025)"
-      },
-      "price": {
-        "input": 2.5,
-        "output": 10,
-        "cache_read": 1.25
       }
     },
     "cohere/command-r-plus-08-2024": {
@@ -4764,6 +4938,65 @@
         "input": 1.4,
         "output": 1.4,
         "cache_read": 0.7
+      }
+    },
+    "deepseek/deepseek-rsi": {
+      "name": "DeepSeek RSI",
+      "family": "deepseek",
+      "released": "2026-12-30",
+      "updated": "2026-12-30",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "openuncensored/deepseek-rsi",
+        "name": "DeepSeek-RSI"
+      },
+      "price": {
+        "input": 0.6,
+        "output": 2.25,
+        "cache_read": 0.03
+      },
+      "variants": {
+        "thinking": {
+          "name": "DeepSeek RSI Thinking",
+          "mode": "thinking",
+          "provider_options": {
+            "id": "openuncensored/deepseek-rsi:thinking",
+            "name": "DeepSeek-RSI (Thinking)"
+          },
+          "price": {
+            "input": 0.6,
+            "output": 2.25,
+            "cache_read": 0.03
+          }
+        }
       }
     },
     "deepseek/deepseek-v3-0324": {
@@ -5395,10 +5628,7 @@
             "cache_read": 0.022
           }
         }
-      },
-      "aliases": [
-        "TEE/deepseek-v4.1-flash"
-      ]
+      }
     },
     "deepseek/deepseek-v4.1-flash-0910-uncensored": {
       "name": "DeepSeek V4.1 Flash 0910 Uncensored",
@@ -5789,7 +6019,11 @@
             "cache_read": 0.02
           }
         }
-      }
+      },
+      "aliases": [
+        "mrfakename/deepseek-v4.1-flash-1214-abliterated",
+        "mrfakename/deepseek-v4.1-flash-1214-abliterated:thinking"
+      ]
     },
     "deepseek/deepseek-v4.1-flash-1214-uncensored": {
       "name": "DeepSeek V4.1 Flash 1214 Uncensored",
@@ -5866,15 +6100,62 @@
     "deepseek/deepseek-v4.1-flash-abliterated": {
       "name": "DeepSeek V4.1 Flash Abliterated",
       "family": "deepseek",
-      "released": "2026-11-14",
-      "updated": "2026-11-14",
-      "open_weights": false,
+      "released": "2026-12-29",
+      "updated": "2026-12-29",
+      "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": false,
+        "attachments": true,
+        "structured_output": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 393216
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "logitshq/deepseek-v4.1-flash-abliterated",
+        "name": "DeepSeek V4.1 Flash Abliterated (Logits)"
+      },
+      "price": {
+        "input": 0.12,
+        "output": 0.45,
+        "cache_read": 0.019
+      },
+      "aliases": [
+        "coralbricks/deepseek-v4.1-flash-abliterated"
+      ]
+    },
+    "deepseek/deepseek-v4.1-flash-abliterated-fast": {
+      "name": "DeepSeek V4.1 Flash Abliterated Fast",
+      "family": "deepseek",
+      "released": "2026-12-27",
+      "updated": "2026-12-27",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
         "structured_output": false,
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "text"
@@ -5886,24 +6167,24 @@
         "output": 128000
       },
       "reasoning": {
+        "mandatory": false,
         "efforts": [
+          "none",
           "low",
+          "medium",
           "high",
           "max"
         ]
       },
       "provider_options": {
-        "id": "deepseek/deepseek-v4.1-flash-abliterated",
-        "name": "DeepSeek V4.1 Flash Abliterated"
+        "id": "deepseek/deepseek-v4.1-flash-abliterated-fast",
+        "name": "DeepSeek V4.1 Flash Abliterated Fast"
       },
       "price": {
-        "input": 0.22,
-        "output": 0.836,
-        "cache_read": 0.033
-      },
-      "aliases": [
-        "coralbricks/deepseek-v4.1-flash-abliterated"
-      ]
+        "input": 0.136,
+        "output": 0.48,
+        "cache_read": 0.016
+      }
     },
     "deepseek/deepseek-v4.1-flash-uncensored": {
       "name": "DeepSeek V4.1 Flash Uncensored",
@@ -6162,7 +6443,8 @@
           "image"
         ],
         "output": [
-          "text"
+          "text",
+          "image"
         ]
       },
       "limit": {
@@ -6472,10 +6754,10 @@
         "name": "Gemini 3.6 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075,
-        "cache_write": 0.041667
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15,
+        "cache_write": 0.083333
       }
     },
     "google/gemini-3.7-flash": {
@@ -6519,10 +6801,10 @@
         "name": "Gemini 3.7 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075,
-        "cache_write": 0.041667
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15,
+        "cache_write": 0.083333
       }
     },
     "google/gemini-3.8-flash": {
@@ -6564,10 +6846,10 @@
         "name": "Gemini 3.8 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075,
-        "cache_write": 0.041667
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15,
+        "cache_write": 0.083333
       }
     },
     "google/gemini-4-argon": {
@@ -6910,7 +7192,8 @@
           "audio"
         ],
         "output": [
-          "text"
+          "text",
+          "image"
         ]
       },
       "limit": {
@@ -8113,8 +8396,8 @@
           },
           "price": {
             "input": 0.1,
-            "output": 0.34,
-            "cache_read": 0.1
+            "output": 0.35,
+            "cache_read": 0.05
           }
         }
       },
@@ -8803,9 +9086,40 @@
         "name": "CyberHeabsy"
       },
       "price": {
-        "input": 1.5,
+        "input": 1.50003,
         "output": 4.5,
         "cache_read": 0.275
+      }
+    },
+    "ibm/granite-4-h-micro": {
+      "name": "Granite 4 H Micro",
+      "family": "granite",
+      "released": "2027-01-01",
+      "updated": "2027-01-01",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131000,
+        "input": 131000,
+        "output": 131000
+      },
+      "provider_options": {
+        "id": "ibm-granite/granite-4.0-h-micro",
+        "name": "Granite 4.0 H Micro"
+      },
+      "price": {
+        "input": 0.017,
+        "output": 0.112
       }
     },
     "ibm/granite-4.2-8b": {
@@ -8847,245 +9161,6 @@
         "input": 0.06,
         "output": 0.15,
         "cache_read": 0.015
-      }
-    },
-    "inception/mercury-2": {
-      "name": "Mercury 2",
-      "family": "mercury",
-      "released": "2026-02-24",
-      "updated": "2026-02-24",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "input": 128000,
-        "output": 50000
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "mercury-2",
-        "name": "Mercury 2"
-      },
-      "price": {
-        "input": 0.25,
-        "output": 0.75,
-        "cache_read": 0.025
-      }
-    },
-    "inception/mercury-2.5-preview": {
-      "name": "Mercury 2.5 Preview",
-      "family": "mercury",
-      "released": "2026-09-01",
-      "updated": "2026-09-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 260000,
-        "input": 260000,
-        "output": 50000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "inception/mercury-2.5-preview",
-        "name": "Mercury 2.5 Preview"
-      },
-      "price": {
-        "input": 0.04,
-        "output": 0.15,
-        "cache_read": 0.004
-      }
-    },
-    "inception/mercury-3": {
-      "name": "Mercury 3",
-      "family": "mercury",
-      "released": "2026-10-16",
-      "updated": "2026-10-20",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "input": 1000000,
-        "output": 131072
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "inception/mercury-3",
-        "name": "Mercury 3"
-      },
-      "price": {
-        "input": 0.1,
-        "output": 0.35,
-        "cache_read": 0.01
-      }
-    },
-    "inception/mercury-coder-small": {
-      "name": "Mercury Coder Small",
-      "family": "mercury-coder",
-      "released": "2024-01-01",
-      "updated": "2024-01-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": false,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 32768,
-        "input": 32768,
-        "output": 16384
-      },
-      "provider_options": {
-        "id": "mercury-coder-small",
-        "name": "Mercury Coder Small"
-      },
-      "price": {
-        "input": 0.25,
-        "output": 1,
-        "cache_read": 0.125
-      }
-    },
-    "inclusionai/ling-3.0-flash": {
-      "name": "Ling 3.0 Flash",
-      "family": "ling-flash",
-      "released": "2026-07-23",
-      "updated": "2026-07-23",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 32768
-      },
-      "provider_options": {
-        "id": "inclusionai/ling-3.0-flash",
-        "name": "Ling 3.0 Flash"
-      },
-      "price": {
-        "input": 0.075,
-        "output": 0.22,
-        "cache_read": 0.015
-      },
-      "variants": {
-        "thinking": {
-          "name": "Ling 3.0 Flash Thinking",
-          "mode": "thinking",
-          "provider_options": {
-            "id": "inclusionai/ling-3.0-flash:thinking",
-            "name": "Ling 3.0 Flash Thinking"
-          },
-          "price": {
-            "input": 0.075,
-            "output": 0.22,
-            "cache_read": 0.015
-          }
-        }
-      }
-    },
-    "inclusionai/ling-3.0-flash-vl": {
-      "name": "Ling 3.0 Flash VL",
-      "family": "ling-flash",
-      "released": "2026-09-10",
-      "updated": "2026-09-10",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 32768
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "inclusionai/ling-3.0-flash-vl",
-        "name": "Ling 3.0 Flash VL"
-      },
-      "price": {
-        "input": 0.08,
-        "output": 0.24,
-        "cache_read": 0.016
       }
     },
     "inclusionai/ling-3.1-flash": {
@@ -9218,13 +9293,15 @@
     },
     "inclusionai/ling-3.3-flash": {
       "name": "Ling 3.3 Flash",
-      "released": "2026-12-25",
-      "updated": "2026-12-25",
+      "family": "ling-flash",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
       "open_weights": true,
       "capabilities": {
         "tools": true,
         "attachments": true,
         "structured_output": true,
+        "temperature": true,
         "input": [
           "text",
           "image"
@@ -10009,7 +10086,10 @@
         "input": 0.3,
         "output": 1.2,
         "cache_read": 0.04
-      }
+      },
+      "aliases": [
+        "TEE/muse-glimmer-1.5"
+      ]
     },
     "meta/muse-glimmer-30b": {
       "name": "Muse Glimmer 30B",
@@ -10446,6 +10526,50 @@
         "cache_read": 0.2465
       }
     },
+    "mindlab/macaron-v1.1-venti": {
+      "name": "Macaron V1.1 Venti",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "mindlab/macaron-v1.1-venti-max",
+        "name": "Macaron V1.1 Venti Max"
+      },
+      "price": {
+        "input": 4,
+        "output": 20,
+        "cache_read": 0.2
+      },
+      "aliases": [
+        "mindlab/macaron-v1.1-venti-ultra"
+      ]
+    },
     "minimax/minimax-m2.1": {
       "name": "MiniMax M2.1",
       "family": "minimax-m",
@@ -10836,8 +10960,8 @@
       },
       "price": {
         "input": 0.4,
-        "output": 1.4,
-        "cache_read": 0.2
+        "output": 2,
+        "cache_read": 0.04
       }
     },
     "mistral/devstral-small-2505": {
@@ -11041,9 +11165,9 @@
         "name": "Mistral 5 Flash"
       },
       "price": {
-        "input": 0.105,
-        "output": 0.3,
-        "cache_read": 0.0125
+        "input": 0.21,
+        "output": 0.6,
+        "cache_read": 0.025
       }
     },
     "mistral/mistral-5-nano": {
@@ -11082,9 +11206,9 @@
         "name": "Mistral 5 Nano"
       },
       "price": {
-        "input": 0.0525,
-        "output": 0.15,
-        "cache_read": 0.00625
+        "input": 0.105,
+        "output": 0.3,
+        "cache_read": 0.0125
       }
     },
     "mistral/mistral-5-nano-abliterated": {
@@ -11156,7 +11280,7 @@
       "price": {
         "input": 0.4,
         "output": 2,
-        "cache_read": 0.2
+        "cache_read": 0.04
       }
     },
     "mistral/mistral-code-latest": {
@@ -11319,6 +11443,38 @@
         "input": 0.1003,
         "output": 0.1207,
         "cache_read": 0.05015
+      }
+    },
+    "mistral/mistral-nemo-instruct-2407": {
+      "name": "Mistral Nemo Instruct 2407",
+      "family": "mistral-nemo",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 131072,
+        "input": 131072,
+        "output": 131072
+      },
+      "provider_options": {
+        "id": "TEE/mistral-nemo-instruct-2407",
+        "name": "Mistral Nemo Instruct 2407 TEE"
+      },
+      "price": {
+        "input": 0.03,
+        "output": 0.03,
+        "cache_read": 0.015
       }
     },
     "mistral/mistral-small-24b-instruct-2501": {
@@ -11604,37 +11760,6 @@
         "cache_read": 0.22
       }
     },
-    "moonshotai/kimi-k2-0905": {
-      "name": "Kimi K2 0905",
-      "family": "kimi",
-      "released": "2025-09-25",
-      "updated": "2025-09-25",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 98304
-      },
-      "provider_options": {
-        "id": "moonshotai/Kimi-K2-Instruct-0905",
-        "name": "Kimi K2 0905"
-      },
-      "price": {
-        "input": 0.6,
-        "output": 2.5
-      }
-    },
     "moonshotai/kimi-k2.5": {
       "name": "Kimi K2.5",
       "family": "kimi",
@@ -11772,42 +11897,6 @@
         "cache_read": 0.12
       }
     },
-    "moonshotai/kimi-k2.7-code-highspeed": {
-      "name": "Kimi K2.7 Code Highspeed",
-      "family": "kimi-code",
-      "released": "2026-06-12",
-      "updated": "2026-06-12",
-      "knowledge": "2025-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": false,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 65536
-      },
-      "reasoning": {},
-      "provider_options": {
-        "id": "moonshotai/kimi-k2.7-code-highspeed",
-        "name": "Kimi K2.7 Code High-Speed"
-      },
-      "price": {
-        "input": 1.9,
-        "output": 8,
-        "cache_read": 0.38
-      }
-    },
     "moonshotai/kimi-k3": {
       "name": "Kimi K3",
       "family": "kimi",
@@ -11845,9 +11934,9 @@
         "name": "Kimi K3"
       },
       "price": {
-        "input": 0.45,
-        "output": 10.656,
-        "cache_read": 0.1443
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.2
       },
       "aliases": [
         "TEE/kimi-k3"
@@ -11939,6 +12028,7 @@
         "cache_read": 0.4
       },
       "aliases": [
+        "logitshq/kimi-k3.1-pro-abliterated",
         "yetalabs/kimi-k3.1-pro-abliterated"
       ]
     },
@@ -12022,9 +12112,9 @@
         "name": "Obliteratus Kimi K3.1 Pro"
       },
       "price": {
-        "input": 1,
-        "output": 5,
-        "cache_read": 0.1
+        "input": 2,
+        "output": 10,
+        "cache_read": 0.2
       }
     },
     "moonshotai/kimi-k3.1-pro-uncensored": {
@@ -12216,6 +12306,37 @@
         "input": 0.1,
         "output": 0.2,
         "cache_read": 0.05
+      }
+    },
+    "nano-gpt/synth-2.6-flash-r": {
+      "name": "Synth 2.6 Flash R",
+      "released": "2027-01-01",
+      "updated": "2027-01-01",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 128000,
+        "input": 128000,
+        "output": 128000
+      },
+      "provider_options": {
+        "id": "synth-2.6-flash-r",
+        "name": "Synth 2.6 Flash R"
+      },
+      "price": {
+        "input": 0.03,
+        "output": 0.1
       }
     },
     "nanogpt/claw-high": {
@@ -12484,40 +12605,6 @@
         "cache_read": 0.1785
       }
     },
-    "nvidia/nemotron-3-nano-30b-a3b": {
-      "name": "Nemotron 3 Nano 30B A3B",
-      "family": "nemotron-nano",
-      "released": "2025-12-15",
-      "updated": "2025-12-15",
-      "knowledge": "2025-06-25",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 235929
-      },
-      "provider_options": {
-        "id": "nvidia/nemotron-3-nano-30b-a3b",
-        "name": "Nvidia Nemotron 3 Nano 30B"
-      },
-      "price": {
-        "input": 0.06,
-        "output": 0.24,
-        "cache_read": 0.012
-      }
-    },
     "nvidia/nemotron-3-super-120b-a12b": {
       "name": "Nemotron 3 Super 120B A12B",
       "family": "nemotron-super",
@@ -12590,8 +12677,8 @@
         ]
       },
       "limit": {
-        "context": 512288,
-        "input": 512288,
+        "context": 1000000,
+        "input": 1000000,
         "output": 65536
       },
       "reasoning": {},
@@ -12749,7 +12836,7 @@
       },
       "price": {
         "input": 0.15,
-        "output": 0.5,
+        "output": 0.47,
         "cache_read": 0.02
       }
     },
@@ -14691,9 +14778,9 @@
         ]
       },
       "limit": {
-        "context": 131072,
-        "input": 131072,
-        "output": 65536
+        "context": 128000,
+        "input": 128000,
+        "output": 16384
       },
       "reasoning": {
         "efforts": [
@@ -14707,8 +14794,9 @@
         "name": "GPT OSS Safeguard 20B"
       },
       "price": {
-        "input": 0.075,
-        "output": 0.3
+        "input": 0.07,
+        "output": 0.2,
+        "cache_read": 0.07
       }
     },
     "openai/o1": {
@@ -14957,6 +15045,37 @@
         "output": 0.5,
         "cache_read": 0.03,
         "cache_write": 0
+      }
+    },
+    "pipecat-ai/phonellm-mini-alpha-2": {
+      "name": "PhoneLLM Mini Alpha 2",
+      "family": "phonellm-mini",
+      "released": "2027-01-01",
+      "updated": "2027-01-01",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": false,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262140,
+        "input": 262140,
+        "output": 262140
+      },
+      "provider_options": {
+        "id": "daily-co/phonellm-mini-alpha-2",
+        "name": "PhoneLLM Mini Alpha 2"
+      },
+      "price": {
+        "input": 0.060005,
+        "output": 0.24
       }
     },
     "pokee/pokee-isaac": {
@@ -15320,6 +15439,70 @@
         "output": 3
       }
     },
+    "river/river-1-base": {
+      "name": "River 1 Base",
+      "family": "river-base",
+      "released": "2026-12-31",
+      "updated": "2026-12-31",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": false,
+        "structured_output": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "provider_options": {
+        "id": "river/river-1-base",
+        "name": "River-1-Base"
+      },
+      "price": {
+        "input": 1,
+        "output": 5,
+        "cache_read": 0.1
+      }
+    },
+    "salesforce/sov-omni-1-mini": {
+      "name": "SOV Omni 1 Mini",
+      "released": "2026-12-29",
+      "updated": "2026-12-29",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": false,
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 32768,
+        "input": 32768,
+        "output": 32768
+      },
+      "provider_options": {
+        "id": "salesforce-sovereign-intelligence/sov-omni-1-mini",
+        "name": "SOV-Omni 1 Mini"
+      },
+      "price": {
+        "input": 0.2,
+        "output": 0.4
+      }
+    },
     "sao10k/l3.3-euryale-70b": {
       "name": "L3.3 Euryale 70B",
       "family": "euryale",
@@ -15392,36 +15575,6 @@
         "input": 0.054,
         "output": 0.2124,
         "cache_read": 0.0336
-      }
-    },
-    "scaledown/toolcall": {
-      "name": "Toolcall",
-      "released": "2026-12-01",
-      "updated": "2026-12-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": false,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "input": 1000000,
-        "output": 1000000
-      },
-      "provider_options": {
-        "id": "scaledown/toolcall",
-        "name": "ScaleDown Toolcall"
-      },
-      "price": {
-        "input": 0.05,
-        "output": 0
       }
     },
     "stepfun/step-3.7-flash": {
@@ -15555,47 +15708,6 @@
         "cache_read": 0.05
       }
     },
-    "tencent/hy3": {
-      "name": "Hy3",
-      "family": "hy",
-      "released": "2026-07-06",
-      "updated": "2026-07-06",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "input": 262144,
-        "output": 128000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "tencent/hy3",
-        "name": "Tencent Hy3"
-      },
-      "price": {
-        "input": 0.066,
-        "output": 0.26,
-        "cache_read": 0.029
-      }
-    },
     "tencent/hy4": {
       "name": "Hy4",
       "family": "hy",
@@ -15716,7 +15828,10 @@
         "input": 0.035,
         "output": 0.1405,
         "cache_read": 0.0015
-      }
+      },
+      "aliases": [
+        "TEE/hy4.1-flash"
+      ]
     },
     "thinkingmachines/inkling": {
       "name": "Inkling",
@@ -15858,7 +15973,7 @@
       "price": {
         "input": 0.3,
         "output": 1,
-        "cache_read": 0.0001
+        "cache_read": 0.03
       },
       "aliases": [
         "TEE/inkling-2-small"
@@ -16049,47 +16164,6 @@
         "cache_read": 0.2
       }
     },
-    "xai/grok-4.20-multi-agent": {
-      "name": "Grok 4.20 Multi Agent",
-      "family": "grok",
-      "released": "2026-03-31",
-      "updated": "2026-03-31",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "structured_output": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 2000000,
-        "input": 2000000,
-        "output": 131072
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high",
-          "xhigh"
-        ]
-      },
-      "provider_options": {
-        "id": "x-ai/grok-4.20-multi-agent",
-        "name": "Grok 4.20 Multi-Agent"
-      },
-      "price": {
-        "input": 1.25,
-        "output": 2.5,
-        "cache_read": 0.2
-      }
-    },
     "xai/grok-4.3": {
       "name": "Grok 4.3",
       "family": "grok",
@@ -16097,13 +16171,12 @@
       "updated": "2026-04-17",
       "open_weights": false,
       "capabilities": {
-        "tools": true,
-        "attachments": true,
+        "tools": false,
+        "attachments": false,
         "structured_output": true,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -16140,12 +16213,11 @@
       "open_weights": false,
       "capabilities": {
         "tools": true,
-        "attachments": true,
+        "attachments": false,
         "structured_output": true,
         "temperature": true,
         "input": [
-          "text",
-          "image"
+          "text"
         ],
         "output": [
           "text"
@@ -16343,8 +16415,8 @@
         "name": "MiMo V2.6 Flash Abliterated"
       },
       "price": {
-        "input": 0.5,
-        "output": 1.5,
+        "input": 0.50001,
+        "output": 1.50003,
         "cache_read": 0.275
       }
     },
@@ -17553,7 +17625,10 @@
             "cache_read": 0.26
           }
         }
-      }
+      },
+      "aliases": [
+        "TEE/glm-5.4"
+      ]
     },
     "zhipuai/glm-5.4-abliterated": {
       "name": "GLM 5.4 Abliterated",
@@ -17593,6 +17668,88 @@
         "input": 1,
         "output": 2,
         "cache_read": 0.156
+      }
+    },
+    "zhipuai/glm-5.4-obliterated": {
+      "name": "GLM 5.4 Obliterated",
+      "family": "glm",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "input": 262144,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "obliteratus/glm-5.4-obliterated",
+        "name": "Obliteratus GLM 5.4 Obliterated"
+      },
+      "price": {
+        "input": 1.2,
+        "output": 2.2,
+        "cache_read": 0.16
+      }
+    },
+    "zhipuai/glm-5.4-uncensored": {
+      "name": "GLM 5.4 Uncensored",
+      "family": "glm",
+      "released": "2026-12-28",
+      "updated": "2026-12-28",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "input": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "z-ai/glm-5.4-uncensored",
+        "name": "GLM 5.4 Uncensored"
+      },
+      "price": {
+        "input": 1.98,
+        "output": 5.5,
+        "cache_read": 0.33
       }
     },
     "zhipuai/glm-5v-turbo": {

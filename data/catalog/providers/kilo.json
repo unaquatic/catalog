@@ -431,9 +431,8 @@
         "name": "Qwen: Qwen3 235B A22B Instruct 2507"
       },
       "price": {
-        "input": 0.14,
-        "output": 0.8,
-        "cache_read": 0.05
+        "input": 0.09,
+        "output": 0.55
       }
     },
     "alibaba/qwen3-30b-a3b": {
@@ -501,9 +500,13 @@
         "name": "Qwen: Qwen3 30B A3B Instruct 2507"
       },
       "price": {
-        "input": 0.09,
-        "output": 0.3
-      }
+        "input": 0.1,
+        "output": 0.32,
+        "cache_read": 0.05
+      },
+      "aliases": [
+        "qwen/qwen3-30b-a3b-instruct-2507:tee"
+      ]
     },
     "alibaba/qwen3-32b": {
       "name": "Qwen3 32B",
@@ -669,7 +672,10 @@
         "input": 0.5,
         "output": 1.2,
         "cache_read": 0.07
-      }
+      },
+      "aliases": [
+        "qwen/qwen3-coder-next:tee"
+      ]
     },
     "alibaba/qwen3-next-80b-a3b-instruct": {
       "name": "Qwen3 Next 80B A3B Instruct",
@@ -765,7 +771,10 @@
       "price": {
         "input": 0.15,
         "output": 0.6
-      }
+      },
+      "aliases": [
+        "qwen/qwen3-vl-30b-a3b-instruct:tee"
+      ]
     },
     "alibaba/qwen3-vl-8b-instruct": {
       "name": "Qwen3 VL 8B Instruct",
@@ -876,8 +885,8 @@
         "name": "Qwen3.5 27B"
       },
       "price": {
-        "input": 0.26,
-        "output": 2.6
+        "input": 0.195,
+        "output": 1.56
       },
       "aliases": [
         "qwen/qwen3.5-27b:tee"
@@ -1260,8 +1269,7 @@
       },
       "price": {
         "input": 0.6,
-        "output": 3.6,
-        "cache_read": 0.1
+        "output": 3.6
       },
       "aliases": [
         "qwen/qwen3.6-27b:tee"
@@ -1910,7 +1918,7 @@
       "family": "ergo",
       "released": "2026-12-01",
       "updated": "2026-12-01",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -2799,7 +2807,7 @@
       },
       "provider_options": {
         "id": "anthropic/claude-opus-5.6",
-        "name": "Anthropic: Claude Opus 5.6 (new)"
+        "name": "Anthropic: Claude Opus 5.6"
       },
       "price": {
         "input": 4,
@@ -3036,7 +3044,7 @@
       },
       "provider_options": {
         "id": "anthropic/claude-sonnet-5.6",
-        "name": "Anthropic: Claude Sonnet 5.6 (new)"
+        "name": "Anthropic: Claude Sonnet 5.6"
       },
       "price": {
         "input": 2,
@@ -3421,13 +3429,7 @@
         "context": 192000,
         "output": 64000
       },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "high"
-        ]
-      },
+      "reasoning": {},
       "provider_options": {
         "id": "cohere/command-a-plus",
         "name": "Cohere: Command A+"
@@ -3890,7 +3892,10 @@
             "output": 1.85
           }
         }
-      }
+      },
+      "aliases": [
+        "deepseek/deepseek-v3.2:tee"
+      ]
     },
     "deepseek/deepseek-v3.2-exp": {
       "name": "DeepSeek V3.2 Exp",
@@ -4117,7 +4122,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 393216
+        "output": 384000
       },
       "reasoning": {
         "mandatory": false,
@@ -4374,7 +4379,7 @@
           "tier": "ultrafast",
           "provider_options": {
             "id": "deepseek/deepseek-v4.1-flash-1214-ultrafast",
-            "name": "DeepSeek: DeepSeek V4.1 Flash 1214 Ultrafast (new)"
+            "name": "DeepSeek: DeepSeek V4.1 Flash 1214 Ultrafast"
           },
           "price": {
             "input": 0.375,
@@ -4741,50 +4746,6 @@
         "reasoning": 12
       }
     },
-    "google/gemini-3-pro-image-preview": {
-      "name": "Gemini 3 Pro Image Preview",
-      "family": "nano-banana-pro",
-      "type": "image",
-      "released": "2025-11-20",
-      "updated": "2025-11-20",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "image",
-          "text",
-          "pdf"
-        ],
-        "output": [
-          "text",
-          "image"
-        ]
-      },
-      "limit": {
-        "context": 65536,
-        "output": 32768
-      },
-      "reasoning": {
-        "efforts": [
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "google/gemini-3-pro-image-preview",
-        "name": "Nano Banana Pro Preview"
-      },
-      "price": {
-        "input": 2,
-        "output": 12,
-        "cache_read": 0.2,
-        "cache_write": 0.375,
-        "reasoning": 12
-      }
-    },
     "google/gemini-3.1-flash-image": {
       "name": "Gemini 3.1 Flash Image",
       "family": "nano-banana",
@@ -4828,50 +4789,6 @@
         "input": 0.5,
         "output": 3,
         "cache_read": 0.05
-      }
-    },
-    "google/gemini-3.1-flash-image-preview": {
-      "name": "Gemini 3.1 Flash Image Preview",
-      "family": "nano-banana",
-      "type": "image",
-      "released": "2026-02-26",
-      "updated": "2026-02-26",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text",
-          "image"
-        ]
-      },
-      "limit": {
-        "context": 65536,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "minimal",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "google/gemini-3.1-flash-image-preview",
-        "name": "Nano Banana 2 Preview"
-      },
-      "price": {
-        "input": 0.5,
-        "output": 3
       }
     },
     "google/gemini-3.1-flash-lite": {
@@ -4966,55 +4883,6 @@
         "input": 0.25,
         "output": 1.5,
         "cache_read": 0.03
-      }
-    },
-    "google/gemini-3.1-flash-lite-preview": {
-      "name": "Gemini 3.1 Flash Lite Preview",
-      "family": "gemini-flash-lite",
-      "released": "2026-03-03",
-      "updated": "2026-03-03",
-      "knowledge": "2025-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video",
-          "audio",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 65536
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "minimal",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "google/gemini-3.1-flash-lite-preview",
-        "name": "Gemini 3.1 Flash Lite Preview"
-      },
-      "price": {
-        "input": 0.25,
-        "output": 1.5,
-        "cache_read": 0.025,
-        "cache_write": 0.083333,
-        "reasoning": 1.5
       }
     },
     "google/gemini-3.1-pro-preview": {
@@ -5243,11 +5111,11 @@
         "name": "Gemini 3.6 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075,
-        "cache_write": 0.041667,
-        "reasoning": 3.75
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15,
+        "cache_write": 0.083333,
+        "reasoning": 7.5
       }
     },
     "google/gemini-3.7-flash": {
@@ -5289,11 +5157,11 @@
         "name": "Gemini 3.7 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075,
-        "cache_write": 0.041667,
-        "reasoning": 3.75
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15,
+        "cache_write": 0.083333,
+        "reasoning": 7.5
       }
     },
     "google/gemini-3.8-flash": {
@@ -5335,11 +5203,11 @@
         "name": "Gemini 3.8 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075,
-        "cache_write": 0.041667,
-        "reasoning": 3.75
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15,
+        "cache_write": 0.083333,
+        "reasoning": 7.5
       }
     },
     "google/gemini-4-argon": {
@@ -5505,8 +5373,8 @@
         ]
       },
       "limit": {
-        "context": 1000000,
-        "output": 943718
+        "context": 1048576,
+        "output": 65536
       },
       "reasoning": {
         "efforts": [
@@ -6041,7 +5909,8 @@
       },
       "price": {
         "input": 0.08,
-        "output": 0.16
+        "output": 0.45,
+        "cache_read": 0.04
       }
     },
     "google/gemma-3-4b-it": {
@@ -6073,8 +5942,9 @@
         "name": "Gemma 3 4B IT"
       },
       "price": {
-        "input": 0.05,
-        "output": 0.1
+        "input": 0.04,
+        "output": 0.05,
+        "cache_read": 0.02
       }
     },
     "google/gemma-4-26b-a4b-it": {
@@ -6161,7 +6031,7 @@
       "price": {
         "input": 0.14,
         "output": 0.4,
-        "cache_read": 0.044
+        "cache_read": 0.042
       },
       "aliases": [
         "google/gemma-4-31b-it:tee"
@@ -7016,8 +6886,9 @@
         "name": "Llama-3.1-8B-Instruct"
       },
       "price": {
-        "input": 0.02,
-        "output": 0.04
+        "input": 0.05,
+        "output": 0.08,
+        "cache_read": 0.025
       }
     },
     "meta/llama-3.2-3b-instruct": {
@@ -7321,7 +7192,10 @@
         "input": 0.3,
         "output": 1.2,
         "cache_read": 0.04
-      }
+      },
+      "aliases": [
+        "meta/muse-glimmer-1.5:tee"
+      ]
     },
     "meta/muse-glimmer-30b": {
       "name": "Muse Glimmer 30B",
@@ -7590,38 +7464,6 @@
         "cache_read": 0.2
       }
     },
-    "microsoft/phi-4": {
-      "name": "Phi 4",
-      "family": "phi",
-      "released": "2024-12-12",
-      "updated": "2024-12-12",
-      "knowledge": "2024-06",
-      "open_weights": true,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 16384,
-        "output": 16384
-      },
-      "provider_options": {
-        "id": "microsoft/phi-4",
-        "name": "Microsoft: Phi 4"
-      },
-      "price": {
-        "input": 0.07,
-        "output": 0.14
-      }
-    },
     "minimax/minimax-m2.1": {
       "name": "MiniMax M2.1",
       "family": "minimax-m",
@@ -7755,7 +7597,7 @@
         ]
       },
       "limit": {
-        "context": 1048576,
+        "context": 1000000,
         "output": 524288
       },
       "reasoning": {
@@ -8278,7 +8120,7 @@
       },
       "limit": {
         "context": 131072,
-        "output": 128000
+        "output": 104857
       },
       "provider_options": {
         "id": "mistralai/mistral-nemo",
@@ -8287,7 +8129,10 @@
       "price": {
         "input": 0.029,
         "output": 0.03
-      }
+      },
+      "aliases": [
+        "mistralai/mistral-nemo:tee"
+      ]
     },
     "mistral/mistral-small": {
       "name": "Mistral Small",
@@ -8737,10 +8582,7 @@
             "cache_read": 0.6
           }
         }
-      },
-      "aliases": [
-        "moonshotai/kimi-k3:tee"
-      ]
+      }
     },
     "moonshotai/kimi-k3.1-pro": {
       "name": "Kimi K3.1 Pro",
@@ -8866,13 +8708,12 @@
       },
       "provider_options": {
         "id": "moonshotai/kimi-k3.2-flash",
-        "name": "MoonshotAI: Kimi K3.2 Flash (new)"
+        "name": "MoonshotAI: Kimi K3.2 Flash"
       },
       "price": {
         "input": 0.3,
         "output": 1.2,
-        "cache_read": 0.006,
-        "cache_write": 0.3
+        "cache_read": 0.006
       }
     },
     "moonshotai/kimi-latest": {
@@ -8919,49 +8760,6 @@
         "cache_write": 3.75
       }
     },
-    "moonshotai/kimi-latest-tee": {
-      "name": "Kimi Latest TEE",
-      "family": "kimi",
-      "released": "2026-04-27",
-      "updated": "2026-04-27",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 65535
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "high",
-          "max"
-        ]
-      },
-      "provider_options": {
-        "id": "~moonshotai/kimi-latest:tee",
-        "name": "MoonshotAI: Kimi Latest (TEE)"
-      },
-      "price": {
-        "input": 2.3,
-        "output": 12,
-        "cache_read": 0.17411
-      }
-    },
     "moonshotai/kimi-pro-latest-tee": {
       "name": "Kimi Pro Latest TEE",
       "family": "kimi-pro",
@@ -8972,7 +8770,7 @@
         "tools": true,
         "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
           "text",
           "image",
@@ -9000,9 +8798,9 @@
         "name": "MoonshotAI: Kimi Pro Latest (TEE)"
       },
       "price": {
-        "input": 4,
-        "output": 20,
-        "cache_read": 0.4
+        "input": 2.7,
+        "output": 13.5,
+        "cache_read": 0.27
       }
     },
     "morph/morph-v3-fast": {
@@ -12105,7 +11903,10 @@
         "input": 0.1,
         "output": 0.5,
         "cache_read": 0.1
-      }
+      },
+      "aliases": [
+        "openai/gpt-oss-120b:tee"
+      ]
     },
     "openai/gpt-oss-20b": {
       "name": "GPT OSS 20B",
@@ -12218,8 +12019,7 @@
       },
       "price": {
         "input": 0.07,
-        "output": 0.2,
-        "cache_read": 0.09
+        "output": 0.2
       }
     },
     "openai/o3-mini": {
@@ -12459,7 +12259,7 @@
       "capabilities": {
         "tools": false,
         "attachments": true,
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text",
@@ -12492,7 +12292,7 @@
       "capabilities": {
         "tools": false,
         "attachments": false,
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text"
@@ -12598,7 +12398,7 @@
       "capabilities": {
         "tools": false,
         "attachments": true,
-        "structured_output": false,
+        "structured_output": true,
         "temperature": true,
         "input": [
           "text",
@@ -12657,7 +12457,7 @@
       },
       "provider_options": {
         "id": "prime-intellect/intellect-4",
-        "name": "Prime Intellect: INTELLECT-4 (new)"
+        "name": "Prime Intellect: INTELLECT-4"
       },
       "price": {
         "input": 0.1,
@@ -13273,6 +13073,38 @@
         "cache_read": 0.02
       }
     },
+    "river/river-1-base": {
+      "name": "River 1 Base",
+      "family": "river-base",
+      "released": "2026-12-31",
+      "updated": "2026-12-31",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": false,
+        "structured_output": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "provider_options": {
+        "id": "river/river-1-base",
+        "name": "River-1 Base"
+      },
+      "price": {
+        "input": 0.5,
+        "output": 2.5,
+        "cache_read": 0.05
+      }
+    },
     "sakana/fugu-max": {
       "name": "Fugu Max",
       "family": "fugu-max",
@@ -13619,7 +13451,7 @@
         "name": "ScaleDown: Toolcall"
       },
       "price": {
-        "input": 0,
+        "input": 0.05,
         "output": 0
       },
       "variants": {
@@ -13893,7 +13725,7 @@
       },
       "provider_options": {
         "id": "subquadratic/subq-savant-1.5",
-        "name": "Subquadratic: SubQ Savant 1.5 (new)"
+        "name": "Subquadratic: SubQ Savant 1.5"
       },
       "price": {
         "input": 0.05,
@@ -14177,8 +14009,8 @@
         ]
       },
       "limit": {
-        "context": 1024000,
-        "output": 64000
+        "context": 1048576,
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -14189,13 +14021,16 @@
       },
       "provider_options": {
         "id": "tencent/hy4.1-flash",
-        "name": "Tencent: Hy4.1 flash (new)"
+        "name": "Tencent: Hy4.1 flash"
       },
       "price": {
-        "input": 0.07,
-        "output": 0.281,
-        "cache_read": 0.003
-      }
+        "input": 0.056,
+        "output": 0.2248,
+        "cache_read": 0.0024
+      },
+      "aliases": [
+        "tencent/hy4.1-flash:tee"
+      ]
     },
     "thedrummer/cydonia-24b-v4.1": {
       "name": "Cydonia 24B V4.1",
@@ -14592,6 +14427,51 @@
             "reasoning": 0
           }
         }
+      }
+    },
+    "upstage/solar-mini4": {
+      "name": "Solar Mini 4",
+      "family": "solar-mini",
+      "released": "2026-09-22",
+      "updated": "2026-09-22",
+      "knowledge": "2026-02",
+      "open_weights": false,
+      "capabilities": {
+        "tools": false,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 524288,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "upstage/solar-mini4",
+        "name": "Solar Mini 4"
+      },
+      "price": {
+        "input": 0.05,
+        "output": 0.2,
+        "cache_read": 0.005
       }
     },
     "upstage/solar-pro-4-contributor": {
@@ -15673,7 +15553,7 @@
         ]
       },
       "limit": {
-        "context": 202752,
+        "context": 202800,
         "output": 131072
       },
       "reasoning": {
@@ -15753,7 +15633,7 @@
         ]
       },
       "limit": {
-        "context": 202752,
+        "context": 204800,
         "output": 131072
       },
       "reasoning": {
@@ -15795,8 +15675,8 @@
         ]
       },
       "limit": {
-        "context": 1024000,
-        "output": 943718
+        "context": 1000000,
+        "output": 128000
       },
       "reasoning": {
         "mandatory": false,
@@ -15813,7 +15693,7 @@
       "price": {
         "input": 1.4,
         "output": 4.4,
-        "cache_read": 0.26
+        "cache_read": 0.14
       },
       "variants": {
         "fast": {
@@ -16055,7 +15935,10 @@
         "input": 1.4,
         "output": 4.4,
         "cache_read": 0.26
-      }
+      },
+      "aliases": [
+        "z-ai/glm-5.4:tee"
+      ]
     },
     "zhipuai/glm-5v-turbo": {
       "name": "GLM 5V Turbo",
@@ -16188,19 +16071,21 @@
       "open_weights": false,
       "capabilities": {
         "tools": true,
-        "attachments": false,
+        "attachments": true,
         "structured_output": true,
-        "temperature": false,
+        "temperature": true,
         "input": [
-          "text"
+          "text",
+          "image",
+          "video"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 1048576,
-        "output": 943718
+        "context": 262144,
+        "output": 131072
       },
       "reasoning": {
         "efforts": [
@@ -16214,9 +16099,9 @@
         "name": "Z.ai: GLM Latest (TEE)"
       },
       "price": {
-        "input": 1.8,
-        "output": 5.75,
-        "cache_read": 0.45
+        "input": 1.4,
+        "output": 4.4,
+        "cache_read": 0.25998
       }
     }
   }

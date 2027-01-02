@@ -88,7 +88,6 @@
     },
     "providers": [
       "aimlapi",
-      "concentrate",
       "cortecs",
       "edenai",
       "llmgateway",
@@ -96,7 +95,7 @@
       "lowrouter",
       "mistral",
       "nano-gpt",
-      "openrouter"
+      "sparrowcodes"
     ]
   },
   "mistral/codestral-embed-2505": {
@@ -162,8 +161,7 @@
     ],
     "providers": [
       "edenai",
-      "mistral",
-      "vercel"
+      "mistral"
     ]
   },
   "mistral/devstral-2512": {
@@ -296,9 +294,7 @@
         "url": "https://huggingface.co/mistralai/Devstral-2-123B-Instruct-2512"
       }
     ],
-    "providers": [
-      "edenai"
-    ]
+    "providers": []
   },
   "mistral/devstral-small-2": {
     "id": "mistral/devstral-small-2",
@@ -587,6 +583,7 @@
       "llmgateway-providers",
       "nano-gpt",
       "openrouter",
+      "sparrowcodes",
       "trustedrouter"
     ]
   },
@@ -1257,7 +1254,6 @@
       }
     ],
     "providers": [
-      "edenai",
       "snowflake-cortex"
     ]
   },
@@ -1400,6 +1396,7 @@
       "opencode",
       "openrouter",
       "requesty",
+      "sparrowcodes",
       "standardcompute",
       "tokenharbor",
       "trustedrouter",
@@ -1588,6 +1585,7 @@
       "llmgateway-providers",
       "nano-gpt",
       "openrouter",
+      "sparrowcodes",
       "vercel"
     ]
   },
@@ -1693,8 +1691,8 @@
     ],
     "providers": [
       "aimlapi",
+      "chutes",
       "deepinfra",
-      "edenai",
       "helicone",
       "io-net",
       "kilo",
@@ -1705,6 +1703,35 @@
       "nano-gpt",
       "openrouter",
       "vercel"
+    ]
+  },
+  "mistral/mistral-nemo-instruct-2407": {
+    "id": "mistral/mistral-nemo-instruct-2407",
+    "lab": "mistral",
+    "name": "Mistral Nemo Instruct 2407",
+    "family": "mistral-nemo",
+    "released": "2026-12-26",
+    "updated": "2026-12-26",
+    "open_weights": true,
+    "reasoning": false,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 131072,
+      "input": 131072,
+      "output": 131072
+    },
+    "providers": [
+      "nano-gpt"
     ]
   },
   "mistral/mistral-saba": {
@@ -1901,6 +1928,7 @@
       "prime",
       "regolo-ai",
       "requesty",
+      "sparrowcodes",
       "trustedrouter"
     ]
   },

@@ -1462,11 +1462,12 @@
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": false,
+        "attachments": true,
         "structured_output": true,
         "temperature": true,
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "text"
@@ -1519,11 +1520,12 @@
       "open_weights": true,
       "capabilities": {
         "tools": true,
-        "attachments": false,
+        "attachments": true,
         "structured_output": true,
         "temperature": true,
         "input": [
-          "text"
+          "text",
+          "image"
         ],
         "output": [
           "text"
@@ -4052,17 +4054,17 @@
         "name": "GPT-5.6 Sol"
       },
       "price": {
-        "input": 4,
-        "output": 20,
-        "cache_read": 0.4,
-        "cache_write": 5,
+        "input": 5,
+        "output": 30,
+        "cache_read": 0.5,
+        "cache_write": 6.25,
         "tiers": [
           {
             "above": 272000,
-            "input": 8,
-            "output": 30,
-            "cache_read": 0.8,
-            "cache_write": 10
+            "input": 10,
+            "output": 45,
+            "cache_read": 1,
+            "cache_write": 12.5
           }
         ]
       },
@@ -4076,17 +4078,17 @@
             }
           },
           "price": {
-            "input": 8,
-            "output": 40,
-            "cache_read": 0.8,
-            "cache_write": 10,
+            "input": 10,
+            "output": 60,
+            "cache_read": 1,
+            "cache_write": 12.5,
             "tiers": [
               {
                 "above": 272000,
-                "input": 16,
-                "output": 60,
-                "cache_read": 1.6,
-                "cache_write": 20,
+                "input": 20,
+                "output": 90,
+                "cache_read": 2,
+                "cache_write": 25,
                 "estimated": true
               }
             ]
@@ -4205,9 +4207,7 @@
         "output": 128000
       },
       "reasoning": {
-        "mandatory": false,
         "efforts": [
-          "none",
           "low",
           "medium",
           "high",
@@ -5047,8 +5047,7 @@
       },
       "price": {
         "input": 0.2,
-        "output": 0.5,
-        "cache_read": 0.05
+        "output": 0.5
       }
     },
     "xai/grok-4.1-fast-reasoning": {
@@ -5094,8 +5093,7 @@
       },
       "price": {
         "input": 0.2,
-        "output": 0.5,
-        "cache_read": 0.05
+        "output": 0.5
       }
     },
     "xai/grok-4.3": {
