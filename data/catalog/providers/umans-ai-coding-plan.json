@@ -15,59 +15,12 @@
   },
   "doc": "https://app.umans.ai/offers/code/docs",
   "models": {
-    "alibaba/qwen3.6-35b-a3b": {
-      "name": "Qwen3.6 35B A3B",
-      "family": "qwen",
-      "released": "2026-04-17",
-      "updated": "2026-04-17",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": false,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 262144
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "umans-qwen3.6-35b-a3b",
-        "name": "Qwen3.6 35B A3B"
-      },
-      "price": {
-        "input": 0,
-        "output": 0,
-        "cache_read": 0,
-        "cache_write": 0
-      },
-      "status": "deprecated"
-    },
     "amazon/ergo-1.0": {
       "name": "Ergo 1.0",
       "family": "ergo",
       "released": "2026-12-01",
       "updated": "2026-12-01",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -100,58 +53,11 @@
         "cache_write": 0
       }
     },
-    "deepseek/deepseek-v4-flash-0731": {
-      "name": "DeepSeek V4 Flash 0731",
+    "deepseek/deepseek-v4.1-flash-1214": {
+      "name": "DeepSeek V4.1 Flash 1214",
       "family": "deepseek-flash",
-      "released": "2026-07-31",
-      "updated": "2026-07-31",
-      "knowledge": "2025-05",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1048576,
-        "output": 393215
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "low",
-          "high",
-          "max"
-        ]
-      },
-      "interleaved": {
-        "field": "reasoning_content"
-      },
-      "provider_options": {
-        "id": "umans-deepseek-v4-flash-0731",
-        "name": "DeepSeek V4 Flash"
-      },
-      "price": {
-        "input": 0,
-        "output": 0,
-        "cache_read": 0,
-        "cache_write": 0
-      },
-      "status": "deprecated"
-    },
-    "deepseek/deepseek-v4.1-flash-1017": {
-      "name": "DeepSeek V4.1 Flash 1017",
-      "family": "deepseek-flash",
-      "released": "2026-10-17",
-      "updated": "2026-10-17",
+      "released": "2026-12-14",
+      "updated": "2026-12-14",
       "knowledge": "2025-05",
       "open_weights": true,
       "capabilities": {
@@ -184,8 +90,8 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "umans-deepseek-v4.1-flash-1017",
-        "name": "DeepSeek V4.1 Flash 1017"
+        "id": "umans-coder",
+        "name": "Umans Coder"
       },
       "price": {
         "input": 0,
@@ -194,8 +100,8 @@
         "cache_write": 0
       },
       "aliases": [
-        "umans-coder",
         "umans-deepseek-v4.1-flash",
+        "umans-deepseek-v4.1-flash-1017",
         "umans-flash"
       ]
     },
@@ -289,13 +195,14 @@
         "output": 0,
         "cache_read": 0,
         "cache_write": 0
-      }
+      },
+      "status": "deprecated"
     },
-    "zhipuai/glm-5.3-flash": {
-      "name": "GLM 5.3 Flash",
-      "family": "glm-flash",
-      "released": "2026-08-26",
-      "updated": "2026-08-26",
+    "zhipuai/glm-5.4": {
+      "name": "GLM 5.4",
+      "family": "glm",
+      "released": "2026-11-23",
+      "updated": "2026-11-23",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -304,8 +211,7 @@
         "temperature": true,
         "input": [
           "text",
-          "image",
-          "video"
+          "image"
         ],
         "output": [
           "text"
@@ -326,16 +232,15 @@
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "umans-glm-5.3-flash",
-        "name": "GLM 5.3 Flash"
+        "id": "umans-glm-5.4",
+        "name": "GLM 5.4"
       },
       "price": {
         "input": 0,
         "output": 0,
         "cache_read": 0,
         "cache_write": 0
-      },
-      "status": "deprecated"
+      }
     }
   }
 }

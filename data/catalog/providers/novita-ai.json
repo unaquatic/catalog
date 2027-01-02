@@ -1406,6 +1406,46 @@
         "cache_read": 0.06
       }
     },
+    "inclusionai/ling-3.3-flash": {
+      "name": "Ling 3.3 Flash",
+      "family": "ling-flash",
+      "released": "2026-12-26",
+      "updated": "2026-12-26",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1000000,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "inclusionai/ling-3.3-flash",
+        "name": "Ling 3.3 Flash"
+      },
+      "price": {
+        "input": 0.35,
+        "output": 1.4,
+        "cache_read": 0.035
+      }
+    },
     "meta/llama-3.1-8b-instruct": {
       "name": "Llama 3.1 8B Instruct",
       "family": "llama",
@@ -2557,9 +2597,9 @@
         "name": "Hy4"
       },
       "price": {
-        "input": 0.417,
-        "output": 1.2505,
-        "cache_read": 0.021
+        "input": 0.834,
+        "output": 2.501,
+        "cache_read": 0.042
       }
     },
     "tencent/hy4-flash": {

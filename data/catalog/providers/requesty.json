@@ -509,7 +509,7 @@
       "family": "ergo",
       "released": "2026-12-01",
       "updated": "2026-12-01",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -2316,7 +2316,7 @@
       },
       "price": {
         "input": 1.5,
-        "output": 7,
+        "output": 7.5,
         "cache_read": 0.15
       }
     },
@@ -2362,9 +2362,9 @@
         "name": "Gemini 3.7 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       },
       "aliases": [
         "gemini-3.7-flash@eu"
@@ -2412,9 +2412,9 @@
         "name": "Gemini 3.8 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       },
       "aliases": [
         "gemini-3.8-flash@eu"
@@ -3413,6 +3413,51 @@
       "aliases": [
         "kimi-k3.1-pro-highspeed@us"
       ]
+    },
+    "moonshotai/kimi-k3.2-flash": {
+      "name": "Kimi K3.2 Flash",
+      "family": "kimi-flash",
+      "released": "2026-12-22",
+      "updated": "2026-12-22",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "kimi-k3.2-flash",
+        "name": "Kimi K3.2 Flash"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006,
+        "cache_write": 0.3
+      }
     },
     "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning": {
       "name": "Nemotron 3 Nano Omni 30B A3B Reasoning",

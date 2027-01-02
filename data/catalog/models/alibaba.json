@@ -1046,7 +1046,6 @@
       }
     ],
     "providers": [
-      "edenai",
       "phala",
       "siliconflow",
       "siliconflow-cn",
@@ -1224,8 +1223,6 @@
       "deepinfra",
       "huggingface",
       "kilo",
-      "llmgateway",
-      "llmgateway-providers",
       "nano-gpt",
       "openrouter",
       "siliconflow",
@@ -1358,7 +1355,6 @@
       }
     ],
     "providers": [
-      "edenai",
       "helicone",
       "jiekou",
       "qiniu-ai",
@@ -1404,8 +1400,6 @@
       "huggingface",
       "jiekou",
       "kilo",
-      "llmgateway",
-      "llmgateway-providers",
       "nano-gpt",
       "openrouter",
       "qiniu-ai",
@@ -1447,10 +1441,10 @@
     ],
     "providers": [
       "ambient",
+      "chutes",
       "concentrate",
       "cortecs",
       "edenai",
-      "huggingface",
       "kilo",
       "lmstudio",
       "nano-gpt",
@@ -1653,6 +1647,7 @@
       "openrouter",
       "pendra",
       "siliconflow",
+      "sparrowcodes",
       "trustedrouter",
       "vercel"
     ]
@@ -1781,6 +1776,7 @@
       }
     ],
     "providers": [
+      "chutes",
       "concentrate",
       "cortecs",
       "edenai",
@@ -1790,6 +1786,7 @@
       "kilo",
       "nano-gpt",
       "openrouter",
+      "sparrowcodes",
       "stepping-stone",
       "trustedrouter",
       "vercel"
@@ -1955,7 +1952,6 @@
     "providers": [
       "302ai",
       "concentrate",
-      "edenai",
       "orcarouter",
       "qiniu-ai"
     ]
@@ -2315,6 +2311,7 @@
       "nano-gpt",
       "openrouter",
       "orcarouter",
+      "sparrowcodes",
       "stackit",
       "trustedrouter"
     ]
@@ -2391,6 +2388,7 @@
     ],
     "providers": [
       "alibaba",
+      "chutes",
       "concentrate",
       "deepinfra",
       "edenai",
@@ -2398,6 +2396,7 @@
       "kilo",
       "llmgateway",
       "llmgateway-providers",
+      "nano-gpt",
       "nearai",
       "novita-ai",
       "openrouter",
@@ -2750,7 +2749,6 @@
       "llmgateway",
       "llmgateway-providers",
       "mixlayer",
-      "modelscope",
       "nano-gpt",
       "neon",
       "novita-ai",
@@ -2809,7 +2807,6 @@
       "llmgateway",
       "llmgateway-providers",
       "mixlayer",
-      "modelscope",
       "nano-gpt",
       "novita-ai",
       "openrouter",
@@ -2909,7 +2906,6 @@
       "llmgateway",
       "llmgateway-providers",
       "mixlayer",
-      "modelscope",
       "nano-gpt",
       "novita-ai",
       "openrouter",
@@ -3008,7 +3004,6 @@
       "llmgateway-providers",
       "llmtr",
       "mixlayer",
-      "modelscope",
       "nano-gpt",
       "novita-ai",
       "openrouter",
@@ -3019,6 +3014,7 @@
       "scaleway",
       "siliconflow",
       "sokkan",
+      "sparrowcodes",
       "thinkingmachines",
       "tokengo",
       "trustedrouter",
@@ -3529,7 +3525,6 @@
       "nan",
       "nano-gpt",
       "nearai",
-      "neuralwatt",
       "novita-ai",
       "openrouter",
       "opper",
@@ -3544,10 +3539,37 @@
       "thinkingmachines",
       "trustedrouter",
       "trustedtokens",
-      "umans-ai-coding-plan",
       "vercel",
       "wandb",
       "zerogpu"
+    ]
+  },
+  "alibaba/qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive": {
+    "id": "alibaba/qwen3.6-35b-a3b-uncensored-hauhaucs-aggressive",
+    "lab": "alibaba",
+    "name": "Qwen3.6 35B A3B Uncensored Hauhaucs Aggressive",
+    "released": "2026-12-30",
+    "updated": "2026-12-30",
+    "open_weights": true,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": false,
+      "structured_output": true,
+      "input": [
+        "text"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 32768,
+      "input": 32768,
+      "output": 32768
+    },
+    "providers": [
+      "nano-gpt"
     ]
   },
   "alibaba/qwen3.6-flash": {
@@ -3774,6 +3796,7 @@
       "orcarouter",
       "requesty",
       "sandbase",
+      "sparrowcodes",
       "standardcompute",
       "tokenharbor",
       "trustedrouter",
@@ -3894,6 +3917,7 @@
       "opper",
       "requesty",
       "siliconflow",
+      "sparrowcodes",
       "tensorx",
       "trustedrouter",
       "vercel"
@@ -3993,6 +4017,7 @@
       "scaleway",
       "siliconflow-cn",
       "sokkan",
+      "sparrowcodes",
       "standardcompute",
       "stepping-stone",
       "synthetic",
@@ -4429,6 +4454,7 @@
       "requesty",
       "runcrate",
       "scnet-token-plan",
+      "sparrowcodes",
       "standardcompute",
       "steadyrouter",
       "tokenharbor",
@@ -4596,6 +4622,7 @@
       "ofox",
       "openrouter",
       "orcarouter",
+      "sparrowcodes",
       "standardcompute",
       "vercel"
     ]
@@ -4664,6 +4691,7 @@
       "kilo",
       "nano-gpt",
       "openrouter",
+      "sparrowcodes",
       "vercel"
     ]
   },
@@ -4709,6 +4737,7 @@
       "nano-gpt",
       "opencode",
       "openrouter",
+      "sparrowcodes",
       "vercel"
     ]
   },
@@ -4813,11 +4842,13 @@
       "amd-tokenlab",
       "chutes",
       "concentrate",
+      "coralbricks",
       "cortecs",
       "deepinfra",
       "edenai",
       "empiriolabs",
       "engy",
+      "entrim",
       "fastrouter",
       "fortytwo",
       "hetzner",
@@ -4833,6 +4864,7 @@
       "munito",
       "munito-eu",
       "nano-gpt",
+      "neuralwatt",
       "novita-ai",
       "nvidia",
       "oathbreaker",
@@ -4840,12 +4872,15 @@
       "phala",
       "powerspring",
       "prime",
+      "sparrowcodes",
       "tensorx",
       "thinkingmachines",
+      "tokenharbor",
       "trustedrouter",
       "trustedtokens",
       "unrestricted",
       "vercel",
+      "vultr",
       "wafer.ai",
       "wandb"
     ]
@@ -4854,14 +4889,15 @@
     "id": "alibaba/qwen4-35b-a3b-abliterated",
     "lab": "alibaba",
     "name": "Qwen4 35B A3B Abliterated",
-    "released": "2026-12-10",
-    "updated": "2026-12-10",
+    "family": "qwen",
+    "released": "2026-12-05",
+    "updated": "2026-12-05",
     "open_weights": true,
     "reasoning": true,
     "capabilities": {
       "tools": true,
       "attachments": false,
-      "structured_output": true,
+      "structured_output": false,
       "input": [
         "text"
       ],
@@ -4870,9 +4906,39 @@
       ]
     },
     "limit": {
-      "context": 262144,
-      "input": 262144,
-      "output": 128000
+      "context": 524288,
+      "input": 524288,
+      "output": 32768
+    },
+    "providers": [
+      "nano-gpt"
+    ]
+  },
+  "alibaba/qwen4-35b-a3b-fp8-abliterated": {
+    "id": "alibaba/qwen4-35b-a3b-fp8-abliterated",
+    "lab": "alibaba",
+    "name": "Qwen4 35B A3B FP8 Abliterated",
+    "family": "qwen",
+    "released": "2026-12-31",
+    "updated": "2026-12-31",
+    "open_weights": true,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "input": 1048576,
+      "output": 32768
     },
     "providers": [
       "nano-gpt"
@@ -4966,6 +5032,7 @@
     "providers": [
       "302ai",
       "abacus",
+      "aigrow",
       "aixy",
       "alibaba",
       "alibaba-cn",
@@ -4992,6 +5059,7 @@
       "orcarouter",
       "proxystacks",
       "requesty",
+      "sparrowcodes",
       "steadyrouter",
       "tokenharbor",
       "trustedrouter",

@@ -185,52 +185,6 @@
         "cache_read": 0
       }
     },
-    "deepseek/deepseek-v4-flash-vision-exp": {
-      "name": "DeepSeek V4 Flash Vision Exp",
-      "family": "deepseek-flash",
-      "released": "2026-08-21",
-      "updated": "2026-09-01",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 384000
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "minimal",
-          "low",
-          "medium",
-          "high",
-          "xhigh",
-          "max"
-        ]
-      },
-      "provider_options": {
-        "id": "DeepSeek-V4-Flash-Vision-Exp",
-        "name": "DeepSeek V4 Flash Vision Exp"
-      },
-      "price": {
-        "input": 0,
-        "output": 0,
-        "cache_read": 0
-      },
-      "status": "deprecated"
-    },
     "deepseek/deepseek-v4.1-flash-1017": {
       "name": "DeepSeek V4.1 Flash 1017",
       "family": "deepseek-flash",
@@ -412,11 +366,11 @@
         "cache_read": 0
       }
     },
-    "tencent/hy4-flash": {
-      "name": "Hy4 Flash",
+    "tencent/hy4.1-flash": {
+      "name": "Hy4.1 Flash",
       "family": "hy-flash",
-      "released": "2026-11-16",
-      "updated": "2026-11-16",
+      "released": "2026-12-24",
+      "updated": "2026-12-24",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -444,8 +398,8 @@
         ]
       },
       "provider_options": {
-        "id": "Hy4-flash",
-        "name": "Hy4 flash"
+        "id": "Hy4.1-flash",
+        "name": "Hy4.1 flash"
       },
       "price": {
         "input": 0,

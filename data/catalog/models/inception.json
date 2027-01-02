@@ -24,8 +24,7 @@
       "output": 50000
     },
     "providers": [
-      "inception",
-      "nano-gpt"
+      "inception"
     ]
   },
   "inception/mercury-2.5": {
@@ -56,35 +55,6 @@
       "inception"
     ]
   },
-  "inception/mercury-2.5-preview": {
-    "id": "inception/mercury-2.5-preview",
-    "lab": "inception",
-    "name": "Mercury 2.5 Preview",
-    "family": "mercury",
-    "released": "2026-09-01",
-    "updated": "2026-09-01",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": false,
-      "structured_output": true,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 260000,
-      "input": 260000,
-      "output": 50000
-    },
-    "providers": [
-      "nano-gpt"
-    ]
-  },
   "inception/mercury-3": {
     "id": "inception/mercury-3",
     "lab": "inception",
@@ -110,40 +80,7 @@
       "output": 131072
     },
     "providers": [
-      "concentrate",
-      "inception",
-      "nano-gpt",
-      "trustedrouter",
-      "vercel"
-    ]
-  },
-  "inception/mercury-coder-small": {
-    "id": "inception/mercury-coder-small",
-    "lab": "inception",
-    "name": "Mercury Coder Small",
-    "family": "mercury-coder",
-    "released": "2024-01-01",
-    "updated": "2024-01-01",
-    "open_weights": false,
-    "reasoning": false,
-    "capabilities": {
-      "tools": false,
-      "attachments": false,
-      "structured_output": false,
-      "input": [
-        "text"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 32768,
-      "input": 32768,
-      "output": 16384
-    },
-    "providers": [
-      "nano-gpt"
+      "inception"
     ]
   },
   "inception/mercury-edit-2": {

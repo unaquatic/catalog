@@ -214,6 +214,33 @@
         "id": "step-5",
         "name": "Step 5"
       }
+    },
+    "stepfun/stepaudio-3-chat": {
+      "name": "StepAudio 3 Chat",
+      "family": "step-audio",
+      "released": "2026-12-18",
+      "updated": "2026-12-18",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "audio"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 0,
+        "output": 0
+      },
+      "provider_options": {
+        "id": "stepaudio-3-chat",
+        "name": "StepAudio 3 Chat"
+      }
     }
   }
 }

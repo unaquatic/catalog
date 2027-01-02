@@ -15,76 +15,6 @@
   },
   "doc": "https://portal.neuralwatt.com/docs",
   "models": {
-    "alibaba/qwen3.6-35b-a3b": {
-      "name": "Qwen3.6 35B A3B",
-      "family": "qwen",
-      "released": "2026-04-17",
-      "updated": "2026-04-17",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262128,
-        "output": 131056
-      },
-      "reasoning": {
-        "mandatory": false,
-        "efforts": [
-          "none",
-          "high"
-        ],
-        "budget": {}
-      },
-      "interleaved": {},
-      "provider_options": {
-        "id": "qwen3.6-35b",
-        "name": "Qwen3.6 35B"
-      },
-      "price": {
-        "input": 0.29,
-        "output": 1.15,
-        "cache_read": 0.029
-      },
-      "variants": {
-        "fast": {
-          "name": "Qwen3.6 35B A3B Fast",
-          "tier": "fast",
-          "provider_options": {
-            "id": "qwen3.6-35b-fast",
-            "name": "Qwen3.6 35B Fast"
-          },
-          "price": {
-            "input": 0.29,
-            "output": 1.15,
-            "cache_read": 0.029
-          }
-        },
-        "flex": {
-          "name": "Qwen3.6 35B A3B Flex",
-          "tier": "flex",
-          "provider_options": {
-            "id": "qwen3.6-35b-flex",
-            "name": "Qwen3.6 35B Flex"
-          },
-          "price": {
-            "input": 0.1885,
-            "output": 0.7475,
-            "cache_read": 0.01885
-          }
-        }
-      }
-    },
     "alibaba/qwen3.8-27b": {
       "name": "Qwen3.8 27B",
       "family": "qwen",
@@ -120,8 +50,8 @@
       },
       "interleaved": {},
       "provider_options": {
-        "id": "nw-small",
-        "name": "Neuralwatt Small"
+        "id": "qwen-3.8-27b",
+        "name": "Qwen3.8 27B"
       },
       "price": {
         "input": 0.45,
@@ -133,8 +63,8 @@
           "name": "Qwen3.8 27B Flex",
           "tier": "flex",
           "provider_options": {
-            "id": "nw-small-flex",
-            "name": "Neuralwatt Small (flex)"
+            "id": "qwen-3.8-27b-flex",
+            "name": "Qwen3.8 27B Flex"
           },
           "price": {
             "input": 0.2925,
@@ -142,10 +72,85 @@
             "cache_read": 0.1625
           }
         }
+      }
+    },
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048560,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ],
+        "budget": {}
+      },
+      "interleaved": {},
+      "provider_options": {
+        "id": "qwen4-35b",
+        "name": "Qwen4 35B"
+      },
+      "price": {
+        "input": 0.06,
+        "output": 0.36,
+        "cache_read": 0.003
+      },
+      "variants": {
+        "fast": {
+          "name": "Qwen4 35B A3B Fast",
+          "tier": "fast",
+          "provider_options": {
+            "id": "qwen4-35b-fast",
+            "name": "Qwen4 35B Fast"
+          },
+          "price": {
+            "input": 0.06,
+            "output": 0.36,
+            "cache_read": 0.003
+          }
+        },
+        "flex": {
+          "name": "Qwen4 35B A3B Flex",
+          "tier": "flex",
+          "provider_options": {
+            "id": "qwen4-35b-flex",
+            "name": "Qwen4 35B (flex)"
+          },
+          "price": {
+            "input": 0.039,
+            "output": 0.234,
+            "cache_read": 0.00195
+          }
+        }
       },
       "aliases": [
-        "qwen-3.8-27b",
-        "qwen-3.8-27b-flex"
+        "nw-small",
+        "nw-small-flex",
+        "qwen3.6-35b",
+        "qwen3.6-35b-fast",
+        "qwen3.6-35b-flex"
       ]
     },
     "deepseek/deepseek-v4.1-flash-1214": {
@@ -176,6 +181,7 @@
         "mandatory": false,
         "efforts": [
           "none",
+          "minimal",
           "low",
           "high",
           "xhigh",
@@ -254,6 +260,21 @@
         "input": 0.144,
         "output": 0.42,
         "cache_read": 0.0144
+      },
+      "variants": {
+        "flex": {
+          "name": "Gemma 4 31B IT Flex",
+          "tier": "flex",
+          "provider_options": {
+            "id": "gemma-4-31b-flex",
+            "name": "Gemma 4 31B (flex)"
+          },
+          "price": {
+            "input": 0.0936,
+            "output": 0.273,
+            "cache_read": 0.00936
+          }
+        }
       }
     },
     "moonshotai/kimi-k3.1-pro": {
@@ -290,7 +311,9 @@
         ],
         "budget": {}
       },
-      "interleaved": {},
+      "interleaved": {
+        "field": "reasoning_content"
+      },
       "provider_options": {
         "id": "kimi-k3.1-pro",
         "name": "Kimi K3.1 Pro"

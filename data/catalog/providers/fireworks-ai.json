@@ -505,7 +505,8 @@
         }
       },
       "aliases": [
-        "accounts/fireworks/routers/muse-spark-open-spot"
+        "accounts/fireworks/routers/muse-spark-open-spot",
+        "accounts/fireworks/routers/muse-spark-open-ultrafast"
       ]
     },
     "minimax/minimax-m3": {
@@ -827,8 +828,74 @@
       },
       "aliases": [
         "accounts/fireworks/models/kimi-k3p1-pro",
+        "accounts/fireworks/routers/kimi-k3p1-pro-flex",
         "accounts/fireworks/routers/kimi-k3p1-pro-spot",
         "accounts/fireworks/routers/kimi-k3p1-pro-ultrafast"
+      ]
+    },
+    "moonshotai/kimi-k3.2-flash": {
+      "name": "Kimi K3.2 Flash",
+      "family": "kimi-flash",
+      "released": "2026-12-22",
+      "updated": "2026-12-22",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048573,
+        "output": 1048573
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "accounts/fireworks/models/kimi-k3p2-flash",
+        "name": "Kimi K3.2 Flash"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006
+      },
+      "variants": {
+        "fast": {
+          "name": "Kimi K3.2 Flash Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 0.45,
+            "output": 1.8,
+            "cache_read": 0.009
+          }
+        }
+      },
+      "aliases": [
+        "accounts/fireworks/routers/kimi-k3p2-flash-flex",
+        "accounts/fireworks/routers/kimi-k3p2-flash-spot"
       ]
     },
     "nvidia/nemotron-3-ultra-550b-a55b": {
@@ -953,6 +1020,65 @@
         "accounts/fireworks/routers/nemotron-lightning-3p5-30b-a3b-spot"
       ]
     },
+    "nvidia/nemotron-3.5-super-vl-120b-a12b": {
+      "name": "Nemotron 3.5 Super VL 120B A12B",
+      "family": "nemotron-super",
+      "released": "2026-10-15",
+      "updated": "2026-10-15",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048573,
+        "output": 8192
+      },
+      "reasoning": {
+        "mandatory": false,
+        "budget": {
+          "min": 1024
+        }
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "accounts/fireworks/models/nemotron-3p5-super-vl",
+        "name": "Nemotron 3.5 Super VL 120B A12B"
+      },
+      "price": {
+        "input": 0.2,
+        "output": 0.5,
+        "cache_read": 0.04
+      },
+      "variants": {
+        "fast": {
+          "name": "Nemotron 3.5 Super VL 120B A12B Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 0.3,
+            "output": 0.75,
+            "cache_read": 0.06
+          }
+        }
+      }
+    },
     "paperinstruments/ultramarine-1-flash": {
       "name": "Ultramarine 1 Flash",
       "family": "ultramarine",
@@ -1013,6 +1139,70 @@
       "aliases": [
         "accounts/fireworks/models/ultramarine-1-flash-us"
       ]
+    },
+    "paperinstruments/ultramarine-1.5-flash": {
+      "name": "Ultramarine 1.5 Flash",
+      "family": "ultramarine",
+      "released": "2026-12-17",
+      "updated": "2026-12-17",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "accounts/fireworks/models/ultramarine-1p5-flash",
+        "name": "Ultramarine 1.5 Flash"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1,
+        "cache_read": 0.03
+      },
+      "variants": {
+        "fast": {
+          "name": "Ultramarine 1.5 Flash Fast",
+          "tier": "fast",
+          "provider_options": {
+            "body": {
+              "service_tier": "priority"
+            }
+          },
+          "price": {
+            "input": 0.375,
+            "output": 1.25,
+            "cache_read": 0.0375
+          }
+        }
+      }
     },
     "tencent/hy4-flash": {
       "name": "Hy4 Flash",
@@ -1454,7 +1644,10 @@
             "cache_read": 0.325
           }
         }
-      }
+      },
+      "aliases": [
+        "accounts/fireworks/routers/glm-5p4-spot"
+      ]
     }
   }
 }

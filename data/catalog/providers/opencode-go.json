@@ -1098,7 +1098,8 @@
             "output": 20,
             "cache_read": 0.4,
             "cache_write": 4
-          }
+          },
+          "status": "deprecated"
         }
       }
     },
@@ -2101,7 +2102,9 @@
         "context": 1048576,
         "output": 131072
       },
-      "reasoning": {},
+      "reasoning": {
+        "mandatory": false
+      },
       "interleaved": {
         "field": "reasoning_content"
       },
@@ -2248,7 +2251,8 @@
             "input": 2.8,
             "output": 8.8,
             "cache_read": 0.52
-          }
+          },
+          "status": "deprecated"
         }
       }
     },

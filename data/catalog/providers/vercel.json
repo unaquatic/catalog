@@ -1558,7 +1558,7 @@
       "family": "ergo",
       "released": "2026-12-01",
       "updated": "2026-12-01",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -2223,22 +2223,6 @@
         "output": 25,
         "cache_read": 0.5,
         "cache_write": 6.25
-      },
-      "variants": {
-        "fast": {
-          "name": "Claude Opus 4.8 Fast",
-          "tier": "fast",
-          "provider_options": {
-            "id": "anthropic/claude-opus-4.8-fast",
-            "name": "Claude Opus 4.8 (Fast)"
-          },
-          "price": {
-            "input": 10,
-            "output": 50,
-            "cache_read": 1,
-            "cache_write": 12.5
-          }
-        }
       }
     },
     "anthropic/claude-opus-5": {
@@ -4813,43 +4797,6 @@
         }
       }
     },
-    "fish-audio/s1": {
-      "name": "S1",
-      "type": "speech",
-      "released": "2025-10-20",
-      "updated": "2025-10-20",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": false,
-        "temperature": false,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "audio"
-        ]
-      },
-      "limit": {
-        "context": 0,
-        "output": 0
-      },
-      "provider_options": {
-        "id": "fish-audio/s1",
-        "name": "S1",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://ai-gateway.vercel.sh/v4/ai",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "AI_GATEWAY_API_KEY"
-          ]
-        }
-      },
-      "status": "deprecated"
-    },
     "fish-audio/s2-pro": {
       "name": "S2 Pro",
       "type": "speech",
@@ -4921,43 +4868,6 @@
           ]
         }
       }
-    },
-    "fish-audio/transcribe-1": {
-      "name": "Transcribe 1",
-      "type": "transcription",
-      "released": "2026-03-01",
-      "updated": "2026-03-01",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "temperature": false,
-        "input": [
-          "audio"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 0,
-        "output": 0
-      },
-      "provider_options": {
-        "id": "fish-audio/transcribe-1",
-        "name": "Transcribe-1",
-        "endpoint": {
-          "format": "openai-chat",
-          "api": "https://ai-gateway.vercel.sh/v4/ai",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "AI_GATEWAY_API_KEY"
-          ]
-        }
-      },
-      "status": "deprecated"
     },
     "google/gemini-2.5-flash": {
       "name": "Gemini 2.5 Flash",
@@ -5620,9 +5530,9 @@
         "name": "Gemini 3.6 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       }
     },
     "google/gemini-3.7-flash": {
@@ -5662,9 +5572,9 @@
         "name": "Gemini 3.7 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       },
       "status": "deprecated"
     },
@@ -5705,9 +5615,9 @@
         "name": "Gemini 3.8 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       }
     },
     "google/gemini-3.8-flash-lite-tts": {
@@ -6041,7 +5951,7 @@
         ]
       },
       "limit": {
-        "context": 1000000,
+        "context": 1048576,
         "output": 65536
       },
       "reasoning": {
@@ -6809,44 +6719,6 @@
         }
       }
     },
-    "inception/mercury-3": {
-      "name": "Mercury 3",
-      "family": "mercury",
-      "released": "2026-10-19",
-      "updated": "2026-10-19",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 131072
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "inception/mercury-3",
-        "name": "Mercury 3"
-      },
-      "price": {
-        "input": 0.1,
-        "output": 0.35,
-        "cache_read": 0.01
-      },
-      "status": "deprecated"
-    },
     "inclusionai/ling-3.0-flash": {
       "name": "Ling 3.0 Flash",
       "family": "ling-flash",
@@ -7494,9 +7366,10 @@
         }
       },
       "price": {
-        "input": 0,
+        "input": 0.0018,
         "output": 0
-      }
+      },
+      "status": "beta"
     },
     "liquid/d1.2": {
       "name": "D1.2",
@@ -9031,38 +8904,6 @@
         }
       }
     },
-    "mistral/codestral-latest": {
-      "name": "Codestral Latest",
-      "family": "codestral",
-      "released": "2024-05-29",
-      "updated": "2025-01-04",
-      "knowledge": "2024-10",
-      "open_weights": true,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 4000
-      },
-      "provider_options": {
-        "id": "mistral/codestral",
-        "name": "Codestral (latest)"
-      },
-      "price": {
-        "input": 0.3,
-        "output": 0.9,
-        "cache_read": 0.03
-      }
-    },
     "mistral/ministral-14b": {
       "name": "Ministral 14B",
       "family": "ministral",
@@ -9836,7 +9677,7 @@
       },
       "limit": {
         "context": 1048576,
-        "output": 1048576
+        "output": 943718
       },
       "reasoning": {
         "efforts": [
@@ -9854,8 +9695,7 @@
       "price": {
         "input": 0.3,
         "output": 1.2,
-        "cache_read": 0.006,
-        "cache_write": 0.3
+        "cache_read": 0.006
       }
     },
     "morph/morph-v3-fast": {
@@ -9946,6 +9786,48 @@
       "provider_options": {
         "id": "nace-ai/drex-max-v2",
         "name": "Drex Max v2",
+        "endpoint": {
+          "format": "openai-responses",
+          "api": "https://ai-gateway.vercel.sh/v1",
+          "auth": {
+            "scheme": "bearer"
+          },
+          "env": [
+            "AI_GATEWAY_API_KEY"
+          ]
+        }
+      },
+      "price": {
+        "input": 0.035,
+        "output": 0
+      }
+    },
+    "nace-ai/drex-max-v2.5": {
+      "name": "Drex Max V2.5",
+      "family": "drex",
+      "type": "decision",
+      "released": "2026-12-24",
+      "updated": "2026-12-24",
+      "open_weights": false,
+      "capabilities": {
+        "tools": false,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 0
+      },
+      "provider_options": {
+        "id": "nace-ai/drex-max-v2.5",
+        "name": "Drex Max v2.5",
         "endpoint": {
           "format": "openai-responses",
           "api": "https://ai-gateway.vercel.sh/v1",
@@ -13314,47 +13196,6 @@
         "cache_read": 0.03
       }
     },
-    "perplexity/pplx-decider-flash-v1.2": {
-      "name": "PPLX Decider Flash V1.2",
-      "family": "pplx-decider-flash",
-      "type": "decision",
-      "released": "2026-10-16",
-      "updated": "2026-10-16",
-      "open_weights": false,
-      "capabilities": {
-        "tools": false,
-        "attachments": true,
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 262144,
-        "output": 0
-      },
-      "provider_options": {
-        "id": "perplexity/pplx-decider-flash-v1.2",
-        "name": "Decider Flash V1.2 4B",
-        "endpoint": {
-          "format": "openai-responses",
-          "api": "https://ai-gateway.vercel.sh/v1",
-          "auth": {
-            "scheme": "bearer"
-          },
-          "env": [
-            "AI_GATEWAY_API_KEY"
-          ]
-        }
-      },
-      "price": {
-        "input": 0.01,
-        "output": 0
-      }
-    },
     "perplexity/pplx-decider-flash-v1.3": {
       "name": "PPLX Decider Flash V1.3",
       "family": "pplx-decider-flash",
@@ -14179,6 +14020,37 @@
         "reflection/beam-contributor"
       ]
     },
+    "river/river-1-base": {
+      "name": "River 1 Base",
+      "family": "river-base",
+      "released": "2026-12-31",
+      "updated": "2026-12-31",
+      "open_weights": true,
+      "capabilities": {
+        "tools": false,
+        "attachments": false,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "provider_options": {
+        "id": "river/river-1-base",
+        "name": "River-1-Base"
+      },
+      "price": {
+        "input": 0.5,
+        "output": 2.5,
+        "cache_read": 0.05
+      }
+    },
     "sakana/fugu-max": {
       "name": "Fugu Max",
       "family": "fugu-max",
@@ -14513,7 +14385,7 @@
         "name": "Toolcall"
       },
       "price": {
-        "input": 0,
+        "input": 0.05,
         "output": 0
       }
     },
@@ -15071,8 +14943,8 @@
         ]
       },
       "limit": {
-        "context": 1024000,
-        "output": 64000
+        "context": 1048576,
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -15086,9 +14958,9 @@
         "name": "Tencent Hy4.1 Flash"
       },
       "price": {
-        "input": 0.07,
-        "output": 0.281,
-        "cache_read": 0.003
+        "input": 0.056,
+        "output": 0.2248,
+        "cache_read": 0.0024
       }
     },
     "thinkingmachines/inkling-2-mini": {
@@ -15469,7 +15341,7 @@
         }
       },
       "price": {
-        "input": 0.021,
+        "input": 0.042,
         "output": 0
       }
     },

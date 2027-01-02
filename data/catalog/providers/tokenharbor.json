@@ -340,6 +340,53 @@
         "cache_write": 2.5
       }
     },
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 128000
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "high",
+          "xhigh"
+        ],
+        "budget": {
+          "min": 1,
+          "max": 262144
+        }
+      },
+      "provider_options": {
+        "id": "qwen4-35b-a3b",
+        "name": "Qwen4 35B-A3B"
+      },
+      "price": {
+        "input": 0.06,
+        "output": 0.36,
+        "cache_read": 0.003,
+        "cache_write": 0.075
+      }
+    },
     "alibaba/qwen4-max": {
       "name": "Qwen4 Max",
       "family": "qwen-max",
@@ -1190,7 +1237,9 @@
         "efforts": [
           "none",
           "low",
+          "medium",
           "high",
+          "xhigh",
           "max"
         ]
       },
@@ -1213,9 +1262,7 @@
           },
           "price": {
             "input": 0,
-            "output": 0,
-            "cache_read": 0,
-            "cache_write": 0
+            "output": 0
           }
         }
       }
@@ -1248,7 +1295,9 @@
         "efforts": [
           "none",
           "low",
+          "medium",
           "high",
+          "xhigh",
           "max"
         ]
       },
@@ -1318,7 +1367,9 @@
         "efforts": [
           "none",
           "low",
+          "medium",
           "high",
+          "xhigh",
           "max"
         ]
       },
@@ -1775,6 +1826,48 @@
         "input": 0.1,
         "output": 0.5,
         "cache_read": 0.004
+      }
+    },
+    "meta/muse-ember-1.1": {
+      "name": "Muse Ember 1.1",
+      "family": "muse-ember",
+      "released": "2026-12-08",
+      "updated": "2026-12-08",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ]
+      },
+      "provider_options": {
+        "id": "muse-ember-1.1",
+        "name": "Muse Ember 1.1"
+      },
+      "price": {
+        "input": 0.07,
+        "output": 0.35,
+        "cache_read": 0.002
       }
     },
     "meta/muse-spark-1.1": {
@@ -3010,6 +3103,45 @@
         }
       }
     },
+    "subquadratic/subq-savant-1.5": {
+      "name": "SubQ Savant 1.5",
+      "family": "subq-savant",
+      "released": "2026-12-21",
+      "updated": "2026-12-21",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 4194304,
+        "output": 128000
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "high",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "subq-savant-1.5",
+        "name": "SubQ Savant 1.5"
+      },
+      "price": {
+        "input": 0.05,
+        "output": 0.25,
+        "cache_read": 0.005
+      }
+    },
     "thinkingmachines/inkling-2-small": {
       "name": "Inkling 2 Small",
       "family": "inkling-small",
@@ -3306,9 +3438,7 @@
           },
           "price": {
             "input": 0,
-            "output": 0,
-            "cache_read": 0,
-            "cache_write": 0
+            "output": 0
           }
         }
       }

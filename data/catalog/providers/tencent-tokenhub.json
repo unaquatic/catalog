@@ -577,9 +577,7 @@
         "output": 1048576
       },
       "reasoning": {
-        "mandatory": false,
         "efforts": [
-          "none",
           "low",
           "high",
           "max"
@@ -732,6 +730,53 @@
         "output": 20,
         "cache_read": 0.2,
         "cache_write": 4
+      }
+    },
+    "moonshotai/kimi-k3.2-flash": {
+      "name": "Kimi K3.2 Flash",
+      "family": "kimi-flash",
+      "released": "2026-12-22",
+      "updated": "2026-12-22",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "kimi-k3.2-flash",
+        "name": "Kimi K3.2 Flash"
+      },
+      "price": {
+        "input": 0.298882,
+        "output": 1.195528,
+        "cache_read": 0.005978,
+        "cache_write": 0.298882
       }
     },
     "stepfun/step-5": {
@@ -961,7 +1006,8 @@
         "input": 0.132,
         "output": 0.528,
         "cache_read": 0.033
-      }
+      },
+      "status": "deprecated"
     },
     "tencent/hy4": {
       "name": "Hy4",

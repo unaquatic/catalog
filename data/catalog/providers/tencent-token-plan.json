@@ -406,9 +406,7 @@
         "output": 1048576
       },
       "reasoning": {
-        "mandatory": false,
         "efforts": [
-          "none",
           "low",
           "high",
           "max"
@@ -518,6 +516,53 @@
         "cache_write": 1.946312
       }
     },
+    "moonshotai/kimi-k3.2-flash": {
+      "name": "Kimi K3.2 Flash",
+      "family": "kimi-flash",
+      "released": "2026-12-22",
+      "updated": "2026-12-22",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 1048576
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "kimi-k3.2-flash",
+        "name": "Kimi K3.2 Flash"
+      },
+      "price": {
+        "input": 0.299607,
+        "output": 1.198429,
+        "cache_read": 0.005992,
+        "cache_write": 0.299607
+      }
+    },
     "stepfun/step-5": {
       "name": "Step 5",
       "family": "step",
@@ -603,9 +648,7 @@
         "id": "hy3",
         "name": "Hy3"
       },
-      "aliases": [
-        "hy3-202608"
-      ]
+      "status": "deprecated"
     },
     "tencent/hy4": {
       "name": "Hy4",

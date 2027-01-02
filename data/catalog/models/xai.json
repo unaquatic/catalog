@@ -211,7 +211,6 @@
     "providers": [
       "302ai",
       "aimlapi",
-      "edenai",
       "helicone",
       "poe"
     ]
@@ -469,15 +468,14 @@
     "id": "xai/grok-4.20-multi-agent",
     "lab": "xai",
     "name": "Grok 4.20 Multi Agent",
-    "family": "grok",
-    "released": "2026-03-31",
-    "updated": "2026-03-31",
+    "released": "2026-03-13",
+    "updated": "2026-03-13",
     "open_weights": false,
     "reasoning": true,
     "capabilities": {
-      "tools": false,
+      "tools": true,
       "attachments": true,
-      "structured_output": true,
+      "temperature": false,
       "input": [
         "text",
         "image"
@@ -487,12 +485,10 @@
       ]
     },
     "limit": {
-      "context": 2000000,
-      "input": 2000000,
-      "output": 131072
+      "context": 128000,
+      "output": 0
     },
     "providers": [
-      "nano-gpt",
       "poe",
       "vercel"
     ]
@@ -680,6 +676,7 @@
       "orcarouter",
       "perplexity-agent",
       "requesty",
+      "sparrowcodes",
       "standardcompute",
       "trustedrouter",
       "vercel",
@@ -723,7 +720,6 @@
       "edenai",
       "fastrouter",
       "frogbot",
-      "github-copilot",
       "impossibl",
       "infer",
       "kenari",
@@ -838,6 +834,7 @@
       "302ai",
       "abacus",
       "aigrow",
+      "apiko",
       "azure",
       "azure-cognitive-services",
       "cheapaimodel",
@@ -869,6 +866,7 @@
       "perplexity-agent",
       "prime",
       "requesty",
+      "sparrowcodes",
       "steadyrouter",
       "tokenharbor",
       "trustedrouter",

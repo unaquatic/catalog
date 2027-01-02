@@ -15,6 +15,51 @@
   },
   "doc": "https://docs.hetzner.com/ai/inference-api/overview",
   "models": {
+    "aleph-alpha/bienenelfe-1": {
+      "name": "Bienenelfe 1",
+      "family": "kolibri",
+      "released": "2026-10-03",
+      "updated": "2026-10-03",
+      "knowledge": "2026-06-18",
+      "open_weights": true,
+      "capabilities": {
+        "tools": true,
+        "attachments": false,
+        "structured_output": true,
+        "temperature": true,
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 262144,
+        "output": 262144
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "minimal",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "Aleph-Alpha/Bienenelfe-1",
+        "name": "Bienenelfe 1"
+      },
+      "price": {
+        "input": 0.08,
+        "output": 0.33,
+        "cache_read": 0.021
+      }
+    },
     "aleph-alpha/kolibri-1": {
       "name": "Kolibri 1",
       "family": "kolibri",
@@ -42,9 +87,12 @@
         "mandatory": false,
         "efforts": [
           "none",
+          "minimal",
           "low",
           "medium",
-          "high"
+          "high",
+          "xhigh",
+          "max"
         ]
       },
       "provider_options": {
@@ -55,7 +103,8 @@
         "input": 0.08,
         "output": 0.33,
         "cache_read": 0.021
-      }
+      },
+      "status": "deprecated"
     },
     "alibaba/qwen4-35b-a3b": {
       "name": "Qwen4 35B A3B",

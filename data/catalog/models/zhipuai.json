@@ -626,7 +626,6 @@
       "openrouter",
       "pendra",
       "poe",
-      "sparrowcodes",
       "synthetic",
       "trustedrouter",
       "vercel",
@@ -922,7 +921,6 @@
       "empiriolabs",
       "engy",
       "evroc",
-      "friendli",
       "gmicloud",
       "google-vertex",
       "greenpt",
@@ -936,7 +934,6 @@
       "llmgateway",
       "llmgateway-providers",
       "model-oracle-ai",
-      "modelscope",
       "moneo",
       "morph",
       "nano-gpt",
@@ -1335,7 +1332,6 @@
       "scx-ai",
       "siliconflow",
       "siliconflow-cn",
-      "sparrowcodes",
       "standardcompute",
       "steadyrouter",
       "stepping-stone",
@@ -1352,8 +1348,6 @@
       "tokenify",
       "trustedrouter",
       "trustedtokens",
-      "umans-ai",
-      "umans-ai-coding-plan",
       "uncensuredai",
       "uplinkswitch",
       "vancine",
@@ -1621,7 +1615,6 @@
       "alibaba-cn",
       "commandcode",
       "concentrate",
-      "edenai",
       "kilo",
       "llmgateway",
       "llmgateway-providers",
@@ -1744,6 +1737,7 @@
       "302ai",
       "abacus",
       "aiand",
+      "aigrow",
       "alibaba",
       "alibaba-cn",
       "alibaba-token-plan",
@@ -1752,6 +1746,7 @@
       "byteplus",
       "chutes",
       "concentrate",
+      "coralbricks",
       "cortecs",
       "crossmodel",
       "databricks",
@@ -1769,6 +1764,8 @@
       "kilo",
       "llmgateway",
       "llmgateway-providers",
+      "lyceum",
+      "melious",
       "mistral",
       "morph",
       "nano-gpt",
@@ -1788,6 +1785,8 @@
       "tencent-token-plan-intl",
       "tencent-tokenhub",
       "trustedrouter",
+      "umans-ai",
+      "umans-ai-coding-plan",
       "vercel",
       "verda",
       "vivgrid",
@@ -1855,6 +1854,66 @@
     },
     "providers": [
       "hyper"
+    ]
+  },
+  "zhipuai/glm-5.4-obliterated": {
+    "id": "zhipuai/glm-5.4-obliterated",
+    "lab": "zhipuai",
+    "name": "GLM 5.4 Obliterated",
+    "family": "glm",
+    "released": "2026-12-26",
+    "updated": "2026-12-26",
+    "open_weights": true,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": false,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 262144,
+      "input": 262144,
+      "output": 131072
+    },
+    "providers": [
+      "nano-gpt"
+    ]
+  },
+  "zhipuai/glm-5.4-uncensored": {
+    "id": "zhipuai/glm-5.4-uncensored",
+    "lab": "zhipuai",
+    "name": "GLM 5.4 Uncensored",
+    "family": "glm",
+    "released": "2026-12-28",
+    "updated": "2026-12-28",
+    "open_weights": false,
+    "reasoning": true,
+    "capabilities": {
+      "tools": true,
+      "attachments": true,
+      "structured_output": true,
+      "input": [
+        "text",
+        "image"
+      ],
+      "output": [
+        "text"
+      ]
+    },
+    "limit": {
+      "context": 1048576,
+      "input": 1048576,
+      "output": 131072
+    },
+    "providers": [
+      "nano-gpt"
     ]
   },
   "zhipuai/glm-5v-turbo": {
@@ -2015,19 +2074,21 @@
     "reasoning": true,
     "capabilities": {
       "tools": true,
-      "attachments": false,
+      "attachments": true,
       "structured_output": true,
-      "temperature": false,
+      "temperature": true,
       "input": [
-        "text"
+        "text",
+        "image",
+        "video"
       ],
       "output": [
         "text"
       ]
     },
     "limit": {
-      "context": 1048576,
-      "output": 943718
+      "context": 262144,
+      "output": 131072
     },
     "providers": [
       "kilo",

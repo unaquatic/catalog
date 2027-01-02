@@ -1444,7 +1444,7 @@
       "family": "ergo",
       "released": "2026-12-01",
       "updated": "2026-12-01",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -3339,9 +3339,9 @@
         "name": "Gemini 3.6 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       }
     },
     "google/gemini-3.7-flash": {
@@ -3381,9 +3381,9 @@
         "name": "Gemini 3.7 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       }
     },
     "google/gemini-3.8-flash": {
@@ -3423,9 +3423,9 @@
         "name": "Gemini 3.8 Flash"
       },
       "price": {
-        "input": 0.75,
-        "output": 3.75,
-        "cache_read": 0.075
+        "input": 1.5,
+        "output": 7.5,
+        "cache_read": 0.15
       }
     },
     "google/gemini-4-argon": {
@@ -3779,45 +3779,6 @@
       "price": {
         "input": 0.017,
         "output": 0.112
-      }
-    },
-    "inception/mercury-3": {
-      "name": "Mercury 3",
-      "family": "mercury",
-      "released": "2026-10-16",
-      "updated": "2026-10-20",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": false,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 1000000,
-        "output": 131072
-      },
-      "reasoning": {
-        "efforts": [
-          "low",
-          "medium",
-          "high"
-        ]
-      },
-      "provider_options": {
-        "id": "mercury-3",
-        "name": "Mercury 3"
-      },
-      "price": {
-        "input": 0.1,
-        "output": 0.35,
-        "cache_read": 0.01
       }
     },
     "inclusionai/ling-3.1-flash": {
@@ -4476,39 +4437,6 @@
         "cache_read": 0.1
       }
     },
-    "mistral/codestral-2508": {
-      "name": "Codestral 2508",
-      "family": "codestral",
-      "released": "2025-07-30",
-      "updated": "2025-07-30",
-      "open_weights": false,
-      "capabilities": {
-        "tools": true,
-        "attachments": true,
-        "structured_output": true,
-        "temperature": true,
-        "input": [
-          "text",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ]
-      },
-      "limit": {
-        "context": 128000,
-        "output": 8192
-      },
-      "provider_options": {
-        "id": "codestral",
-        "name": "Codestral 25.08"
-      },
-      "price": {
-        "input": 0.3,
-        "output": 0.9,
-        "cache_read": 0.03
-      }
-    },
     "mistral/ministral-3-3b-instruct-2512": {
       "name": "Ministral 3 3B Instruct 2512",
       "family": "ministral",
@@ -5042,6 +4970,48 @@
         "output": 20,
         "cache_read": 0.2,
         "cache_write": 5
+      }
+    },
+    "moonshotai/kimi-k3.2-flash": {
+      "name": "Kimi K3.2 Flash",
+      "family": "kimi-flash",
+      "released": "2026-12-22",
+      "updated": "2026-12-22",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "structured_output": true,
+        "temperature": false,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "provider_options": {
+        "id": "kimi-k3.2-flash",
+        "name": "Kimi K3.2 Flash"
+      },
+      "price": {
+        "input": 0.3,
+        "output": 1.2,
+        "cache_read": 0.006
       }
     },
     "nvidia/nemotron-3-nano-30b-a3b": {

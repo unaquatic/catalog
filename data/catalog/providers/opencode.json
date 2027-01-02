@@ -377,7 +377,7 @@
       "family": "ergo",
       "released": "2026-12-01",
       "updated": "2026-12-01",
-      "knowledge": "2026-05",
+      "knowledge": "2026-06",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -3593,9 +3593,9 @@
         "output": 262144
       },
       "reasoning": {
-        "mandatory": false,
         "efforts": [
-          "none",
+          "low",
+          "medium",
           "high"
         ]
       },
@@ -3881,7 +3881,8 @@
             "output": 20,
             "cache_read": 0.4,
             "cache_write": 4
-          }
+          },
+          "status": "deprecated"
         }
       }
     },
@@ -5781,6 +5782,51 @@
       },
       "status": "deprecated"
     },
+    "opencode/crux-alpha-free": {
+      "name": "Crux Alpha Free",
+      "released": "2026-12-30",
+      "updated": "2026-12-30",
+      "open_weights": false,
+      "capabilities": {
+        "tools": true,
+        "attachments": true,
+        "temperature": true,
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ]
+      },
+      "limit": {
+        "context": 1048576,
+        "output": 131072
+      },
+      "reasoning": {
+        "mandatory": false,
+        "efforts": [
+          "none",
+          "low",
+          "medium",
+          "high",
+          "xhigh",
+          "max"
+        ]
+      },
+      "interleaved": {
+        "field": "reasoning_content"
+      },
+      "provider_options": {
+        "id": "crux-alpha-free",
+        "name": "Crux-Alpha Free"
+      },
+      "price": {
+        "input": 0,
+        "output": 0,
+        "cache_read": 0
+      }
+    },
     "opencode/exo-free": {
       "name": "Exo Free",
       "released": "2026-10-06",
@@ -7473,7 +7519,8 @@
             "input": 2.8,
             "output": 8.8,
             "cache_read": 0.52
-          }
+          },
+          "status": "deprecated"
         }
       }
     },

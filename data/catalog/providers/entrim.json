@@ -15,12 +15,11 @@
   },
   "doc": "https://docs.entrim.ai/model-api/",
   "models": {
-    "deepseek/deepseek-v4.1-flash-1017": {
-      "name": "DeepSeek V4.1 Flash 1017",
-      "family": "deepseek-flash",
-      "released": "2026-10-17",
-      "updated": "2026-10-17",
-      "knowledge": "2025-05",
+    "alibaba/qwen4-35b-a3b": {
+      "name": "Qwen4 35B A3B",
+      "family": "qwen",
+      "released": "2026-12-04",
+      "updated": "2026-12-04",
       "open_weights": true,
       "capabilities": {
         "tools": true,
@@ -29,15 +28,17 @@
         "temperature": true,
         "input": [
           "text",
-          "image"
+          "image",
+          "video",
+          "pdf"
         ],
         "output": [
           "text"
         ]
       },
       "limit": {
-        "context": 1000000,
-        "output": 384000
+        "context": 1048576,
+        "output": 131072
       },
       "reasoning": {
         "mandatory": false,
@@ -45,25 +46,22 @@
           "none",
           "low",
           "high",
-          "max"
+          "xhigh"
         ]
       },
       "interleaved": {
         "field": "reasoning_content"
       },
       "provider_options": {
-        "id": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
-        "name": "DeepSeek V4.1 Flash 1017"
+        "id": "Qwen/Qwen4-35B-A3B",
+        "name": "Qwen4 35B-A3B"
       },
       "price": {
-        "input": 0.2,
-        "output": 0.6,
+        "input": 0.05,
+        "output": 0.25,
         "cache_read": 0.005
       },
-      "status": "deprecated",
-      "aliases": [
-        "deepseek-ai/DeepSeek-V4.1-Flash-1017-Uncensored"
-      ]
+      "status": "beta"
     },
     "deepseek/deepseek-v4.1-flash-1214": {
       "name": "DeepSeek V4.1 Flash 1214",
@@ -110,7 +108,6 @@
         "output": 0.6,
         "cache_read": 0.005
       },
-      "status": "beta",
       "aliases": [
         "deepseek-ai/DeepSeek-V4.1-Flash-1214-Uncensored"
       ]

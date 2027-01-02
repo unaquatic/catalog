@@ -74,11 +74,9 @@
       "helicone",
       "io-net",
       "jiekou",
-      "nano-gpt",
       "novita-ai",
       "obscurify",
-      "opencode",
-      "trustedrouter"
+      "opencode"
     ]
   },
   "moonshotai/kimi-k2-instruct": {
@@ -113,10 +111,8 @@
       }
     ],
     "providers": [
-      "edenai",
       "jiekou",
-      "novita-ai",
-      "trustedrouter"
+      "novita-ai"
     ]
   },
   "moonshotai/kimi-k2-thinking": {
@@ -338,7 +334,6 @@
       "llmgateway-providers",
       "melious",
       "moark",
-      "moonshotai",
       "moonshotai-cn",
       "nano-gpt",
       "novita-ai",
@@ -431,7 +426,6 @@
       "lyceum",
       "melious",
       "moneo",
-      "moonshotai",
       "moonshotai-cn",
       "nano-gpt",
       "novita-ai",
@@ -446,6 +440,7 @@
       "scx-ai",
       "siliconflow",
       "siliconflow-cn",
+      "sparrowcodes",
       "tencent-token-plan",
       "tencent-tokenhub",
       "tensorx",
@@ -492,16 +487,12 @@
     ],
     "providers": [
       "commandcode",
-      "edenai",
-      "empiriolabs",
       "gmicloud",
       "kimi-code-plan-cn",
       "kimi-code-plan-global",
       "llmgateway",
       "llmgateway-providers",
-      "moonshotai",
       "moonshotai-cn",
-      "nano-gpt",
       "ofox",
       "tencent-tokenhub",
       "trustedrouter",
@@ -637,7 +628,6 @@
       "moonshotai-cn",
       "morph",
       "nano-gpt",
-      "nearai",
       "nebius",
       "neon",
       "novita-ai",
@@ -660,6 +650,7 @@
       "scx-ai",
       "sensenova",
       "siliconflow",
+      "sparrowcodes",
       "standardcompute",
       "steadyrouter",
       "synthorai",
@@ -795,6 +786,7 @@
       "respan",
       "saygm",
       "scx-ai",
+      "sparrowcodes",
       "steadyrouter",
       "synthetic",
       "teamorouter",
@@ -942,7 +934,6 @@
       "302ai",
       "alibaba-cn",
       "concentrate",
-      "edenai",
       "kilo",
       "kimi-code-plan-cn",
       "kimi-code-plan-global",
@@ -1053,13 +1044,34 @@
       }
     ],
     "providers": [
+      "abacus",
+      "concentrate",
+      "cortecs",
+      "edenai",
+      "fireworks-ai",
+      "kenari",
       "kilo",
       "kimi-code-plan-cn",
       "kimi-code-plan-global",
+      "llmgateway",
+      "llmgateway-providers",
+      "moonshotai",
+      "moonshotai-cn",
       "nano-gpt",
+      "nebius",
+      "ofox",
+      "ollama-cloud",
       "opencode-go",
       "openrouter",
+      "orcarouter",
+      "requesty",
+      "tencent-token-plan",
+      "tencent-token-plan-intl",
+      "tencent-tokenhub",
+      "trustedrouter",
       "vercel",
+      "verda",
+      "volcengine",
       "volcengine-coding-plan"
     ]
   },
@@ -1097,38 +1109,6 @@
       "the-grid-ai"
     ]
   },
-  "moonshotai/kimi-latest-tee": {
-    "id": "moonshotai/kimi-latest-tee",
-    "lab": "moonshotai",
-    "name": "Kimi Latest TEE",
-    "family": "kimi",
-    "released": "2026-04-27",
-    "updated": "2026-04-27",
-    "open_weights": false,
-    "reasoning": true,
-    "capabilities": {
-      "tools": true,
-      "attachments": true,
-      "structured_output": true,
-      "temperature": true,
-      "input": [
-        "text",
-        "image",
-        "video"
-      ],
-      "output": [
-        "text"
-      ]
-    },
-    "limit": {
-      "context": 1048576,
-      "output": 65535
-    },
-    "providers": [
-      "kilo",
-      "openrouter"
-    ]
-  },
   "moonshotai/kimi-pro-latest-tee": {
     "id": "moonshotai/kimi-pro-latest-tee",
     "lab": "moonshotai",
@@ -1142,7 +1122,7 @@
       "tools": true,
       "attachments": true,
       "structured_output": true,
-      "temperature": false,
+      "temperature": true,
       "input": [
         "text",
         "image",
